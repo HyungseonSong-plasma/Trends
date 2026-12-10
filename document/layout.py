@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from math import isfinite
 from typing import Literal
 
-from research_app.core.contracts import Page, RawBlock
+from core.contracts import Page, RawBlock
 
 LAYOUT_VERSION = '0.3.0'
 # Dimensionless experimental thresholds, relative to visible page size.

@@ -2,7 +2,7 @@
 from dataclasses import dataclass
 from math import isfinite
 from typing import Iterable
-from ..core.contracts import Page
+from core.contracts import Page
 from .contracts import DOCUMENT_CONTRACT_VERSION, DocumentObject, ObjectType, SourceLocation, StructuredDocument
 
 @dataclass(frozen=True)

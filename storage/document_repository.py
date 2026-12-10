@@ -7,7 +7,7 @@ from dataclasses import asdict
 from typing import Iterable
 from datetime import datetime, timezone
 from pathlib import Path
-from ..core.contracts import (CONTRACT_VERSION, Acquisition, Document, ExtractionResult,
+from core.contracts import (CONTRACT_VERSION, Acquisition, Document, ExtractionResult,
                               Page, PageGeometry, RawBlock, ReaderInfo, Source)
 from .structure_schema import STRUCTURE_DDL
 

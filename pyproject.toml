@@ -7,6 +7,8 @@ version = "0.4.0"
 requires-python = ">=3.11"
 dependencies = ["PyMuPDF==1.26.7"]
 [project.scripts]
-research-app = "research_app.cli:main"
+research-app = "cli:main"
+[tool.setuptools]
+py-modules = ["cli"]
 [tool.setuptools.packages.find]
-include = ["research_app*"]
+include = ["collection", "core", "document", "reader", "storage"]

@@ -3,13 +3,13 @@ import argparse
 import json
 import logging
 from pathlib import Path
-from .collection.paper_downloader import acquire_pdf
-from .core.ingestion_service import IngestionService
-from .reader.pdf_reader import PDFReader
-from .storage.source_storage import LocalSourceStore
-from .storage.document_repository import SQLiteRepository
-from .storage.structure_repository import StructureRepository
-from .document.structure_parser import StructureParser
+from collection.paper_downloader import acquire_pdf
+from core.ingestion_service import IngestionService
+from reader.pdf_reader import PDFReader
+from storage.source_storage import LocalSourceStore
+from storage.document_repository import SQLiteRepository
+from storage.structure_repository import StructureRepository
+from document.structure_parser import StructureParser
 from dataclasses import asdict
 from collections import Counter
 

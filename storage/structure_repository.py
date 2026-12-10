@@ -3,8 +3,8 @@ from dataclasses import asdict
 import json
 import uuid
 from .document_repository import SQLiteRepository, js, now
-from ..document.contracts import DOCUMENT_CONTRACT_VERSION, DocumentObject, ObjectType, SourceLocation, StructuredDocument
-from ..document.validation import ValidationIssue, validate_structure
+from document.contracts import DOCUMENT_CONTRACT_VERSION, DocumentObject, ObjectType, SourceLocation, StructuredDocument
+from document.validation import ValidationIssue, validate_structure
 
 class StructureRepository:
     def __init__(self, database: SQLiteRepository):

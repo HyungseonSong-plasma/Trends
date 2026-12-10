@@ -2,7 +2,7 @@
 from pathlib import Path
 from typing import Iterator
 import pymupdf
-from ..core.contracts import Document, Page, PageGeometry, RawBlock, ReaderInfo
+from core.contracts import Document, Page, PageGeometry, RawBlock, ReaderInfo
 from .geometry import render_clip
 
 class PDFReader:

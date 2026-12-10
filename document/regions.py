@@ -1,8 +1,8 @@
 """Physical whitespace subregions; never infer semantic objects or reading order."""
 from dataclasses import dataclass
 
-from research_app.core.contracts import Page, RawBlock
-from research_app.document.layout import PageLayout, analyze_page
+from core.contracts import Page, RawBlock
+from document.layout import PageLayout, analyze_page
 
 REGION_VERSION = '0.1.0'
 # Experimental relative whitespace threshold; not a paragraph boundary.

@@ -1,7 +1,7 @@
 import unittest
 
-from research_app.core.contracts import Page, PageGeometry, RawBlock
-from research_app.document.layout import analyze_page
+from core.contracts import Page, PageGeometry, RawBlock
+from document.layout import analyze_page
 
 
 def page(blocks, rotation=0):

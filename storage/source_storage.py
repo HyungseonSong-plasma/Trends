@@ -3,7 +3,7 @@ import hashlib
 import os
 import tempfile
 from pathlib import Path
-from ..core.contracts import Source
+from core.contracts import Source
 
 
 def digest(path: Path) -> str:

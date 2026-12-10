@@ -2,7 +2,7 @@
 import re
 from collections import Counter
 from typing import Iterable
-from ..core.contracts import Page
+from core.contracts import Page
 from .contracts import DOCUMENT_CONTRACT_VERSION, DocumentObject, ObjectType, SourceLocation, StructuredDocument
 from .validation import ValidationIssue
 

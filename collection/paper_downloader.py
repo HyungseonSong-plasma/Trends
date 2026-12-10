@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
-from ..core.contracts import Acquisition
+from core.contracts import Acquisition
 
 @contextmanager
 def acquire_pdf(url: str, *, timeout: float = 30, max_bytes: int = 100*1024*1024):

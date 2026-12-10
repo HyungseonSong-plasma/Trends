@@ -2,8 +2,8 @@
 from dataclasses import dataclass
 from typing import Literal
 
-from research_app.core.contracts import Page, RawBlock
-from research_app.document.regions import PageSegmentation, segment_page
+from core.contracts import Page, RawBlock
+from document.regions import PageSegmentation, segment_page
 
 OBJECT_VERSION = '0.1.0'
 # Experimental alignment tolerance relative to the smallest text box height.
