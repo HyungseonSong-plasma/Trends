@@ -1,0 +1,90 @@
+{
+  "revision": "REV-03-04A",
+  "schema_version": "1.0",
+  "status": "SCOPED_COMPLETE",
+  "baseline_commit": "1a2e8e44faceddb1e9504f25bcdb51f58270d76a",
+  "production_existing_unchanged": 24,
+  "new_product_modules": 1,
+  "tests": {
+    "product": 117,
+    "reader_candidate": 23,
+    "corpus_prior": "NOT_EXECUTED",
+    "quality_tool": "NOT_EXECUTED",
+    "semantic_new": 14
+  },
+  "coverage": {
+    "statements": [
+      115,
+      115
+    ],
+    "branches": [
+      46,
+      46
+    ]
+  },
+  "corpus": {
+    "papers": 7,
+    "reader_pages": 340,
+    "raw_blocks": 19983,
+    "raw_layout_hashes_match": 14,
+    "repeat_semantic_hashes_match": 14,
+    "holdout_pages": 0
+  },
+  "region_reference_hits": {
+    "legacy": {
+      "table": [
+        6,
+        6
+      ],
+      "figure": [
+        5,
+        7
+      ]
+    },
+    "candidate": {
+      "table": [
+        3,
+        6
+      ],
+      "figure": [
+        5,
+        7
+      ]
+    }
+  },
+  "block_reference_hits": {
+    "legacy": {
+      "before": [
+        3,
+        6
+      ],
+      "after": [
+        5,
+        6
+      ]
+    },
+    "candidate": {
+      "before": [
+        4,
+        6
+      ],
+      "after": [
+        4,
+        6
+      ]
+    }
+  },
+  "formal_conformance": "NOT_EVALUATED",
+  "full_quality_gate": "NOT_EVALUATED",
+  "artifact_sha256": {
+    "document/semantic.py": "79b98f51a5e2945f1399debf738567c562354cd4aa90ebfe867d471f11840cf1",
+    "tests/test_semantic.py": "6b07ecb96245f78d70c3263e69f4bf2e1c4002ecb2f708c9b16e603ea577cbf0",
+    "verification/semantic_probe.py": "c6d68a508ea5aace13439b02dc269a339d026cd4e8ac59107f4740962d8eaec1",
+    "verification/coordinate_probe.py": "e1daa23f6faad27b6bef99eb290112689b2518e877a1240db201babee24b2fdc",
+    "verification/rev03_04a/design.md": "29283f485ee04e0da76abdfc2c8f002f4e2f03086a8f5618065e393110ab1b30",
+    "verification/rev03_04a/reference.json": "0e4c06627bdfafd75a51f5574255a99cf328a7163e9eff879adaeb1495abdbac",
+    "verification/rev03_04a/result.json": "c1e6fba6b0edb4967c1c58969d2c0f8be9985cf27028ee81bd04b0a27512c84b",
+    "verification/rev03_04a/result_final.json": "375bf681e2cb3712474b1198f2c8c41834486814f098cd0b5b00ce1968116f68",
+    "verification/rev03_04a/review.md": "86c0d23a7ce2cd452d9b52380c4334ecade73fe05656be39cff200398c8c1bfa"
+  }
+}
