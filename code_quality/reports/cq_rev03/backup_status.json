@@ -1,0 +1,8 @@
+{
+  "revision": "CQ-REV-03",
+  "code_and_summary": "BACKED_UP",
+  "full_local_run_records_and_logs": "PENDING_REMOTE_TRANSFER",
+  "coverage_detail": "PENDING_REMOTE_TRANSFER",
+  "previous_quality_profiles_and_tests": "PARTIAL_REMOTE_BACKUP",
+  "notes": "Original PDFs excluded. Exact locally assessed records retained outside Git; comparison.json contains external SHA-256 pins. Remote summary alone is not sufficient for assess()."
+}

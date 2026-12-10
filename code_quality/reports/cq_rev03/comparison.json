@@ -1,0 +1,150 @@
+{
+  "revision": "CQ-REV-03",
+  "scope": "suite-level execution and bounded evidence validity",
+  "product_source_files_verified": 24,
+  "prior_quality_files": 82,
+  "prior_quality_changed": [],
+  "tests": {
+    "product": 103,
+    "verification": 31,
+    "quality_old": 68,
+    "quality_new": 19,
+    "total": 221
+  },
+  "coverage": {
+    "covered_lines": 121,
+    "num_statements": 150,
+    "percent_covered": 81.0,
+    "percent_covered_display": "81",
+    "missing_lines": 29,
+    "excluded_lines": 0,
+    "percent_statements_covered": 80.66666666666667,
+    "percent_statements_covered_display": "81",
+    "num_branches": 50,
+    "num_partial_branches": 7,
+    "covered_branches": 41,
+    "missing_branches": 9,
+    "percent_branches_covered": 82.0,
+    "percent_branches_covered_display": "82"
+  },
+  "runner_loc": 202,
+  "pins": {
+    "product": {
+      "run_id": "45851a1e-29a7-43f0-8782-c8b67da4dd79",
+      "execution_status": "PASS",
+      "sha256": "d52874b41a0fa0db7fa5cfd182c30a09cb554ed9c4954662533e10465fe4f8ac"
+    },
+    "verification": {
+      "run_id": "3d4e9934-da3c-48c2-b92b-cdabac6b0320",
+      "execution_status": "PASS",
+      "sha256": "e2d5bd0a59bcb36d2e01f8370a40c5b58210be183d39ef4477686db2aed47530"
+    }
+  },
+  "assessment": {
+    "product": {
+      "validity": "VALID",
+      "impact": "REUSE_SCOPED_RESULT",
+      "changes": {
+        "target": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "spec": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "environment": false
+      },
+      "execution_status": "PASS"
+    },
+    "verification": {
+      "validity": "VALID",
+      "impact": "REUSE_SCOPED_RESULT",
+      "changes": {
+        "target": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "spec": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "environment": false
+      },
+      "execution_status": "PASS"
+    },
+    "missing_external_pin": {
+      "validity": "UNKNOWN",
+      "impact": "RERUN_ALL",
+      "changes": {
+        "target": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "spec": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "environment": false
+      },
+      "execution_status": "PASS",
+      "reason": "External record hash required"
+    },
+    "changed_product": {
+      "validity": "STALE",
+      "impact": "RERUN_ALL",
+      "changes": {
+        "target": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "document/text_geometry.py"
+          ]
+        },
+        "spec": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "environment": false
+      },
+      "execution_status": "PASS"
+    },
+    "changed_spec": {
+      "validity": "STALE",
+      "impact": "RERUN_ALL",
+      "changes": {
+        "target": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        },
+        "spec": {
+          "added": [],
+          "removed": [],
+          "changed": [
+            "suite_spec.json"
+          ]
+        },
+        "environment": false
+      },
+      "execution_status": "PASS"
+    },
+    "changed_log": {
+      "validity": "INVALID",
+      "impact": "RERUN_ALL",
+      "changes": {},
+      "execution_status": "PASS",
+      "reason": "Log identity mismatch"
+    }
+  },
+  "full_quality_gate": "NOT_EVALUATED",
+  "case_level_conformance": "NOT_EVALUATED",
+  "holdout_reexecution": "NOT_EXECUTED"
+}
