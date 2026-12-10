@@ -1,0 +1,412 @@
+[
+  {
+    "reader": "PyMuPDF",
+    "id": "P001",
+    "pages": 16,
+    "blocks": 514,
+    "fragments": 2189,
+    "prior_grids": 6,
+    "grids": 7,
+    "prior_lost": 3,
+    "multi_column": 0,
+    "annotations": [],
+    "raw_layout_sha256": "4dfa316f33d4f9f9f65977b0e23831cf7746e1d24bcd35cea9dd06ee10dfd499",
+    "prior_median_ms": 0.5981,
+    "median_ms": 0.7682
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P002",
+    "pages": 22,
+    "blocks": 573,
+    "fragments": 2162,
+    "prior_grids": 44,
+    "grids": 36,
+    "prior_lost": 36,
+    "multi_column": 4,
+    "annotations": [],
+    "raw_layout_sha256": "a781d6356ff38fd3f0adb8b336b2c1881e4da04800c258dc48307f6e85222319",
+    "prior_median_ms": 0.3408,
+    "median_ms": 0.4896
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P003",
+    "pages": 31,
+    "blocks": 885,
+    "fragments": 1183,
+    "prior_grids": 9,
+    "grids": 28,
+    "prior_lost": 5,
+    "multi_column": 4,
+    "annotations": [],
+    "raw_layout_sha256": "0c7813098e0de323c9de9baf274b05cdccbae6ca9ec88486088181bfb8a7266e",
+    "prior_median_ms": 0.1025,
+    "median_ms": 0.1019
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P004",
+    "pages": 31,
+    "blocks": 302,
+    "fragments": 1230,
+    "prior_grids": 1,
+    "grids": 3,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 1,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 7,
+        "prior_iou": [
+          0.908096
+        ],
+        "iou": [
+          0.908096
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 18,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "7ac08fbb723475c46af6c170bdab1755e05d068f90fd2e635c1f70e538b4078a",
+    "prior_median_ms": 0.0904,
+    "median_ms": 0.0725
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P005",
+    "pages": 17,
+    "blocks": 575,
+    "fragments": 524,
+    "prior_grids": 0,
+    "grids": 0,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 1,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": [
+          0.0
+        ]
+      },
+      {
+        "page": 10,
+        "prior_iou": [
+          0.0
+        ],
+        "iou": [
+          0.0
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 12,
+        "prior_iou": [
+          0.0,
+          0.0
+        ],
+        "iou": [
+          0.0,
+          0.0
+        ],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "6e545517b208da825f8f4648169112c8a35920feed3911002cffae2d2d198cb7",
+    "prior_median_ms": 0.0766,
+    "median_ms": 0.0512
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P006",
+    "pages": 45,
+    "blocks": 1147,
+    "fragments": 1225,
+    "prior_grids": 0,
+    "grids": 1,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 4,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 5,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 20,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "6516e536d784c4624a52d49a91e833615a5c903ee6b2b41d9ceae4f21537f418",
+    "prior_median_ms": 0.0699,
+    "median_ms": 0.0475
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P007",
+    "pages": 8,
+    "blocks": 144,
+    "fragments": 731,
+    "prior_grids": 3,
+    "grids": 3,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 2,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 4,
+        "prior_iou": [
+          0.913311
+        ],
+        "iou": [
+          0.913311
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 6,
+        "prior_iou": [
+          0.914054
+        ],
+        "iou": [
+          0.914054
+        ],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "1293d788199d5733dea17c951c6b987d4704e226556915a51415db5ccb3e415f",
+    "prior_median_ms": 0.3044,
+    "median_ms": 0.2663
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P001",
+    "pages": 16,
+    "blocks": 2460,
+    "fragments": 3267,
+    "prior_grids": 4,
+    "grids": 6,
+    "prior_lost": 1,
+    "multi_column": 1,
+    "annotations": [],
+    "raw_layout_sha256": "63b4f6906e0ff9d732b74827f92b9bebc582f6a6acd892db495510dd9d326ea7",
+    "prior_median_ms": 1.1967,
+    "median_ms": 1.6119
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P002",
+    "pages": 22,
+    "blocks": 2831,
+    "fragments": 3459,
+    "prior_grids": 36,
+    "grids": 51,
+    "prior_lost": 21,
+    "multi_column": 7,
+    "annotations": [],
+    "raw_layout_sha256": "2eefe131f4ff2cd5a9a48bcdb88865bb93d3ba02f239834a55bac04b392ebcba",
+    "prior_median_ms": 0.614,
+    "median_ms": 0.5439
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P003",
+    "pages": 31,
+    "blocks": 1284,
+    "fragments": 1325,
+    "prior_grids": 0,
+    "grids": 2,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [],
+    "raw_layout_sha256": "3d38dd63422518016f873268ccf911becc3808d6ef661a46cc74c04481208c65",
+    "prior_median_ms": 0.278,
+    "median_ms": 0.1066
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P004",
+    "pages": 31,
+    "blocks": 1353,
+    "fragments": 1929,
+    "prior_grids": 0,
+    "grids": 0,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 1,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 7,
+        "prior_iou": [
+          0.0
+        ],
+        "iou": [
+          0.0
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 18,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "48bdc932bd9d02ba78673edc635a4bf55f2bdb820eb777b20c18df97945689a0",
+    "prior_median_ms": 0.4168,
+    "median_ms": 0.1238
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P005",
+    "pages": 17,
+    "blocks": 575,
+    "fragments": 594,
+    "prior_grids": 0,
+    "grids": 0,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 1,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": [
+          0.0
+        ]
+      },
+      {
+        "page": 10,
+        "prior_iou": [
+          0.0
+        ],
+        "iou": [
+          0.0
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 12,
+        "prior_iou": [
+          0.0,
+          0.0
+        ],
+        "iou": [
+          0.0,
+          0.0
+        ],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "85b9ccf6471ba2323d3256416fd664d95add5581e6b29c09b0309e663bf17691",
+    "prior_median_ms": 0.352,
+    "median_ms": 0.0693
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P006",
+    "pages": 45,
+    "blocks": 6759,
+    "fragments": 6750,
+    "prior_grids": 0,
+    "grids": 0,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 4,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 5,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 20,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "a3efd6d37083531f98bc8910085a119ba9d58f315147e0eebaae0fee900aec16",
+    "prior_median_ms": 0.4866,
+    "median_ms": 0.4793
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P007",
+    "pages": 8,
+    "blocks": 581,
+    "fragments": 904,
+    "prior_grids": 5,
+    "grids": 7,
+    "prior_lost": 0,
+    "multi_column": 0,
+    "annotations": [
+      {
+        "page": 2,
+        "prior_iou": [],
+        "iou": [],
+        "front_iou": []
+      },
+      {
+        "page": 4,
+        "prior_iou": [
+          0.903954
+        ],
+        "iou": [
+          0.903954
+        ],
+        "front_iou": []
+      },
+      {
+        "page": 6,
+        "prior_iou": [
+          0.255199
+        ],
+        "iou": [
+          0.255199
+        ],
+        "front_iou": []
+      }
+    ],
+    "raw_layout_sha256": "dbbc7bf7a5287635b99e7a7d2345bce0448c192cb3901e2746dff93892fc14a5",
+    "prior_median_ms": 0.5624,
+    "median_ms": 0.2978
+  }
+]

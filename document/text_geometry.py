@@ -17,7 +17,7 @@ MIN_ROWS = 3
 @dataclass(frozen=True)
 class TextGrid:
     bbox: BBox
-    rows: tuple[tuple[SourceRef, SourceRef], ...]
+    rows: tuple[tuple[SourceRef, ...], ...]
 
 
 def _valid(box):
@@ -33,12 +33,18 @@ def _center(box):
     return (box[0]+box[2])/2, (box[1]+box[3])/2
 
 
+def _x_alignments(fragment):
+    x0, _, x1, _ = fragment.bbox
+    return x0, (x0+x1)/2, x1
+
+
 def _height(box):
     return box[3]-box[1]
 
 
-def detect_text_grids(fragments: tuple[TextFragment, ...], width: float) -> tuple[TextGrid, ...]:
-    """Pair adjacent row fragments, then track vertically repeated center alignment."""
+def detect_text_grids(fragments: tuple[TextFragment, ...], width: float, *,
+                      generalized: bool = False) -> tuple[TextGrid, ...]:
+    """Default: original center pairs. Opt-in: consistent left/center/right, wider rows."""
     if not isfinite(width) or width <= 0:
         raise ValueError('Invalid page width')
     if len({f.source for f in fragments}) != len(fragments):
@@ -57,38 +63,59 @@ def detect_text_grids(fragments: tuple[TextFragment, ...], width: float) -> tupl
         row.sort(key=lambda f: (f.bbox[0], f.source))
         y = min(_center(f.bbox)[1] for f in row)
         active = []
-        for track in tracks:
+        for track, modes in tracks:
             last = track[-1]
             if y-max(_center(f.bbox)[1] for f in last) > MAX_ROW_DISTANCE * max(_height(f.bbox) for f in last):
-                finished.append(track)
+                finished.append((track, modes))
             else:
-                active.append(track)
+                active.append((track, modes))
         tracks = active
         used = set()
+        pairs = []
+        run = [row[0]]
         for a, b in zip(row, row[1:]):
-            if b.bbox[0]-a.bbox[2] < MIN_PAIR_GAP * min(_height(a.bbox), _height(b.bbox)) or b.bbox[2]-a.bbox[0] > MAX_PAIR_WIDTH*width:
+            if b.bbox[0]-a.bbox[2] < MIN_PAIR_GAP * min(_height(a.bbox), _height(b.bbox)):
+                if generalized and len(run) > 2:
+                    pairs.append(tuple(run))
+                run = [b]
                 continue
-            pair = (a, b)
+            run.append(b)
+            pairs.append((a, b))
+        if generalized and len(run) > 2:
+            pairs.append(tuple(run))
+        for pair in pairs:
+            if pair[-1].bbox[2]-pair[0].bbox[0] > MAX_PAIR_WIDTH*width:
+                continue
             matches = []
-            for i, track in enumerate(tracks):
-                if i in used:
+            for i, (track, modes) in enumerate(tracks):
+                if i in used or len(track[-1]) != len(pair):
                     continue
                 last = track[-1]
-                tolerance = CENTER_TOLERANCE * min(_height(f.bbox) for f in (*last, *pair))
-                distance = max(abs(_center(f.bbox)[0]-_center(g.bbox)[0]) for f, g in zip(last, pair))
-                anchor_distance = max(abs(_center(f.bbox)[0]-_center(g.bbox)[0]) for f, g in zip(track[0], pair))
-                if distance <= tolerance and anchor_distance <= tolerance:
-                    matches.append((distance, i))
+                support = (*last, *pair, *track[0]) if generalized else (*last, *pair)
+                tolerance = CENTER_TOLERANCE * min(_height(f.bbox) for f in support)
+                next_modes = []
+                distances = []
+                for first, prev, current, allowed in zip(track[0], last, pair, modes):
+                    previous = [abs(x-y) for x,y in zip(_x_alignments(current), _x_alignments(prev))]
+                    errors = [max(d, abs(x-z)) for d,x,z in
+                              zip(previous, _x_alignments(current), _x_alignments(first))]
+                    valid = tuple(m for m in allowed if errors[m] <= tolerance)
+                    next_modes.append(valid)
+                    if valid:
+                        distances.append(min((errors if generalized else previous)[m] for m in valid))
+                if all(next_modes):
+                    matches.append((max(distances), i, tuple(next_modes)))
             if matches:
-                _, i = min(matches)
-                tracks[i].append(pair)
+                _, i, modes = min(matches)
+                tracks[i][0].append(pair)
+                tracks[i] = (tracks[i][0], modes)
             else:
                 i = len(tracks)
-                tracks.append([pair])
+                tracks.append(([pair], ((0, 1, 2) if generalized else (1,),)*len(pair)))
             used.add(i)
     return tuple(TextGrid(_bounds([f.bbox for pair in t for f in pair]),
-                          tuple((a.source, b.source) for a, b in t))
-                 for t in finished + tracks if len(t) >= MIN_ROWS)
+                          tuple(tuple(f.source for f in pair) for pair in t))
+                 for t, _ in finished + tracks if len(t) >= MIN_ROWS)
 
 
 def _union(intervals):

@@ -1,0 +1,210 @@
+[
+  {
+    "reader": "PyMuPDF",
+    "id": "P008",
+    "pages": 21,
+    "blocks": 534,
+    "fragments": 1924,
+    "prior_grids": 23,
+    "grids": 22,
+    "annotations": [
+      {
+        "page": 2,
+        "columns": 2,
+        "old_gutter": true,
+        "supplemental_gutter": true,
+        "prior_grids": 0,
+        "grids": 0,
+        "prior_iou": [],
+        "iou": []
+      },
+      {
+        "page": 5,
+        "columns": 2,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 15,
+        "grids": 8,
+        "prior_iou": [
+          0.104662
+        ],
+        "iou": [
+          0.730851
+        ]
+      },
+      {
+        "page": 10,
+        "columns": 2,
+        "old_gutter": true,
+        "supplemental_gutter": true,
+        "prior_grids": 7,
+        "grids": 10,
+        "prior_iou": [
+          0.111594
+        ],
+        "iou": [
+          0.180909
+        ]
+      }
+    ],
+    "raw_layout_sha256": "bdc8d63b0f29601a913ab9eec75e4c413b4342f8681329818d7abbbff1bfe721"
+  },
+  {
+    "reader": "PyMuPDF",
+    "id": "P009",
+    "pages": 28,
+    "blocks": 579,
+    "fragments": 1817,
+    "prior_grids": 30,
+    "grids": 41,
+    "annotations": [
+      {
+        "page": 8,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 2,
+        "grids": 3,
+        "prior_iou": [
+          0.663591
+        ],
+        "iou": [
+          0.911867
+        ]
+      },
+      {
+        "page": 16,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 6,
+        "grids": 7,
+        "prior_iou": [
+          0.225547
+        ],
+        "iou": [
+          0.750837
+        ]
+      },
+      {
+        "page": 17,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 2,
+        "grids": 3,
+        "prior_iou": [
+          0.559058
+        ],
+        "iou": [
+          0.90997
+        ]
+      }
+    ],
+    "raw_layout_sha256": "9c24f675677a34939077ff424f7402c8086e7ff2e89fa023e1e03e6df500a0b8"
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P008",
+    "pages": 21,
+    "blocks": 16189,
+    "fragments": 16096,
+    "prior_grids": 42,
+    "grids": 144,
+    "annotations": [
+      {
+        "page": 2,
+        "columns": 2,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 0,
+        "grids": 4,
+        "prior_iou": [],
+        "iou": []
+      },
+      {
+        "page": 5,
+        "columns": 2,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 35,
+        "grids": 43,
+        "prior_iou": [
+          0.047581
+        ],
+        "iou": [
+          0.062188
+        ]
+      },
+      {
+        "page": 10,
+        "columns": 2,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 3,
+        "grids": 13,
+        "prior_iou": [
+          0.055199
+        ],
+        "iou": [
+          0.055199
+        ]
+      }
+    ],
+    "raw_layout_sha256": "566c637d08a185ff3d3f689f75710a937f9d10861e2a8ac1619621e71d490b76"
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "id": "P009",
+    "pages": 28,
+    "blocks": 1217,
+    "fragments": 1523,
+    "prior_grids": 19,
+    "grids": 25,
+    "annotations": [
+      {
+        "page": 8,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 5,
+        "grids": 6,
+        "prior_iou": [
+          0.299501
+        ],
+        "iou": [
+          0.334689
+        ]
+      },
+      {
+        "page": 16,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 6,
+        "grids": 7,
+        "prior_iou": [
+          0.218159
+        ],
+        "iou": [
+          0.729752
+        ]
+      },
+      {
+        "page": 17,
+        "columns": 1,
+        "old_gutter": false,
+        "supplemental_gutter": false,
+        "prior_grids": 2,
+        "grids": 3,
+        "prior_iou": [
+          0.534223
+        ],
+        "iou": [
+          0.870606
+        ]
+      }
+    ],
+    "raw_layout_sha256": "f63e88691e8c95e416b862e8b528893abc5eae6781ccc99c8147fd07f9ae23ed"
+  }
+]
