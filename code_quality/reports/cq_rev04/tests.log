@@ -1,0 +1,11 @@
+test_actual_campaign (test_adequacy.AdequacyTests.test_actual_campaign) ... ok
+test_discovery_not_verified (test_adequacy.AdequacyTests.test_discovery_not_verified) ... ok
+test_failed_baseline_blocks_mutation (test_adequacy.AdequacyTests.test_failed_baseline_blocks_mutation) ... ok
+test_guardrails (test_adequacy.AdequacyTests.test_guardrails) ... ok
+test_mutant_outcomes (test_adequacy.AdequacyTests.test_mutant_outcomes) ... ok
+test_retirement_missing_criterion (test_adequacy.AdequacyTests.test_retirement_missing_criterion) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 9.758s
+
+OK
