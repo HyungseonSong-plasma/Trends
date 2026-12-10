@@ -1,0 +1,100 @@
+[
+  {
+    "reader": "PyMuPDF",
+    "pages": [
+      {
+        "page": 18,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T1",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 25,
+            "multiline_text_blocks": 21,
+            "regions_with_touching_text": 4,
+            "unresolved_touching_text": 0
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T2",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 6,
+            "multiline_text_blocks": 6,
+            "regions_with_touching_text": 1,
+            "unresolved_touching_text": 0
+          }
+        ]
+      },
+      {
+        "page": 21,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T3",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 15,
+            "multiline_text_blocks": 13,
+            "regions_with_touching_text": 2,
+            "unresolved_touching_text": 0
+          }
+        ]
+      }
+    ],
+    "tables": 3,
+    "grid_proxy_hits_iou_0_5": 0
+  },
+  {
+    "reader": "PDFium + pypdf + Pillow",
+    "pages": [
+      {
+        "page": 18,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T1",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 123,
+            "multiline_text_blocks": 0,
+            "regions_with_touching_text": 4,
+            "unresolved_touching_text": 0
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T2",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 21,
+            "multiline_text_blocks": 0,
+            "regions_with_touching_text": 1,
+            "unresolved_touching_text": 0
+          }
+        ]
+      },
+      {
+        "page": 21,
+        "grid_count": 0,
+        "tables": [
+          {
+            "id": "T3",
+            "best_grid_iou": 0.0,
+            "touching_text_blocks": 72,
+            "multiline_text_blocks": 0,
+            "regions_with_touching_text": 2,
+            "unresolved_touching_text": 0
+          }
+        ]
+      }
+    ],
+    "tables": 3,
+    "grid_proxy_hits_iou_0_5": 0
+  }
+]

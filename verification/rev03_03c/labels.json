@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "role": "regression_pilot",
+  "pdf": "1211.5246v2.pdf",
+  "sha256": "0425f5ecc014026574e7cf4805337a166b143de30cf9f1c002b9734b7a7b7672",
+  "coordinates": "unrotated visible page, top-left origin, PDF points",
+  "provenance": "Manual visual annotation from 72 dpi original PDF renders, before running this pilot; single reviewer, approximate boxes, no independent second review.",
+  "pages": [
+    {"page": 18, "tables": [{"id": "T1", "bbox": [107, 76, 505, 678]}]},
+    {"page": 20, "tables": [{"id": "T2", "bbox": [159, 76, 451, 199]}], "unassessed_figures": [{"bbox": [73, 246, 532, 550]}]},
+    {"page": 21, "tables": [{"id": "T3", "bbox": [167, 76, 444, 417]}]}
+  ]
+}

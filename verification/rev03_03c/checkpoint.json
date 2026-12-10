@@ -1,0 +1,21 @@
+{
+  "revision": "REV-03-03C",
+  "status": "BLOCKED",
+  "pilot_status": "COMPLETED",
+  "baseline_roadmap": "1.5",
+  "product_changed": false,
+  "regression_papers": 3,
+  "new_papers_acquired": 0,
+  "target_new_development": 4,
+  "target_new_holdout": 2,
+  "annotated_regression_pages": 3,
+  "grid_proxy_hits": {"legacy": [0, 3], "candidate": [0, 3]},
+  "tests_passed": {"product": 93, "reader_candidate": 23, "pilot": 4},
+  "repeat_pilot_equal": true,
+  "open_improvements": ["RI04", "RI05", "RI06", "RI15", "RI16", "RI22", "RI25"],
+  "blocked_by": "new PDF bytes unavailable; external download failed",
+  "candidate_arxiv_ids": {"development": ["2210.16608", "1604.08753", "2401.06057", "2101.09299"], "holdout": ["2205.06443", "2506.21524"]},
+  "candidate_roles_frozen": false,
+  "semantic_fidelity": "NOT_EVALUATED",
+  "full_quality_gate": "NOT_EVALUATED"
+}
