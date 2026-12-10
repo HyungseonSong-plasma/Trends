@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-03-03C",
+  "status": "IN_PROGRESS",
+  "supersedes": "verification/rev03_03c/checkpoint.json",
+  "acquisition_status": "COMPLETED",
+  "baseline_product": "REV-03-03B",
+  "baseline_commit": "d296e8e68d2e207f67851840645c989394954bcf",
+  "product_changed": false,
+  "local_product_blob_matches": 23,
+  "corpus": {
+    "papers": 9,
+    "original_pages": 219,
+    "regression": [
+      3,
+      69
+    ],
+    "development": [
+      4,
+      101
+    ],
+    "holdout": [
+      2,
+      49
+    ],
+    "unique_sha256": 9,
+    "roles_frozen": true,
+    "holdout_product_inference_pages": 0
+  },
+  "execution": {
+    "reader_pages": 340,
+    "raw_blocks": 19983,
+    "unresolved_preserved": 7,
+    "regression_blocks": 8547,
+    "repeat_equal": true,
+    "product_tests": 93,
+    "reader_candidate_tests": 23,
+    "pilot_tests": 4,
+    "expanded_tests": 4,
+    "pypdf_warning_lines_per_run": 25,
+    "warning_example": "Ignoring wrong pointing object (offset 0)",
+    "notes": "Generic unittest discovery under verification without package context caused 5 import errors; explicit module invocation passed 31 tests. Warnings not classified as harmless."
+  },
+  "annotations": {
+    "development_pages": 12,
+    "column_labels": 11,
+    "figure_only_excluded": 1,
+    "scientific_tables": 6,
+    "front_matter_grids": 1,
+    "reviewer": "single assistant, approximate original-render annotations before inference",
+    "full_semantic_gold": false
+  },
+  "metrics": {
+    "thresholds": [
+      0.04,
+      0.08,
+      0.12,
+      0.16
+    ],
+    "legacy_tp_fn_tn_fp_each": [
+      2,
+      1,
+      8,
+      0
+    ],
+    "candidate_tp_fn_tn_fp_each": [
+      1,
+      2,
+      8,
+      0
+    ],
+    "grid_proxy_hits_per_reader": [
+      0,
+      6
+    ],
+    "raster_table_bbox_hits_per_reader": [
+      3,
+      3
+    ],
+    "raster_iou_threshold": 0.5,
+    "precision": "NOT_EVALUATED",
+    "semantic_fidelity": "NOT_EVALUATED",
+    "threshold_change": false
+  },
+  "decisions": {
+    "RI05": "RESOLVED for acquisition and frozen split only; holdout evaluation remains pending",
+    "RI04": "SCHEDULED; sensitivity unchanged over tested range",
+    "RI06": "SCHEDULED; full reading order labels missing",
+    "RI15": "SCHEDULED",
+    "RI16": "SCHEDULED; three-column coverage unverified",
+    "RI22": "SCHEDULED",
+    "RI25": "SCHEDULED",
+    "RI26": "SCHEDULED in REV-04; raster/hybrid table evidence, OCR and cell extraction"
+  },
+  "limitations": [
+    "Do not infer semantic recall or cell correctness from physical proxy.",
+    "No calibration or holdout scoring; no complete independent adjudicated reference; exact hashes do not prove thematic independence.",
+    "Candidate reader remains trusted-fixture-only. Warning root cause, RSS, performance budgets, whole DB/render regression, security and license audits not evaluated.",
+    "Public Git stores code, labels and evidence only, not PDFs. Earlier reader-candidate modules and many existing tests remain locally available but are not yet imported into GitHub."
+  ],
+  "next": "Complete development-side layout and text-based grid improvement design; freeze before holdout evaluation. Preserve raster images and schedule raster table processing for REV-04."
+}
