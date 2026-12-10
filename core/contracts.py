@@ -101,3 +101,10 @@ class Repository(Protocol):
     def start(self, source: Source, acquisition: Acquisition, reader_info: ReaderInfo) -> str: ...
     def complete(self, run_id: str, document: Document, pages: Iterable[Page]) -> ExtractionResult: ...
     def fail(self, run_id: str, error: Exception) -> None: ...
+
+
+@dataclass(frozen=True)
+class TextFragment:
+    """Horizontal geometry; source is (block, line, fragment) in a detail snapshot."""
+    source: tuple[int, int, int]
+    bbox: tuple[float, float, float, float]

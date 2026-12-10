@@ -1,8 +1,10 @@
 """PDF syntax extraction only; no semantic classification or persistent images."""
 from pathlib import Path
+from math import isfinite
+from statistics import median
 from typing import Iterator
 import pymupdf
-from core.contracts import Document, Page, PageGeometry, RawBlock, ReaderInfo
+from core.contracts import Document, Page, PageGeometry, RawBlock, ReaderInfo, TextFragment
 from .geometry import render_clip
 
 class PDFReader:
@@ -55,3 +57,36 @@ class PDFReader:
             if not 1 <= page <= len(doc):
                 raise ValueError('Page out of range')
             return doc[page-1].get_text('rawdict', flags=pymupdf.TEXTFLAGS_RAWDICT & ~pymupdf.TEXT_PRESERVE_IMAGES, sort=False)
+
+
+GAP_HEIGHT = 1.5
+
+
+def horizontal_fragments(detail: dict) -> tuple[TextFragment, ...]:
+    """Adapt legacy rawdict; references are local to this exact detail snapshot."""
+    result = []
+    for bi, block in enumerate(detail['blocks']):
+        for li, line in enumerate(block.get('lines', ())):
+            dx, dy = line['dir']
+            if dx <= 0 or abs(dy) > .01 or line['wmode'] != 0:
+                continue
+            boxes = [tuple(c['bbox']) for span in line['spans'] for c in span['chars']
+                     if c['c'].strip() and all(map(isfinite, c['bbox']))
+                     and c['bbox'][0] < c['bbox'][2] and c['bbox'][1] < c['bbox'][3]]
+            if not boxes:
+                continue
+            boxes.sort()
+            gap = GAP_HEIGHT * median(b[3]-b[1] for b in boxes)
+            groups = [[boxes[0]]]
+            right = boxes[0][2]
+            for box in boxes[1:]:
+                if box[0]-right > gap:
+                    groups.append([])
+                    right = box[2]
+                groups[-1].append(box)
+                right = max(right, box[2])
+            for i, group in enumerate(groups):
+                box = (min(b[0] for b in group), min(b[1] for b in group),
+                       max(b[2] for b in group), max(b[3] for b in group))
+                result.append(TextFragment((bi, li, i), box))
+    return tuple(result)
