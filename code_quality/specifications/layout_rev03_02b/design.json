@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "id": "LY-D001",
+  "revision": 2,
+  "status": "DRAFT",
+  "objective": "Retrospective draft mapping for REV-03-02B physical layout; not formal approval.",
+  "scope": "One/two-column physical page analysis; not semantic classification.",
+  "architecture": "Core contracts only; external verification.",
+  "interface": "analyze_page(Page) -> PageLayout",
+  "data_contract": "RawBlock ordinals remain references; no raw mutation.",
+  "algorithm": "Actual y-interval union support, experimental 8% threshold; binary-search band assignment and provisional row grouping. See external DESIGN.md for scoped rules.",
+  "invariants": [
+    "No dropped or duplicate raw IDs.",
+    "Raw data unchanged."
+  ],
+  "constraints": [
+    "No PDF engine dependency in Layout.",
+    "No semantic order guarantee."
+  ],
+  "requirements": [
+    {
+      "id": "LY-R001",
+      "revision": 1,
+      "title": "Raw data preservation",
+      "type": "invariant",
+      "statement": "Do not change input raw records.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R001-AC01",
+          "method": "state_comparison",
+          "expected": "Input raw data unchanged.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R002",
+      "revision": 1,
+      "title": "Block accounting",
+      "type": "invariant",
+      "statement": "Account for every unique input block exactly once.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R002-AC01",
+          "method": "multiset_equality",
+          "expected": "Placed and unresolved IDs combined equal input IDs.",
+          "status": "DEFINED"
+        },
+        {
+          "id": "LY-R002-AC02",
+          "method": "uniqueness",
+          "expected": "Output IDs are unique.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R003",
+      "revision": 1,
+      "title": "Engine independence",
+      "type": "architectural",
+      "statement": "Layout depends on public core contracts, not PDF engine.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R003-AC01",
+          "method": "static_analysis",
+          "expected": "No direct forbidden PDF engine imports.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R004",
+      "revision": 1,
+      "title": "Column detection",
+      "type": "functional",
+      "statement": "Detect candidate two-column geometry with sufficient evidence.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R004-AC01",
+          "method": "reference",
+          "expected": "Canonical two-column fixture yields known gutter and provisional order.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R005",
+      "revision": 2,
+      "title": "Spanning regions",
+      "type": "functional",
+      "statement": "Retain blocks crossing columns as unsplit provisional regions.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R005-AC01",
+          "method": "reference",
+          "expected": "Spanning figure and title are accounted for in expected bands.",
+          "status": "DEFINED"
+        },
+        {
+          "id": "LY-R005-AC02",
+          "method": "reference",
+          "expected": "Blocks overlapping multiple disjoint merged barriers become unresolved, touching endpoints do not overlap, touching barriers merge.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R006",
+      "revision": 1,
+      "title": "Rotation compatibility",
+      "type": "data_contract",
+      "statement": "Use unrotated physical page dimensions consistently.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R006-AC01",
+          "method": "reference",
+          "expected": "Known unrotated order is preserved for four rotations.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R007",
+      "revision": 2,
+      "title": "Uncertain order",
+      "type": "constraint",
+      "statement": "Mark inferred reading order as provisional.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R007-AC01",
+          "method": "constraint",
+          "expected": "Undetermined column count and spanning order produce corresponding warnings.",
+          "status": "DEFINED"
+        },
+        {
+          "id": "LY-R007-AC02",
+          "method": "reference",
+          "expected": "Provisional row ordering follows the anchor-relative .25 top and 1.5 height rules only for nonblank text with disjoint x extents.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R008",
+      "revision": 2,
+      "title": "Vertical support",
+      "type": "algorithmic",
+      "statement": "Define sufficient vertical coexistence of column candidates.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R008-AC01",
+          "method": "reference",
+          "expected": "Union intersection length, not envelope or sum of duplicates, used for vertical support.",
+          "status": "DEFINED"
+        },
+        {
+          "id": "LY-R008-AC02",
+          "method": "reference",
+          "expected": "UNDEFINED: threshold generalization and calibration not approved.",
+          "status": "UNDEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R009",
+      "revision": 1,
+      "title": "Computational scaling",
+      "type": "performance",
+      "statement": "Establish a justified complexity and scaling target.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R009-AC01",
+          "method": "benchmark",
+          "expected": "UNDEFINED: performance acceptance threshold not approved.",
+          "status": "UNDEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R010",
+      "revision": 1,
+      "title": "Semantic reading order",
+      "type": "functional",
+      "statement": "Assess true logical reading order independently.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R010-AC01",
+          "method": "reference",
+          "expected": "UNDEFINED: annotated reference corpus and acceptance policy not approved.",
+          "status": "UNDEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R011",
+      "revision": 1,
+      "title": "Partial outside placement",
+      "type": "constraint",
+      "statement": "Exclude partial outside blocks beyond tolerance from gutter and spanning evidence; keep separate provisional undetermined region.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R011-AC01",
+          "method": "reference",
+          "expected": "Partial outside blocks retained separately; whole outside unresolved; existing .001 pt boundary respected.",
+          "status": "DEFINED"
+        }
+      ]
+    },
+    {
+      "id": "LY-R012",
+      "revision": 1,
+      "title": "Invalid geometry",
+      "type": "constraint",
+      "statement": "Reject invalid page geometry and preserve invalid block IDs as unresolved.",
+      "priority": "mandatory",
+      "applicability": "applicable",
+      "acceptance_criteria": [
+        {
+          "id": "LY-R012-AC01",
+          "method": "reference",
+          "expected": "Invalid dimensions/rotation rejected, invalid and outside raw block IDs retained unresolved.",
+          "status": "DEFINED"
+        }
+      ]
+    }
+  ]
+}

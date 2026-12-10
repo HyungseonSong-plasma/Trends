@@ -20,11 +20,18 @@ from pathlib import Path
 mode, names = json.loads(sys.argv[1])
 loader = unittest.TestLoader()
 suite = loader.discover(names[0]) if mode == 'discover' else loader.loadTestsFromNames(names)
-r = unittest.TextTestRunner(verbosity=2).run(suite)
+class TrackingResult(unittest.TextTestResult):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.case_ids = []
+    def startTest(self, test):
+        self.case_ids.append(test.id())
+        super().startTest(test)
+r = unittest.TextTestRunner(verbosity=2, resultclass=TrackingResult).run(suite)
 counts = dict(tests=r.testsRun, failures=len(r.failures), errors=len(r.errors),
               skipped=len(r.skipped), expected_failures=len(r.expectedFailures),
               unexpected_successes=len(r.unexpectedSuccesses))
-Path(sys.argv[2]).write_text(json.dumps(counts), encoding='utf-8')
+Path(sys.argv[2]).write_text(json.dumps({'counts': counts, 'case_ids': r.case_ids}), encoding='utf-8')
 raise SystemExit(0 if r.wasSuccessful() else 1)
 '''
 _KEYS = {'tests', 'failures', 'errors', 'skipped', 'expected_failures', 'unexpected_successes'}
@@ -46,14 +53,19 @@ def valid_counts(counts):
     return isinstance(counts, dict) and set(counts) == _KEYS and all(type(v) is int and v >= 0 for v in counts.values())
 
 
+def valid_case_ids(ids, counts):
+    return (valid_counts(counts) and isinstance(ids, list) and len(ids) == counts['tests']
+            and all(isinstance(i, str) and bool(i.strip()) for i in ids))
+
+
 def outcome(counts, code):
     if not valid_counts(counts) or type(code) is not int:
         return 'ERROR'
-    if counts['errors'] or code not in (0, 1):
+    if counts['errors'] or code not in (0, 1) or sum(counts[k] for k in _KEYS - {'tests'}) > counts['tests']:
         return 'ERROR'
     if counts['failures'] or counts['unexpected_successes']:
         return 'FAIL' if code == 1 else 'ERROR'
-    if code != 0 or sum(counts[k] for k in _KEYS - {'tests'}) > counts['tests']:
+    if code != 0:
         return 'ERROR'
     if counts['tests'] <= counts['skipped'] + counts['expected_failures']:
         return 'BLOCKED'
@@ -84,11 +96,11 @@ def execute(target, spec, output, mode, names, *, trusted=False, timeout=120, at
         raise ValueError('Target, spec and output must be disjoint')
     inputs = {'target': snapshot(target), 'spec': snapshot(spec), 'environment': environment()}
     output.mkdir(parents=True, exist_ok=False)
-    run = {'schema_version': '1.0', 'run_id': str(uuid.uuid4()), 'attempt': attempt,
+    run = {'schema_version': '1.1', 'run_id': str(uuid.uuid4()), 'attempt': attempt,
            'started_at': now(), 'selection': {'mode': mode, 'names': list(names)},
            'timeout_seconds': timeout, 'inputs': inputs, 'scope': 'trusted unittest suite; tracked inputs only'}
     out = err = b''
-    counts = code = None
+    counts = code = case_ids = None
     status = 'ERROR'
     mutation = True
     try:
@@ -103,11 +115,13 @@ def execute(target, spec, output, mode, names, *, trusted=False, timeout=120, at
                                     json.dumps([mode, names]), str(result)], cwd=root,
                                    env=inputs['environment']['env'], capture_output=True, timeout=timeout)
                 out, err, code = p.stdout, p.stderr, p.returncode
-                counts = json.loads(result.read_text(encoding='utf-8')) if result.is_file() else None
-                status = outcome(counts, code)
-                if not valid_counts(counts):
-                    counts = None
+                payload = json.loads(result.read_text(encoding='utf-8')) if result.is_file() else None
+                if isinstance(payload, dict):
+                    counts, case_ids = payload.get('counts'), payload.get('case_ids')
+                if not valid_case_ids(case_ids, counts):
+                    counts = case_ids = None
                     run['error'] = 'NO_VALID_STRUCTURED_RESULT'
+                status = outcome(counts, code)
             except subprocess.TimeoutExpired as exc:
                 out, err = exc.stdout or b'', exc.stderr or b''
                 run['error'] = 'TIMEOUT'
@@ -122,7 +136,7 @@ def execute(target, spec, output, mode, names, *, trusted=False, timeout=120, at
         status = 'ERROR'
     for name, data in (('stdout.log', out), ('stderr.log', err)):
         (output / name).write_bytes(data)
-    run.update(finished_at=now(), execution_status=status, returncode=code, counts=counts,
+    run.update(finished_at=now(), execution_status=status, returncode=code, counts=counts, case_ids=case_ids,
                input_mutation=mutation, logs=[artifact(output, n) for n in ('stdout.log', 'stderr.log')])
     data = canonical(run) + b'\n'
     (output / 'run.json').write_bytes(data)
@@ -147,7 +161,11 @@ def assess(output, target, spec, expected_sha256=None):
                 or (run['counts'] is None and not run.get('error'))
                 or (run['counts'] is not None and not valid_counts(run['counts']))):
             raise ValueError('Malformed run metadata')
-        if (run['schema_version'] != '1.0' or uuid.UUID(run['run_id']).version != 4
+        if run['schema_version'] == '1.1' and not (
+                valid_case_ids(run.get('case_ids'), run['counts'])
+                or (run['counts'] is None and run.get('case_ids') is None)):
+            raise ValueError('Malformed case identities')
+        if (run['schema_version'] not in ('1.0', '1.1') or uuid.UUID(run['run_id']).version != 4
                 or run['input_mutation'] is not False or run['execution_status'] != outcome(run['counts'], run['returncode'])):
             raise ValueError('Inconsistent or mutated run')
         if [log['path'] for log in run['logs']] != ['stdout.log', 'stderr.log'] or any(artifact(output, log['path']) != log for log in run['logs']):

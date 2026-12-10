@@ -6,7 +6,7 @@ from versioning import digest, snapshot
 
 
 def run(status='PASS', **counts):
-    return {'execution_status': status, 'input_mutation': False,
+    return {'execution_status': status, 'input_mutation': False, 'case_ids': ['T.a', 'T.b'],
             'counts': dict(tests=2, failures=0, errors=0, skipped=0,
                            expected_failures=0, unexpected_successes=0) | counts}
 
@@ -19,6 +19,10 @@ class AdequacyTests(unittest.TestCase):
             self.assertEqual(classify_mutant(run(), candidate, 'VALID'), 'INCONCLUSIVE')
         self.assertEqual(classify_mutant(run(), run(), 'STALE'), 'INCONCLUSIVE')
         self.assertEqual(classify_mutant(run('FAIL', failures=1), run(), 'VALID'), 'INCONCLUSIVE')
+
+    def test_case_identity_mismatch(self):
+        for ids in (['T.a', 'T.c'], ['T.a', 'T.a'], None, ['T.b', 'T.a']):
+            self.assertEqual(classify_mutant(run(), {**run(), 'case_ids': ids}, 'VALID'), 'INCONCLUSIVE')
 
     def test_retirement_missing_criterion(self):
         links = {'A': ['C1', 'C2'], 'B': ['C1'], 'C': ['C2']}

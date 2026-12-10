@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "implementation_scope": [
+    "research_app.document.layout"
+  ],
+  "test_scope": [
+    "tests.test_layout",
+    "tests.test_layout_order",
+    "tests.test_layout_gutter"
+  ],
+  "implementations": [
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "analyze_page"
+      },
+      "requirements": [
+        {
+          "id": "LY-R001",
+          "revision": 1
+        },
+        {
+          "id": "LY-R002",
+          "revision": 1
+        },
+        {
+          "id": "LY-R003",
+          "revision": 1
+        },
+        {
+          "id": "LY-R004",
+          "revision": 1
+        },
+        {
+          "id": "LY-R005",
+          "revision": 2
+        },
+        {
+          "id": "LY-R006",
+          "revision": 1
+        },
+        {
+          "id": "LY-R007",
+          "revision": 2
+        },
+        {
+          "id": "LY-R011",
+          "revision": 1
+        },
+        {
+          "id": "LY-R012",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "PageLayout"
+      },
+      "requirements": [
+        {
+          "id": "LY-R002",
+          "revision": 1
+        },
+        {
+          "id": "LY-R007",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "LayoutRegion"
+      },
+      "requirements": [
+        {
+          "id": "LY-R002",
+          "revision": 1
+        },
+        {
+          "id": "LY-R005",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_gutter"
+      },
+      "requirements": [
+        {
+          "id": "LY-R004",
+          "revision": 1
+        },
+        {
+          "id": "LY-R008",
+          "revision": 2
+        },
+        {
+          "id": "LY-R009",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_VerticalCoverage"
+      },
+      "requirements": [
+        {
+          "id": "LY-R008",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_partition"
+      },
+      "requirements": [
+        {
+          "id": "LY-R005",
+          "revision": 2
+        },
+        {
+          "id": "LY-R007",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_page_size"
+      },
+      "requirements": [
+        {
+          "id": "LY-R006",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_spatial"
+      },
+      "requirements": [
+        {
+          "id": "LY-R007",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "source": {
+        "module": "research_app.document.layout",
+        "symbol": "_same_row"
+      },
+      "requirements": [
+        {
+          "id": "LY-R007",
+          "revision": 2
+        }
+      ]
+    }
+  ],
+  "test_implementations": [
+    {
+      "id": "LY-T001-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_two_columns_and_raw_order_preserved"
+      },
+      "cases": [
+        {
+          "id": "LY-T001-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T002-I001",
+      "revision": 2,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_spanning_title_and_middle_figure"
+      },
+      "cases": [
+        {
+          "id": "LY-T002-C001",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "LY-T003-I001",
+      "revision": 2,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_single_column_is_provisional"
+      },
+      "cases": [
+        {
+          "id": "LY-T003-C001",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "LY-T004-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_table_small_cells_not_column_evidence"
+      },
+      "cases": [
+        {
+          "id": "LY-T004-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T005-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_rotated_page_same_unrotated_order"
+      },
+      "cases": [
+        {
+          "id": "LY-T005-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T006-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_empty_invalid_and_duplicate"
+      },
+      "cases": [
+        {
+          "id": "LY-T006-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T007-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_non_overlapping_vertical_columns_not_detected"
+      },
+      "cases": [
+        {
+          "id": "LY-T007-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T008-I001",
+      "revision": 2,
+      "source": {
+        "module": "tests.test_layout",
+        "symbol": "LayoutTests.test_overlapping_spanning_block_is_not_split"
+      },
+      "cases": [
+        {
+          "id": "LY-T008-C001",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "id": "LY-T009-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_multi_barrier_conflict_preserved"
+      },
+      "cases": [
+        {
+          "id": "LY-T009-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T009-I002",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_touching_barrier_is_not_overlap"
+      },
+      "cases": [
+        {
+          "id": "LY-T009-C002",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T009-I003",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_spanning_touching_intervals_merge"
+      },
+      "cases": [
+        {
+          "id": "LY-T009-C003",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T010-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_partial_crossing_not_barrier"
+      },
+      "cases": [
+        {
+          "id": "LY-T010-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T010-I002",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_page_edge_tolerance"
+      },
+      "cases": [
+        {
+          "id": "LY-T010-C002",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T011-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_jitter_and_permutation_scale"
+      },
+      "cases": [
+        {
+          "id": "LY-T011-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T011-I002",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_horizontal_overlap_retains_top_order"
+      },
+      "cases": [
+        {
+          "id": "LY-T011-C002",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T011-I003",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_height_disparity_and_nontext"
+      },
+      "cases": [
+        {
+          "id": "LY-T011-C003",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T011-I004",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_row_does_not_chain"
+      },
+      "cases": [
+        {
+          "id": "LY-T011-C004",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T011-I005",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_order",
+        "symbol": "ReadingOrderTests.test_blank_text_and_threshold_boundary"
+      },
+      "cases": [
+        {
+          "id": "LY-T011-C005",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T012-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_disjoint_vertical_intervals"
+      },
+      "cases": [
+        {
+          "id": "LY-T012-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T012-I002",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_overlapping_intervals_count_only_once"
+      },
+      "cases": [
+        {
+          "id": "LY-T012-C002",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T012-I003",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_support_threshold_boundary"
+      },
+      "cases": [
+        {
+          "id": "LY-T012-C003",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T013-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_wholly_outside_unresolved"
+      },
+      "cases": [
+        {
+          "id": "LY-T013-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T013-I002",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_partial_outside_not_anchor"
+      },
+      "cases": [
+        {
+          "id": "LY-T013-C002",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T013-I003",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_boundary_touching_outside"
+      },
+      "cases": [
+        {
+          "id": "LY-T013-C003",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T014-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_invalid_geometry_and_rotation"
+      },
+      "cases": [
+        {
+          "id": "LY-T014-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T015-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_scale_and_permutation"
+      },
+      "cases": [
+        {
+          "id": "LY-T015-C001",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "id": "LY-T016-I001",
+      "revision": 1,
+      "source": {
+        "module": "tests.test_layout_gutter",
+        "symbol": "GutterRegressionTests.test_overlapping_barriers_and_one_sided_bands"
+      },
+      "cases": [
+        {
+          "id": "LY-T016-C001",
+          "revision": 1
+        }
+      ]
+    }
+  ]
+}

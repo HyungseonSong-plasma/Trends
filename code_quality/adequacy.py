@@ -4,7 +4,7 @@ import re
 import shutil
 from tempfile import TemporaryDirectory
 
-from execution import execute, assess, valid_counts
+from execution import execute, assess, valid_counts, valid_case_ids
 from versioning import artifact, canonical, digest, snapshot
 
 
@@ -18,7 +18,8 @@ def _text(value):
 
 def _complete(record):
     c = record.get('counts')
-    return (valid_counts(c) and c['tests'] > 0 and
+    ids = record.get('case_ids')
+    return (valid_case_ids(ids, c) and len(set(ids)) == len(ids) and c['tests'] > 0 and
             not any(c[k] for k in ('skipped', 'expected_failures', 'unexpected_successes', 'errors'))
             and record.get('input_mutation') is False)
 
@@ -27,7 +28,7 @@ def classify_mutant(baseline, mutant, validity):
     if (baseline.get('execution_status') != 'PASS' or not _complete(baseline)
             or baseline['counts']['failures'] != 0
             or validity != 'VALID' or not _complete(mutant)
-            or baseline['counts']['tests'] != mutant['counts']['tests']):
+            or baseline['case_ids'] != mutant['case_ids']):
         return 'INCONCLUSIVE'
     if mutant.get('execution_status') == 'FAIL' and mutant['counts']['failures'] > 0:
         return 'KILLED'

@@ -1,0 +1,772 @@
+{
+  "schema_version": "1.0",
+  "tests": [
+    {
+      "id": "LY-T001",
+      "revision": 1,
+      "title": "Known two-column input and preservation",
+      "objective": "Known gutter/order and unchanged blocks tuple; not deep state check.",
+      "requirement_refs": [
+        {
+          "id": "LY-R001",
+          "revision": 1,
+          "criteria": [
+            "LY-R001-AC01"
+          ]
+        },
+        {
+          "id": "LY-R004",
+          "revision": 1,
+          "criteria": [
+            "LY-R004-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "Known gutter/order and unchanged blocks tuple; not deep state check.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T001-AC01",
+          "condition": "Known gutter/order and unchanged blocks tuple; not deep state check."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T002",
+      "revision": 2,
+      "title": "Spanning barriers",
+      "objective": "Known order and spanning warning.",
+      "requirement_refs": [
+        {
+          "id": "LY-R005",
+          "revision": 2,
+          "criteria": [
+            "LY-R005-AC01"
+          ]
+        },
+        {
+          "id": "LY-R007",
+          "revision": 2,
+          "criteria": [
+            "LY-R007-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "Known order and spanning warning.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T002-AC01",
+          "condition": "Known order and spanning warning."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T003",
+      "revision": 2,
+      "title": "Undetermined columns",
+      "objective": "No gutter and column warning.",
+      "requirement_refs": [
+        {
+          "id": "LY-R007",
+          "revision": 2,
+          "criteria": [
+            "LY-R007-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "constraint",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "No gutter and column warning.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T003-AC01",
+          "condition": "No gutter and column warning."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T004",
+      "revision": 1,
+      "title": "Small table cells",
+      "objective": "No gutter for small cells.",
+      "requirement_refs": [
+        {
+          "id": "LY-R004",
+          "revision": 1,
+          "criteria": [
+            "LY-R004-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "negative_testing",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "No gutter for small cells.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T004-AC01",
+          "condition": "No gutter for small cells."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T005",
+      "revision": 1,
+      "title": "Rotation compatibility",
+      "objective": "Expected order for four rotations.",
+      "requirement_refs": [
+        {
+          "id": "LY-R006",
+          "revision": 1,
+          "criteria": [
+            "LY-R006-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "Expected order for four rotations.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T005-AC01",
+          "condition": "Expected order for four rotations."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T006",
+      "revision": 1,
+      "title": "Empty, invalid and duplicate input",
+      "objective": "Empty order, unresolved invalid block, duplicate input rejected; limited accounting evidence.",
+      "requirement_refs": [
+        {
+          "id": "LY-R002",
+          "revision": 1,
+          "criteria": [
+            "LY-R002-AC01",
+            "LY-R002-AC02"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "boundary_value",
+        "oracle": "constraint",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "Empty order, unresolved invalid block, duplicate input rejected; limited accounting evidence.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T006-AC01",
+          "condition": "Empty order, unresolved invalid block, duplicate input rejected; limited accounting evidence."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T007",
+      "revision": 1,
+      "title": "Disjoint vertical columns",
+      "objective": "No gutter for disjoint envelopes; does not resolve vertical-support definition.",
+      "requirement_refs": [
+        {
+          "id": "LY-R004",
+          "revision": 1,
+          "criteria": [
+            "LY-R004-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "negative_testing",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "No gutter for disjoint envelopes; does not resolve vertical-support definition.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T007-AC01",
+          "condition": "No gutter for disjoint envelopes; does not resolve vertical-support definition."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T008",
+      "revision": 2,
+      "title": "Spanning block accounting",
+      "objective": "Expected region IDs and sorted order equal all input IDs in this fixture.",
+      "requirement_refs": [
+        {
+          "id": "LY-R002",
+          "revision": 1,
+          "criteria": [
+            "LY-R002-AC01",
+            "LY-R002-AC02"
+          ]
+        },
+        {
+          "id": "LY-R005",
+          "revision": 2,
+          "criteria": [
+            "LY-R005-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "invariant",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Use the synthetic fixture defined by existing test."
+      ],
+      "input": "Page fixture from existing unit test.",
+      "oracle": "Expected region IDs and sorted order equal all input IDs in this fixture.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T008-AC01",
+          "condition": "Expected region IDs and sorted order equal all input IDs in this fixture."
+        }
+      ],
+      "applicability": "REV-03-01 Layout; retrospective linkage, not independent oracle approval.",
+      "evidence": [
+        "unittest outcome",
+        "fixture and asserted values (not yet registered as execution evidence)"
+      ]
+    },
+    {
+      "id": "LY-T009",
+      "revision": 1,
+      "title": "Multi-barrier and endpoints",
+      "objective": "Multi-barrier and endpoints",
+      "requirement_refs": [
+        {
+          "id": "LY-R005",
+          "revision": 2,
+          "criteria": [
+            "LY-R005-AC02"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T009-AC01",
+          "condition": "Blocks overlapping multiple disjoint merged barriers become unresolved, touching endpoints do not overlap, touching barriers merge."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T010",
+      "revision": 1,
+      "title": "Partial outside placement",
+      "objective": "Partial outside placement",
+      "requirement_refs": [
+        {
+          "id": "LY-R011",
+          "revision": 1,
+          "criteria": [
+            "LY-R011-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T010-AC01",
+          "condition": "Partial outside blocks retained separately; whole outside unresolved; existing .001 pt boundary respected."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T011",
+      "revision": 1,
+      "title": "Provisional row ordering",
+      "objective": "Provisional row ordering",
+      "requirement_refs": [
+        {
+          "id": "LY-R007",
+          "revision": 2,
+          "criteria": [
+            "LY-R007-AC02"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T011-AC01",
+          "condition": "Provisional row ordering follows the anchor-relative .25 top and 1.5 height rules only for nonblank text with disjoint x extents."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T012",
+      "revision": 1,
+      "title": "Interval overlap regression",
+      "objective": "Interval overlap regression",
+      "requirement_refs": [
+        {
+          "id": "LY-R008",
+          "revision": 2,
+          "criteria": [
+            "LY-R008-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T012-AC01",
+          "condition": "Union intersection length, not envelope or sum of duplicates, used for vertical support."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T013",
+      "revision": 1,
+      "title": "Outside geometry regression",
+      "objective": "Outside geometry regression",
+      "requirement_refs": [
+        {
+          "id": "LY-R011",
+          "revision": 1,
+          "criteria": [
+            "LY-R011-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T013-AC01",
+          "condition": "Partial outside blocks retained separately; whole outside unresolved; existing .001 pt boundary respected."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T014",
+      "revision": 1,
+      "title": "Geometry validity",
+      "objective": "Geometry validity",
+      "requirement_refs": [
+        {
+          "id": "LY-R012",
+          "revision": 1,
+          "criteria": [
+            "LY-R012-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T014-AC01",
+          "condition": "Invalid dimensions/rotation rejected, invalid and outside raw block IDs retained unresolved."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T015",
+      "revision": 1,
+      "title": "Scale and permutation",
+      "objective": "Scale and permutation",
+      "requirement_refs": [
+        {
+          "id": "LY-R004",
+          "revision": 1,
+          "criteria": [
+            "LY-R004-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T015-AC01",
+          "condition": "Canonical two-column fixture yields known gutter and provisional order."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    },
+    {
+      "id": "LY-T016",
+      "revision": 1,
+      "title": "Spanning overlap regression",
+      "objective": "Spanning overlap regression",
+      "requirement_refs": [
+        {
+          "id": "LY-R005",
+          "revision": 2,
+          "criteria": [
+            "LY-R005-AC01"
+          ]
+        }
+      ],
+      "classification": {
+        "purpose": [
+          "conformance",
+          "correctness"
+        ],
+        "scope": "unit",
+        "target": [
+          "algorithm",
+          "data"
+        ],
+        "method": "example_based",
+        "oracle": "exact_value",
+        "input_origin": "synthetic",
+        "execution_mode": "automated",
+        "enforcement": "required"
+      },
+      "preconditions": [
+        "Trusted synthetic fixtures."
+      ],
+      "input": "Cases in listed test methods.",
+      "oracle": "Authored expected values, not semantic gold.",
+      "acceptance_criteria": [
+        {
+          "id": "LY-T016-AC01",
+          "condition": "Spanning figure and title are accounted for in expected bands."
+        }
+      ],
+      "applicability": "REV-03-02B draft; linked cases cover specific examples, not complete criterion proof.",
+      "evidence": [
+        "unittest result; not registered as execution evidence"
+      ]
+    }
+  ]
+}

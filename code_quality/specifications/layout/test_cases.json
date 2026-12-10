@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "cases": [
+    {
+      "id": "LY-T001-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T001",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_two_columns_and_raw_order_preserved",
+      "expected": "Known gutter/order and unchanged blocks tuple; not deep state check."
+    },
+    {
+      "id": "LY-T002-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T002",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_spanning_title_and_middle_figure",
+      "expected": "Known order and spanning warning."
+    },
+    {
+      "id": "LY-T003-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T003",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_single_column_is_provisional",
+      "expected": "No gutter and column warning."
+    },
+    {
+      "id": "LY-T004-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T004",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_table_small_cells_not_column_evidence",
+      "expected": "No gutter for small cells."
+    },
+    {
+      "id": "LY-T005-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T005",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_rotated_page_same_unrotated_order",
+      "expected": "Expected order for four rotations."
+    },
+    {
+      "id": "LY-T006-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T006",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_empty_invalid_and_duplicate",
+      "expected": "Empty order, unresolved invalid block, duplicate input rejected; limited accounting evidence."
+    },
+    {
+      "id": "LY-T007-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T007",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_non_overlapping_vertical_columns_not_detected",
+      "expected": "No gutter for disjoint envelopes; does not resolve vertical-support definition."
+    },
+    {
+      "id": "LY-T008-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T008",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_overlapping_spanning_block_is_not_split",
+      "expected": "Expected region IDs and sorted order equal all input IDs in this fixture."
+    }
+  ]
+}

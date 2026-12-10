@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "cases": [
+    {
+      "id": "LY-T001-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T001",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_two_columns_and_raw_order_preserved",
+      "expected": "Known gutter/order and unchanged blocks tuple; not deep state check."
+    },
+    {
+      "id": "LY-T002-C001",
+      "revision": 2,
+      "test": {
+        "id": "LY-T002",
+        "revision": 2
+      },
+      "input": "Existing fixture in test_spanning_title_and_middle_figure",
+      "expected": "Known order and spanning warning."
+    },
+    {
+      "id": "LY-T003-C001",
+      "revision": 2,
+      "test": {
+        "id": "LY-T003",
+        "revision": 2
+      },
+      "input": "Existing fixture in test_single_column_is_provisional",
+      "expected": "No gutter and column warning."
+    },
+    {
+      "id": "LY-T004-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T004",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_table_small_cells_not_column_evidence",
+      "expected": "No gutter for small cells."
+    },
+    {
+      "id": "LY-T005-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T005",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_rotated_page_same_unrotated_order",
+      "expected": "Expected order for four rotations."
+    },
+    {
+      "id": "LY-T006-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T006",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_empty_invalid_and_duplicate",
+      "expected": "Empty order, unresolved invalid block, duplicate input rejected; limited accounting evidence."
+    },
+    {
+      "id": "LY-T007-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T007",
+        "revision": 1
+      },
+      "input": "Existing fixture in test_non_overlapping_vertical_columns_not_detected",
+      "expected": "No gutter for disjoint envelopes; does not resolve vertical-support definition."
+    },
+    {
+      "id": "LY-T008-C001",
+      "revision": 2,
+      "test": {
+        "id": "LY-T008",
+        "revision": 2
+      },
+      "input": "Existing fixture in test_overlapping_spanning_block_is_not_split",
+      "expected": "Expected region IDs and sorted order equal all input IDs in this fixture."
+    },
+    {
+      "id": "LY-T009-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T009",
+        "revision": 1
+      },
+      "input": "test_multi_barrier_conflict_preserved",
+      "expected": "Specific assertions in test_multi_barrier_conflict_preserved; see source."
+    },
+    {
+      "id": "LY-T009-C002",
+      "revision": 1,
+      "test": {
+        "id": "LY-T009",
+        "revision": 1
+      },
+      "input": "test_touching_barrier_is_not_overlap",
+      "expected": "Specific assertions in test_touching_barrier_is_not_overlap; see source."
+    },
+    {
+      "id": "LY-T009-C003",
+      "revision": 1,
+      "test": {
+        "id": "LY-T009",
+        "revision": 1
+      },
+      "input": "test_spanning_touching_intervals_merge",
+      "expected": "Specific assertions in test_spanning_touching_intervals_merge; see source."
+    },
+    {
+      "id": "LY-T010-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T010",
+        "revision": 1
+      },
+      "input": "test_partial_crossing_not_barrier",
+      "expected": "Specific assertions in test_partial_crossing_not_barrier; see source."
+    },
+    {
+      "id": "LY-T010-C002",
+      "revision": 1,
+      "test": {
+        "id": "LY-T010",
+        "revision": 1
+      },
+      "input": "test_page_edge_tolerance",
+      "expected": "Specific assertions in test_page_edge_tolerance; see source."
+    },
+    {
+      "id": "LY-T011-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T011",
+        "revision": 1
+      },
+      "input": "test_jitter_and_permutation_scale",
+      "expected": "Specific assertions in test_jitter_and_permutation_scale; see source."
+    },
+    {
+      "id": "LY-T011-C002",
+      "revision": 1,
+      "test": {
+        "id": "LY-T011",
+        "revision": 1
+      },
+      "input": "test_horizontal_overlap_retains_top_order",
+      "expected": "Specific assertions in test_horizontal_overlap_retains_top_order; see source."
+    },
+    {
+      "id": "LY-T011-C003",
+      "revision": 1,
+      "test": {
+        "id": "LY-T011",
+        "revision": 1
+      },
+      "input": "test_height_disparity_and_nontext",
+      "expected": "Specific assertions in test_height_disparity_and_nontext; see source."
+    },
+    {
+      "id": "LY-T011-C004",
+      "revision": 1,
+      "test": {
+        "id": "LY-T011",
+        "revision": 1
+      },
+      "input": "test_row_does_not_chain",
+      "expected": "Specific assertions in test_row_does_not_chain; see source."
+    },
+    {
+      "id": "LY-T011-C005",
+      "revision": 1,
+      "test": {
+        "id": "LY-T011",
+        "revision": 1
+      },
+      "input": "test_blank_text_and_threshold_boundary",
+      "expected": "Specific assertions in test_blank_text_and_threshold_boundary; see source."
+    },
+    {
+      "id": "LY-T012-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T012",
+        "revision": 1
+      },
+      "input": "test_disjoint_vertical_intervals",
+      "expected": "Specific assertions in test_disjoint_vertical_intervals; see source."
+    },
+    {
+      "id": "LY-T012-C002",
+      "revision": 1,
+      "test": {
+        "id": "LY-T012",
+        "revision": 1
+      },
+      "input": "test_overlapping_intervals_count_only_once",
+      "expected": "Specific assertions in test_overlapping_intervals_count_only_once; see source."
+    },
+    {
+      "id": "LY-T012-C003",
+      "revision": 1,
+      "test": {
+        "id": "LY-T012",
+        "revision": 1
+      },
+      "input": "test_support_threshold_boundary",
+      "expected": "Specific assertions in test_support_threshold_boundary; see source."
+    },
+    {
+      "id": "LY-T013-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T013",
+        "revision": 1
+      },
+      "input": "test_wholly_outside_unresolved",
+      "expected": "Specific assertions in test_wholly_outside_unresolved; see source."
+    },
+    {
+      "id": "LY-T013-C002",
+      "revision": 1,
+      "test": {
+        "id": "LY-T013",
+        "revision": 1
+      },
+      "input": "test_partial_outside_not_anchor",
+      "expected": "Specific assertions in test_partial_outside_not_anchor; see source."
+    },
+    {
+      "id": "LY-T013-C003",
+      "revision": 1,
+      "test": {
+        "id": "LY-T013",
+        "revision": 1
+      },
+      "input": "test_boundary_touching_outside",
+      "expected": "Specific assertions in test_boundary_touching_outside; see source."
+    },
+    {
+      "id": "LY-T014-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T014",
+        "revision": 1
+      },
+      "input": "test_invalid_geometry_and_rotation",
+      "expected": "Specific assertions in test_invalid_geometry_and_rotation; see source."
+    },
+    {
+      "id": "LY-T015-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T015",
+        "revision": 1
+      },
+      "input": "test_scale_and_permutation",
+      "expected": "Specific assertions in test_scale_and_permutation; see source."
+    },
+    {
+      "id": "LY-T016-C001",
+      "revision": 1,
+      "test": {
+        "id": "LY-T016",
+        "revision": 1
+      },
+      "input": "test_overlapping_barriers_and_one_sided_bands",
+      "expected": "Specific assertions in test_overlapping_barriers_and_one_sided_bands; see source."
+    }
+  ]
+}
