@@ -1,0 +1,6 @@
+# Historical trusted-fixture environment, NOT approved for product deployment.
+# pypdf 5.9.0 has known vulnerabilities. Do not use with untrusted PDFs.
+pypdf==5.9.0
+pypdfium2==5.8.0
+Pillow==12.3.0
+reportlab==4.4.9
