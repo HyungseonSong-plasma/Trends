@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "provenance": "Single assistant reviewer; approximate boxes from original 72 dpi rendered pages before new algorithm; numbered display equations only; not full gold. P007 p2 includes previous two equation refs.",
+  "iou_threshold": 0.5,
+  "pages": [
+    {
+      "id": "P007",
+      "filename": "2101.09299.pdf",
+      "page": 2,
+      "sha256": "1df3b04a7f81a28add675c8ef5a40198623b7926936cb6d870421b4c17d3c0f3",
+      "equations": [
+        {
+          "label": "1",
+          "bbox": [
+            80,
+            587,
+            302,
+            625
+          ]
+        },
+        {
+          "label": "2a",
+          "bbox": [
+            117,
+            728,
+            302,
+            753
+          ]
+        },
+        {
+          "label": "2b",
+          "bbox": [
+            365,
+            50,
+            565,
+            76
+          ]
+        },
+        {
+          "label": "2c",
+          "bbox": [
+            405,
+            81,
+            565,
+            96
+          ]
+        },
+        {
+          "label": "2d",
+          "bbox": [
+            391,
+            106,
+            565,
+            121
+          ]
+        },
+        {
+          "label": "3a",
+          "bbox": [
+            369,
+            173,
+            565,
+            190
+          ]
+        },
+        {
+          "label": "3b",
+          "bbox": [
+            368,
+            197,
+            565,
+            224
+          ]
+        },
+        {
+          "label": "3c",
+          "bbox": [
+            321,
+            234,
+            565,
+            260
+          ]
+        },
+        {
+          "label": "4a",
+          "bbox": [
+            374,
+            480,
+            565,
+            514
+          ]
+        },
+        {
+          "label": "4b",
+          "bbox": [
+            365,
+            524,
+            565,
+            556
+          ]
+        },
+        {
+          "label": "5",
+          "bbox": [
+            312,
+            695,
+            565,
+            710
+          ]
+        },
+        {
+          "label": "6",
+          "bbox": [
+            320,
+            713,
+            584,
+            750
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "filename": "2401.06057.pdf",
+      "page": 4,
+      "sha256": "6e16687676a333596e6f46ca0c02633ed598c7e1bcc4edad6ec382d75863287b",
+      "equations": [
+        {
+          "label": "1",
+          "bbox": [
+            90,
+            238,
+            543,
+            277
+          ]
+        }
+      ]
+    }
+  ]
+}

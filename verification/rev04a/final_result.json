@@ -1,0 +1,237 @@
+[
+  {
+    "id": "P001",
+    "pages": 16,
+    "raw_blocks": 514,
+    "equation_hypotheses": 5,
+    "labeled": 5,
+    "status": {
+      "PROVISIONAL": 3,
+      "INCOMPLETE": 2
+    },
+    "part_mapping": {
+      "MATCH_NONWHITESPACE": 3,
+      "MISMATCH": 2
+    },
+    "glyph_refs": 210,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "f8b903ab301046e57ef7f3aa20946163c9d1387cd529e63353f96ce3d29428ad",
+    "source_sha256": "cfd82160480586497f1b52e60936f263bc6bebd4fd2f6c63a6084cc1f588edac",
+    "annotations": [],
+    "elapsed_ms": 1219.755
+  },
+  {
+    "id": "P002",
+    "pages": 22,
+    "raw_blocks": 573,
+    "equation_hypotheses": 5,
+    "labeled": 5,
+    "status": {
+      "INCOMPLETE": 3,
+      "PROVISIONAL": 2
+    },
+    "part_mapping": {
+      "MISMATCH": 3,
+      "MATCH_NONWHITESPACE": 3
+    },
+    "glyph_refs": 110,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "91992b609ca925372f7fcb4e7c0bd70ad5e722ec49158eadff92570fc339c9b9",
+    "source_sha256": "518d8e57597c2d8197886478c9e3059fda9d62ed449f156192c3db54c9e6dc87",
+    "annotations": [],
+    "elapsed_ms": 1700.001
+  },
+  {
+    "id": "P003",
+    "pages": 31,
+    "raw_blocks": 885,
+    "equation_hypotheses": 2,
+    "labeled": 2,
+    "status": {
+      "PROVISIONAL": 2
+    },
+    "part_mapping": {
+      "MATCH_NONWHITESPACE": 2
+    },
+    "glyph_refs": 51,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "d9f6f2baaddf16b055e14904f25e600e780e6a224b340ae622f5fb1d54423bdd",
+    "source_sha256": "6f81ce153bf17d0c5db4e0dbd92538ace6169f31aa42e8733579d1814be2f723",
+    "annotations": [],
+    "elapsed_ms": 881.42
+  },
+  {
+    "id": "P004",
+    "pages": 31,
+    "raw_blocks": 302,
+    "equation_hypotheses": 9,
+    "labeled": 9,
+    "status": {
+      "INCOMPLETE": 1,
+      "PROVISIONAL": 8
+    },
+    "part_mapping": {
+      "MISMATCH": 1,
+      "MATCH_NONWHITESPACE": 8
+    },
+    "glyph_refs": 377,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "31a974e6330ab965de9a421dbd4ee95f80151671d11aa1b18072320af7e65dbc",
+    "source_sha256": "41fdb3cf7ed93552ae0626c0374bc7d97442a50e7ad41e05c3d11cbd20728480",
+    "annotations": [],
+    "elapsed_ms": 1157.465
+  },
+  {
+    "id": "P005",
+    "pages": 17,
+    "raw_blocks": 575,
+    "equation_hypotheses": 0,
+    "labeled": 0,
+    "status": {},
+    "part_mapping": {},
+    "glyph_refs": 0,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_sha256": "d4a2a8861f8b63fa72da42ffc5d6526a5e806eb9693d9d79dbda882b331b0dc1",
+    "annotations": [],
+    "elapsed_ms": 818.906
+  },
+  {
+    "id": "P006",
+    "pages": 45,
+    "raw_blocks": 1147,
+    "equation_hypotheses": 4,
+    "labeled": 4,
+    "status": {
+      "PROVISIONAL": 4
+    },
+    "part_mapping": {
+      "MATCH_NONWHITESPACE": 5
+    },
+    "glyph_refs": 183,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "4c582d04d81ff4d4310c9dbdec9fb92eb55d8941fe69340c6d01afa838eb9555",
+    "source_sha256": "b9b1a829093fdfb1090750ebb8921dc4b1b84cd6f1d9b8dc23e28ff343ff106c",
+    "annotations": [
+      {
+        "page": 4,
+        "label": "1",
+        "baseline_location_iou": 0.0,
+        "best_location_iou": 0.410307,
+        "label_location_iou": 0.410307
+      }
+    ],
+    "elapsed_ms": 1139.768
+  },
+  {
+    "id": "P007",
+    "pages": 8,
+    "raw_blocks": 144,
+    "equation_hypotheses": 13,
+    "labeled": 13,
+    "status": {
+      "PROVISIONAL": 13
+    },
+    "part_mapping": {
+      "MATCH_NONWHITESPACE": 13
+    },
+    "glyph_refs": 398,
+    "source_checks": "PASS",
+    "raw_evidence_unchanged": true,
+    "equation_sha256": "35a37f3f6154fa665be26d6b2da02db3b01957f00b9b703000fac8c4681b4863",
+    "source_sha256": "151696bfaa99abf61337bef7e8c6aac9ad2027cd9f8f6dc25e59a8abba5a320b",
+    "annotations": [
+      {
+        "page": 2,
+        "label": "1",
+        "baseline_location_iou": 0.0,
+        "best_location_iou": 0.0,
+        "label_location_iou": 0.0
+      },
+      {
+        "page": 2,
+        "label": "2a",
+        "baseline_location_iou": 0.518606,
+        "best_location_iou": 0.518606,
+        "label_location_iou": 0.518606
+      },
+      {
+        "page": 2,
+        "label": "2b",
+        "baseline_location_iou": 0.593567,
+        "best_location_iou": 0.593567,
+        "label_location_iou": 0.593567
+      },
+      {
+        "page": 2,
+        "label": "2c",
+        "baseline_location_iou": 0.677665,
+        "best_location_iou": 0.677665,
+        "label_location_iou": 0.677665
+      },
+      {
+        "page": 2,
+        "label": "2d",
+        "baseline_location_iou": 0.665256,
+        "best_location_iou": 0.665256,
+        "label_location_iou": 0.665256
+      },
+      {
+        "page": 2,
+        "label": "3a",
+        "baseline_location_iou": 0.626098,
+        "best_location_iou": 0.626098,
+        "label_location_iou": 0.626098
+      },
+      {
+        "page": 2,
+        "label": "3b",
+        "baseline_location_iou": 0.511514,
+        "best_location_iou": 0.511514,
+        "label_location_iou": 0.511514
+      },
+      {
+        "page": 2,
+        "label": "3c",
+        "baseline_location_iou": 0.558297,
+        "best_location_iou": 0.558297,
+        "label_location_iou": 0.558297
+      },
+      {
+        "page": 2,
+        "label": "4a",
+        "baseline_location_iou": 0.0,
+        "best_location_iou": 0.0,
+        "label_location_iou": 0.0
+      },
+      {
+        "page": 2,
+        "label": "4b",
+        "baseline_location_iou": 0.0,
+        "best_location_iou": 0.0,
+        "label_location_iou": 0.0
+      },
+      {
+        "page": 2,
+        "label": "5",
+        "baseline_location_iou": 0.989087,
+        "best_location_iou": 0.989087,
+        "label_location_iou": 0.989087
+      },
+      {
+        "page": 2,
+        "label": "6",
+        "baseline_location_iou": 0.0,
+        "best_location_iou": 0.0,
+        "label_location_iou": 0.0
+      }
+    ],
+    "elapsed_ms": 520.036
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "revision": "REV-04",
+  "checkpoint": "REV-04A equation source extraction",
+  "status": "PARTIAL",
+  "baseline_commit": "084fd204a388707657862128c58e0505de05cc7a",
+  "product_tests": 156,
+  "existing_product_tests": 147,
+  "new_tests": 9,
+  "candidate_tests": 23,
+  "new_runtime_dependencies": 0,
+  "existing_product_source_changed": false,
+  "new_module_loc": 131,
+  "papers": 7,
+  "pages": 170,
+  "raw_blocks": 4140,
+  "equation_hypotheses": 38,
+  "labeled": 38,
+  "glyph_refs": 1329,
+  "candidate_status": {
+    "PROVISIONAL": 32,
+    "INCOMPLETE": 6
+  },
+  "part_mapping": {
+    "MATCH_NONWHITESPACE": 34,
+    "MISMATCH": 6
+  },
+  "reference_count": 13,
+  "baseline_location_hits": 8,
+  "new_location_hits": 8,
+  "new_label_location_hits": 8,
+  "reference_iou": 0.5,
+  "source_hash_match_before_after_papers": 7,
+  "repeat_p007_exact_except_timing": true,
+  "whole_final_repeat": "TIMED_OUT",
+  "candidate_equation_extraction": "NOT_EVALUATED",
+  "fresh_holdout": "NOT_ACQUIRED",
+  "precision": "NOT_EVALUATED",
+  "ast_fidelity": "NOT_EVALUATED",
+  "db_cli_integration": "NOT_IMPLEMENTED",
+  "quality_gate": "NOT_EVALUATED",
+  "limitations": [
+    "Only existing semantic equation labels and same-row continuation seeds; no improved discovery or cross-page reconstruction.",
+    "Mapping ignores whitespace for diagnostic equality only; original glyph order and raw text retained. Geometry center mapping may be incomplete; six mismatches.",
+    "Shared glyph references and competing continuations explicitly ambiguous; invalid glyph geometry excluded from candidate mapping, still in original detail.",
+    "Reference approximate and single-reviewer, two development pages; no full precision, fresh holdout, expert adjudication.",
+    "Evidence verification per document is not a lightweight per-page operation; runtime and memory budgets undefined. Full repeated run timed out; one paper repeat completed.",
+    "No scientific equivalence, parsing, normalization, OCR, rendering, font-level semantic reconstruction or data model changes."
+  ]
+}
