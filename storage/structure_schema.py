@@ -20,3 +20,14 @@ CREATE TABLE source_locations(
  FOREIGN KEY(structure_run_id,object_id) REFERENCES document_objects(structure_run_id,object_id));
 CREATE INDEX structure_raw_run ON structure_runs(raw_run_id,status);
 '''
+
+# Additive schema v4: exact local provenance. No changes to prior tables.
+EVIDENCE_DDL = """
+CREATE TABLE structure_evidence(
+ structure_run_id TEXT PRIMARY KEY REFERENCES structure_runs(id),
+ manifest_json TEXT NOT NULL, sha256 TEXT NOT NULL);
+CREATE TABLE structure_page_evidence(
+ structure_run_id TEXT NOT NULL REFERENCES structure_evidence(structure_run_id),
+ page INTEGER NOT NULL CHECK(page>0), record_zlib BLOB NOT NULL, sha256 TEXT NOT NULL,
+ PRIMARY KEY(structure_run_id,page));
+"""

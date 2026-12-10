@@ -9,9 +9,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from core.contracts import (CONTRACT_VERSION, Acquisition, Document, ExtractionResult,
                               Page, PageGeometry, RawBlock, ReaderInfo, Source)
-from .structure_schema import STRUCTURE_DDL
+from .structure_schema import STRUCTURE_DDL, EVIDENCE_DDL
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 DDL = '''
 CREATE TABLE sources(sha256 TEXT PRIMARY KEY, size INTEGER NOT NULL, storage_key TEXT NOT NULL UNIQUE);
@@ -50,6 +50,10 @@ class SQLiteRepository:
                 version = 2
             if version == 2:
                 for statement in STRUCTURE_DDL.strip().split(';'):
+                    if statement.strip(): c.execute(statement)
+                version = 3
+            if version == 3:
+                for statement in EVIDENCE_DDL.strip().split(';'):
                     if statement.strip(): c.execute(statement)
                 c.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
             elif version != SCHEMA_VERSION:
@@ -120,3 +124,11 @@ class SQLiteRepository:
                 pages.append(Page(n,text,geom,blocks,tuple(json.loads(warnings))))
             if not pages: raise ValueError('Raw run has no pages')
             return tuple(pages)
+
+    def source_for_run(self, run_id: str, info: ReaderInfo) -> Source:
+        """Only reproduce raw runs created by the exact same reader identity."""
+        with self.connect() as c:
+            row = c.execute('SELECT sha256,reader,reader_version,engine,engine_version,contract_version,status FROM runs WHERE id=?', (run_id,)).fetchone()
+        if row is None or row[1:] != (info.name, info.version, info.engine, info.engine_version, CONTRACT_VERSION, 'SUCCEEDED'):
+            raise ValueError('Raw run reader identity or status mismatch')
+        return self.source(row[0])

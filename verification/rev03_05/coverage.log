@@ -1,0 +1,7 @@
+Name                              Stmts   Miss Branch BrPart  Cover
+-------------------------------------------------------------------
+document/evidence.py                 54      0     22      1    99%
+document/integrated_parser.py        59      2     16      1    96%
+storage/structure_repository.py      83      0     32      2    98%
+-------------------------------------------------------------------
+TOTAL                               196      2     70      4    98%

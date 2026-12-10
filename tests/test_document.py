@@ -8,7 +8,7 @@ from core.contracts import Acquisition, Document, Page, PageGeometry, RawBlock, 
 from document.contracts import DOCUMENT_CONTRACT_VERSION, DocumentObject, ObjectType, SourceLocation, StructuredDocument
 from document.structure_parser import StructureParser, normalize_text
 from document.validation import validate_structure
-from storage.document_repository import SQLiteRepository, DDL
+from storage.document_repository import SQLiteRepository, DDL, SCHEMA_VERSION
 from storage.structure_repository import StructureRepository
 
 G=PageGeometry(0,(0,0,600,800),(0,0,600,800),(0,0,600,800))
@@ -84,7 +84,7 @@ class Rev03Storage(unittest.TestCase):
         c=sqlite3.connect(path); c.executescript(DDL); c.execute('PRAGMA user_version=2'); c.execute("INSERT INTO sources VALUES('a',1,'key')"); c.commit(); c.close()
         r=SQLiteRepository(path)
         with r.connect() as c:
-            self.assertEqual(c.execute('SELECT * FROM sources').fetchall(),[('a',1,'key')]); self.assertEqual(c.execute('PRAGMA user_version').fetchone(),(3,))
+            self.assertEqual(c.execute('SELECT * FROM sources').fetchall(),[('a',1,'key')]); self.assertEqual(c.execute('PRAGMA user_version').fetchone(),(SCHEMA_VERSION,))
         path=Path(self.tmp.name)/'bad'
         c=sqlite3.connect(path); c.executescript(DDL); c.execute('PRAGMA user_version=2'); c.execute('CREATE TABLE document_objects(dummy)'); c.commit(); c.close()
         with self.assertRaises(sqlite3.OperationalError): SQLiteRepository(path)

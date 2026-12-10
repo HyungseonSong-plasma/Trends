@@ -5,11 +5,12 @@ import logging
 from pathlib import Path
 from collection.paper_downloader import acquire_pdf
 from core.ingestion_service import IngestionService
-from reader.pdf_reader import PDFReader
+from reader.pdf_reader import PDFReader, horizontal_fragments
 from storage.source_storage import LocalSourceStore
 from storage.document_repository import SQLiteRepository
 from storage.structure_repository import StructureRepository
 from document.structure_parser import StructureParser
+from document.integrated_parser import IntegratedParser
 from dataclasses import asdict
 from collections import Counter
 
@@ -22,8 +23,9 @@ def main():
     download = commands.add_parser('download'); download.add_argument('url')
     render = commands.add_parser('render'); render.add_argument('sha256'); render.add_argument('page',type=int); render.add_argument('output',type=Path); render.add_argument('--dpi',type=int,default=144); render.add_argument('--bbox',nargs=4,type=float)
     layout = commands.add_parser('layout'); layout.add_argument('sha256'); layout.add_argument('page',type=int); layout.add_argument('output',type=Path)
-    structure = commands.add_parser("structure"); structure.add_argument("raw_run_id")
+    structure = commands.add_parser("structure"); structure.add_argument("raw_run_id"); structure.add_argument("--parser", choices=("legacy", "integrated"), default="legacy")
     show = commands.add_parser("show-structure"); show.add_argument("structure_run_id")
+    evidence = commands.add_parser("show-evidence"); evidence.add_argument("structure_run_id"); evidence.add_argument("--page", type=int)
     args = p.parse_args()
     try:
         store = LocalSourceStore(args.workspace/'sources')
@@ -36,11 +38,20 @@ def main():
             with acquire_pdf(args.url) as (path, acquisition):
                 print(json.dumps(service.ingest(path,acquisition),indent=2))
         elif args.command=='structure':
-            structures=StructureRepository(repo); parser=StructureParser()
+            structures=StructureRepository(repo); parser=IntegratedParser() if args.parser == "integrated" else StructureParser()
             run=structures.start(args.raw_run_id,parser.name,parser.version,parser.configuration())
             try:
-                doc,parser_issues=parser.parse(run,args.raw_run_id,repo.read_pages(args.raw_run_id))
-                issues=structures.complete(doc,parser_issues)
+                pages = repo.read_pages(args.raw_run_id)
+                if args.parser == 'integrated':
+                    source = repo.source_for_run(args.raw_run_id, reader.info)
+                    path = store.resolve(source)
+                    inputs = ((page, detail, horizontal_fragments(detail)) for page,detail in reader.pages_with_detail(path))
+                    doc,parser_issues,evidence = parser.parse(run,args.raw_run_id,pages,inputs)
+                    store.resolve(source)
+                    issues=structures.complete(doc,parser_issues,evidence=evidence)
+                else:
+                    doc,parser_issues=parser.parse(run,args.raw_run_id,pages)
+                    issues=structures.complete(doc,parser_issues)
             except Exception as exc:
                 structures.fail(run,exc); raise
             failed=any(i.severity=='ERROR' for i in issues)
@@ -48,6 +59,8 @@ def main():
             if failed: return 1
         elif args.command=='show-structure':
             print(json.dumps(asdict(StructureRepository(repo).load(args.structure_run_id)),ensure_ascii=False,indent=2))
+        elif args.command=='show-evidence':
+            print(json.dumps(StructureRepository(repo).load_evidence(args.structure_run_id,args.page),ensure_ascii=False,indent=2))
         elif args.command=='render':
             data = reader.render(store.resolve(repo.source(args.sha256)),args.page,dpi=args.dpi,bbox=args.bbox)
             with args.output.open('xb') as f: f.write(data)

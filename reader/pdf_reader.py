@@ -24,21 +24,36 @@ class PDFReader:
                 'text_order': 'Native extraction order; semantic reading order not guaranteed',
                 'max_pages': self.max_pages}, ('PDF_REPAIRED',) if doc.is_repaired else ())
 
+    @staticmethod
+    def _raw_page(page):
+        text = page.get_text('text', sort=False)
+        blocks = []
+        # Text blocks without image bytes; image occurrences independently located.
+        for item in page.get_text('blocks', flags=pymupdf.TEXTFLAGS_BLOCKS & ~pymupdf.TEXT_PRESERVE_IMAGES, sort=False):
+            blocks.append(RawBlock(len(blocks), 'text', tuple(item[:4]), item[4]))
+        for item in page.get_image_info():
+            blocks.append(RawBlock(len(blocks), 'raster_image', tuple(item['bbox']), attributes={
+                'width': item['width'], 'height': item['height'], 'transform': list(item['transform'])}))
+        return Page(page.number+1, text, PageGeometry(page.rotation, tuple(page.mediabox),
+            tuple(page.cropbox), tuple(page.rect)), tuple(blocks),
+            () if text.strip() else ('NO_TEXT_LAYER',))
+
+    @staticmethod
+    def _detail(page):
+        return page.get_text('rawdict', flags=pymupdf.TEXTFLAGS_RAWDICT & ~pymupdf.TEXT_PRESERVE_IMAGES, sort=False)
+
     def pages(self, path: Path) -> Iterator[Page]:
         with pymupdf.open(path) as doc:
             self._check(doc)
             for page in doc:
-                text = page.get_text('text', sort=False)
-                blocks = []
-                # Text blocks without image bytes; image occurrences independently located.
-                for item in page.get_text('blocks', flags=pymupdf.TEXTFLAGS_BLOCKS & ~pymupdf.TEXT_PRESERVE_IMAGES, sort=False):
-                    blocks.append(RawBlock(len(blocks), 'text', tuple(item[:4]), item[4]))
-                for item in page.get_image_info():
-                    blocks.append(RawBlock(len(blocks), 'raster_image', tuple(item['bbox']), attributes={
-                        'width': item['width'], 'height': item['height'], 'transform': list(item['transform'])}))
-                yield Page(page.number+1, text, PageGeometry(page.rotation, tuple(page.mediabox),
-                    tuple(page.cropbox), tuple(page.rect)), tuple(blocks),
-                    () if text.strip() else ('NO_TEXT_LAYER',))
+                yield self._raw_page(page)
+
+    def pages_with_detail(self, path: Path) -> Iterator[tuple[Page, dict]]:
+        """One document open; preserve the legacy raw and detail extraction flags."""
+        with pymupdf.open(path) as doc:
+            self._check(doc)
+            for page in doc:
+                yield self._raw_page(page), self._detail(page)
 
     def render(self, path: Path, page: int, *, dpi: int = 144, bbox=None) -> bytes:
         if not 72 <= dpi <= 300:
@@ -56,7 +71,7 @@ class PDFReader:
             self._check(doc)
             if not 1 <= page <= len(doc):
                 raise ValueError('Page out of range')
-            return doc[page-1].get_text('rawdict', flags=pymupdf.TEXTFLAGS_RAWDICT & ~pymupdf.TEXT_PRESERVE_IMAGES, sort=False)
+            return self._detail(doc[page-1])
 
 
 GAP_HEIGHT = 1.5
