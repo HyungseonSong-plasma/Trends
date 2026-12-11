@@ -35,6 +35,11 @@ jobs:
         run: |
           python -B code_quality/quality_controller.py . --output /tmp/rev04e01-evidence
           echo "bundle_sha256=$(sha256sum /tmp/rev04e01-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Report failed test diagnostics
+        if: failure()
+        run: |
+          if [ -f /tmp/rev04e01-evidence/product_tests.stderr.log ]; then cat /tmp/rev04e01-evidence/product_tests.stderr.log; fi
+          if [ -f /tmp/rev04e01-evidence/product_tests.stdout.log ]; then cat /tmp/rev04e01-evidence/product_tests.stdout.log; fi
       - name: Preserve execution evidence
         if: always()
         uses: actions/upload-artifact@v4

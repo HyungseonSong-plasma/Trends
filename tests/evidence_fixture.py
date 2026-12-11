@@ -13,6 +13,10 @@ def consistent_fixture(doc,pages,conf,manifest,record):
     blocks={b.ordinal:b for b in raw.blocks}
     labels={b['ordinal']:b['kind'] for b in record['semantic']['blocks']}
     counts=Counter(); locations={}; texts={}
+    kinds={n['id']: (labels[n['source_index']] if n['source_kind']=='raw' else record['semantic']['regions'][n['source_index']]['kind']) for n in manifest['nodes']}
+    for n in manifest['nodes']:
+        if n['parent'] is not None and kinds[n['parent']] not in ('section','table','figure'):
+            n['parent']=None
     for n in manifest['nodes']:
         i=n['source_index']
         if n['source_kind']=='raw':
