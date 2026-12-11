@@ -1,0 +1,2 @@
+# REV-04E-05O label-centered seeds
+Generate source-bound detached-label neighborhood proposals without requiring a legacy seed. Limit by label-height local geometry and provisional gutter, exclude context and table-owned glyphs, refuse competing ownership. Keep proposals and decisions, add only disjoint candidates to a review-only counterfactual pool. Frozen source and reference replay; quantify new matches and unmatched cost. No mathematical interpretation, tuning after run or promotion. Exposed corpus diagnostic only.
