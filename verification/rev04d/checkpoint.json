@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04D",
+  "baseline_commit": "082ab4d2b0fee7037d48c80c7b32653b7a747fbf",
+  "implementation": "IMPLEMENTED_PENDING_VERIFICATION",
+  "synthetic_tests": "NOT_EXECUTED",
+  "product_regression": "NOT_EXECUTED",
+  "corpus": "NOT_EXECUTED",
+  "fresh_holdout": "NOT_ACQUIRED",
+  "semantic_precision": "NOT_EVALUATED",
+  "resource_budgets": "UNDEFINED",
+  "quality_gate": "NOT_EVALUATED",
+  "roadmap_status": "REV-04 remains NEXT"
+}
