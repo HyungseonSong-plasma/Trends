@@ -15,6 +15,8 @@ jobs:
   controller-verification:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      bundle-sha256: ${{ steps.controller.outputs.bundle_sha256 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +29,10 @@ jobs:
           curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
           echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
       - name: Execute controller
-        run: python -B code_quality/quality_controller.py . --output /tmp/cq05d-evidence
+        id: controller
+        run: |
+          python -B code_quality/quality_controller.py . --output /tmp/cq05d-evidence
+          echo "bundle_sha256=$(sha256sum /tmp/cq05d-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
       - name: Preserve execution evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -49,4 +54,6 @@ jobs:
           name: cq05d-evidence
           path: /tmp/cq05d-evidence
       - name: Enforce cumulative G5 gate
-        run: python -B code_quality/quality_gate.py /tmp/cq05d-evidence --gate G5
+        env:
+          BUNDLE_SHA256: ${{ needs.controller-verification.outputs.bundle-sha256 }}
+        run: python -B code_quality/quality_gate.py /tmp/cq05d-evidence --gate G5 --checkout . --bundle-sha256 "$BUNDLE_SHA256"

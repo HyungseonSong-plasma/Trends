@@ -1,11 +1,38 @@
 """Cumulative, fail-closed gate evaluation; a review pin is not authentication."""
 import argparse
 import json
+import subprocess
 from pathlib import Path
 from quality_specification import (GATES, validate_policy, validate_plan,
     validate_results, fingerprint, need, exact, keyed, string, sha)
 from conformance import load
 from versioning import artifact
+from quality_specification import POLICY
+
+REGISTRY = 'knowledgeGraph/quality/cq_rev05d/inspector_inventory.json'
+INSPECTOR_PREFIX = ('code_quality/', 'knowledgeGraph/quality/', '.github/workflows/')
+
+def checkout_snapshot(root):
+    head = subprocess.run(['git','rev-parse','HEAD'],cwd=root,capture_output=True,check=True,text=True).stdout.strip()
+    subprocess.run(['git','diff','--quiet','HEAD','--'],cwd=root,check=True)
+    p=subprocess.run(['git','ls-files','-z'],cwd=root,capture_output=True,check=True)
+    names=[x.decode('utf-8') for x in p.stdout.split(b'\x00') if x]
+    need(bool(names) and len(names)==len(set(names)),'Invalid tracked source inventory')
+    untracked=subprocess.run(['git','ls-files','--others','--exclude-standard','-z'],cwd=root,capture_output=True,check=True)
+    extra=[x.decode('utf-8') for x in untracked.stdout.split(b'\x00') if x]
+    need(not any(x.endswith('.py') or x.startswith(('code_quality/','knowledgeGraph/quality/')) for x in extra),'Untracked inspection input')
+    return head,[artifact(root,n) for n in sorted(names)]
+
+def verify_bundle_pin(root,pin):
+    need(sha(pin) and artifact(root,'bundle.json')['sha256']==pin,'Bundle pin mismatch')
+
+def verify_evidence_manifest(root,manifest):
+    entries=keyed(manifest,'path')
+    need('controller.json' in entries,'Missing controller execution record')
+    for entry in entries.values():
+        need(artifact(root,entry['path'])==entry,'Execution artifact mismatch: '+entry['path'])
+    need(load(root/'controller.json')['status']=='PASS','Controller did not pass')
+
 
 def evaluate(policy, inventory, plan, context, records, bindings, root,
              reviews, trusted_review_sha256, gate):
@@ -59,10 +86,19 @@ def evaluate(policy, inventory, plan, context, records, bindings, root,
             'review_sha256':trusted_review_sha256,'review_authenticity':'NOT_EVALUATED',
             'scope':'conditional on externally established trust; no scientific truth claim'}
 
-def assess_bundle(root, gate, trusted_review_sha256=None):
-    # Bundle is data, never executable code.
+def assess_bundle(root, gate, checkout, bundle_sha256, trusted_review_sha256=None):
+    # Bundle is data, never executable code. Trust pins originate outside it.
+    verify_bundle_pin(root,bundle_sha256)
     inputs=load(root/'bundle.json')
-    exact(inputs,'policy inventory plan context records bindings reviews')
+    exact(inputs,'policy inventory plan context records bindings reviews checkout_sha evidence_manifest')
+    need(inputs['policy']==load(checkout/POLICY) and inputs['inventory']==load(checkout/REGISTRY),'Policy or inventory differs from checkout')
+    head,files=checkout_snapshot(checkout)
+    need(head==inputs['checkout_sha'],'Checkout identity mismatch')
+    for key,expected in (('target_sha256',[r for r in files if not r['path'].startswith(INSPECTOR_PREFIX)]),('inspector_sha256',[r for r in files if r['path'].startswith(INSPECTOR_PREFIX)])):
+        binding=inputs['bindings'][key]
+        artifact(root,binding)
+        need(load(root/binding)==expected,'Checkout snapshot differs: '+key)
+    verify_evidence_manifest(root,inputs['evidence_manifest'])
     return evaluate(inputs['policy'],inputs['inventory'],inputs['plan'],inputs['context'],
                     inputs['records'],inputs['bindings'],root,inputs['reviews'],
                     trusted_review_sha256,gate)
@@ -72,10 +108,12 @@ def main():
     p.add_argument('bundle',type=Path)
     p.add_argument('--gate',choices=GATES,default='G5')
     p.add_argument('--review-sha256')
+    p.add_argument('--checkout',type=Path,required=True)
+    p.add_argument('--bundle-sha256',required=True)
     a=p.parse_args()
     try:
-        report=assess_bundle(a.bundle.resolve(),a.gate,a.review_sha256)
-    except (ValueError,TypeError,KeyError,OSError,AttributeError) as exc:
+        report=assess_bundle(a.bundle.resolve(),a.gate,a.checkout.resolve(),a.bundle_sha256,a.review_sha256)
+    except (ValueError,TypeError,KeyError,OSError,AttributeError,subprocess.CalledProcessError) as exc:
         report={'gate':a.gate,'status':'ERROR','reason':str(exc)}
     print(json.dumps(report,sort_keys=True,allow_nan=False))
     return 0 if report['status']=='PASS' else 1

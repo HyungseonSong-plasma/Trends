@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from conformance import load
 from quality_specification import POLICY, fingerprint
-from quality_gate import evaluate
+from quality_gate import evaluate, verify_bundle_pin, verify_evidence_manifest
 from versioning import artifact
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -77,3 +77,23 @@ class QualityGateTests(unittest.TestCase):
         for c in self.policy['criteria']:
             if c['gate']=='G1' and c['id']!=k:self.add(c['id'])
         self.assertEqual(self.check()['status'],'BLOCKED')
+    def test_bundle_pin_tamper(self):
+        ref=self.ref('bundle.json','bundle')
+        verify_bundle_pin(self.root,ref['sha256'])
+        (self.root/'bundle.json').write_text('tampered')
+        with self.assertRaisesRegex(ValueError,'Bundle pin mismatch'): verify_bundle_pin(self.root,ref['sha256'])
+    def test_manifest_tamper(self):
+        (self.root/'controller.json').write_text('{"status":"PASS"}')
+        self.ref('log.txt','log')
+        manifest=[artifact(self.root,n) for n in ('controller.json','log.txt')]
+        verify_evidence_manifest(self.root,manifest)
+        (self.root/'log.txt').write_text('tampered')
+        with self.assertRaisesRegex(ValueError,'Execution artifact mismatch'): verify_evidence_manifest(self.root,manifest)
+    def test_manifest_failed_controller(self):
+        (self.root/'controller.json').write_text('{"status":"FAIL"}')
+        with self.assertRaisesRegex(ValueError,'Controller did not pass'):
+            verify_evidence_manifest(self.root,[artifact(self.root,'controller.json')])
+    def test_review_pin_mismatch(self):
+        self.g1()
+        with self.assertRaisesRegex(ValueError,'Review pin mismatch'):
+            evaluate(self.policy,self.inv,self.plan,self.ctx,self.rows,self.bindings,self.root,self.reviews,'0'*64,'G1')

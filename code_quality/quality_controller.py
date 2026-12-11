@@ -10,7 +10,7 @@ from conformance import load
 from execution import environment, _CHILD, valid_case_ids, outcome
 from versioning import artifact, canonical
 from quality_specification import POLICY, fingerprint, validate_policy, validate_results
-from quality_gate import evaluate
+from quality_gate import evaluate, checkout_snapshot, INSPECTOR_PREFIX
 
 REGISTRY='knowledgeGraph/quality/cq_rev05d/inspector_inventory.json'
 FIXTURE='sample_workspace/sources/p001/2612.01003v1.pdf'
@@ -22,13 +22,6 @@ def write(root,name,value):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_bytes(canonical(value)+b'\n')
     return name
-
-def tracked(root):
-    p=subprocess.run(['git','ls-files','-z'],cwd=root,capture_output=True,check=True)
-    names=[x.decode('utf-8') for x in p.stdout.split(b'\0') if x]
-    if not names or len(names)!=len(set(names)):
-        raise ValueError('Invalid tracked source inventory')
-    return [artifact(root,n) for n in sorted(names)]
 
 def run_check(root,out,name,args,env,suite=None,expected_count=None):
     stdout=name+'.stdout.log';stderr=name+'.stderr.log'
@@ -57,7 +50,7 @@ def run(root,out):
     root=root.resolve();out=out.resolve()
     if out.is_relative_to(root) or root.is_relative_to(out):
         raise ValueError('Evidence output must be disjoint from checkout')
-    before=tracked(root)
+    head,before=checkout_snapshot(root)
     fixture=artifact(root,FIXTURE)
     if fixture['sha256']!=FIXTURE_SHA: raise ValueError('Frozen fixture hash mismatch')
     policy=load(root/POLICY);inventory=load(root/REGISTRY)
@@ -73,14 +66,14 @@ def run(root,out):
     py=sys.executable
     # Fixed trusted command set. Exact case IDs are recorded, not inferred from counts.
     specs=[
-      ('inspector_tests', [py,'-B','-c',_CHILD,json.dumps(['discover',['code_quality/tests']]),str(out/'inspector_tests.json')], 'inspector_tests.json', 161),
+      ('inspector_tests', [py,'-B','-c',_CHILD,json.dumps(['discover',['code_quality/tests']]),str(out/'inspector_tests.json')], 'inspector_tests.json', 165),
       ('product_tests',[py,'-B','-c',_CHILD,json.dumps(['discover',['tests']]),str(out/'product_tests.json')],'product_tests.json',193),
       ('reader_tests',[py,'-B','-c',_CHILD,json.dumps(['modules',READER]),str(out/'reader_tests.json')],'reader_tests.json',23),
       ('inventory',[py,'-B','code_quality/inspector_audit.py','.', '--output',str(out/'audit.json')],None,None),
       ('policy',[py,'-B','code_quality/quality_specification.py','.'],None,None),
       ('meta',[py,'-B','code_quality/meta_verification.py','.','--output',str(out/'meta.json'),'--require-match'],None,None),
       ('mutation',[py,'-B','code_quality/inspector_mutation.py','.','--output',str(out/'mutations')],None,None)]
-    inspector_prefix=('code_quality/','knowledgeGraph/quality/','.github/workflows/')
+    inspector_prefix=INSPECTOR_PREFIX
     manifests={
       'target_sha256': [r for r in before if not r['path'].startswith(inspector_prefix)],
       'inspector_sha256': [r for r in before if r['path'].startswith(inspector_prefix)],
@@ -91,7 +84,7 @@ def run(root,out):
     context={k:artifact(out,p)['sha256'] for k,p in bindings.items()}
     context.update(policy_sha256=fingerprint(policy),plan_sha256=fingerprint(plan))
     rows=[run_check(root,out,n,args,env,suite,count) for n,args,suite,count in specs]
-    unchanged=before==tracked(root) and fixture==artifact(root,FIXTURE)
+    unchanged=(head,before)==checkout_snapshot(root) and fixture==artifact(root,FIXTURE)
     report={'run_id':str(uuid.uuid4()),'tracked_inputs_unchanged':unchanged,'checks':rows,
             'status':'PASS' if unchanged and all(r['status']=='PASS' for r in rows) else 'FAIL'}
     write(out,'controller.json',report)
@@ -109,7 +102,8 @@ def run(root,out):
         records.append({'criterion_id':k,'criterion_version':c['version'],'run_id':report['run_id'],
                         'context':dict(context),'status':status,'reason':reason,'evidence':refs})
     bundle={'policy':policy,'inventory':inventory,'plan':plan,'context':context,'records':records,
-            'bindings':bindings,'reviews':[]}
+            'bindings':bindings,'reviews':[],'checkout_sha':head,
+            'evidence_manifest':[artifact(out,p.relative_to(out).as_posix()) for p in sorted(out.rglob('*')) if p.is_file()]}
     validate_results(records,policy,inventory,plan,context,out,bindings)
     write(out,'bundle.json',bundle)
     gate=evaluate(policy,inventory,plan,context,records,bindings,out,[],None,'G5')
@@ -117,7 +111,7 @@ def run(root,out):
     summary={'controller_status':report['status'],'tracked_inputs_unchanged':unchanged,
              'checks':[{'id':r['id'],'status':r['status'],'tests':r.get('counts',{}).get('tests')} for r in rows],
              'criteria':len(records),'recorded_pass':sum(r['status']=='PASS' for r in records),
-             'gate_status':gate['status'],'stages':[{ 'gate':s['gate'],'status':s['status'],
+             'gate_status':gate['status'],'checkout_sha':head,'bundle_sha256':artifact(out,'bundle.json')['sha256'],'stages':[{ 'gate':s['gate'],'status':s['status'],
                  'blocking':sum(r['blocking'] for r in s['criteria'])} for s in gate['stages']]}
     return summary
 
