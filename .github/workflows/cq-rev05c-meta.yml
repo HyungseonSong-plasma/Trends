@@ -28,6 +28,8 @@ jobs:
         run: python -B code_quality/quality_specification.py .
       - name: Execute frozen meta verification matrix
         run: python -B code_quality/meta_verification.py . --output /tmp/cq05c-meta.json --require-match
+      - name: Run frozen inspector mutation campaign
+        run: python -B code_quality/inspector_mutation.py . --output /tmp/cq05c-mutations
       - name: Upload audit record
         uses: actions/upload-artifact@v4
         with:
@@ -35,6 +37,7 @@ jobs:
           path: |
             /tmp/cq05c-audit.json
             /tmp/cq05c-meta.json
+            /tmp/cq05c-mutations
           if-no-files-found: error
   product-regression:
     runs-on: ubuntu-latest

@@ -86,6 +86,12 @@
       "applicability": "CURRENT_STATIC",
       "capability": "Execute frozen synthetic inspector fault matrix",
       "limitation": "Known defects only; expected observations not independently authored externally"
+    },
+    {
+      "path": "inspector_mutation.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Execute isolated exact-site inspector mutation campaign",
+      "limitation": "Preselected cases, not comprehensive or externally independent"
     }
   ],
   "self_tests": [
@@ -98,7 +104,8 @@
     "tests/test_review.py",
     "tests/test_inspector_audit.py",
     "tests/test_quality_specification.py",
-    "tests/test_meta_verification.py"
+    "tests/test_meta_verification.py",
+    "tests/test_inspector_mutation.py"
   ],
   "acceptance_eligibility": "NOT_EVALUATED; inventory is not an approval"
 }
