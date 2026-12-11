@@ -28,6 +28,9 @@ class ContextAbstention:
     line_refs: tuple[tuple[int,int],...]
     evidence_line_refs: tuple[tuple[int,int],...]
     competing_labels: tuple[str,...]
+    disposition: str
+    raw_block_ordinals: tuple[int,...]
+    semantic_region_indices: tuple[int,...]
     status: str='ABSTAINED'
 
 
@@ -81,8 +84,8 @@ def _table_rows(lines,anchor):
 
 def _context(lines,raw,record):
     reasons={}
-    def mark(ref,reason,refs=()):
-        reasons.setdefault(ref,set()).add((reason,tuple(refs)))
+    def mark(ref,reason,refs=(),raw_ids=(),region_ids=()):
+        reasons.setdefault(ref,set()).add((reason,tuple(refs),tuple(raw_ids),tuple(region_ids)))
     first={}
     for l in lines:
         if l.ref[0] not in first or l.ref[1]<first[l.ref[0]].ref[1]:
@@ -91,12 +94,12 @@ def _context(lines,raw,record):
         anchor=first[l.ref[0]]
         if anchor.ref[1]==0 and _CAPTION_ANCHOR.match(anchor.text):
             mark(l.ref,'CAPTION_BLOCK_CONTEXT',(anchor.ref,))
-        for r in record['semantic']['regions']:
+        for i,r in enumerate(record['semantic']['regions']):
             if r['kind'] in ('table','figure') and valid_bbox(r['bbox']) and _intersection(l.bbox,r['bbox'])>0:
-                mark(l.ref,'SEMANTIC_REGION_CONTEXT')
+                mark(l.ref,'SEMANTIC_REGION_CONTEXT',region_ids=(i,))
         for b in raw.blocks:
             if b.kind=='raster_image' and valid_bbox(b.bbox) and _intersection(l.bbox,b.bbox)>0:
-                mark(l.ref,'RASTER_CONTEXT')
+                mark(l.ref,'RASTER_CONTEXT',raw_ids=(b.ordinal,))
     for anchor in lines:
         match=_CAPTION_ANCHOR.match(anchor.text)
         if match and match[1].casefold()=='table':
@@ -110,11 +113,12 @@ def assess_grouped_equations(document: StructuredDocument,raw_pages: tuple[Page,
     snapshot=evidence.verify(document,raw_pages,configuration,_snapshot=True)
     accepted=[];abstained=[]
     for raw,record,sha in zip(raw_pages,snapshot.pages,snapshot.manifest['page_sha256'],strict=True):
-        def note(reason,refs,evidence_refs=(),labels=()):
+        def note(reason,refs,evidence_refs=(),labels=(),*,disposition='GROUPING_ABSTENTION',raw_ids=(),region_ids=()):
             abstained.append(ContextAbstention(document.raw_run_id,document.structure_run_id,raw.number,
-                record['raw_sha256'],record['detail_sha256'],sha,reason,tuple(refs),tuple(evidence_refs),tuple(labels)))
+                record['raw_sha256'],record['detail_sha256'],sha,reason,tuple(refs),tuple(evidence_refs),tuple(labels),disposition,tuple(raw_ids),tuple(region_ids),
+                'OBSERVED' if disposition=='CONTEXT_OBSERVATION' else 'ABSTAINED'))
         if raw.geometry.rotation!=0:
-            note('UNSUPPORTED_ROTATION',())
+            note('UNSUPPORTED_ROTATION',(),disposition='PAGE_ABSTENTION')
             continue
         x0,y0,x1,y1=raw.geometry.cropbox
         lines=tuple(_lines(record['detail'],x1-x0,y1-y0))
@@ -127,13 +131,13 @@ def assess_grouped_equations(document: StructuredDocument,raw_pages: tuple[Page,
             # Keep context observations even if the C detector suppressed the
             # line (e.g. known semantic region or a caption prefix).
             if _math_line(line) or _CAPTION_ANCHOR.match(line.text):
-                for reason,refs in sorted(context.get(line.ref,())):
-                    note(reason,(line.ref,),refs)
+                for reason,refs,raw_ids,region_ids in sorted(context.get(line.ref,())):
+                    note(reason,(line.ref,),refs,disposition='CONTEXT_OBSERVATION',raw_ids=raw_ids,region_ids=region_ids)
         for o in candidates:
-            hits=sorted({(reason,refs) for p in o.parts for reason,refs in context.get(p.line_ref,())})
+            hits=sorted({hit for p in o.parts for hit in context.get(p.line_ref,())})
             if hits:
-                for reason,refs in hits:
-                    note(reason,tuple(p.line_ref for p in o.parts),refs)
+                for reason,refs,raw_ids,region_ids in hits:
+                    note(reason,tuple(p.line_ref for p in o.parts),refs,disposition='CANDIDATE_ABSTENTION',raw_ids=raw_ids,region_ids=region_ids)
             else:
                 accepted.append(replace(o,version=VERSION))
     return EquationContextReport(tuple(accepted),tuple(dict.fromkeys(abstained)))

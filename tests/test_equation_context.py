@@ -53,6 +53,9 @@ class EquationContextTests(unittest.TestCase):
             self.assertEqual(r.candidates,())
             self.assertIn(reason,{x.reason for x in r.abstentions})
             self.assertTrue(all(a.record_sha256==digest(e.pages[0]) for a in r.abstentions))
+            self.assertTrue(any(a.reason=='RASTER_CONTEXT' and a.raw_block_ordinals==(2,) for a in r.abstentions))
+            if reason=='SEMANTIC_REGION_CONTEXT':
+                rec=json.loads(e.pages[0]);self.assertTrue(any(a.semantic_region_indices and all(rec['semantic']['regions'][i]['kind']=='figure' for i in a.semantic_region_indices) for a in r.abstentions))
     def test_verify_once_and_reject_tamper(self):
         args=self.args('EQ018')
         original=Evidence.verify
@@ -64,3 +67,14 @@ class EquationContextTests(unittest.TestCase):
     def test_frozen_matrix(self):
         r=run();self.assertEqual(r['required_count'],42)
         self.assertEqual(r['required_matches'],42,r['rows'])
+    def test_context_observation_not_candidate_abstention(self):
+        r=assess_grouped_equations(*self.args('EQ018'))
+        self.assertTrue(any(x.status=='OBSERVED' and x.disposition=='CONTEXT_OBSERVATION' for x in r.abstentions))
+        self.assertEqual({x.line_refs for x in r.abstentions if x.disposition=='CANDIDATE_ABSTENTION'}, {((1,0),),((1,1),)})
+    def test_caption_anchor_not_reported_as_rejected_equation(self):
+        r=assess_grouped_equations(*self.args('DC004'))
+        self.assertEqual([x.label for x in r.candidates],['45'])
+        self.assertTrue(r.abstentions)
+        self.assertTrue(all(x.status=='OBSERVED' for x in r.abstentions))
+    def test_previous_experimental_api_exact_output(self):
+        self.assertEqual(run()['c_api_matches'],30)
