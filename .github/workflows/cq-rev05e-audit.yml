@@ -1,0 +1,120 @@
+name: CQ-REV-05E product audit
+on:
+  push:
+    branches: [cq-rev05e-product-audit]
+    paths-ignore:
+      - 'knowledgeGraph/quality/cq_rev05e/*.md'
+      - 'knowledgeGraph/quality/cq_rev05e/result.json'
+      - 'knowledgeGraph/development/development_roadmap_v1_23.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controller-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      bundle-sha256: ${{ steps.controller.outputs.bundle_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install from separate tracked-source copy
+        run: |
+          mkdir -p "$RUNNER_TEMP/cq05e-build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/cq05e-build"
+          python -m pip install "$RUNNER_TEMP/cq05e-build" -r requirements-verification.txt
+      - name: Frozen trusted regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Execute controller
+        id: controller
+        run: |
+          python -B code_quality/quality_controller.py . --output /tmp/cq05e-evidence
+          echo "bundle_sha256=$(sha256sum /tmp/cq05e-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cq05e-evidence
+          path: /tmp/cq05e-evidence
+          if-no-files-found: error
+  revision-acceptance:
+    needs: controller-verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: cq05e-evidence
+          path: /tmp/cq05e-evidence
+      - name: Enforce cumulative G5 gate
+        env:
+          BUNDLE_SHA256: ${{ needs.controller-verification.outputs.bundle-sha256 }}
+        run: python -B code_quality/quality_gate.py /tmp/cq05e-evidence --gate G5 --checkout . --bundle-sha256 "$BUNDLE_SHA256"
+  product-counterexamples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install . -r requirements-verification.txt
+      - name: Execute predeclared product audit probes
+        run: PYTHONPATH=tests:code_quality python -B -m verification.rev05e_product_audit . --output /tmp/cq05e-probes.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cq05e-probes
+          path: /tmp/cq05e-probes.json
+          if-no-files-found: error
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned product dependencies
+        run: python -m pip install .
+      - name: Acquire and verify frozen development and regression corpus
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path('local_corpus')
+          root.mkdir(exist_ok=True)
+          for ident, name, role, pages, size, sha in json.loads(pathlib.Path('verification/rev04c/corpus_subset.json').read_text())['papers']:
+              assert role in ('regression', 'development')
+              path = root / name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(path)],check=True)
+              if path.stat().st_size != size or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                  raise SystemExit('Frozen PDF identity mismatch: '+ident)
+              print(ident, 'SHA-256 and size match', flush=True)
+          PY
+      - name: Frozen extraction comparison
+        run: |
+          python -B -m verification.scientific_object_probe local_corpus --output cq05e-corpus.json
+          python - <<'PY'
+          import json
+          from collections import Counter
+          rows = json.load(open('cq05e-corpus.json'))
+          summary=[{'id':r['id'],'pages':r['pages'],'frozen_comparison':r['frozen_comparison'],'equations':r['equation_hypotheses'],'tables':r['table_hypotheses'],'figures':r['figure_hypotheses'],'overlaps':r['overlap_counts'],'result_sha256':r['result_sha256']} for r in rows]
+          assert summary==json.load(open('verification/rev04d/corpus_summary.json'))['rows'], 'Aggregate hash drift'
+          print(json.dumps({'corpus_summary':summary,'aggregate_comparison':'PASS'},sort_keys=True))
+          PY
+      - name: Save text-free comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: cq05e-corpus-report
+          path: cq05e-corpus.json
