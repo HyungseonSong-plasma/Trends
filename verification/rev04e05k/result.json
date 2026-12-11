@@ -1,0 +1,790 @@
+{
+  "revision": "REV-04E-05K",
+  "baseline_commit": "62ae9447907e8b5dfa932b2b0064e2228599ec67",
+  "verified_commit": "1e1aa2d134c112d4d1d52d27f90ec564581307b1",
+  "frozen_plan_commit": "6f5683efafa32ee5ff3d08b01465cf59497024aa",
+  "status": "STRUCTURE_HYPOTHESES_MATCH_VISUAL_OBSERVATION_SCOPED",
+  "run_id": 48893038281,
+  "controller": {
+    "bundle_sha256": "b6078da5965be380f103e866546b8de69dd854f8f176cf1d290037b91bf5c109",
+    "checkout_sha": "1e1aa2d134c112d4d1d52d27f90ec564581307b1",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 320
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "baseline_sha256": "eeb1b3e2d1e9d52accc4d5a45cd3a800d137c0cdb5758ccf8f2eb7a18614cfa6",
+    "papers": [
+      {
+        "id": "P001",
+        "pages": 16,
+        "reports": 0
+      },
+      {
+        "id": "P002",
+        "pages": 22,
+        "reports": 1
+      },
+      {
+        "id": "P003",
+        "pages": 31,
+        "reports": 0
+      },
+      {
+        "id": "P004",
+        "pages": 31,
+        "reports": 0
+      },
+      {
+        "id": "P005",
+        "pages": 17,
+        "reports": 0
+      },
+      {
+        "id": "P006",
+        "pages": 45,
+        "reports": 0
+      },
+      {
+        "id": "P007",
+        "pages": 8,
+        "reports": 0
+      }
+    ],
+    "plan_sha256": "a50d318f8d1dc888fc63e2961cd11c43a49fc5db298981ffd0f63b62bcc0c343",
+    "product_changed": false,
+    "results": [
+      {
+        "assigned_fragments": 124,
+        "body_fragments": 114,
+        "body_glyphs": 957,
+        "distinct_glyphs": 1199,
+        "groups": [
+          {
+            "bbox": [
+              204.43137175117442,
+              134.079229952109,
+              358.7323855730443,
+              142.8845241816357
+            ],
+            "fragment": [
+              3,
+              0,
+              0
+            ],
+            "glyph_count": 26,
+            "rows": [
+              0,
+              5
+            ],
+            "status": "INFERRED_RANGE"
+          },
+          {
+            "bbox": [
+              204.43142161649817,
+              195.26335205694642,
+              370.12753455467475,
+              204.06865591954704
+            ],
+            "fragment": [
+              3,
+              26,
+              0
+            ],
+            "glyph_count": 28,
+            "rows": [
+              5,
+              12
+            ],
+            "status": "INFERRED_RANGE"
+          },
+          {
+            "bbox": [
+              204.43152134714563,
+              281.4045337715534,
+              359.71251344369125,
+              290.20983763415404
+            ],
+            "fragment": [
+              3,
+              62,
+              0
+            ],
+            "glyph_count": 26,
+            "rows": [
+              12,
+              16
+            ],
+            "status": "INFERRED_RANGE"
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              336.07120706577496,
+              431.34223090277777,
+              344.87653019452335
+            ],
+            "fragment": [
+              3,
+              85,
+              0
+            ],
+            "glyph_count": 39,
+            "rows": [
+              16,
+              18
+            ],
+            "status": "INFERRED_RANGE"
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              368.1506917934225,
+              438.0653231751685,
+              376.95601492217094
+            ],
+            "fragment": [
+              3,
+              96,
+              0
+            ],
+            "glyph_count": 39,
+            "rows": [
+              18,
+              20
+            ],
+            "status": "INFERRED_RANGE"
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              400.23021505336567,
+              454.82750188291465,
+              409.0355381821141
+            ],
+            "fragment": [
+              3,
+              107,
+              0
+            ],
+            "glyph_count": 42,
+            "rows": [
+              20,
+              22
+            ],
+            "status": "INFERRED_RANGE"
+          }
+        ],
+        "headers": [
+          {
+            "bbox": [
+              194.66340308095894,
+              117.70046118533972,
+              244.6309257956112,
+              126.50575541486644
+            ],
+            "columns": [
+              0,
+              2
+            ],
+            "fragment": [
+              2,
+              0,
+              0
+            ],
+            "glyph_count": 8,
+            "status": "INFERRED_SPAN",
+            "unit_glyph_refs": [],
+            "unit_present": false
+          },
+          {
+            "bbox": [
+              483.7342804553462,
+              115.788363447093,
+              623.5250834546058,
+              126.50575541486644
+            ],
+            "columns": [
+              2,
+              3
+            ],
+            "fragment": [
+              2,
+              1,
+              0
+            ],
+            "glyph_count": 22,
+            "status": "INFERRED_SPAN",
+            "unit_glyph_refs": [
+              [
+                2,
+                1,
+                0,
+                16
+              ],
+              [
+                2,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                2,
+                0
+              ],
+              [
+                2,
+                1,
+                3,
+                0
+              ],
+              [
+                2,
+                1,
+                4,
+                0
+              ]
+            ],
+            "unit_present": true
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              117.70046118533972,
+              728.7406173406863,
+              127.29074497415561
+            ],
+            "columns": [
+              3,
+              4
+            ],
+            "fragment": [
+              2,
+              2,
+              0
+            ],
+            "glyph_count": 8,
+            "status": "INFERRED_SPAN",
+            "unit_glyph_refs": [
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2,
+                3
+              ]
+            ],
+            "unit_present": true
+          },
+          {
+            "bbox": [
+              748.2718174753626,
+              117.70046118533972,
+              771.2215348785999,
+              126.50575541486644
+            ],
+            "columns": [
+              4,
+              5
+            ],
+            "fragment": [
+              2,
+              3,
+              0
+            ],
+            "glyph_count": 4,
+            "status": "INFERRED_SPAN",
+            "unit_glyph_refs": [],
+            "unit_present": false
+          }
+        ],
+        "iou": 0.9643583424036472,
+        "outside_unassigned": 34,
+        "page": 6,
+        "paper": "P002",
+        "record_sha256": "3a3125abb8591cd9948b33df144aeda0dbe92af5098ad4b2b6ae5a95d37625ee",
+        "structure_bbox": [
+          194.66340308095894,
+          115.788363447093,
+          805.3692088407629,
+          433.80409780174796
+        ],
+        "unresolved": []
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "local_source_review": {
+    "pdf_sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+    "paper": "P002",
+    "page": 6,
+    "header_ranges_match": 4,
+    "unit_literal_locations_match": 2,
+    "group_ranges_match": 6,
+    "rows_covered": 22,
+    "method": "same-assistant pinned PDF visual comparison, not independent. CI source refs overlaid on local PDF crop.",
+    "scientific_fidelity": "NOT_EVALUATED"
+  },
+  "gate": {
+    "context_sha256": "97094949024397cd469d5fd9491c5bf56bad5138b15c53134d44d770feb35e12",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T22:53:28.0338518Z SHA256 digest of uploaded artifact zip is 04d05eca04d8eff6e6ecc6e671cc9516bdf2e5d128482b8c12eb6e734a309300",
+      "2026-12-11T22:53:28.3561549Z Artifact rev04e05k-evidence.zip successfully finalized. Artifact ID 16579216884",
+      "2026-12-11T22:53:28.3562954Z Artifact rev04e05k-evidence has been successfully uploaded! Final size is 103085 bytes. Artifact ID is 16579216884"
+    ],
+    "corpus": [
+      "2026-12-11T22:54:18.3743351Z SHA256 digest of uploaded artifact zip is 1b6956d1c836dc6fc9bf6906cabf2248a4bf2fa7e4cdc479025af6e310312336",
+      "2026-12-11T22:54:18.7744584Z Artifact rev04e05k-corpus-report.zip successfully finalized. Artifact ID 16578767258",
+      "2026-12-11T22:54:18.7745607Z Artifact rev04e05k-corpus-report has been successfully uploaded! Final size is 11950 bytes. Artifact ID is 16578767258"
+    ]
+  },
+  "new_tests": 7,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05L structured table export and source-fidelity review package, explicit scientific interpretation boundary; then assess review-only table-context impact on equation candidates without default promotion"
+}
