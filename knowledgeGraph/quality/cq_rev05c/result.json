@@ -1,0 +1,862 @@
+{
+  "revision": "CQ-REV-05C",
+  "status": "PASS_SCOPED",
+  "baseline_commit": "769df97f8f377e99c9a926dd46400df97f3dbfff",
+  "verified_commit": "c657a9174a54e106da5eb1c1e6d861c83b10e9f2",
+  "baseline_run": {
+    "id": 48785529752,
+    "counts": {
+      "MATCH": 26,
+      "FALSE_NEGATIVE": 5,
+      "FALSE_POSITIVE": 0,
+      "ERROR": 0,
+      "MISMATCH": 0
+    },
+    "inspector_tests": 143
+  },
+  "reinforced_run": {
+    "id": 48785731550,
+    "counts": {
+      "MATCH": 31,
+      "FALSE_NEGATIVE": 0,
+      "FALSE_POSITIVE": 0,
+      "ERROR": 0,
+      "MISMATCH": 0
+    },
+    "inspector_tests": 146
+  },
+  "final_run": {
+    "id": 48785965677,
+    "inspector_tests": 151,
+    "existing_tests": 143,
+    "new_tests": 8,
+    "product_tests": 193,
+    "reader_tests": 23,
+    "artifact_id": 16523491247,
+    "artifact_sha256": "9c2758e82f7e5e7056b33ea6e181b36ef7e2650a4bf58fe27c53b972c55f26a7"
+  },
+  "meta": {
+    "counts": {
+      "ERROR": 0,
+      "FALSE_NEGATIVE": 0,
+      "FALSE_POSITIVE": 0,
+      "MATCH": 31,
+      "MISMATCH": 0
+    },
+    "gate_status": "NOT_EVALUATED",
+    "inspector_sources": [
+      {
+        "path": "code_quality/architecture.py",
+        "sha256": "86087c3114e778f349fd3deae53269d93c7e68c4d59041a50e6820eb95f550da",
+        "size": 6221
+      },
+      {
+        "path": "code_quality/architecture_current.py",
+        "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93",
+        "size": 5994
+      },
+      {
+        "path": "code_quality/independence.py",
+        "sha256": "30b223e91c0d40e14f55d040ce40fbff845ed45f19d219290d54e8e702dc0e67",
+        "size": 7829
+      },
+      {
+        "path": "code_quality/quality_specification.py",
+        "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29",
+        "size": 11228
+      },
+      {
+        "path": "code_quality/execution.py",
+        "sha256": "9bb995067f83926ea45e608f5128216703bdb989bd58754770ee6aac4b0d25f8",
+        "size": 11169
+      },
+      {
+        "path": "code_quality/adequacy.py",
+        "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c",
+        "size": 7248
+      },
+      {
+        "path": "code_quality/conformance.py",
+        "sha256": "d56b5c82686cbfdac0b0b8f3b8c58add5ca91b9af95cd1463709f233b633ae68",
+        "size": 19791
+      },
+      {
+        "path": "code_quality/versioning.py",
+        "sha256": "7063f030df0c8e96fb50d145788e1b0b285e91b60d3d405bc64add7e00230336",
+        "size": 4883
+      }
+    ],
+    "plan_sha256": "8d011ef357d0f73ead55e94405e48a7436ca8f3236c37d831108f69049936394",
+    "policy_sha256": "264090473e82c95a68e1f6fefc2d1ab424192040fd6d1f849273a10dd79af6e3",
+    "rows": [
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV001",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "document/contracts.py:1: product imports development code: code_quality.review"
+        ],
+        "expected": "REJECT",
+        "fixture": "development_import",
+        "id": "MV002",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "import cycle: document.contracts -> document.evidence -> document.contracts"
+        ],
+        "expected": "REJECT",
+        "fixture": "cycle",
+        "id": "MV003",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "Packaging scope differs from registered product modules"
+        ],
+        "expected": "REJECT",
+        "fixture": "packaging_drift",
+        "id": "MV004",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "verification/reader_candidate.py:1: candidate imports product implementation: document.evidence"
+        ],
+        "expected": "REJECT",
+        "fixture": "candidate_private_import",
+        "id": "MV005",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "document/contracts.py:1: unapproved PDF engine or engine outside reader: pymupdf"
+        ],
+        "expected": "REJECT",
+        "fixture": "engine_boundary",
+        "id": "MV006",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [],
+        "expected": "NO_FLAG",
+        "fixture": "pure",
+        "id": "MV007",
+        "kind": "normal",
+        "observed": "NO_FLAG"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "LOCAL_TARGET_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_TARGET",
+        "fixture": "direct",
+        "id": "MV008",
+        "kind": "defect",
+        "observed": "FLAG_TARGET"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "LOCAL_TARGET_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_TARGET",
+        "fixture": "transitive",
+        "id": "MV009",
+        "kind": "defect",
+        "observed": "FLAG_TARGET"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "RELATIVE_IMPORT_REVIEW"
+        ],
+        "expected": "FLAG_RELATIVE",
+        "fixture": "relative",
+        "id": "MV010",
+        "kind": "defect",
+        "observed": "FLAG_RELATIVE"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "DYNAMIC_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "dynamic",
+        "id": "MV011",
+        "kind": "defect",
+        "observed": "FLAG_DYNAMIC"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "DYNAMIC_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "aliased_dynamic",
+        "id": "MV012",
+        "kind": "defect",
+        "observed": "FLAG_DYNAMIC"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "DYNAMIC_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "aliased_builtin",
+        "id": "MV013",
+        "kind": "defect",
+        "observed": "FLAG_DYNAMIC"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV014",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-001",
+        "detail": [
+          "Unregistered or historical inspector"
+        ],
+        "expected": "REJECT",
+        "fixture": "historical_binding",
+        "id": "MV015",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-001",
+        "detail": [
+          "Invalid inspector applicability"
+        ],
+        "expected": "REJECT",
+        "fixture": "invalid_inventory_state",
+        "id": "MV016",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-005",
+        "detail": [
+          "Principles require Boolean values"
+        ],
+        "expected": "REJECT",
+        "fixture": "numeric_principles",
+        "id": "MV017",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-005",
+        "detail": [
+          "Duplicate identifier: QA-01-001"
+        ],
+        "expected": "REJECT",
+        "fixture": "duplicate_criterion",
+        "id": "MV018",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV019",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Evidence hash mismatch"
+        ],
+        "expected": "REJECT",
+        "fixture": "tampered_artifact",
+        "id": "MV020",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Stale result context"
+        ],
+        "expected": "REJECT",
+        "fixture": "stale_context",
+        "id": "MV021",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "missing/unsafe artifact: architecture.json"
+        ],
+        "expected": "REJECT",
+        "fixture": "missing_artifact",
+        "id": "MV022",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Duplicate snapshot path"
+        ],
+        "expected": "REJECT",
+        "fixture": "duplicate_snapshot_alias",
+        "id": "MV023",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-08-002",
+        "detail": [
+          "Unimplemented criterion cannot PASS"
+        ],
+        "expected": "REJECT",
+        "fixture": "unimplemented_pass",
+        "id": "MV024",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "MATCH",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV025",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "MATCH",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "duplicate_case_ids",
+        "id": "MV026",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "MATCH",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "wrong_case_count",
+        "id": "MV027",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "KILLED",
+        "fixture": "killed",
+        "id": "MV028",
+        "kind": "normal",
+        "observed": "KILLED"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "SURVIVED",
+        "fixture": "survived",
+        "id": "MV029",
+        "kind": "normal",
+        "observed": "SURVIVED"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "INCONCLUSIVE",
+        "fixture": "different_case_ids",
+        "id": "MV030",
+        "kind": "defect",
+        "observed": "INCONCLUSIVE"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "INCONCLUSIVE",
+        "fixture": "error_is_not_kill",
+        "id": "MV031",
+        "kind": "defect",
+        "observed": "INCONCLUSIVE"
+      }
+    ],
+    "runner_sha256": "cf2015d54326a35e2d7c171a64d8801cf2276fa54a2ce040eb7e78ef614ab92e",
+    "schema_version": "1.0",
+    "scope": "frozen synthetic cases only; no independent external adjudication"
+  },
+  "mutation": {
+    "baseline_matches": 31,
+    "counts": {
+      "INCONCLUSIVE": 0,
+      "KILLED": 7,
+      "SURVIVED": 0
+    },
+    "fault_plan_sha256": "8d011ef357d0f73ead55e94405e48a7436ca8f3236c37d831108f69049936394",
+    "gate_status": "NOT_EVALUATED",
+    "mutants": [
+      {
+        "expected_cases": [
+          "MV002"
+        ],
+        "id": "IM001",
+        "mutated_sha256": "fc28ed0b9ffc5ed4ab70fc398d2c0b85b27a604a737f817c30954c4e8698c8d9",
+        "observed_mismatches": [
+          "MV002"
+        ],
+        "original_sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93",
+        "path": "code_quality/architecture_current.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "39caf7f7e931f229659709b1b6351ffbfd4f78b686253cec547859a37f13369c"
+      },
+      {
+        "expected_cases": [
+          "MV012",
+          "MV013"
+        ],
+        "id": "IM002",
+        "mutated_sha256": "209e3ad90bf29d8528929347ad17e380d40d90115e7194943b59a0fc5e1e1abd",
+        "observed_mismatches": [
+          "MV012",
+          "MV013"
+        ],
+        "original_sha256": "30b223e91c0d40e14f55d040ce40fbff845ed45f19d219290d54e8e702dc0e67",
+        "path": "code_quality/independence.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "d3f3f521ea61837dc57b01065f9f7d56c74013797cc0ff34233d1af9feb19ee8"
+      },
+      {
+        "expected_cases": [
+          "MV017"
+        ],
+        "id": "IM003",
+        "mutated_sha256": "9caf42b06e96cdfd960b6958d23c099016d893111057fe0b34edf6607cedfcd3",
+        "observed_mismatches": [
+          "MV017"
+        ],
+        "original_sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29",
+        "path": "code_quality/quality_specification.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "305bdbf9a18e573c344a68b89cac691cb49e86662aee2743fb2053ee4bb0f897"
+      },
+      {
+        "expected_cases": [
+          "MV016"
+        ],
+        "id": "IM004",
+        "mutated_sha256": "a598dc03c4f2946bdd2dfab35eef3b07bb02efd252453c443414abebf1e7d9f0",
+        "observed_mismatches": [
+          "MV016"
+        ],
+        "original_sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29",
+        "path": "code_quality/quality_specification.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "645dc3d5bc05b47fab1f63f3e632a83afeae04c655750e8d10fd7546a89faf1c"
+      },
+      {
+        "expected_cases": [
+          "MV026"
+        ],
+        "id": "IM005",
+        "mutated_sha256": "56076e0232428905a6031e236da301e32d41b0572348b437087099a2728073ad",
+        "observed_mismatches": [
+          "MV026"
+        ],
+        "original_sha256": "9bb995067f83926ea45e608f5128216703bdb989bd58754770ee6aac4b0d25f8",
+        "path": "code_quality/execution.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "6aef045674876779e29e10ab84a167bad7895761f444b84074f78cac9ecef458"
+      },
+      {
+        "expected_cases": [
+          "MV020"
+        ],
+        "id": "IM006",
+        "mutated_sha256": "a2a50d3aec527876ef65ad31d56533cb46d0ab8a42baee0266b33a9dcff06585",
+        "observed_mismatches": [
+          "MV020"
+        ],
+        "original_sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29",
+        "path": "code_quality/quality_specification.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "6d8c8e920012049561b69607a9db87f05dd052e9340dc96ec78d9cdcd0b5e79f"
+      },
+      {
+        "expected_cases": [
+          "MV030"
+        ],
+        "id": "IM007",
+        "mutated_sha256": "e5aca36f68a737ed09e08343264b3bd864ec344a562e712cd04f3b0e1d57f5a6",
+        "observed_mismatches": [
+          "MV030"
+        ],
+        "original_sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c",
+        "path": "code_quality/adequacy.py",
+        "result": "KILLED",
+        "returncode": 1,
+        "target_snapshot_sha256": "3100cb8321ebf303fe7fa067c0836f33d9db634e3108d8b09670a9bbc460b8e2"
+      }
+    ],
+    "mutation_plan_sha256": "884f715f8938303719bfefcd28e03b5ffeb0ce10493e9a499ea8982bdc68166c",
+    "original_inputs": [
+      {
+        "path": "code_quality/architecture.py",
+        "sha256": "86087c3114e778f349fd3deae53269d93c7e68c4d59041a50e6820eb95f550da",
+        "size": 6221
+      },
+      {
+        "path": "code_quality/architecture_current.py",
+        "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93",
+        "size": 5994
+      },
+      {
+        "path": "code_quality/independence.py",
+        "sha256": "30b223e91c0d40e14f55d040ce40fbff845ed45f19d219290d54e8e702dc0e67",
+        "size": 7829
+      },
+      {
+        "path": "code_quality/quality_specification.py",
+        "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29",
+        "size": 11228
+      },
+      {
+        "path": "code_quality/execution.py",
+        "sha256": "9bb995067f83926ea45e608f5128216703bdb989bd58754770ee6aac4b0d25f8",
+        "size": 11169
+      },
+      {
+        "path": "code_quality/adequacy.py",
+        "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c",
+        "size": 7248
+      },
+      {
+        "path": "code_quality/conformance.py",
+        "sha256": "d56b5c82686cbfdac0b0b8f3b8c58add5ca91b9af95cd1463709f233b633ae68",
+        "size": 19791
+      },
+      {
+        "path": "code_quality/versioning.py",
+        "sha256": "7063f030df0c8e96fb50d145788e1b0b285e91b60d3d405bc64add7e00230336",
+        "size": 4883
+      },
+      {
+        "path": "code_quality/meta_verification.py",
+        "sha256": "cf2015d54326a35e2d7c171a64d8801cf2276fa54a2ce040eb7e78ef614ab92e",
+        "size": 10624
+      },
+      {
+        "path": "knowledgeGraph/quality/cq_rev05c/fault_plan.json",
+        "sha256": "8d011ef357d0f73ead55e94405e48a7436ca8f3236c37d831108f69049936394",
+        "size": 6053
+      },
+      {
+        "path": "knowledgeGraph/quality/cq_rev05b/quality_policy.json",
+        "sha256": "264090473e82c95a68e1f6fefc2d1ab424192040fd6d1f849273a10dd79af6e3",
+        "size": 14437
+      },
+      {
+        "path": "knowledgeGraph/quality/cq_rev05c/inspector_inventory.json",
+        "sha256": "a704d7d917dc23ecb03a953fc56c6a7eaba6038320ed654ebd7230cea20f91a2",
+        "size": 4253
+      },
+      {
+        "path": "knowledgeGraph/quality/cq_rev05c/mutation_plan.json",
+        "sha256": "884f715f8938303719bfefcd28e03b5ffeb0ce10493e9a499ea8982bdc68166c",
+        "size": 2963
+      }
+    ],
+    "runner_sha256": "cf2015d54326a35e2d7c171a64d8801cf2276fa54a2ce040eb7e78ef614ab92e",
+    "schema_version": "1.0",
+    "scope": "preselected known defects in isolated inspector copies; not representative adequacy"
+  },
+  "audit": {
+    "architecture": {
+      "algorithm_correctness": "NOT_EVALUATED",
+      "candidate_modules": [
+        "verification.fine_geometry_candidate",
+        "verification.graphics_candidate",
+        "verification.metadata_candidate",
+        "verification.physical_coordinates",
+        "verification.reader_candidate",
+        "verification.render_candidate",
+        "verification.text_candidate",
+        "verification.text_grouping"
+      ],
+      "dynamic_imports": "NOT_EVALUATED",
+      "errors": [],
+      "product_modules": [
+        "cli",
+        "collection",
+        "collection.paper_downloader",
+        "core",
+        "core.contracts",
+        "core.ingestion_service",
+        "document",
+        "document.contracts",
+        "document.equations",
+        "document.evidence",
+        "document.figures",
+        "document.hierarchy",
+        "document.integrated_parser",
+        "document.layout",
+        "document.objects",
+        "document.regions",
+        "document.scientific_objects",
+        "document.semantic",
+        "document.structure_parser",
+        "document.tables",
+        "document.text_geometry",
+        "document.validation",
+        "reader",
+        "reader.geometry",
+        "reader.pdf_reader",
+        "storage",
+        "storage.document_repository",
+        "storage.source_storage",
+        "storage.structure_repository",
+        "storage.structure_schema"
+      ],
+      "scope": "static root-layout imports only",
+      "status": "PASS"
+    },
+    "inspectors": [
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Mutation campaigns and retirement/discovery records",
+        "limitation": "Explicit mutants only; trusted fixtures; no sufficiency guarantee",
+        "path": "adequacy.py",
+        "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy static import boundaries and shared AST import parser",
+        "limitation": "Legacy research_app layout; not current acceptance",
+        "path": "architecture.py",
+        "sha256": "86087c3114e778f349fd3deae53269d93c7e68c4d59041a50e6820eb95f550da"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Root-layout import boundary and cycle checks",
+        "limitation": "Static only; no dynamic independence or scientific correctness",
+        "path": "architecture_current.py",
+        "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Requirement/test/case/implementation traceability",
+        "limitation": "Requires current specs; registered evidence is not validated",
+        "path": "conformance.py",
+        "sha256": "d56b5c82686cbfdac0b0b8f3b8c58add5ca91b9af95cd1463709f233b633ae68"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Isolated declared unittest execution and result validity",
+        "limitation": "Requires trusted target, matching current cases and fixture pins",
+        "path": "execution.py",
+        "sha256": "9bb995067f83926ea45e608f5128216703bdb989bd58754770ee6aac4b0d25f8"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Roadmap linkage and closure records",
+        "limitation": "Does not discover missing requirements or authenticate evidence",
+        "path": "improvements.py",
+        "sha256": "63991f3420d10a7265e98a93a5d6d525295a0fc3efc1067e6d6561c8a463292f"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Static oracle dependency and dataset exposure review",
+        "limitation": "Dynamic imports and shared derivation not proven independent",
+        "path": "independence.py",
+        "sha256": "30b223e91c0d40e14f55d040ce40fbff845ed45f19d219290d54e8e702dc0e67"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Inventory completeness, source fingerprints and root architecture report",
+        "limitation": "No gate or full runtime adequacy",
+        "path": "inspector_audit.py",
+        "sha256": "d7e0d3e83c1da7f3dcf9b1edf1f867ab5547e8163bb081124b01a1a0834444ff"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "CLI for snapshots, history, independence, roadmap",
+        "limitation": "Current applicable inputs needed; no mandatory orchestration",
+        "path": "lifecycle.py",
+        "sha256": "d794c211066f6428ff8da226f8e207b80c33abb5136f508f7e352b5ba6927d4e"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy layout behavioral probes",
+        "limitation": "Old imports and historical fixtures",
+        "path": "profiles/layout_probe.py",
+        "sha256": "3439128d4c6e9d4df583017c12ed24aac8c2634a51d2fc64b2a4abfdea16e828"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy aggregate layout review",
+        "limitation": "Old root, protected source hashes and old profile; not current acceptance",
+        "path": "review.py",
+        "sha256": "24a7245c6fa123d3c9b860e911ebff0d1ea53add6a8bfc4f0d7ac1509143d54a"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Artifact hashes and specification version history",
+        "limitation": "Hashes detect change, not authenticity or adequacy",
+        "path": "versioning.py",
+        "sha256": "7063f030df0c8e96fb50d145788e1b0b285e91b60d3d405bc64add7e00230336"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Validate versioned quality specification, applicability and evidence records",
+        "limitation": "Structural admissibility only; no gate decision or evidence authenticity",
+        "path": "quality_specification.py",
+        "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Execute frozen synthetic inspector fault matrix",
+        "limitation": "Known defects only; expected observations not independently authored externally",
+        "path": "meta_verification.py",
+        "sha256": "cf2015d54326a35e2d7c171a64d8801cf2276fa54a2ce040eb7e78ef614ab92e"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Execute isolated exact-site inspector mutation campaign",
+        "limitation": "Preselected cases, not comprehensive or externally independent",
+        "path": "inspector_mutation.py",
+        "sha256": "a85a96bd1f4e9bfb2f13bb3b4b9eb0551ef3aaff8ec5b46a2706dcd8a0cfadb4"
+      }
+    ],
+    "inventory_status": "PASS",
+    "missing": [],
+    "quality_gate": "NOT_EVALUATED",
+    "self_test_modules": [
+      "tests/test_adequacy.py",
+      "tests/test_conformance.py",
+      "tests/test_execution.py",
+      "tests/test_execution_reinforcement.py",
+      "tests/test_independence_reinforcement.py",
+      "tests/test_inspector_audit.py",
+      "tests/test_inspector_mutation.py",
+      "tests/test_lifecycle.py",
+      "tests/test_meta_verification.py",
+      "tests/test_quality_specification.py",
+      "tests/test_review.py"
+    ],
+    "unknown": []
+  },
+  "product_source_changed": false,
+  "new_papers": 0,
+  "quality_gate": "NOT_EVALUATED",
+  "next": "CQ-REV-05D"
+}
