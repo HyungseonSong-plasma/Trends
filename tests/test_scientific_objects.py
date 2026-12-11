@@ -104,3 +104,29 @@ class ScientificObjectTests(unittest.TestCase):
         with patch('document.scientific_objects.extract_tables',side_effect=ValueError('broken table evidence')):
             with self.assertRaisesRegex(ValueError,'broken table evidence'):
                 extract_scientific_objects(*args)
+
+
+    def test_same_page_equation_inside_figure(self):
+        # Independent authored geometry and native text; use the actual parser
+        # and all three extractors, without substituting output objects.
+        marker = 'a=b (1)'
+        _, pages, _, evidence = figure_fixture(marker=marker)
+        detail = json.loads(evidence.pages[0])['detail']
+        for block in detail['blocks']:
+            for line in block['lines']:
+                for span in line['spans']:
+                    for char in span['chars']:
+                        char['origin'] = (char['bbox'][0], char['bbox'][3])
+        parser = IntegratedParser()
+        doc, _, evidence = parser.parse('s','r',pages,((pages[0],detail,()),))
+        result = extract_scientific_objects(doc,pages,parser.configuration(),evidence)
+        self.assertEqual((len(result.equations),len(result.tables),len(result.figures)),(1,0,1))
+        owners = (SourceOwner('equation',0),SourceOwner('figure',0))
+        self.assertEqual([(o.page,o.reference_kind,o.reference,o.owners) for o in result.overlaps],
+                         [(1,'native_glyph',(1,0,0,i),owners) for i in range(len(marker))])
+        self.assertEqual(result.equations[0].status,'PROVISIONAL')
+        self.assertEqual(result.figures[0].status,'PROVISIONAL')
+
+    def test_same_kind_only_is_not_cross_kind_overlap(self):
+        e, = extract_equations(*equation_fixture([((10,20,90,30),'a=b (1)')]))
+        self.assertEqual(_overlaps((e,e),(),()),())

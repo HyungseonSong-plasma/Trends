@@ -19,6 +19,32 @@ def load(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def independent_overlap_check(result):
+    """Pairwise intersection oracle, not the product's inverted index."""
+    from itertools import combinations
+    objects = []
+    for i, item in enumerate(result.equations):
+        raw = {p.raw_ordinal for p in item.parts}
+        glyphs = {g.ref for p in item.parts for g in p.glyphs}
+        objects.append((('equation',i),item.page,raw,glyphs))
+    for i, item in enumerate(result.tables):
+        objects.append((('table',i),item.page,set(item.raw_ordinals)|set(item.caption_options),
+                        {g for cell in item.cells for g in cell.glyph_refs}))
+    for i, item in enumerate(result.figures):
+        objects.append((('figure',i),item.page,set(item.image_ordinals)|{c.raw_ordinal for c in item.captions},
+                        {g for part in (*item.captions,*item.figure_text) for g in part.glyph_refs}))
+    expected = {}
+    for (a,ap,ar,ag),(b,bp,br,bg) in combinations(objects,2):
+        if ap != bp or a[0] == b[0]:
+            continue
+        for key in [(ap,'raw_block',(r,)) for r in ar & br] + [(ap,'native_glyph',r) for r in ag & bg]:
+            expected.setdefault(key,set()).update((a,b))
+    actual = {(o.page,o.reference_kind,o.reference):{(owner.kind,owner.index) for owner in o.owners}
+              for o in result.overlaps}
+    if len(actual) != len(result.overlaps) or expected != actual:
+        raise ValueError('Independent cross-kind overlap comparison mismatch')
+
+
 def run(pdf_root, manifest, baselines, selected=None):
     expected = {kind: {r['id']: r for r in rows}
                 for kind, rows in baselines.items()}
@@ -58,6 +84,8 @@ def run(pdf_root, manifest, baselines, selected=None):
             row[key] = current
             row[kind+'_hypotheses'] = len(objects)
             row[kind+'_status'] = dict(Counter(o.status for o in objects))
+        independent_overlap_check(result)
+        row['overlap_oracle'] = 'PASS'
         # Store only local references and owner indices, never article text.
         row['overlaps'] = [asdict(o) for o in result.overlaps]
         row['overlap_counts'] = dict(Counter(o.reference_kind for o in result.overlaps))
