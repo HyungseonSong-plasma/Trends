@@ -6,9 +6,9 @@ from typing import Literal
 from core.contracts import Page
 from document.contracts import StructuredDocument
 from document.evidence import Evidence, digest
-from document.equations import EquationSource, extract_equations
-from document.tables import TableSource, extract_tables
-from document.figures import FigureSource, extract_figures
+from document.equations import EquationSource, _extract_verified as _extract_equations
+from document.tables import TableSource, _extract_verified as _extract_tables
+from document.figures import FigureSource, _extract_verified as _extract_figures
 
 SCIENTIFIC_OBJECT_VERSION = '0.1.0'
 ObjectKind = Literal['equation', 'table', 'figure']
@@ -75,9 +75,10 @@ def extract_scientific_objects(document: StructuredDocument,
     """Preserve each extractor result and expose cross-kind source reuse."""
     if len({p.number for p in raw_pages}) != len(raw_pages):
         raise ValueError('Duplicate source page number')
-    equations = extract_equations(document, raw_pages, configuration, evidence)
-    tables = extract_tables(document, raw_pages, configuration, evidence)
-    figures = extract_figures(document, raw_pages, configuration, evidence)
+    snapshot = evidence.verify(document, raw_pages, configuration, _snapshot=True)
+    equations = _extract_equations(document, raw_pages, snapshot)
+    tables = _extract_tables(document, raw_pages, snapshot)
+    figures = _extract_figures(document, raw_pages, snapshot)
     return ScientificObjectSources(
         document.raw_run_id, document.structure_run_id, digest(evidence.manifest),
         equations, tables, figures, _overlaps(equations, tables, figures))

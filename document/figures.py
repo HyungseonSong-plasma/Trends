@@ -2,12 +2,11 @@
 from collections import Counter
 from dataclasses import dataclass, replace
 from math import isfinite
-import json
 import re
 
 from core.contracts import Page
 from document.contracts import StructuredDocument
-from document.evidence import Evidence, digest, verify_page
+from document.evidence import Evidence, _VerifiedEvidence
 
 FIGURE_VERSION = '0.1.0'
 BBox = tuple[float, float, float, float]
@@ -111,8 +110,11 @@ def _caption(block, lines):
 def extract_figures(document: StructuredDocument, raw_pages: tuple[Page, ...],
                     configuration: dict, evidence: Evidence) -> tuple[FigureSource, ...]:
     """Verify snapshots and retain only existing semantic figure hypotheses."""
-    evidence.verify(document,raw_pages,configuration)
-    manifest = json.loads(evidence.manifest)
+    return _extract_verified(document, raw_pages, evidence.verify(document, raw_pages, configuration, _snapshot=True))
+
+
+def _extract_verified(document, raw_pages, snapshot: _VerifiedEvidence):
+    manifest = snapshot.manifest
     nodes = {(n['page'],n['source_kind'],n['source_index']):n for n in manifest['nodes']}
     continuation = {}
     for relation in manifest['continuations']:
@@ -121,8 +123,7 @@ def extract_figures(document: StructuredDocument, raw_pages: tuple[Page, ...],
         a,b = relation['blocks']
         continuation.setdefault((relation['page'],a),[]).append(b)
     out = []
-    for raw, serialized in zip(raw_pages,evidence.pages,strict=True):
-        record = verify_page(serialized,raw)
+    for raw, record, sha in zip(raw_pages,snapshot.pages,manifest['page_sha256'],strict=True):
         regions = [(i,r) for i,r in enumerate(record['semantic']['regions']) if r['kind']=='figure']
         if not regions:
             continue
@@ -153,7 +154,7 @@ def extract_figures(document: StructuredDocument, raw_pages: tuple[Page, ...],
             else:
                 status, reason = 'PROVISIONAL','RASTER_CAPTION_EVIDENCE'
             out.append(FigureSource(document.raw_run_id,document.structure_run_id,raw.number,i,
-                                    record['raw_sha256'],record['detail_sha256'],digest(serialized),box,ids,captions,text,status,reason))
+                                    record['raw_sha256'],record['detail_sha256'],sha,box,ids,captions,text,status,reason))
     # A caption or image occurrence cannot be uniquely assigned to multiple figures.
     usage = Counter((f.page,k) for f in out for k in (*f.image_ordinals,*(c.raw_ordinal for c in f.captions)))
     glyph_usage = Counter((f.page,ref) for f in out for ref in _refs(f))

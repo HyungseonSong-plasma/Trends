@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 import hashlib
 import json
 from math import isfinite
+from types import MappingProxyType
+from typing import Mapping
 
 from core.contracts import Page
 from document.contracts import ObjectType
@@ -21,12 +23,29 @@ def raw_digest(page: Page) -> str:
     return digest(canonical(asdict(page)))
 
 
+def _freeze(value):
+    """Take ownership of newly decoded JSON, exposing only readonly containers."""
+    if isinstance(value, dict):
+        for k,v in value.items():
+            value[k] = _freeze(v)
+        return MappingProxyType(value)
+    if isinstance(value, list):
+        return tuple(_freeze(v) for v in value)
+    return value
+
+
+@dataclass(frozen=True)
+class _VerifiedEvidence:
+    manifest: Mapping
+    pages: tuple[Mapping, ...]
+
+
 @dataclass(frozen=True)
 class Evidence:
     manifest: str
     pages: tuple[str, ...]
 
-    def verify(self, document, raw_pages: tuple[Page, ...], configuration: dict):
+    def verify(self, document, raw_pages: tuple[Page, ...], configuration: dict, *, _snapshot=False):
         manifest = json.loads(self.manifest)
         if (manifest['schema_version'] != '1.0' or manifest['raw_run_id'] != document.raw_run_id
                 or manifest['structure_run_id'] != document.structure_run_id
@@ -39,11 +58,14 @@ class Evidence:
             raise ValueError('Duplicate or invalid source page identity')
         expected = set()
         sources = {}
+        records = []
         for raw, serialized in zip(raw_pages, self.pages, strict=True):
             record = verify_page(serialized, raw)
             expected.update((raw.number, 'raw', b.ordinal) for b in raw.blocks)
             expected.update((raw.number, 'region', i) for i in range(len(record['semantic']['regions'])))
             sources[raw.number] = (raw, record['semantic'])
+            if _snapshot:
+                records.append(record)
         nodes = manifest['nodes']
         keys = {(n['page'], n['source_kind'], n['source_index']) for n in nodes}
         ids = {n['id'] for n in nodes}
@@ -53,6 +75,8 @@ class Evidence:
                 or projected & omitted or projected | omitted != ids):
             raise ValueError('Evidence source partition mismatch')
         _verify_relations(manifest, document, sources)
+        if _snapshot:
+            return _VerifiedEvidence(_freeze(manifest), tuple(_freeze(r) for r in records))
 
 
 def _index(value):

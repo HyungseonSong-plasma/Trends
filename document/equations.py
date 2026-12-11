@@ -2,11 +2,10 @@
 from collections import Counter
 from dataclasses import dataclass
 from math import isfinite
-import json
 import re
 
 from core.contracts import Page
-from document.evidence import Evidence, digest, verify_page
+from document.evidence import Evidence, _VerifiedEvidence
 from document.contracts import StructuredDocument
 
 EQUATION_VERSION = '0.1.0'
@@ -68,8 +67,7 @@ def _contains(box, glyph):
     return box[0] <= x <= box[2] and box[1] <= y <= box[3]
 
 
-def _page(raw, serialized, relations, raw_run, structure_run):
-    record = verify_page(serialized, raw)
+def _page(raw, record, record_sha, relations, raw_run, structure_run):
     blocks = {b.ordinal:b for b in raw.blocks}
     labels = {b['ordinal']: b['kind'] for b in record['semantic']['blocks']}
     groups = {(i,):'semantic_equation' for i,k in labels.items() if k == 'equation'}
@@ -112,20 +110,23 @@ def _page(raw, serialized, relations, raw_run, structure_run):
         status = ('AMBIGUOUS' if ambiguous else 'PROVISIONAL' if all(p.mapping == 'MATCH_NONWHITESPACE' for p in selected)
                   else 'INCOMPLETE')
         result.append(EquationSource(raw_run,structure_run,raw.number,record['raw_sha256'],record['detail_sha256'],
-                                     digest(serialized),selected,bounds,label,status,reason))
+                                     record_sha,selected,bounds,label,status,reason))
     return tuple(result)
 
 
 def extract_equations(document: StructuredDocument, raw_pages: tuple[Page, ...],
                       configuration: dict, evidence: Evidence) -> tuple[EquationSource, ...]:
     """Verify stored evidence; return hypotheses without changing it or composing expressions."""
-    evidence.verify(document, raw_pages, configuration)
-    manifest = json.loads(evidence.manifest)
+    return _extract_verified(document, raw_pages, evidence.verify(document, raw_pages, configuration, _snapshot=True))
+
+
+def _extract_verified(document, raw_pages, snapshot: _VerifiedEvidence):
+    manifest = snapshot.manifest
     by_page = {p.number:[] for p in raw_pages}
     for relation in manifest['continuations']:
         if relation['kind'] == 'equation':
             if relation['page'] not in by_page:
                 raise ValueError('Equation continuation page missing')
             by_page[relation['page']].append(relation)
-    return tuple(item for p, serialized in zip(raw_pages,evidence.pages,strict=True)
-                 for item in _page(p,serialized,by_page[p.number],document.raw_run_id,document.structure_run_id))
+    return tuple(item for p, record, sha in zip(raw_pages,snapshot.pages,manifest['page_sha256'],strict=True)
+                 for item in _page(p,record,sha,by_page[p.number],document.raw_run_id,document.structure_run_id))

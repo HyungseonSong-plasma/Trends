@@ -1,0 +1,132 @@
+name: REV-04E-02 evidence optimization
+on:
+  push:
+    branches: [rev04e02-evidence-optimization]
+    paths-ignore:
+      - 'verification/rev04e02/*.md'
+      - 'verification/rev04e02/result.json'
+      - 'knowledgeGraph/development/development_roadmap_v1_25.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controller-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      bundle-sha256: ${{ steps.controller.outputs.bundle_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install from separate tracked-source copy
+        run: |
+          mkdir -p "$RUNNER_TEMP/rev04e02-build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/rev04e02-build"
+          python -m pip install "$RUNNER_TEMP/rev04e02-build" -r requirements-verification.txt
+      - name: Frozen trusted regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Execute controller
+        id: controller
+        run: |
+          python -B code_quality/quality_controller.py . --output /tmp/rev04e02-evidence
+          echo "bundle_sha256=$(sha256sum /tmp/rev04e02-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Report failed test diagnostics
+        if: failure()
+        run: |
+          if [ -f /tmp/rev04e02-evidence/product_tests.stderr.log ]; then cat /tmp/rev04e02-evidence/product_tests.stderr.log; fi
+          if [ -f /tmp/rev04e02-evidence/product_tests.stdout.log ]; then cat /tmp/rev04e02-evidence/product_tests.stdout.log; fi
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04e02-evidence
+          path: /tmp/rev04e02-evidence
+          if-no-files-found: error
+  revision-acceptance:
+    needs: controller-verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: rev04e02-evidence
+          path: /tmp/rev04e02-evidence
+      - name: Enforce cumulative G5 gate
+        env:
+          BUNDLE_SHA256: ${{ needs.controller-verification.outputs.bundle-sha256 }}
+        run: python -B code_quality/quality_gate.py /tmp/rev04e02-evidence --gate G5 --checkout . --bundle-sha256 "$BUNDLE_SHA256"
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned product dependencies
+        run: python -m pip install .
+      - name: Acquire and verify frozen development and regression corpus
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path('local_corpus')
+          root.mkdir(exist_ok=True)
+          for ident, name, role, pages, size, sha in json.loads(pathlib.Path('verification/rev04c/corpus_subset.json').read_text())['papers']:
+              assert role in ('regression', 'development')
+              path = root / name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(path)],check=True)
+              if path.stat().st_size != size or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                  raise SystemExit('Frozen PDF identity mismatch: '+ident)
+              print(ident, 'SHA-256 and size match', flush=True)
+          PY
+      - name: Frozen extraction comparison
+        run: |
+          python -B -m verification.scientific_object_probe local_corpus --output rev04e02-corpus.json
+          python - <<'PY'
+          import json
+          from collections import Counter
+          rows = json.load(open('rev04e02-corpus.json'))
+          summary=[{'id':r['id'],'pages':r['pages'],'frozen_comparison':r['frozen_comparison'],'equations':r['equation_hypotheses'],'tables':r['table_hypotheses'],'figures':r['figure_hypotheses'],'overlaps':r['overlap_counts'],'result_sha256':r['result_sha256']} for r in rows]
+          assert summary==json.load(open('verification/rev04d/corpus_summary.json'))['rows'], 'Aggregate hash drift'
+          print(json.dumps({'corpus_summary':summary,'aggregate_comparison':'PASS'},sort_keys=True))
+          PY
+      - name: Paired baseline and candidate resource measurements
+        run: |
+          mkdir -p "$RUNNER_TEMP/rev04e02-baseline"
+          git archive 50dab7bd2e02b2111141fdfdb609ba3e2351458f | tar -x -C "$RUNNER_TEMP/rev04e02-baseline"
+          mkdir -p /tmp/rev04e02-performance
+          for paper in P004 P006; do
+            python -B verification/evidence_performance.py "$RUNNER_TEMP/rev04e02-baseline" local_corpus "$paper" --output "/tmp/rev04e02-performance/${paper}-before.json"
+            python -B verification/evidence_performance.py . local_corpus "$paper" --output "/tmp/rev04e02-performance/${paper}-after.json"
+          done
+          python - <<'PY'
+          import json, pathlib
+          root=pathlib.Path('/tmp/rev04e02-performance')
+          pairs=[]
+          for paper in ('P004','P006'):
+              before=json.loads((root/(paper+'-before.json')).read_text())
+              after=json.loads((root/(paper+'-after.json')).read_text())
+              assert all(before[k]==after[k] for k in ('id','pages','pdf_sha256','source_sha256','result_sha256'))
+              assert before['full_verifications']==3 and before['page_verifications']==6*before['pages']
+              assert after['full_verifications']==1 and after['page_verifications']==after['pages']
+              pairs.append({'before':before,'after':after})
+          print(json.dumps({'paired_performance':pairs},sort_keys=True))
+          PY
+      - name: Save text-free comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04e02-corpus-report
+          path: |
+            rev04e02-corpus.json
+            /tmp/rev04e02-performance

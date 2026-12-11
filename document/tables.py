@@ -2,12 +2,11 @@
 from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
 from math import isfinite
-import json
 import re
 
 from core.contracts import Page
 from document.contracts import StructuredDocument
-from document.evidence import Evidence, digest, verify_page
+from document.evidence import Evidence, _VerifiedEvidence
 
 TABLE_VERSION = '0.1.0'
 BBox = tuple[float, float, float, float]
@@ -111,10 +110,12 @@ def _cells(grid, fragments, lines):
 def extract_tables(document: StructuredDocument, raw_pages: tuple[Page, ...],
                    configuration: dict, evidence: Evidence) -> tuple[TableSource, ...]:
     """Verify the stored evidence, preserve provisional cells and unsupported raster regions."""
-    evidence.verify(document, raw_pages, configuration)
+    return _extract_verified(document, raw_pages, evidence.verify(document, raw_pages, configuration, _snapshot=True))
+
+
+def _extract_verified(document, raw_pages, snapshot: _VerifiedEvidence):
     out = []
-    for raw, serialized in zip(raw_pages, evidence.pages, strict=True):
-        record = verify_page(serialized, raw)
+    for raw, record, sha in zip(raw_pages, snapshot.pages, snapshot.manifest['page_sha256'], strict=True):
         regions = [(i,r) for i,r in enumerate(record['semantic']['regions']) if r['kind']=='table']
         if not regions:
             continue
@@ -151,7 +152,7 @@ def extract_tables(document: StructuredDocument, raw_pages: tuple[Page, ...],
                     status = 'PROVISIONAL'
                 ids = tuple(sorted(set(ids+raster)))
             out.append(TableSource(document.raw_run_id,document.structure_run_id,raw.number,i,
-                                   record['raw_sha256'],record['detail_sha256'],digest(serialized),box,ids,
+                                   record['raw_sha256'],record['detail_sha256'],sha,box,ids,
                                    tuple(region['caption_options']),representation,shape,cells,missing,status,reason))
     # Overlapping semantic hypotheses cannot independently claim the same source glyph.
     counts = Counter((t.page,g) for t in out for c in t.cells for g in c.glyph_refs)
