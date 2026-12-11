@@ -97,7 +97,8 @@
     "tests/test_lifecycle.py",
     "tests/test_review.py",
     "tests/test_inspector_audit.py",
-    "tests/test_quality_specification.py"
+    "tests/test_quality_specification.py",
+    "tests/test_meta_verification.py"
   ],
   "acceptance_eligibility": "NOT_EVALUATED; inventory is not an approval"
 }

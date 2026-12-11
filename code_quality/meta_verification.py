@@ -149,6 +149,8 @@ def mutation_case(fixture):
 def run(root, plan):
     root=root.resolve()
     policy,inventory=load(root/POLICY),load(root/REGISTRY)
+    if plan != load(root/PLAN):
+        raise ValueError('Plan differs from frozen file')
     cases=plan['cases']
     ids=[c['id'] for c in cases]
     if plan['schema_version']!='1.0' or not ids or len(ids)!=len(set(ids)):

@@ -55,7 +55,8 @@ def valid_counts(counts):
 
 def valid_case_ids(ids, counts):
     return (valid_counts(counts) and isinstance(ids, list) and len(ids) == counts['tests']
-            and all(isinstance(i, str) and bool(i.strip()) for i in ids))
+            and all(isinstance(i, str) and bool(i.strip()) for i in ids)
+            and len(set(ids)) == len(ids))
 
 
 def outcome(counts, code):

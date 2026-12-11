@@ -31,6 +31,14 @@ def local_dependency_flags(workspace, source, namespace):
             break
         artifact(workspace, path.relative_to(workspace).as_posix())
         tree = ast.parse(path.read_text(encoding='utf-8'))
+        # Explicit imported aliases are conservatively flagged; no dataflow proof.
+        dynamic_names = {'__import__', 'import_module', 'eval', 'exec'}
+        for n in ast.walk(tree):
+            if isinstance(n, ast.ImportFrom) and not n.level:
+                for a in n.names:
+                    if (n.module == 'importlib' and a.name == 'import_module' or
+                            n.module == 'builtins' and a.name in ('__import__', 'eval', 'exec')):
+                        dynamic_names.add(a.asname or a.name)
         for n in ast.walk(tree):
             modules = []
             if isinstance(n, ast.Import):
@@ -42,8 +50,8 @@ def local_dependency_flags(workspace, source, namespace):
                 if n.module:
                     modules = [n.module] + [n.module + '.' + a.name for a in n.names if a.name != '*']
             elif isinstance(n, ast.Call) and (
-                isinstance(n.func, ast.Name) and n.func.id in ('__import__', 'import_module', 'eval', 'exec')
-                or isinstance(n.func, ast.Attribute) and n.func.attr == 'import_module'):
+                isinstance(n.func, ast.Name) and n.func.id in dynamic_names
+                or isinstance(n.func, ast.Attribute) and n.func.attr in ('import_module', '__import__', 'eval', 'exec')):
                 flags.add('DYNAMIC_DEPENDENCY_REVIEW')
             for name in modules:
                 if name == namespace or name.startswith(namespace + '.'):

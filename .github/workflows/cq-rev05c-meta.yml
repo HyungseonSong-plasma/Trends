@@ -27,7 +27,7 @@ jobs:
       - name: Validate actual quality specification
         run: python -B code_quality/quality_specification.py .
       - name: Execute frozen meta verification matrix
-        run: python -B code_quality/meta_verification.py . --output /tmp/cq05c-meta.json
+        run: python -B code_quality/meta_verification.py . --output /tmp/cq05c-meta.json --require-match
       - name: Upload audit record
         uses: actions/upload-artifact@v4
         with:

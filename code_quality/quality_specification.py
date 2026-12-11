@@ -73,6 +73,7 @@ def validate_policy(policy, inventory):
         need(string(row['name']), 'Missing domain or gate name')
     need(unique_strings(policy['modes']) and set(policy['modes']) == MODES, 'Invalid verification modes')
     need(unique_strings(policy['statuses']) and set(policy['statuses']) == STATUSES, 'Invalid result statuses')
+    need(isinstance(policy['principles'], dict) and all(type(v) is bool for v in policy['principles'].values()), 'Principles require Boolean values')
     need(policy['principles'] == {'no_silent_pass': True, 'independent_verification': True,
          'continuous_discovery': True, 'evidence_based_acceptance': True, 'aggregate_score': False}, 'Invalid quality principles')
     patterns = keyed(policy['failure_patterns'], 'id')
@@ -80,6 +81,7 @@ def validate_policy(policy, inventory):
         exact(row, 'id name')
         need(re.fullmatch(r'FP-[0-9]{3}', row['id']) and string(row['name']), 'Invalid failure pattern')
     inspectors = keyed(inventory['inspectors'], 'path')
+    need(all(r.get('applicability') in ('GENERIC', 'CURRENT_STATIC', 'HISTORICAL') for r in inspectors.values()), 'Invalid inspector applicability')
     criteria = keyed(policy['criteria'], 'id')
     for k, row in criteria.items():
         exact(row, 'id version domain gate mode severity method inspector readiness required threshold acceptance evidence patterns')
