@@ -1,0 +1,96 @@
+[
+  {
+    "id": "P005",
+    "pages": 17,
+    "raw_blocks": 575,
+    "figure_hypotheses": 10,
+    "status": {
+      "PROVISIONAL": 10
+    },
+    "image_occurrences": 10,
+    "caption_options": 10,
+    "caption_mapping": {
+      "MATCH_NONWHITESPACE": 10
+    },
+    "caption_glyph_refs": 681,
+    "caption_panel_mentions": 6,
+    "caption_continuations": 1,
+    "native_text_lines": 0,
+    "native_text_glyph_refs": 0,
+    "native_panel_markers": 0,
+    "source_sha256": "d4a2a8861f8b63fa72da42ffc5d6526a5e806eb9693d9d79dbda882b331b0dc1",
+    "figure_sha256": "97a87a940a65ec5f62a64fb08a991cf4e263b5ab84af2e66d454c558a1bf6392",
+    "source_checks": "PASS",
+    "annotations": [
+      {
+        "page": 10,
+        "iou": 0.995527,
+        "hit": true,
+        "status": "PROVISIONAL"
+      }
+    ],
+    "elapsed_ms": 573.459
+  },
+  {
+    "id": "P007",
+    "pages": 8,
+    "raw_blocks": 144,
+    "figure_hypotheses": 7,
+    "status": {
+      "PROVISIONAL": 7
+    },
+    "image_occurrences": 7,
+    "caption_options": 7,
+    "caption_mapping": {
+      "MATCH_NONWHITESPACE": 7
+    },
+    "caption_glyph_refs": 589,
+    "caption_panel_mentions": 0,
+    "caption_continuations": 0,
+    "native_text_lines": 0,
+    "native_text_glyph_refs": 0,
+    "native_panel_markers": 0,
+    "source_sha256": "151696bfaa99abf61337bef7e8c6aac9ad2027cd9f8f6dc25e59a8abba5a320b",
+    "figure_sha256": "efe6f03d47acd1af780819cea7bdcd85a46a2d908c5244bd67396c7d6ac52b79",
+    "source_checks": "PASS",
+    "annotations": [
+      {
+        "page": 4,
+        "iou": 0.0,
+        "hit": false,
+        "status": "MISS"
+      },
+      {
+        "page": 4,
+        "iou": 0.993464,
+        "hit": true,
+        "status": "PROVISIONAL"
+      },
+      {
+        "page": 4,
+        "iou": 0.996146,
+        "hit": true,
+        "status": "PROVISIONAL"
+      },
+      {
+        "page": 4,
+        "iou": 0.0,
+        "hit": false,
+        "status": "MISS"
+      },
+      {
+        "page": 6,
+        "iou": 0.997109,
+        "hit": true,
+        "status": "PROVISIONAL"
+      },
+      {
+        "page": 6,
+        "iou": 0.995915,
+        "hit": true,
+        "status": "PROVISIONAL"
+      }
+    ],
+    "elapsed_ms": 369.946
+  }
+]

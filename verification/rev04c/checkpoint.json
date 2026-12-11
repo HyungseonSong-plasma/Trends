@@ -1,0 +1,50 @@
+{
+  "revision": "REV-04",
+  "checkpoint": "REV-04C figure source extraction",
+  "status": "PARTIAL",
+  "baseline_commit": "4cf9a36df243312a3d1e2794ecd1d56ad68bb0be",
+  "existing_product_tests": 168,
+  "new_tests": 16,
+  "product_tests": 184,
+  "candidate_tests": 23,
+  "new_runtime_dependencies": 0,
+  "existing_product_source_changed": false,
+  "module_loc": 167,
+  "papers": 7,
+  "pages": 170,
+  "raw_blocks": 4140,
+  "figure_hypotheses": 32,
+  "image_occurrences": 32,
+  "caption_options": 32,
+  "caption_glyph_refs": 3700,
+  "caption_mapping": {
+    "MATCH_NONWHITESPACE": 32
+  },
+  "status_counts": {
+    "PROVISIONAL": 32
+  },
+  "caption_panel_mentions": 11,
+  "caption_continuations": 1,
+  "native_figure_text_lines": 0,
+  "native_panel_markers": 0,
+  "native_figure_glyph_refs": 0,
+  "reference_location_hits_before": 5,
+  "reference_location_hits_after": 5,
+  "reference_count": 7,
+  "reference_iou_threshold": 0.5,
+  "source_hash_matches": 7,
+  "initial_final_aggregate_match": 7,
+  "final_selected_repeat_match": [
+    "P005",
+    "P007"
+  ],
+  "full_final_repeat": "NOT_EXECUTED",
+  "candidate_figure_extraction": "NOT_EVALUATED",
+  "fresh_holdout": "NOT_ACQUIRED",
+  "axis_legend_panel_geometry": "NOT_EVALUATED",
+  "ocr_vector_digitization": "NOT_IMPLEMENTED",
+  "semantic_precision": "NOT_EVALUATED",
+  "db_cli_integration": "NOT_IMPLEMENTED",
+  "quality_gate": "NOT_EVALUATED",
+  "resource_budgets": "UNDEFINED"
+}
