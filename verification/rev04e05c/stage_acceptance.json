@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-05C",
+  "required_matches": [
+    "EQ001",
+    "EQ002",
+    "EQ003",
+    "EQ004",
+    "EQ005",
+    "EQ006",
+    "EQ007",
+    "EQ008",
+    "EQ009",
+    "EQ010",
+    "EQ011",
+    "EQ012",
+    "EQ013",
+    "EQ014",
+    "EQ015",
+    "EQ016",
+    "EQ017",
+    "EQ019",
+    "EQ020"
+  ],
+  "deferred": [
+    "EQ018"
+  ],
+  "additional_required": [
+    "GC001",
+    "GC002",
+    "GC003",
+    "GC004",
+    "GC005",
+    "GC006",
+    "GC007",
+    "GC008",
+    "GC009",
+    "GC010"
+  ],
+  "scope": "C grouping; full A oracle unchanged; context filtering deferred D"
+}
