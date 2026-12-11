@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "revision": "CQ-REV-05C",
+  "baseline_commit": "769df97f8f377e99c9a926dd46400df97f3dbfff",
+  "oracle": "Expected observations fixed before harness and inspector reinforcement. Same assistant author, no external independence claim.",
+  "scope": "Synthetic known-defect and normal controls; not representative of all scientific cases.",
+  "cases": [
+    {
+      "id": "MV001",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "normal",
+      "fixture": "clean",
+      "expected": "ACCEPT"
+    },
+    {
+      "id": "MV002",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "defect",
+      "fixture": "development_import",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV003",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "defect",
+      "fixture": "cycle",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV004",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "defect",
+      "fixture": "packaging_drift",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV005",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "defect",
+      "fixture": "candidate_private_import",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV006",
+      "criterion": "QA-02-001",
+      "adapter": "architecture",
+      "kind": "defect",
+      "fixture": "engine_boundary",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV007",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "normal",
+      "fixture": "pure",
+      "expected": "NO_FLAG"
+    },
+    {
+      "id": "MV008",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "direct",
+      "expected": "FLAG_TARGET"
+    },
+    {
+      "id": "MV009",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "transitive",
+      "expected": "FLAG_TARGET"
+    },
+    {
+      "id": "MV010",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "relative",
+      "expected": "FLAG_RELATIVE"
+    },
+    {
+      "id": "MV011",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "dynamic",
+      "expected": "FLAG_DYNAMIC"
+    },
+    {
+      "id": "MV012",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "aliased_dynamic",
+      "expected": "FLAG_DYNAMIC"
+    },
+    {
+      "id": "MV013",
+      "criterion": "QA-05-003",
+      "adapter": "dependency",
+      "kind": "defect",
+      "fixture": "aliased_builtin",
+      "expected": "FLAG_DYNAMIC"
+    },
+    {
+      "id": "MV014",
+      "criterion": "QA-08-001",
+      "adapter": "policy",
+      "kind": "normal",
+      "fixture": "clean",
+      "expected": "ACCEPT"
+    },
+    {
+      "id": "MV015",
+      "criterion": "QA-08-001",
+      "adapter": "policy",
+      "kind": "defect",
+      "fixture": "historical_binding",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV016",
+      "criterion": "QA-08-001",
+      "adapter": "policy",
+      "kind": "defect",
+      "fixture": "invalid_inventory_state",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV017",
+      "criterion": "QA-08-005",
+      "adapter": "policy",
+      "kind": "defect",
+      "fixture": "numeric_principles",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV018",
+      "criterion": "QA-08-005",
+      "adapter": "policy",
+      "kind": "defect",
+      "fixture": "duplicate_criterion",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV019",
+      "criterion": "QA-04-002",
+      "adapter": "evidence",
+      "kind": "normal",
+      "fixture": "clean",
+      "expected": "ACCEPT"
+    },
+    {
+      "id": "MV020",
+      "criterion": "QA-04-002",
+      "adapter": "evidence",
+      "kind": "defect",
+      "fixture": "tampered_artifact",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV021",
+      "criterion": "QA-04-002",
+      "adapter": "evidence",
+      "kind": "defect",
+      "fixture": "stale_context",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV022",
+      "criterion": "QA-04-002",
+      "adapter": "evidence",
+      "kind": "defect",
+      "fixture": "missing_artifact",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV023",
+      "criterion": "QA-04-002",
+      "adapter": "evidence",
+      "kind": "defect",
+      "fixture": "duplicate_snapshot_alias",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV024",
+      "criterion": "QA-08-002",
+      "adapter": "evidence",
+      "kind": "defect",
+      "fixture": "unimplemented_pass",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV025",
+      "criterion": "QA-05-001",
+      "adapter": "execution",
+      "kind": "normal",
+      "fixture": "clean",
+      "expected": "ACCEPT"
+    },
+    {
+      "id": "MV026",
+      "criterion": "QA-05-001",
+      "adapter": "execution",
+      "kind": "defect",
+      "fixture": "duplicate_case_ids",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV027",
+      "criterion": "QA-05-001",
+      "adapter": "execution",
+      "kind": "defect",
+      "fixture": "wrong_case_count",
+      "expected": "REJECT"
+    },
+    {
+      "id": "MV028",
+      "criterion": "QA-05-002",
+      "adapter": "mutation",
+      "kind": "normal",
+      "fixture": "killed",
+      "expected": "KILLED"
+    },
+    {
+      "id": "MV029",
+      "criterion": "QA-05-002",
+      "adapter": "mutation",
+      "kind": "normal",
+      "fixture": "survived",
+      "expected": "SURVIVED"
+    },
+    {
+      "id": "MV030",
+      "criterion": "QA-05-002",
+      "adapter": "mutation",
+      "kind": "defect",
+      "fixture": "different_case_ids",
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "MV031",
+      "criterion": "QA-05-002",
+      "adapter": "mutation",
+      "kind": "defect",
+      "fixture": "error_is_not_kill",
+      "expected": "INCONCLUSIVE"
+    }
+  ]
+}
