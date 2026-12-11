@@ -1,0 +1,1505 @@
+{
+  "revision": "REV-04E-05H",
+  "baseline_commit": "6c64e85b2309df96f5f0af3e6494908d8ef7628e",
+  "verified_commit": "38cee2d38d818eff696332c974ba4090a85f09a2",
+  "frozen_plan_commit": "e3c166764b4de7d274abfa1a494e0d7616c3263f",
+  "status": "REVIEW_ONLY_ASSOCIATION_PASS_SCOPED",
+  "run_id": 48808599318,
+  "controller": {
+    "bundle_sha256": "a534adfbdbb626fd95e0b092b584d08bb400d41c618199a64cc5e3eeaf5aef3e",
+    "checkout_sha": "38cee2d38d818eff696332c974ba4090a85f09a2",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 301
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "baseline_sha256": "5f8ea0051046fe686079a79f0b2432aa14bfb56dff852cb9719d0d6f874229ab",
+    "changes": [
+      {
+        "alternative_bbox": [
+          194.66340308095894,
+          144.02820124770656,
+          787.0045082241882,
+          399.68035919497714
+        ],
+        "alternative_fragments": 100,
+        "alternative_index": 1,
+        "alternative_shape": [
+          20,
+          5
+        ],
+        "anchor_bbox": [
+          483.7310392093035,
+          115.788363447093,
+          728.7406173406863,
+          432.33062281753075
+        ],
+        "anchor_fragments": 46,
+        "anchor_index": 2,
+        "anchor_shape": [
+          23,
+          2
+        ],
+        "caption_ordinal": 1,
+        "disposition": "PROPOSE",
+        "page": 6,
+        "paper": "P002",
+        "reviewed": true,
+        "shared_fragments": 40
+      }
+    ],
+    "metrics": {
+      "additive_if_promoted": {
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.75,
+        "recall": 1,
+        "tp": 3
+      },
+      "original": {
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "tp": 2
+      },
+      "replacement_if_promoted": {
+        "fn": 0,
+        "fp": 0,
+        "precision": 1,
+        "recall": 1,
+        "tp": 3
+      }
+    },
+    "papers": [
+      {
+        "counts": {},
+        "id": "P001",
+        "pages": 16,
+        "wall_seconds": 0.831220682999998
+      },
+      {
+        "counts": {
+          "PROPOSE": 1
+        },
+        "id": "P002",
+        "pages": 22,
+        "wall_seconds": 1.2257086180000059
+      },
+      {
+        "counts": {},
+        "id": "P003",
+        "pages": 31,
+        "wall_seconds": 0.725049644000002
+      },
+      {
+        "counts": {},
+        "id": "P004",
+        "pages": 31,
+        "wall_seconds": 0.9852405590000046
+      },
+      {
+        "counts": {},
+        "id": "P005",
+        "pages": 17,
+        "wall_seconds": 0.7436086740000007
+      },
+      {
+        "counts": {},
+        "id": "P006",
+        "pages": 45,
+        "wall_seconds": 1.141921761000006
+      },
+      {
+        "counts": {},
+        "id": "P007",
+        "pages": 8,
+        "wall_seconds": 0.5283766689999965
+      }
+    ],
+    "plan_sha256": "32150b5ab3ec2ea1ce0fb8dac12b2f8cd991d0999610179d330706f84b227661",
+    "product_changed": false,
+    "reaction_overlap": [
+      {
+        "id": "P002-prototype-1",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-2",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-3",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-4",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-5",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-6",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-7",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-8",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-9",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-10",
+        "original_overlap": 0,
+        "proposed_overlap": 1
+      },
+      {
+        "id": "P002-prototype-11",
+        "original_overlap": 0,
+        "proposed_overlap": 0
+      },
+      {
+        "id": "P002-prototype-12",
+        "original_overlap": 0,
+        "proposed_overlap": 0
+      }
+    ],
+    "rows": [
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 4,
+        "paper": "P001",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 8,
+        "paper": "P001",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 12,
+        "paper": "P001",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                483.7310392093035,
+                115.788363447093,
+                728.7406173406863,
+                432.33062281753075
+              ],
+              "object_id": "region-2"
+            },
+            {
+              "bbox": [
+                194.66340308095894,
+                144.02820124770656,
+                787.0045082241882,
+                399.68035919497714
+              ],
+              "object_id": "alternative-1"
+            }
+          ],
+          "fn": 0,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "alternative-1",
+              "iou": 0.751933,
+              "reference_id": "P002-p6-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [
+            "region-2"
+          ],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [
+            {
+              "bbox": [
+                483.7310392093035,
+                115.788363447093,
+                728.7406173406863,
+                432.33062281753075
+              ],
+              "object_id": "region-2"
+            }
+          ],
+          "fn": 1,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "region-2"
+          ],
+          "unmatched_references": [
+            "P002-p6-01"
+          ]
+        },
+        "page": 6,
+        "paper": "P002",
+        "references": [
+          {
+            "bbox": [
+              193,
+              110,
+              807,
+              438
+            ],
+            "kind": "table",
+            "label": "1",
+            "object_id": "P002-p6-01"
+          }
+        ],
+        "replacement_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                194.66340308095894,
+                144.02820124770656,
+                787.0045082241882,
+                399.68035919497714
+              ],
+              "object_id": "alternative-1"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "alternative-1",
+              "iou": 0.751933,
+              "reference_id": "P002-p6-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 11,
+        "paper": "P002",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 17,
+        "paper": "P002",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 8,
+        "paper": "P003",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P003",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P003",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 8,
+        "paper": "P004",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P004",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P004",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 5,
+        "paper": "P005",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 9,
+        "paper": "P005",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 13,
+        "paper": "P005",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 12,
+        "paper": "P006",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 23,
+        "paper": "P006",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 34,
+        "paper": "P006",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 2,
+        "paper": "P007",
+        "references": [],
+        "replacement_if_promoted": {
+          "candidates": [],
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                589.482026941636,
+                651.2277776544744,
+                835.7202866498162,
+                809.6359715317235
+              ],
+              "object_id": "region-4"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-4",
+              "iou": 0.898428,
+              "reference_id": "P007-p4-05"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [
+            {
+              "bbox": [
+                589.482026941636,
+                651.2277776544744,
+                835.7202866498162,
+                809.6359715317235
+              ],
+              "object_id": "region-4"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-4",
+              "iou": 0.898428,
+              "reference_id": "P007-p4-05"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 4,
+        "paper": "P007",
+        "references": [
+          {
+            "bbox": [
+              578,
+              650,
+              846,
+              812
+            ],
+            "kind": "table",
+            "label": "I",
+            "object_id": "P007-p4-05"
+          }
+        ],
+        "replacement_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                589.482026941636,
+                651.2277776544744,
+                835.7202866498162,
+                809.6359715317235
+              ],
+              "object_id": "region-4"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-4",
+              "iou": 0.898428,
+              "reference_id": "P007-p4-05"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "additive_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                597.1536075367648,
+                106.13434724133424,
+                831.7925945606107,
+                219.2154701309975
+              ],
+              "object_id": "region-2"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-2",
+              "iou": 0.843933,
+              "reference_id": "P007-p6-03"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "original": {
+          "candidates": [
+            {
+              "bbox": [
+                597.1536075367648,
+                106.13434724133424,
+                831.7925945606107,
+                219.2154701309975
+              ],
+              "object_id": "region-2"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-2",
+              "iou": 0.843933,
+              "reference_id": "P007-p6-03"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 6,
+        "paper": "P007",
+        "references": [
+          {
+            "bbox": [
+              582,
+              103,
+              844,
+              223
+            ],
+            "kind": "table",
+            "label": "II",
+            "object_id": "P007-p6-03"
+          }
+        ],
+        "replacement_if_promoted": {
+          "candidates": [
+            {
+              "bbox": [
+                597.1536075367648,
+                106.13434724133424,
+                831.7925945606107,
+                219.2154701309975
+              ],
+              "object_id": "region-2"
+            }
+          ],
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "region-2",
+              "iou": 0.843933,
+              "reference_id": "P007-p6-03"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "gate": {
+    "context_sha256": "9e3c01f09c55545b5bcdf8a01300d524f2920edb4528ee16da40b78b16bf18d5",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T15:00:53.4477453Z SHA256 digest of uploaded artifact zip is 11a954e189bf07103c769d408ebcce779f90bbf312da8d88df132c966e6f2546",
+      "2026-12-11T15:00:53.8443431Z Artifact rev04e05h-evidence.zip successfully finalized. Artifact ID 16535227462",
+      "2026-12-11T15:00:53.8444429Z Artifact rev04e05h-evidence has been successfully uploaded! Final size is 101007 bytes. Artifact ID is 16535227462"
+    ],
+    "corpus": [
+      "2026-12-11T15:01:36.3138128Z SHA256 digest of uploaded artifact zip is 294a55c8602d81f27ab4811f501cf93b2527fbe6e3b7031b1721c1e1e3a3223f",
+      "2026-12-11T15:01:36.6583719Z Artifact rev04e05h-corpus-report.zip successfully finalized. Artifact ID 16533044963",
+      "2026-12-11T15:01:36.6584461Z Artifact rev04e05h-corpus-report has been successfully uploaded! Final size is 12334 bytes. Artifact ID is 16533044963"
+    ]
+  },
+  "new_tests": 4,
+  "synthetic_cases": 9,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05I source-bound table fragment reconstruction, incomplete outer rows and negative controls before promotion"
+}
