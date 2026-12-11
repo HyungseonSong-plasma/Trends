@@ -79,7 +79,9 @@ def _check(o,raw,record,sha,doc):
 
 def reconcile_table_equations(document,raw_pages,configuration,evidence):
     """One verified snapshot; redirect to review only, never discard source objects."""
-    snap=evidence.verify(document,raw_pages,configuration,_snapshot=True)
+    return _reconcile_verified(document,raw_pages,evidence.verify(document,raw_pages,configuration,_snapshot=True))
+
+def _reconcile_verified(document,raw_pages,snap):
     records={p.number:(p,r,s) for p,r,s in zip(raw_pages,snap.pages,snap.manifest['page_sha256'],strict=True)}
     legacy=_extract_verified(document,raw_pages,snap)
     prototype=_assess_verified(document,raw_pages,snap)
