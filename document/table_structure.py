@@ -129,7 +129,10 @@ def structure(completion,record,excluded=()):
     return TableStructureReport(completion,headers,groups,unresolved,box)
 
 def inspect_table_structure(document:StructuredDocument,raw_pages:tuple[Page,...],configuration:dict,evidence:Evidence):
-    snap=evidence.verify(document,raw_pages,configuration,_snapshot=True);out=[]
+    return _inspect_verified(document,raw_pages,evidence.verify(document,raw_pages,configuration,_snapshot=True))
+
+def _inspect_verified(document,raw_pages,snap):
+    out=[]
     for raw,record,sha in zip(raw_pages,snap.pages,snap.manifest['page_sha256'],strict=True):
         if raw.geometry.rotation!=0:continue
         view=_page(document,raw,record,sha)
