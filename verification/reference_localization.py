@@ -95,25 +95,32 @@ def summarize(counts):
 
 
 def evaluate(pdf_root,plan,draft,manifest):
+    validate(plan,draft,manifest)
+    return _evaluate_validated(pdf_root,draft,manifest)
+
+
+def _evaluate_validated(pdf_root,draft,manifest):
     from document.integrated_parser import IntegratedParser
     from document.scientific_objects import extract_scientific_objects
     from reader.pdf_reader import PDFReader,horizontal_fragments
-    validate(plan,draft,manifest)
     sources={r[0]:r for r in manifest['papers']}
     rows=[]
+    active_id=None
     for p in draft['pages']:
         ident,name,role,count,size,sha=sources[p['id']]
-        path=pdf_root/name
-        need(path.stat().st_size==size and pin(path)==sha,'Source PDF mismatch: '+ident)
-        reader,parser=PDFReader(),IntegratedParser()
-        inputs=tuple((page,d,horizontal_fragments(d)) for page,d in reader.pages_with_detail(path))
-        raw=tuple(page for page,_,_ in inputs)
-        need(len(raw)==count,'Page count mismatch')
+        if active_id!=ident:
+            path=pdf_root/name
+            need(path.stat().st_size==size and pin(path)==sha,'Source PDF mismatch: '+ident)
+            reader,parser=PDFReader(),IntegratedParser()
+            inputs=tuple((page,d,horizontal_fragments(d)) for page,d in reader.pages_with_detail(path))
+            raw=tuple(page for page,_,_ in inputs)
+            need(len(raw)==count,'Page count mismatch')
+            doc,_,e=parser.parse('structure-'+ident,'raw-'+ident,raw,inputs)
+            result=extract_scientific_objects(doc,raw,parser.configuration(),e)
+            active_id=ident
         page=next(x for x in raw if x.number==p['page'])
         x0,y0,x1,y1=page.geometry.cropbox
         need(page.geometry.rotation==0 and [x1-x0,y1-y0]==p['visible_page_points'],'Coordinate frame mismatch')
-        doc,_,e=parser.parse('structure-'+ident,'raw-'+ident,raw,inputs)
-        result=extract_scientific_objects(doc,raw,parser.configuration(),e)
         for kind in KINDS:
             refs=[o for o in p['objects'] if o['kind']==kind]
             candidates=[]
