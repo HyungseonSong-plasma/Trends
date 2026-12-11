@@ -5,6 +5,7 @@ from core.contracts import Page, PageGeometry, RawBlock
 from document.evidence import Evidence, canonical, digest
 from document.equations import extract_equations
 from document.integrated_parser import IntegratedParser
+from evidence_fixture import consistent_fixture
 
 
 def fixture(items, chars=None):
@@ -27,8 +28,7 @@ def edit(args, *, labels=None, relations=None):
     if labels is not None:
         for b in r['semantic']['blocks']:b['kind']=labels.get(b['ordinal'],b['kind'])
     if relations is not None:m['continuations']=relations
-    page=canonical(r);m['page_sha256']=[digest(page)]
-    return doc,pages,conf,Evidence(canonical(m),(page,))
+    return consistent_fixture(doc,pages,conf,m,r)
 
 
 def relation(a,b):

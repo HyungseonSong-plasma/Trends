@@ -4,6 +4,7 @@ import json
 from core.contracts import Page, PageGeometry, RawBlock, TextFragment
 from document.evidence import Evidence, canonical, digest
 from document.integrated_parser import IntegratedParser
+from evidence_fixture import consistent_fixture
 from document.tables import extract_tables
 
 
@@ -26,8 +27,7 @@ def fixture(texts=(('Parameter','Value'),('Radius','20 mm'),('Time','2ns')), ras
 def change(args, edit):
     doc,pages,conf,e=args
     m=json.loads(e.manifest);r=json.loads(e.pages[0]);edit(r)
-    s=canonical(r);m['page_sha256']=[digest(s)]
-    return doc,pages,conf,Evidence(canonical(m),(s,))
+    return consistent_fixture(doc,pages,conf,m,r)
 
 
 def grid(r):return next(x['grid'] for x in r['semantic']['regions'] if x['kind']=='table' and x['grid'])
