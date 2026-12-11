@@ -110,7 +110,10 @@ def _context(lines,raw,record):
 
 def assess_grouped_equations(document: StructuredDocument,raw_pages: tuple[Page,...],
                              configuration: dict,evidence: Evidence) -> EquationContextReport:
-    snapshot=evidence.verify(document,raw_pages,configuration,_snapshot=True)
+    return _assess_verified(document,raw_pages,evidence.verify(document,raw_pages,configuration,_snapshot=True))
+
+
+def _assess_verified(document,raw_pages,snapshot):
     accepted=[];abstained=[]
     for raw,record,sha in zip(raw_pages,snapshot.pages,snapshot.manifest['page_sha256'],strict=True):
         def note(reason,refs,evidence_refs=(),labels=(),*,disposition='GROUPING_ABSTENTION',raw_ids=(),region_ids=()):
