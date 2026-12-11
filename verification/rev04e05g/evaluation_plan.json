@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05G",
+  "baseline": "7cd82ae7fe5f9817e39c5ddd5784824339020c0c",
+  "scope": "Opt-in read-only common region evidence, not a new classifier. Existing corpus and draft unchanged.",
+  "layers": [
+    "RAW_BLOCK",
+    "PHYSICAL_CANDIDATE",
+    "SEMANTIC_REGION"
+  ],
+  "identity": "run/page/record hash + layer/index; raw uses ordinal; keep separate layers even if geometry coincides.",
+  "geometry": "exact source bbox; invalid geometry retained as unresolved with null if nonfinite; no merge or inferred class. Record positive-area overlaps between semantic regions, and explicit raw/fragment/caption refs; UNKNOWN remains UNKNOWN.",
+  "measurement": "21 previously annotated pages: typed semantic region IoU>=0.5 vs all semantic region IoU>=0.5 for tables/figures; per-reference best overlap, coverage of reference and region, no one-to-one detection accuracy claimed. Equation raw-block semantic labels compared per reference separately; prose not annotated. P002 p6 trace all 12 known unmatched prototype candidates to unknown regions; review-only, never automatic rejection.",
+  "verification": "one full Evidence.verify per call, source unchanged, deterministic, exact raw/physical/semantic partition and refs; no new product defaults, no tuning, no promotion. All frozen legacy corpus output hashes and synthetic 42 cases unchanged."
+}
