@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-05B",
+  "fixture_commit": "b1e1bb6701677af55d8eb577ff07194cd6e136a7",
+  "required_matches": [
+    "EQ001",
+    "EQ002",
+    "EQ003",
+    "EQ007",
+    "EQ008",
+    "EQ009",
+    "EQ010",
+    "EQ012",
+    "EQ013",
+    "EQ014",
+    "EQ015",
+    "EQ016",
+    "EQ017",
+    "EQ019",
+    "EQ020"
+  ],
+  "deferred": [
+    "EQ004",
+    "EQ005",
+    "EQ006",
+    "EQ011",
+    "EQ018"
+  ],
+  "notes": "B-only stage, no relaxation of original full 20-case oracle; deferred outcomes recorded separately. Prototype not default."
+}
