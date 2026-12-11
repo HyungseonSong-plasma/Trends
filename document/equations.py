@@ -7,10 +7,10 @@ import re
 from core.contracts import Page
 from document.evidence import Evidence, _VerifiedEvidence
 from document.contracts import StructuredDocument
+from document.native_geometry import (BBox, GlyphRef, valid_bbox as _valid,
+                                      center_inside, bounding_union, native_lines)
 
 EQUATION_VERSION = '0.1.0'
-BBox = tuple[float, float, float, float]
-GlyphRef = tuple[int, int, int, int]
 _NUMBER = re.compile(r'\((\d+[a-z]?)\)\s*$', re.I)
 
 
@@ -47,24 +47,13 @@ class EquationSource:
     version: str = EQUATION_VERSION
 
 
-def _valid(box):
-    return len(box) == 4 and all(map(isfinite, box)) and box[0] < box[2] and box[1] < box[3]
-
-
 def _glyphs(detail):
-    for bi, b in enumerate(detail['blocks']):
-        for li, line in enumerate(b.get('lines', ())):
-            for si, span in enumerate(line['spans']):
-                for ci, c in enumerate(span['chars']):
-                    box, origin = tuple(c['bbox']), tuple(c['origin'])
-                    if not isinstance(c['c'], str) or len(origin) != 2 or not all(map(isfinite, origin)) or not _valid(box):
-                        continue
-                    yield Glyph((bi, li, si, ci), c['c'], box, origin)
-
-
-def _contains(box, glyph):
-    x, y = (glyph.bbox[0]+glyph.bbox[2])/2, (glyph.bbox[1]+glyph.bbox[3])/2
-    return box[0] <= x <= box[2] and box[1] <= y <= box[3]
+    for _, glyphs in native_lines(detail):
+        for ref, c, box in glyphs:
+            origin = tuple(c['origin'])
+            if not isinstance(c['c'], str) or len(origin) != 2 or not all(map(isfinite, origin)) or not _valid(box):
+                continue
+            yield Glyph(ref, c['c'], box, origin)
 
 
 def _page(raw, record, record_sha, relations, raw_run, structure_run):
@@ -90,7 +79,7 @@ def _page(raw, record, record_sha, relations, raw_run, structure_run):
         block = blocks[i]
         if block.kind != 'text' or block.text is None:
             raise ValueError('Equation seed is not source text')
-        selected = tuple(g for g in glyphs if _valid(block.bbox) and _contains(block.bbox, g))
+        selected = tuple(g for g in glyphs if _valid(block.bbox) and center_inside(block.bbox, g.bbox))
         source = ''.join(block.text.split())
         recovered = ''.join(''.join(g.text for g in selected).split())
         mapping = ('NO_GLYPHS' if not selected else 'MATCH_NONWHITESPACE'
@@ -101,7 +90,7 @@ def _page(raw, record, record_sha, relations, raw_run, structure_run):
     for ids, reason in sorted(groups.items()):
         selected = tuple(parts[i] for i in ids)
         boxes = [p.bbox for p in selected]
-        bounds = (min(b[0] for b in boxes),min(b[1] for b in boxes),max(b[2] for b in boxes),max(b[3] for b in boxes))
+        bounds = bounding_union(boxes)
         matches = [m[1] for p in selected if (m := _NUMBER.search(p.raw_text))]
         label = matches[0] if len(matches) == 1 else None
         refs = [g.ref for p in selected for g in p.glyphs]

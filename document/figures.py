@@ -1,16 +1,16 @@
 """Source-preserving figure hypotheses, without visual interpretation."""
 from collections import Counter
 from dataclasses import dataclass, replace
-from math import isfinite
 import re
 
 from core.contracts import Page
 from document.contracts import StructuredDocument
 from document.evidence import Evidence, _VerifiedEvidence
+from document.native_geometry import (BBox, GlyphRef, valid_bbox as _valid,
+                                      center_inside as _inside, contains_bbox,
+                                      bounding_union, native_lines)
 
 FIGURE_VERSION = '0.1.0'
-BBox = tuple[float, float, float, float]
-GlyphRef = tuple[int, int, int, int]
 _CAPTION = re.compile(r'^fig(?:ure)?\.?\s+([0-9]+[a-z]?|[IVXLCDM]+)(?:[.:]|\s*\n)', re.I)
 _PANEL = re.compile(r'\(([a-z])\)')
 
@@ -57,27 +57,10 @@ class FigureSource:
     version: str = FIGURE_VERSION
 
 
-def _valid(box):
-    return len(box) == 4 and all(map(isfinite, box)) and box[0] < box[2] and box[1] < box[3]
-
-
-def _inside(box, glyph):
-    x, y = (glyph[0]+glyph[2])/2, (glyph[1]+glyph[3])/2
-    return box[0] <= x <= box[2] and box[1] <= y <= box[3]
-
-
 def _native(detail):
-    lines = []
-    for bi, block in enumerate(detail['blocks']):
-        for li, line in enumerate(block.get('lines', ())):
-            glyphs = []
-            for si, span in enumerate(line['spans']):
-                for ci, char in enumerate(span['chars']):
-                    box = tuple(char['bbox'])
-                    if _valid(box) and isinstance(char['c'], str):
-                        glyphs.append(((bi,li,si,ci), char['c'], box))
-            lines.append(((bi,li), tuple(glyphs)))
-    return lines
+    return [(line_id, tuple((ref, char['c'], box) for ref, char, box in glyphs
+                            if _valid(box) and isinstance(char['c'], str)))
+            for line_id, glyphs in native_lines(detail)]
 
 
 def _text_in(box, lines):
@@ -87,8 +70,7 @@ def _text_in(box, lines):
         if not selected:
             continue
         text = ''.join(s[1] for s in selected)
-        bounds = (min(s[2][0] for s in selected),min(s[2][1] for s in selected),
-                  max(s[2][2] for s in selected),max(s[2][3] for s in selected))
+        bounds = bounding_union([s[2] for s in selected])
         marker = _PANEL.fullmatch(text.strip())
         result.append(FigureText(line,bounds,tuple(s[0] for s in selected),text,marker[1] if marker else None))
     return tuple(result)
@@ -135,8 +117,7 @@ def _extract_verified(document, raw_pages, snapshot: _VerifiedEvidence):
                 raise ValueError('Invalid figure region')
             if any(blocks[k].kind!='raster_image' or not _valid(blocks[k].bbox) for k in ids):
                 raise ValueError('Invalid figure image reference')
-            if any(not (box[0]<=blocks[k].bbox[0]<blocks[k].bbox[2]<=box[2] and
-                        box[1]<=blocks[k].bbox[1]<blocks[k].bbox[3]<=box[3]) for k in ids):
+            if any(not contains_bbox(box, blocks[k].bbox) for k in ids):
                 raise ValueError('Image outside figure region')
             captions = tuple(replace(_caption(blocks[k],lines),
                                      continuation_options=tuple(continuation.get((raw.number,k),()))) for k in options)
