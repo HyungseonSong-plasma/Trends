@@ -1,0 +1,25 @@
+name: REV-04D verification
+on:
+  push:
+    branches: [rev04d-scientific-object-integration]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned dependencies
+        run: python -m pip install . -r requirements-verification.txt
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v
+      - name: Reader candidate regression
+        run: |
+          for suite in test_reader_candidate test_render_candidate test_graphics_candidate test_text_candidate test_text_grouping; do
+            python -B -m unittest discover -s verification -p "$suite.py" -v || exit 1
+          done
