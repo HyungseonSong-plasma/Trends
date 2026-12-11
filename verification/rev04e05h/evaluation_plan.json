@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04E-05H",
+  "baseline": "6c64e85b2309df96f5f0af3e6494908d8ef7628e",
+  "scope": "Opt-in review-only table grid/caption association hypotheses; no type promotion. Exposed corpus exploratory diagnostics, no independent reference approval.",
+  "rule": "An existing typed table grid with exactly one caption anchors an alternative. Unknown rectangular grid with no caption options, strictly more columns, at least two thirds of anchor rows, at least twice as many distinct fragments, at least half of anchor fragment refs shared, positive bbox overlap; no shared refs with other typed region grids, no bbox overlap with other typed table/figure. Require a unique qualifying alternative per anchor and unique anchor per alternative. No tie-break by size. Preserve both geometries and caption association as hypothesis, not transfer ownership.",
+  "thresholds": {
+    "min_anchor_row_fraction": 0.6666666666666666,
+    "min_fragment_ratio": 2,
+    "min_anchor_shared_fraction": 0.5
+  },
+  "evaluation": "Freeze rule before run; use all 170 pages, 21 exposed draft pages for one-to-one table IoU>=.5 comparison of original, replacement and additive counterfactuals; record losses, false positives, all proposed alternatives, earlier P002 reaction intersection counts, not actual equation suppression. No threshold tuning based on results.",
+  "blockers": "Independent real-layout fixture review unavailable; synthetic cases authored by same assistant. No default change, new papers, merge, scientific acceptance."
+}

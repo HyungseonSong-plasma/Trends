@@ -1,0 +1,50 @@
+{
+  "revision": "REV-04E-05H",
+  "cases": [
+    {
+      "id": "RA01",
+      "kind": "unique_broader_shared",
+      "expected": "PROPOSE"
+    },
+    {
+      "id": "RA02",
+      "kind": "larger_disjoint_refs",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA03",
+      "kind": "competing_qualifiers",
+      "expected": "AMBIGUOUS"
+    },
+    {
+      "id": "RA04",
+      "kind": "no_caption_anchor",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA05",
+      "kind": "candidate_has_caption",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA06",
+      "kind": "other_typed_region_overlap",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA07",
+      "kind": "same_columns",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA08",
+      "kind": "invalid_grid_duplicate_refs",
+      "expected": "NO_PROPOSAL"
+    },
+    {
+      "id": "RA09",
+      "kind": "too_few_rows",
+      "expected": "NO_PROPOSAL"
+    }
+  ]
+}
