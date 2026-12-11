@@ -1,0 +1,7 @@
+{
+  "revision": "REV-04E-05J",
+  "scope": "Review-only fragment completion on exposed corpus, no scientific approval",
+  "rule": "Preserve I reconstruction and all its pieces. Scan all verified page fragments, including outside envelope. Require same native block and adjacent native line to an existing cell piece, unique row by first-column anchor center within 0.6 median row-anchor height, unique column by median start boundaries, horizontal overlap or gap <= half median height, no conflicting typed region. Only allow unassigned fragments with valid glyph mapping, no glyph reuse across body or new proposals. Do not assign first-column fragments. Do not chain newly added pieces. Record all page fragment dispositions including outside scope, conflicts and unresolved near-table fragments. Do not infer chemical meaning or render scripts by string concatenation.",
+  "checks": "Exact baseline I rows/pieces preserved; all fragment ledger entries unique and exhaustive; source binding, native glyph identity, no duplicate ownership. Compare counts, bbox IoU, reaction candidate coverage; explicitly inspect known refs [3,65,0], [3,71,0], [3,116,0], no reference input at runtime. Synthetic positive, ambiguous, outside envelope, other block, distant, cross column and excluded region cases. No post-run threshold tuning.",
+  "limits": "P002 source already exposed; same author visual review, no independent cell oracle. Header and group roles deferred. No new papers/default changes/merge."
+}
