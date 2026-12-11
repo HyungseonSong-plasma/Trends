@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "pilot_commit": "686aa980c5fcb001de4c9d7537b42e836729d690",
+  "reviewer": "same assistant",
+  "method": "Second visual inventory-level scan of seven previously rendered midpoint pages using contact sheet, with full-resolution P001 check; not a fresh independent annotation or bounding-box audit",
+  "status": "DRAFT_REVIEW",
+  "observations": [
+    "P001 three separately numbered displayed groups consistent with pilot; label 15* is single-line, not multiline.",
+    "P002 two figure groups, P003 bibliography-only, P004 one shared-caption panel group, P005 one shared-caption figure and displayed expression, P006 one shared-caption group, P007 four figures and table broadly consistent at inventory level.",
+    "Precise bounding boxes, transcription and external adjudication remain NOT_EVALUATED."
+  ],
+  "changes_to_pilot": 0
+}
