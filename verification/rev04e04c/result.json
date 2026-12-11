@@ -1,0 +1,5220 @@
+{
+  "revision": "REV-04E-04C",
+  "baseline_commit": "c026eb5fd2aad9c672f988ac4878a326790868cd",
+  "verified_commit": "680d4e005d9918370eb8cf76705370faafaf734a",
+  "status": "REVIEW_PACKAGE_AND_TRACE_PASS_SCOPED",
+  "run_id": 48795824499,
+  "review_package": {
+    "pages": 21,
+    "objects": 55,
+    "page_type_scopes": 63,
+    "reviewed_objects": 0,
+    "reviewed_scopes": 0,
+    "external_adjudication": "PENDING"
+  },
+  "controller": {
+    "bundle_sha256": "4ae44e4e80ef8c46126152ba82c3d2c911172900f6f73781f21d54200ef22490",
+    "checkout_sha": "680d4e005d9918370eb8cf76705370faafaf734a",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 245
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "trace": {
+    "acceptance": "NOT_EVALUATED",
+    "baseline_result_sha256": "bc324fe59ae7a9e5b0baaf309c90c499b583c3ce8e0efa7302e6e177e58b8980",
+    "categories": {
+      "CANDIDATE_INTERSECTION": 1,
+      "RAW_TEXT_INTERSECTION_WITHOUT_SEED": 20
+    },
+    "external_review": "NOT_EVALUATED",
+    "rows": [
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "f8e8ea3730c18c13ae394f7be8a86cabc4c0b064a00034028f8613a57cea2708",
+        "equation_continuations": [],
+        "label": null,
+        "native_line_intersections": [
+          {
+            "bbox": [
+              134.4771291695389,
+              668.8647800021702,
+              197.54458408729704,
+              691.8402777777778
+            ],
+            "iou": 0.138953,
+            "math_marker": true,
+            "native_ref": [
+              47,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              179.14216035331776,
+              686.0037138967803,
+              197.9955536088133,
+              699.644608931108
+            ],
+            "iou": 0.024662,
+            "math_marker": false,
+            "native_ref": [
+              48,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              206.13235274171518,
+              667.135527639678,
+              263.3374532063802,
+              683.3301890980114
+            ],
+            "iou": 0.088839,
+            "math_marker": false,
+            "native_ref": [
+              49,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              209.05719083898208,
+              686.0037138967803,
+              259.99153984917535,
+              699.644608931108
+            ],
+            "iou": 0.066627,
+            "math_marker": false,
+            "native_ref": [
+              50,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              270.61926149854474,
+              672.180484039615,
+              442.4552169500613,
+              689.9538907137784
+            ],
+            "iou": 0.292876,
+            "math_marker": true,
+            "native_ref": [
+              50,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 4,
+        "paper": "P001",
+        "raw_sha256": "0dd257be275428bdd56c1cc8a977e984d15d69717fb12948546e165f4cc99c8e",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              134.4771291695389,
+              668.8647800021702,
+              197.54458408729704,
+              691.8402777777778
+            ],
+            "equation_seed": false,
+            "iou": 0.138953,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 47,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              179.14216035331776,
+              686.0037138967803,
+              197.9955536088133,
+              699.644608931108
+            ],
+            "equation_seed": false,
+            "iou": 0.024662,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 48,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              206.13235274171518,
+              667.135527639678,
+              263.3374532063802,
+              683.3301890980114
+            ],
+            "equation_seed": false,
+            "iou": 0.088839,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 49,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              209.05719083898208,
+              672.180484039615,
+              442.4552169500613,
+              699.644608931108
+            ],
+            "equation_seed": false,
+            "iou": 0.614698,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 50,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          132,
+          667,
+          448,
+          700
+        ],
+        "reference_id": "P001-p4-02"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "f8e8ea3730c18c13ae394f7be8a86cabc4c0b064a00034028f8613a57cea2708",
+        "equation_continuations": [],
+        "label": "2",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              578.8430606617648,
+              693.2813085690893,
+              600.498673183466,
+              708.1042973682133
+            ],
+            "iou": 0.016136,
+            "math_marker": false,
+            "native_ref": [
+              53,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              592.320161707261,
+              695.36220666134,
+              700.8685442357281,
+              711.2141618824968
+            ],
+            "iou": 0.086494,
+            "math_marker": true,
+            "native_ref": [
+              53,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              719.8658363491882,
+              693.2813085690893,
+              745.1506471322252,
+              708.1042973682133
+            ],
+            "iou": 0.01884,
+            "math_marker": false,
+            "native_ref": [
+              53,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              735.6486102334815,
+              695.36220666134,
+              857.6118618834253,
+              711.2141618824968
+            ],
+            "iou": 0.097183,
+            "math_marker": true,
+            "native_ref": [
+              53,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              583.7448718501072,
+              724.3244672062422,
+              618.4947194616778,
+              738.791109335543
+            ],
+            "iou": 0.02527,
+            "math_marker": true,
+            "native_ref": [
+              54,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              623.0128169838899,
+              710.152597138376,
+              644.2133086958742,
+              728.8271200777305
+            ],
+            "iou": 0.019901,
+            "math_marker": false,
+            "native_ref": [
+              54,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              632.0552950591044,
+              738.7346209901752,
+              638.5505028020323,
+              747.5399441189236
+            ],
+            "iou": 0.002371,
+            "math_marker": false,
+            "native_ref": [
+              55,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              647.7350471845639,
+              724.1613985312106,
+              791.8780457739737,
+              737.9666723386206
+            ],
+            "iou": 0.100027,
+            "math_marker": false,
+            "native_ref": [
+              55,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              897.6736629710477,
+              724.3244672062422,
+              918.4778749553207,
+              736.9034892380839
+            ],
+            "iou": 0.013155,
+            "math_marker": false,
+            "native_ref": [
+              55,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 4,
+        "paper": "P001",
+        "raw_sha256": "0dd257be275428bdd56c1cc8a977e984d15d69717fb12948546e165f4cc99c8e",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              578.8430606617648,
+              693.2813085690893,
+              857.6118618834253,
+              711.2141618824968
+            ],
+            "equation_seed": false,
+            "iou": 0.251288,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 53,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              583.7448718501072,
+              710.152597138376,
+              644.2133086958742,
+              738.791109335543
+            ],
+            "equation_seed": false,
+            "iou": 0.087048,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 54,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              632.0552950591044,
+              724.1613985312106,
+              918.4778749553207,
+              747.5399441189236
+            ],
+            "equation_seed": false,
+            "iou": 0.3076,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 55,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          577,
+          688,
+          920,
+          746
+        ],
+        "reference_id": "P001-p4-03"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "3870749f892add6b106f8b0303c590323b484723985abf7a06eb6a62c9619a7f",
+        "equation_continuations": [],
+        "label": "13*",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              113.27118967093674,
+              571.0778669877486,
+              195.7510156569138,
+              585.5432375512942
+            ],
+            "iou": 0.039572,
+            "math_marker": true,
+            "native_ref": [
+              7,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              198.44439138773998,
+              568.7526356090199,
+              214.72315071455014,
+              581.3316576408617
+            ],
+            "iou": 0.006792,
+            "math_marker": false,
+            "native_ref": [
+              7,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              214.7238488290824,
+              570.9151451033775,
+              298.1362436331955,
+              583.6571972779553
+            ],
+            "iou": 0.035252,
+            "math_marker": false,
+            "native_ref": [
+              8,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              317.1335606793173,
+              561.2396471428149,
+              486.82612998812806,
+              585.5435458096591
+            ],
+            "iou": 0.107126,
+            "math_marker": true,
+            "native_ref": [
+              8,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              90.10783675449346,
+              598.0893915349787,
+              146.90440308813956,
+              610.8314437095565
+            ],
+            "iou": 0.024003,
+            "math_marker": true,
+            "native_ref": [
+              9,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              151.4166539011438,
+              583.966380417949,
+              180.67508273654514,
+              602.7549589523161
+            ],
+            "iou": 0.018233,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              160.46076506571052,
+              612.6625754616477,
+              166.95597280863842,
+              621.4678985903962
+            ],
+            "iou": 0.001897,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              184.2009600471048,
+              598.2524602100102,
+              303.21163601345484,
+              611.8933937766335
+            ],
+            "iou": 0.053845,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              102.64540030286203,
+              623.7118268253828,
+              128.9053524241728,
+              638.5347770922111
+            ],
+            "iou": 0.01291,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              112.416647618113,
+              632.0148429485282,
+              118.59279208713107,
+              640.8201660772767
+            ],
+            "iou": 0.001804,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              134.23363679374745,
+              625.7926863853378,
+              266.67299457624847,
+              639.5979216604521
+            ],
+            "iou": 0.060642,
+            "math_marker": true,
+            "native_ref": [
+              11,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              301.9327899209814,
+              623.7117882930871,
+              330.17825457005716,
+              638.5347385599156
+            ],
+            "iou": 0.013887,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              311.4297405567045,
+              632.0148044162327,
+              317.6058850257225,
+              640.820127544981
+            ],
+            "iou": 0.001804,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              335.5081595626532,
+              625.7926478530421,
+              406.6464043910207,
+              638.5347000276199
+            ],
+            "iou": 0.030065,
+            "math_marker": true,
+            "native_ref": [
+              11,
+              5
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              452.275743671492,
+              624.2264641655815,
+              488.69677774267257,
+              638.5347000276199
+            ],
+            "iou": 0.017284,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              6
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_sha256": "a5b5871206615a6010f3cd76676120e3b27b40b3e94efd74b3b117e453539ada",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              113.27118967093674,
+              568.7526356090199,
+              214.72315071455014,
+              585.5432375512942
+            ],
+            "equation_seed": false,
+            "iou": 0.056499,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 7,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              214.7238488290824,
+              561.2396471428149,
+              486.82612998812806,
+              585.5435458096591
+            ],
+            "equation_seed": false,
+            "iou": 0.169114,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 8,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              90.10783675449346,
+              583.966380417949,
+              180.67508273654514,
+              610.8314437095565
+            ],
+            "equation_seed": false,
+            "iou": 0.0807,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 9,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              160.46076506571052,
+              598.2524602100102,
+              303.21163601345484,
+              621.4678985903962
+            ],
+            "equation_seed": false,
+            "iou": 0.109918,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 10,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              102.64540030286203,
+              623.7117882930871,
+              488.69677774267257,
+              640.8201660772767
+            ],
+            "equation_seed": false,
+            "iou": 0.219062,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 11,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 2
+          }
+        ],
+        "reference_bbox": [
+          88,
+          566,
+          490,
+          641
+        ],
+        "reference_id": "P001-p8-01"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "3870749f892add6b106f8b0303c590323b484723985abf7a06eb6a62c9619a7f",
+        "equation_continuations": [],
+        "label": "14*",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              535.0979075712316,
+              88.61223856608073,
+              605.1691092696844,
+              111.58775560783617
+            ],
+            "iou": 0.046591,
+            "math_marker": true,
+            "native_ref": [
+              16,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              594.4182950686785,
+              105.7511724606909,
+              607.5213563208487,
+              119.39215419268368
+            ],
+            "iou": 0.005522,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              610.2826984879238,
+              94.87855314004301,
+              642.8727293326185,
+              109.70144560842803
+            ],
+            "iou": 0.014924,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              626.3840120602277,
+              103.18156926318852,
+              630.987628612643,
+              111.98686349271524
+            ],
+            "iou": 0.001252,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              647.2974291034774,
+              94.87855314004301,
+              689.8367888008067,
+              109.70144560842803
+            ],
+            "iou": 0.01948,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              673.3480715284161,
+              97.12240431043837,
+              701.5017341164981,
+              112.81131012271149
+            ],
+            "iou": 0.013645,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              720.4990262299581,
+              96.95938380077632,
+              804.7439974117902,
+              111.589065705887
+            ],
+            "iou": 0.038075,
+            "math_marker": true,
+            "native_ref": [
+              17,
+              5
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              823.7412895252502,
+              97.12240431043837,
+              901.3619017756843,
+              110.76461907589075
+            ],
+            "iou": 0.032713,
+            "math_marker": true,
+            "native_ref": [
+              17,
+              6
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              550.5228977577359,
+              122.6323734630238,
+              635.0404327990962,
+              137.26205536813447
+            ],
+            "iou": 0.038198,
+            "math_marker": true,
+            "native_ref": [
+              18,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              670.3165091720282,
+              122.6323734630238,
+              825.5099128274356,
+              137.26205536813447
+            ],
+            "iou": 0.07014,
+            "math_marker": true,
+            "native_ref": [
+              18,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              544.1438263537837,
+              148.03632100423178,
+              569.9528214199091,
+              162.86052357066762
+            ],
+            "iou": 0.01182,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              553.4641041475184,
+              156.3406472254281,
+              559.6402236838746,
+              165.14595108802874
+            ],
+            "iou": 0.00168,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              575.2810808568219,
+              150.28148227267795,
+              587.9459755093444,
+              162.86052357066762
+            ],
+            "iou": 0.004922,
+            "math_marker": true,
+            "native_ref": [
+              19,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              594.4183449340022,
+              141.2125597096453,
+              611.6087171766493,
+              153.79160100763494
+            ],
+            "iou": 0.00668,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              611.6013371087367,
+              141.60223681517323,
+              733.2054586971508,
+              157.9539751765704
+            ],
+            "iou": 0.061428,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              650.9166543000664,
+              158.22572419137666,
+              677.176631354039,
+              171.48929172092014
+            ],
+            "iou": 0.01076,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              660.6879140816483,
+              164.96941537568063,
+              666.8640336180044,
+              173.77471923828125
+            ],
+            "iou": 0.001532,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              736.4379284428616,
+              150.28148227267795,
+              740.9634060329861,
+              162.86052357066762
+            ],
+            "iou": 0.001759,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              882.0350996029922,
+              148.55227807555536,
+              918.4566323274101,
+              162.86052357066762
+            ],
+            "iou": 0.016099,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_sha256": "a5b5871206615a6010f3cd76676120e3b27b40b3e94efd74b3b117e453539ada",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              535.0979075712316,
+              88.61223856608073,
+              605.1691092696844,
+              111.58775560783617
+            ],
+            "equation_seed": false,
+            "iou": 0.046591,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 16,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              594.4182950686785,
+              94.87855314004301,
+              901.3619017756843,
+              119.39215419268368
+            ],
+            "equation_seed": false,
+            "iou": 0.232446,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 17,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              550.5228977577359,
+              122.6323734630238,
+              825.5099128274356,
+              137.26205536813447
+            ],
+            "equation_seed": false,
+            "iou": 0.124281,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 18,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              544.1438263537837,
+              141.2125597096453,
+              733.2054586971508,
+              165.14595108802874
+            ],
+            "equation_seed": false,
+            "iou": 0.139786,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 19,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              650.9166543000664,
+              148.55227807555536,
+              918.4566323274101,
+              173.77471923828125
+            ],
+            "equation_seed": false,
+            "iou": 0.200776,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 20,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          530,
+          90,
+          920,
+          173
+        ],
+        "reference_id": "P001-p8-02"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "3870749f892add6b106f8b0303c590323b484723985abf7a06eb6a62c9619a7f",
+        "equation_continuations": [],
+        "label": "15*",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              572.1340802759906,
+              545.265814270636,
+              604.2241115196078,
+              560.0900361032197
+            ],
+            "iou": 0.06178,
+            "math_marker": false,
+            "native_ref": [
+              22,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              587.7353942472171,
+              553.5701019595368,
+              593.1252872242648,
+              562.3754250882852
+            ],
+            "iou": 0.006164,
+            "math_marker": false,
+            "native_ref": [
+              22,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              609.5523709565206,
+              547.3479453963463,
+              827.8964672213286,
+              561.9763461026279
+            ],
+            "iou": 0.414808,
+            "math_marker": true,
+            "native_ref": [
+              22,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 3
+          },
+          {
+            "bbox": [
+              882.0395874821282,
+              545.7817617088857,
+              918.4566323274101,
+              560.0899975709241
+            ],
+            "iou": 0.067671,
+            "math_marker": false,
+            "native_ref": [
+              22,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_sha256": "a5b5871206615a6010f3cd76676120e3b27b40b3e94efd74b3b117e453539ada",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              572.1340802759906,
+              545.265814270636,
+              918.4566323274101,
+              562.3754250882852
+            ],
+            "equation_seed": false,
+            "iou": 0.769538,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 22,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 4
+          }
+        ],
+        "reference_bbox": [
+          570,
+          543,
+          920,
+          565
+        ],
+        "reference_id": "P001-p8-03"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "e6d66a4f6d9eef190db042e00ed241aea303f7a6e971d84053be7aa598f9b706",
+        "equation_continuations": [],
+        "label": "19",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              548.6208847145629,
+              100.63747444538156,
+              595.9758384554993,
+              113.21651574337122
+            ],
+            "iou": 0.022572,
+            "math_marker": true,
+            "native_ref": [
+              32,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              616.4525848588133,
+              92.12738576561513,
+              655.7658077065462,
+              104.70642706360479
+            ],
+            "iou": 0.018739,
+            "math_marker": false,
+            "native_ref": [
+              32,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              602.4346445121017,
+              100.63755150997278,
+              676.2493357938879,
+              121.84536095821497
+            ],
+            "iou": 0.05932,
+            "math_marker": false,
+            "native_ref": [
+              32,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              706.8696863511029,
+              100.63755150997278,
+              732.1994257908242,
+              113.21659280796244
+            ],
+            "iou": 0.012074,
+            "math_marker": true,
+            "native_ref": [
+              32,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              736.7140327403748,
+              92.5610667527324,
+              745.7650377859477,
+              105.14010805072206
+            ],
+            "iou": 0.004314,
+            "math_marker": false,
+            "native_ref": [
+              32,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              745.7581563712724,
+              115.04774382620147,
+              758.1674413743362,
+              123.85303805572818
+            ],
+            "iou": 0.00414,
+            "math_marker": false,
+            "native_ref": [
+              33,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              762.9215514737796,
+              100.47453100031072,
+              887.8576739940768,
+              114.27976627542515
+            ],
+            "iou": 0.065357,
+            "math_marker": false,
+            "native_ref": [
+              33,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              559.8562402662888,
+              136.9544713184087,
+              595.9622750874438,
+              151.41989968039772
+            ],
+            "iou": 0.019791,
+            "math_marker": true,
+            "native_ref": [
+              34,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              602.4346445121017,
+              126.48782826433278,
+              610.1182426502502,
+              139.06686956232244
+            ],
+            "iou": 0.003662,
+            "math_marker": false,
+            "native_ref": [
+              35,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              610.1209353777318,
+              127.57563350176571,
+              660.8331717696844,
+              144.62819725576074
+            ],
+            "iou": 0.032769,
+            "math_marker": false,
+            "native_ref": [
+              36,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              606.5294353011387,
+              144.615346735174,
+              614.2130334392872,
+              157.19438803316368
+            ],
+            "iou": 0.003662,
+            "math_marker": false,
+            "native_ref": [
+              36,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              614.2157261667688,
+              136.9544713184087,
+              667.290232539956,
+              162.75571572660195
+            ],
+            "iou": 0.046093,
+            "math_marker": false,
+            "native_ref": [
+              37,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              889.5116070516748,
+              136.9544713184087,
+              918.4552360983456,
+              149.53351261639835
+            ],
+            "iou": 0.013796,
+            "math_marker": false,
+            "native_ref": [
+              37,
+              1
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_sha256": "729e62c74a4efc6c98befaf1ebe31891065a1fbe618cce60b67b38024bf10655",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              548.6208847145629,
+              92.12738576561513,
+              745.7650377859477,
+              121.84536095821497
+            ],
+            "equation_seed": false,
+            "iou": 0.222005,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 32,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              745.7581563712724,
+              100.47453100031072,
+              887.8576739940768,
+              123.85303805572818
+            ],
+            "equation_seed": false,
+            "iou": 0.125884,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 33,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              559.8562402662888,
+              136.9544713184087,
+              595.9622750874438,
+              151.41989968039772
+            ],
+            "equation_seed": false,
+            "iou": 0.019791,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 34,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              602.4346445121017,
+              126.48782826433278,
+              610.1182426502502,
+              139.06686956232244
+            ],
+            "equation_seed": false,
+            "iou": 0.003662,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 35,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              606.5294353011387,
+              127.57563350176571,
+              660.8331717696844,
+              157.19438803316368
+            ],
+            "equation_seed": false,
+            "iou": 0.060948,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 36,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              614.2157261667688,
+              136.9544713184087,
+              918.4552360983456,
+              162.75571572660195
+            ],
+            "equation_seed": false,
+            "iou": 0.257502,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 37,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          543,
+          90,
+          920,
+          160
+        ],
+        "reference_id": "P001-p12-03"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "e6d66a4f6d9eef190db042e00ed241aea303f7a6e971d84053be7aa598f9b706",
+        "equation_continuations": [],
+        "label": "20*",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              537.1569465188419,
+              436.17884318033856,
+              625.622518701491,
+              450.64421374388417
+            ],
+            "iou": 0.088456,
+            "math_marker": true,
+            "native_ref": [
+              40,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              629.2370565576491,
+              427.4861884839607,
+              650.4971871968188,
+              440.6801088891848
+            ],
+            "iou": 0.019389,
+            "math_marker": false,
+            "native_ref": [
+              40,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              650.4903057821435,
+              450.588958431976,
+              662.8995907852074,
+              459.39428156072444
+            ],
+            "iou": 0.007212,
+            "math_marker": false,
+            "native_ref": [
+              41,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              688.5981341592627,
+              425.9395406703756,
+              768.3160819259344,
+              441.3096880671954
+            ],
+            "iou": 0.084695,
+            "math_marker": false,
+            "native_ref": [
+              42,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              669.606227500766,
+              441.1728984177715,
+              788.130118176828,
+              457.387018685389
+            ],
+            "iou": 0.132838,
+            "math_marker": false,
+            "native_ref": [
+              43,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              790.0801515267565,
+              427.48657380691685,
+              802.2892272550296,
+              440.06559583875867
+            ],
+            "iou": 0.010616,
+            "math_marker": false,
+            "native_ref": [
+              44,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              802.2892771203534,
+              451.706780327691,
+              811.6218716490503,
+              460.5121034564394
+            ],
+            "iou": 0.0047,
+            "math_marker": false,
+            "native_ref": [
+              45,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              816.8562845466963,
+              436.17922850329467,
+              862.8752465341605,
+              449.82016206991796
+            ],
+            "iou": 0.043391,
+            "math_marker": false,
+            "native_ref": [
+              45,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              882.0352990642872,
+              434.448743107343,
+              918.4567320580576,
+              448.75825053513654
+            ],
+            "iou": 0.036025,
+            "math_marker": false,
+            "native_ref": [
+              45,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_sha256": "729e62c74a4efc6c98befaf1ebe31891065a1fbe618cce60b67b38024bf10655",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              537.1569465188419,
+              427.4861884839607,
+              650.4971871968188,
+              450.64421374388417
+            ],
+            "equation_seed": false,
+            "iou": 0.181429,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 40,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              650.4903057821435,
+              450.588958431976,
+              662.8995907852074,
+              459.39428156072444
+            ],
+            "equation_seed": false,
+            "iou": 0.007212,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 41,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              688.5981341592627,
+              425.9395406703756,
+              768.3160819259344,
+              441.3096880671954
+            ],
+            "equation_seed": false,
+            "iou": 0.084695,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 42,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              669.606227500766,
+              441.1728984177715,
+              788.130118176828,
+              457.387018685389
+            ],
+            "equation_seed": false,
+            "iou": 0.132838,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 43,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              790.0801515267565,
+              427.48657380691685,
+              802.2892272550296,
+              440.06559583875867
+            ],
+            "equation_seed": false,
+            "iou": 0.010616,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 44,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              802.2892771203534,
+              434.448743107343,
+              918.4567320580576,
+              460.5121034564394
+            ],
+            "equation_seed": false,
+            "iou": 0.194777,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 45,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          529,
+          422,
+          920,
+          459
+        ],
+        "reference_id": "P001-p12-04"
+      },
+      {
+        "candidate_intersections": [
+          {
+            "bbox": [
+              602.8188069661459,
+              714.7914231425584,
+              918.4702954261131,
+              729.4211339468908
+            ],
+            "iou": 0.360773,
+            "object_id": "P001-equation-3",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "category": "CANDIDATE_INTERSECTION",
+        "detail_sha256": "e6d66a4f6d9eef190db042e00ed241aea303f7a6e971d84053be7aa598f9b706",
+        "equation_continuations": [],
+        "label": "21",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              609.3090281767004,
+              692.966422649345,
+              777.979931800194,
+              709.7910871409407
+            ],
+            "iou": 0.221706,
+            "math_marker": true,
+            "native_ref": [
+              47,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              602.8188069661459,
+              714.7914231425584,
+              833.6417004953023,
+              729.4211339468908
+            ],
+            "iou": 0.263818,
+            "math_marker": true,
+            "native_ref": [
+              48,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              889.5266663794424,
+              714.95449181759,
+              918.4702954261131,
+              727.5335138494319
+            ],
+            "iou": 0.028444,
+            "math_marker": false,
+            "native_ref": [
+              48,
+              1
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_sha256": "729e62c74a4efc6c98befaf1ebe31891065a1fbe618cce60b67b38024bf10655",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              609.3090281767004,
+              692.966422649345,
+              777.979931800194,
+              709.7910871409407
+            ],
+            "equation_seed": false,
+            "iou": 0.221706,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 47,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              602.8188069661459,
+              714.7914231425584,
+              918.4702954261131,
+              729.4211339468908
+            ],
+            "equation_seed": true,
+            "iou": 0.360773,
+            "math_marker": true,
+            "number_suffix": true,
+            "ordinal": 48,
+            "semantic_kind": "equation",
+            "semantic_reason": "numbered_math_like_block",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          600,
+          691,
+          920,
+          731
+        ],
+        "reference_id": "P001-p12-05"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "17602da41f0a16d22b407a7833908cb6925a83dfae9ad1e6d7d4f135736a211b",
+        "equation_continuations": [],
+        "label": "5",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              451.96049509484783,
+              294.58783852933635,
+              545.2936708537582,
+              320.40019950481377
+            ],
+            "iou": 0.164887,
+            "math_marker": false,
+            "native_ref": [
+              6,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              855.0977519914215,
+              294.58783852933635,
+              879.5796313316994,
+              309.69787366462475
+            ],
+            "iou": 0.040776,
+            "math_marker": false,
+            "native_ref": [
+              6,
+              1
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P003",
+        "raw_sha256": "2742acf001c00c2d0bd7d7d0d56e7b7d0baf75ec9e481d9cc25f14a8d23930bd",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              451.96049509484783,
+              294.58783852933635,
+              879.5796313316994,
+              320.40019950481377
+            ],
+            "equation_seed": false,
+            "iou": 0.587944,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 6,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          448,
+          291,
+          880,
+          312
+        ],
+        "reference_id": "P003-p8-02"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a523e4e4fb8e8b97d183211006d72a2c0f99a8b26ea3821094ba03f08db124d2",
+        "equation_continuations": [],
+        "label": "7",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              236.8088267207925,
+              228.75955369737414,
+              302.48846415600747,
+              245.01916133996212
+            ],
+            "iou": 0.040581,
+            "math_marker": false,
+            "native_ref": [
+              3,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              259.49019388435715,
+              249.32531876997515,
+              279.25925161324295,
+              264.42026851153133
+            ],
+            "iou": 0.01134,
+            "math_marker": false,
+            "native_ref": [
+              4,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              309.8643683140574,
+              228.75963076196535,
+              341.69288086735344,
+              254.06671774507774
+            ],
+            "iou": 0.030608,
+            "math_marker": true,
+            "native_ref": [
+              4,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              332.3268017737694,
+              249.32531876997515,
+              340.94158496732024,
+              264.42026851153133
+            ],
+            "iou": 0.004941,
+            "math_marker": false,
+            "native_ref": [
+              5,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              350.1666698580474,
+              228.75963076196535,
+              360.26606840245864,
+              243.85458050352153
+            ],
+            "iou": 0.005793,
+            "math_marker": false,
+            "native_ref": [
+              5,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              345.5915014728222,
+              249.32531876997515,
+              365.36055920170804,
+              264.42026851153133
+            ],
+            "iou": 0.01134,
+            "math_marker": false,
+            "native_ref": [
+              5,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              371.1111031326593,
+              227.84263919098208,
+              384.0038823146446,
+              240.42168048897176
+            ],
+            "iou": 0.006163,
+            "math_marker": false,
+            "native_ref": [
+              6,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              383.9983472637102,
+              238.97176800352153,
+              392.61313045726104,
+              254.06671774507774
+            ],
+            "iou": 0.004941,
+            "math_marker": false,
+            "native_ref": [
+              6,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              396.4052137985728,
+              227.84263919098208,
+              409.2979929805581,
+              240.42168048897176
+            ],
+            "iou": 0.006163,
+            "math_marker": false,
+            "native_ref": [
+              7,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              409.29245792962365,
+              228.75963076196535,
+              480.0182168000664,
+              255.23137564610954
+            ],
+            "iou": 0.071144,
+            "math_marker": false,
+            "native_ref": [
+              7,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              454.83333612579145,
+              249.32531876997515,
+              474.6023938546773,
+              264.42026851153133
+            ],
+            "iou": 0.01134,
+            "math_marker": false,
+            "native_ref": [
+              8,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              482.78758728426266,
+              227.84263919098208,
+              495.68036646624796,
+              240.42168048897176
+            ],
+            "iou": 0.006163,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              500.0163558261846,
+              238.77613953869752,
+              585.7159483666513,
+              255.23137564610954
+            ],
+            "iou": 0.053587,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              586.5310469484018,
+              227.84263919098208,
+              599.423826130387,
+              240.42168048897176
+            ],
+            "iou": 0.006163,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              603.7598154903237,
+              238.97176800352153,
+              683.1532895954606,
+              255.23137564610954
+            ],
+            "iou": 0.049054,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              819.8938307419322,
+              238.97176800352153,
+              844.3511763429331,
+              254.06671774507774
+            ],
+            "iou": 0.014029,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_sha256": "a3d0f0455644481b371274f4143d95b915a3d7ed6c216e99caf5b5127103523f",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              236.8088267207925,
+              228.75955369737414,
+              302.48846415600747,
+              245.01916133996212
+            ],
+            "equation_seed": false,
+            "iou": 0.040581,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 3,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              259.49019388435715,
+              228.75963076196535,
+              341.69288086735344,
+              264.42026851153133
+            ],
+            "equation_seed": false,
+            "iou": 0.111392,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 4,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              332.3268017737694,
+              228.75963076196535,
+              365.36055920170804,
+              264.42026851153133
+            ],
+            "equation_seed": false,
+            "iou": 0.044764,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 5,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              371.1111031326593,
+              227.84263919098208,
+              392.61313045726104,
+              254.06671774507774
+            ],
+            "equation_seed": false,
+            "iou": 0.021427,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 6,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              396.4052137985728,
+              227.84263919098208,
+              480.0182168000664,
+              255.23137564610954
+            ],
+            "equation_seed": false,
+            "iou": 0.087021,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 7,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              454.83333612579145,
+              249.32531876997515,
+              474.6023938546773,
+              264.42026851153133
+            ],
+            "equation_seed": false,
+            "iou": 0.01134,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 8,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              482.78758728426266,
+              227.84263919098208,
+              585.7159483666513,
+              255.23137564610954
+            ],
+            "equation_seed": false,
+            "iou": 0.107124,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 9,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              586.5310469484018,
+              227.84263919098208,
+              844.3511763429331,
+              255.23137564610954
+            ],
+            "equation_seed": false,
+            "iou": 0.26833,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 10,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          234,
+          224,
+          846,
+          267
+        ],
+        "reference_id": "P004-p8-01"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a523e4e4fb8e8b97d183211006d72a2c0f99a8b26ea3821094ba03f08db124d2",
+        "equation_continuations": [],
+        "label": "8",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              236.80885165345435,
+              376.0841832016454,
+              246.38082466873468,
+              391.1791329432015
+            ],
+            "iou": 0.005482,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              237.0146957098269,
+              396.64979414506394,
+              245.62947890337776,
+              411.7447438866201
+            ],
+            "iou": 0.004933,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              254.85456379410488,
+              376.08414466934977,
+              264.95396233851613,
+              391.1790944109059
+            ],
+            "iou": 0.005784,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              250.27942034154157,
+              386.0993818803267,
+              379.5002208036535,
+              411.7447438866201
+            ],
+            "iou": 0.125722,
+            "math_marker": true,
+            "native_ref": [
+              12,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              383.4656858755872,
+              384.72770922111744,
+              406.98848051183364,
+              397.30673125295925
+            ],
+            "iou": 0.011226,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              393.3006486082389,
+              405.36252416745583,
+              397.1424476773131,
+              415.4257726187658
+            ],
+            "iou": 0.001467,
+            "math_marker": false,
+            "native_ref": [
+              13,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              410.23528653811786,
+              386.29501034515073,
+              444.76278467116015,
+              402.5558317550505
+            ],
+            "iou": 0.0213,
+            "math_marker": false,
+            "native_ref": [
+              13,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              819.8938307419322,
+              386.29501034515073,
+              844.3511763429331,
+              401.38996008670694
+            ],
+            "iou": 0.014006,
+            "math_marker": false,
+            "native_ref": [
+              13,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_sha256": "a3d0f0455644481b371274f4143d95b915a3d7ed6c216e99caf5b5127103523f",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              236.80885165345435,
+              376.08414466934977,
+              406.98848051183364,
+              411.7447438866201
+            ],
+            "equation_seed": false,
+            "iou": 0.230233,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 12,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              393.3006486082389,
+              386.29501034515073,
+              844.3511763429331,
+              415.4257726187658
+            ],
+            "equation_seed": false,
+            "iou": 0.49848,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 13,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          234,
+          373,
+          847,
+          416
+        ],
+        "reference_id": "P004-p8-02"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a523e4e4fb8e8b97d183211006d72a2c0f99a8b26ea3821094ba03f08db124d2",
+        "equation_continuations": [],
+        "label": "9",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              236.80862725949754,
+              728.7571454288984,
+              303.7709254844516,
+              743.8520951704545
+            ],
+            "iou": 0.040152,
+            "math_marker": false,
+            "native_ref": [
+              15,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              260.1323595233992,
+              749.3239894057765,
+              279.901417252285,
+              764.4189391473327
+            ],
+            "iou": 0.011854,
+            "math_marker": false,
+            "native_ref": [
+              16,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              311.145433413437,
+              728.7570683643071,
+              463.8824462890625,
+              756.328081843829
+            ],
+            "iou": 0.16728,
+            "math_marker": true,
+            "native_ref": [
+              16,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              454.5163422628166,
+              749.3239894057765,
+              463.13112545636744,
+              764.4189391473327
+            ],
+            "iou": 0.005166,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              472.3562103470946,
+              728.7570683643071,
+              482.4556338241677,
+              743.8520181058633
+            ],
+            "iou": 0.006056,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              467.78106689453125,
+              749.3239894057765,
+              487.55012462341705,
+              764.4189391473327
+            ],
+            "iou": 0.011854,
+            "math_marker": false,
+            "native_ref": [
+              17,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              493.30069348703023,
+              727.8413098267835,
+              506.19347266901553,
+              740.4204089232165
+            ],
+            "iou": 0.006442,
+            "math_marker": false,
+            "native_ref": [
+              18,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              506.1879376180811,
+              738.9692056058633,
+              533.4119609757965,
+              755.2288325145992
+            ],
+            "iou": 0.017584,
+            "math_marker": false,
+            "native_ref": [
+              18,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              536.3758062225542,
+              728.7570683643071,
+              565.6603146222682,
+              745.0179283065025
+            ],
+            "iou": 0.018916,
+            "math_marker": false,
+            "native_ref": [
+              18,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              541.3676243202359,
+              749.3239894057765,
+              561.1366820491218,
+              764.4189391473327
+            ],
+            "iou": 0.011854,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              568.6241598690258,
+              727.8413098267835,
+              581.516939051011,
+              740.4204089232165
+            ],
+            "iou": 0.006442,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              585.8529284109477,
+              738.9692056058633,
+              600.73832592933,
+              754.0641553474195
+            ],
+            "iou": 0.008926,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              605.0702263327206,
+              737.4006329160748,
+              628.5930459016289,
+              749.9797320125078
+            ],
+            "iou": 0.011754,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              614.9052139980341,
+              758.036757960464,
+              618.7469881344465,
+              768.100006411774
+            ],
+            "iou": 0.001368,
+            "math_marker": false,
+            "native_ref": [
+              21,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              631.8398768605749,
+              738.9692056058633,
+              672.8711595722274,
+              756.3105111170297
+            ],
+            "iou": 0.028265,
+            "math_marker": false,
+            "native_ref": [
+              21,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              819.8938307419322,
+              738.9692056058633,
+              844.3511763429331,
+              754.0641553474195
+            ],
+            "iou": 0.014665,
+            "math_marker": false,
+            "native_ref": [
+              21,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_sha256": "a3d0f0455644481b371274f4143d95b915a3d7ed6c216e99caf5b5127103523f",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              236.80862725949754,
+              728.7571454288984,
+              303.7709254844516,
+              743.8520951704545
+            ],
+            "equation_seed": false,
+            "iou": 0.040152,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 15,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              260.1323595233992,
+              728.7570683643071,
+              463.8824462890625,
+              764.4189391473327
+            ],
+            "equation_seed": false,
+            "iou": 0.288635,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 16,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              454.5163422628166,
+              728.7570683643071,
+              487.55012462341705,
+              764.4189391473327
+            ],
+            "equation_seed": false,
+            "iou": 0.046796,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 17,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              493.30069348703023,
+              727.8413098267835,
+              565.6603146222682,
+              755.2288325145992
+            ],
+            "equation_seed": false,
+            "iou": 0.078722,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 18,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              541.3676243202359,
+              749.3239894057765,
+              561.1366820491218,
+              764.4189391473327
+            ],
+            "equation_seed": false,
+            "iou": 0.011854,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 19,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              568.6241598690258,
+              727.8413098267835,
+              628.5930459016289,
+              754.0641553474195
+            ],
+            "equation_seed": false,
+            "iou": 0.062467,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 20,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              614.9052139980341,
+              738.9692056058633,
+              844.3511763429331,
+              768.100006411774
+            ],
+            "equation_seed": false,
+            "iou": 0.252948,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 21,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          233,
+          726,
+          847,
+          767
+        ],
+        "reference_id": "P004-p8-03"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a523e4e4fb8e8b97d183211006d72a2c0f99a8b26ea3821094ba03f08db124d2",
+        "equation_continuations": [],
+        "label": "10",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              614.9052139980341,
+              758.036757960464,
+              618.7469881344465,
+              768.100006411774
+            ],
+            "iou": 0.000015,
+            "math_marker": false,
+            "native_ref": [
+              21,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              234.85460468367035,
+              783.0361260308159,
+              310.97282459533295,
+              798.1310757723721
+            ],
+            "iou": 0.043519,
+            "math_marker": true,
+            "native_ref": [
+              22,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              316.3823894425934,
+              781.4675533410275,
+              339.90518407883985,
+              794.0466524374606
+            ],
+            "iou": 0.011207,
+            "math_marker": false,
+            "native_ref": [
+              22,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              326.2173521752451,
+              802.1036783854166,
+              330.05915124431937,
+              812.1669268367266
+            ],
+            "iou": 0.001294,
+            "math_marker": false,
+            "native_ref": [
+              23,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              343.15199010512407,
+              783.0361260308159,
+              395.2073489918428,
+              800.3950022687816
+            ],
+            "iou": 0.034226,
+            "math_marker": true,
+            "native_ref": [
+              23,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              400.6242440416922,
+              781.4675533410275,
+              424.14706361060047,
+              794.0466524374606
+            ],
+            "iou": 0.011207,
+            "math_marker": false,
+            "native_ref": [
+              23,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              410.4608523300271,
+              802.1036783854166,
+              414.3026513991013,
+              812.1669268367266
+            ],
+            "iou": 0.001294,
+            "math_marker": false,
+            "native_ref": [
+              24,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              427.39384470422283,
+              783.0361260308159,
+              442.65393026513993,
+              799.2957529395518
+            ],
+            "iou": 0.009398,
+            "math_marker": false,
+            "native_ref": [
+              24,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              446.7255336786407,
+              769.2185989534012,
+              483.95348841847937,
+              788.8762348830098
+            ],
+            "iou": 0.027718,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              468.65690144058925,
+              783.0361260308159,
+              623.6669004353043,
+              808.9631976503315
+            ],
+            "iou": 0.152222,
+            "math_marker": false,
+            "native_ref": [
+              26,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              625.2925099890216,
+              771.9082302517361,
+              638.185289171007,
+              784.4873293481692
+            ],
+            "iou": 0.006143,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              641.4363088171466,
+              783.0361260308159,
+              646.7497083875868,
+              798.1310757723721
+            ],
+            "iou": 0.003038,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              810.3301104377298,
+              783.0361260308159,
+              844.3594539866727,
+              798.1310757723721
+            ],
+            "iou": 0.019456,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_sha256": "a3d0f0455644481b371274f4143d95b915a3d7ed6c216e99caf5b5127103523f",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              614.9052139980341,
+              738.9692056058633,
+              844.3511763429331,
+              768.100006411774
+            ],
+            "equation_seed": false,
+            "iou": 0.000694,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 21,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              234.85460468367035,
+              781.4675533410275,
+              339.90518407883985,
+              798.1310757723721
+            ],
+            "equation_seed": false,
+            "iou": 0.066302,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 22,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              326.2173521752451,
+              781.4675533410275,
+              424.14706361060047,
+              812.1669268367266
+            ],
+            "equation_seed": false,
+            "iou": 0.109069,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 23,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              410.4608523300271,
+              783.0361260308159,
+              442.65393026513993,
+              812.1669268367266
+            ],
+            "equation_seed": false,
+            "iou": 0.034049,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 24,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              446.7255336786407,
+              769.2185989534012,
+              483.95348841847937,
+              788.8762348830098
+            ],
+            "equation_seed": false,
+            "iou": 0.027718,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 25,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              468.65690144058925,
+              783.0361260308159,
+              623.6669004353043,
+              808.9631976503315
+            ],
+            "equation_seed": false,
+            "iou": 0.152222,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 26,
+            "semantic_kind": "section",
+            "semantic_reason": "numbered_heading_candidate",
+            "word_count": 2
+          },
+          {
+            "bbox": [
+              625.2925099890216,
+              771.9082302517361,
+              844.3594539866727,
+              798.1310757723721
+            ],
+            "equation_seed": false,
+            "iou": 0.21758,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 27,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          233,
+          768,
+          847,
+          811
+        ],
+        "reference_id": "P004-p8-04"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "4c9b77e4282174b4a25de9557e756ff218b49587948be99b8d853f2f1ba8d0e9",
+        "equation_continuations": [],
+        "label": null,
+        "native_line_intersections": [
+          {
+            "bbox": [
+              425.17972459980086,
+              741.9065225003945,
+              566.9673346226512,
+              753.5353381224353
+            ],
+            "iou": 0.866664,
+            "math_marker": true,
+            "native_ref": [
+              22,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          }
+        ],
+        "page": 9,
+        "paper": "P005",
+        "raw_sha256": "f8ccae09f7633372ee979ff53cb6252676794f8f27c557bca1d21d0e1c0f9a72",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              425.17972459980086,
+              741.9065225003945,
+              566.9673346226512,
+              753.5353381224353
+            ],
+            "equation_seed": false,
+            "iou": 0.866664,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 22,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          424,
+          741,
+          565,
+          753
+        ],
+        "reference_id": "P005-p9-02"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a40b94d60cb413541ceabb990f9380101b572bcfffff3ba1371c105bd2367cce",
+        "equation_continuations": [],
+        "label": "1",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              230.4444655873417,
+              744.5136176215278,
+              434.0087292241115,
+              758.3188914289378
+            ],
+            "iou": 0.170174,
+            "math_marker": false,
+            "native_ref": [
+              3,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              471.2515936957465,
+              744.9677592576152,
+              490.2325798483456,
+              757.546781289457
+            ],
+            "iou": 0.014458,
+            "math_marker": false,
+            "native_ref": [
+              3,
+              1
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              141.41007965686273,
+              758.3951083096591,
+              148.67040846082898,
+              770.974130341501
+            ],
+            "iou": 0.00553,
+            "math_marker": false,
+            "native_ref": [
+              3,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              138.18954018985525,
+              766.742128314394,
+              434.005837035335,
+              788.1117541380603
+            ],
+            "iou": 0.380033,
+            "math_marker": true,
+            "native_ref": [
+              3,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_sha256": "ff02c9fbfe160c032319de2fc1c96c03fe64284a7e432a26e07b352b2e5cb081",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              138.18954018985525,
+              744.5136176215278,
+              490.2325798483456,
+              788.1117541380603
+            ],
+            "equation_seed": false,
+            "iou": 0.924833,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 3,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          133,
+          742,
+          492,
+          788
+        ],
+        "reference_id": "P007-p2-01"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a40b94d60cb413541ceabb990f9380101b572bcfffff3ba1371c105bd2367cce",
+        "equation_continuations": [],
+        "label": "4a",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              614.7499333799275,
+              620.7270381426571,
+              703.3667470894608,
+              634.3679717092803
+            ],
+            "iou": 0.082434,
+            "math_marker": true,
+            "native_ref": [
+              23,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              710.0750293607026,
+              606.589153559521,
+              726.4086156109579,
+              616.1037021213108
+            ],
+            "iou": 0.010598,
+            "math_marker": false,
+            "native_ref": [
+              24,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              706.8903804604524,
+              617.821009472163,
+              730.4132000293607,
+              630.4000315040049
+            ],
+            "iou": 0.020178,
+            "math_marker": false,
+            "native_ref": [
+              24,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              715.2923384523081,
+              638.1422100645123,
+              722.0040614308874,
+              646.9475331932607
+            ],
+            "iou": 0.00403,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              733.1174962660846,
+              620.564007999921,
+              815.0143592186223,
+              634.3679717092803
+            ],
+            "iou": 0.077094,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              893.7840679891748,
+              621.018111103713,
+              919.9929829516442,
+              633.5971716678504
+            ],
+            "iou": 0.022483,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_sha256": "ff02c9fbfe160c032319de2fc1c96c03fe64284a7e432a26e07b352b2e5cb081",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              614.7499333799275,
+              620.7270381426571,
+              703.3667470894608,
+              634.3679717092803
+            ],
+            "equation_seed": false,
+            "iou": 0.082434,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 23,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              706.8903804604524,
+              606.589153559521,
+              730.4132000293607,
+              630.4000315040049
+            ],
+            "equation_seed": false,
+            "iou": 0.038196,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 24,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              715.2923384523081,
+              620.564007999921,
+              919.9929829516442,
+              646.9475331932607
+            ],
+            "equation_seed": false,
+            "iou": 0.368298,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 25,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          612,
+          603,
+          924,
+          650
+        ],
+        "reference_id": "P007-p2-09"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a40b94d60cb413541ceabb990f9380101b572bcfffff3ba1371c105bd2367cce",
+        "equation_continuations": [],
+        "label": "4b",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              596.1484223409416,
+              678.1966854827573,
+              686.0250834546058,
+              691.8376575816761
+            ],
+            "iou": 0.086138,
+            "math_marker": true,
+            "native_ref": [
+              26,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              692.7317201701644,
+              664.0588779642125,
+              709.0669519761029,
+              673.5721164279514
+            ],
+            "iou": 0.010918,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              689.5487168255975,
+              675.2906568122633,
+              713.0715363945058,
+              687.8697559086963
+            ],
+            "iou": 0.020789,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              697.9490292617699,
+              695.6118959369081,
+              704.6607522403492,
+              704.4172190656566
+            ],
+            "iou": 0.004152,
+            "math_marker": false,
+            "native_ref": [
+              28,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              715.7741870755464,
+              678.0336168077257,
+              833.6155212003421,
+              691.8376575816761
+            ],
+            "iou": 0.11429,
+            "math_marker": false,
+            "native_ref": [
+              28,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              892.8722306793811,
+              678.4877584438132,
+              919.9927834903492,
+              691.066780475655
+            ],
+            "iou": 0.023969,
+            "math_marker": false,
+            "native_ref": [
+              28,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_sha256": "ff02c9fbfe160c032319de2fc1c96c03fe64284a7e432a26e07b352b2e5cb081",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              596.1484223409416,
+              678.1966854827573,
+              686.0250834546058,
+              691.8376575816761
+            ],
+            "equation_seed": false,
+            "iou": 0.086138,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 26,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              689.5487168255975,
+              664.0588779642125,
+              713.0715363945058,
+              687.8697559086963
+            ],
+            "equation_seed": false,
+            "iou": 0.039352,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 27,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              697.9490292617699,
+              678.0336168077257,
+              919.9927834903492,
+              704.4172190656566
+            ],
+            "equation_seed": false,
+            "iou": 0.411601,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 28,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          593,
+          662,
+          924,
+          705
+        ],
+        "reference_id": "P007-p2-10"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "a40b94d60cb413541ceabb990f9380101b572bcfffff3ba1371c105bd2367cce",
+        "equation_continuations": [],
+        "label": "6",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              523.9421869415083,
+              904.066451872238,
+              692.688187742545,
+              923.0649543531014
+            ],
+            "iou": 0.154965,
+            "math_marker": true,
+            "native_ref": [
+              31,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              696.3015786962571,
+              900.7312504932133,
+              708.2827698950674,
+              913.3103495896464
+            ],
+            "iou": 0.007285,
+            "math_marker": false,
+            "native_ref": [
+              31,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              708.2852631612541,
+              904.066451872238,
+              939.3961788002962,
+              923.554853959517
+            ],
+            "iou": 0.21771,
+            "math_marker": false,
+            "native_ref": [
+              31,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              940.2032989302492,
+              900.7312504932133,
+              952.1844402637357,
+              913.3103495896464
+            ],
+            "iou": 0.00656,
+            "math_marker": false,
+            "native_ref": [
+              31,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              901.0121463950163,
+              932.2314792209202,
+              919.9932821435866,
+              944.810501252762
+            ],
+            "iou": 0.011541,
+            "math_marker": false,
+            "native_ref": [
+              32,
+              0
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_sha256": "ff02c9fbfe160c032319de2fc1c96c03fe64284a7e432a26e07b352b2e5cb081",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              523.9421869415083,
+              900.7312504932133,
+              952.1844402637357,
+              923.554853959517
+            ],
+            "equation_seed": false,
+            "iou": 0.470528,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 31,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              901.0121463950163,
+              932.2314792209202,
+              919.9932821435866,
+              944.810501252762
+            ],
+            "equation_seed": false,
+            "iou": 0.011541,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 32,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          520,
+          900,
+          951,
+          948
+        ],
+        "reference_id": "P007-p2-12"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "128a35fa881c14f2c5603c1dd26776086d3d9d4bb43f201dd1d07dfabc4894ab",
+        "equation_continuations": [],
+        "label": "12",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              509.7679686702155,
+              416.8130893899937,
+              615.8448761584712,
+              430.4552945223722
+            ],
+            "iou": 0.06508,
+            "math_marker": true,
+            "native_ref": [
+              7,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              616.6535919787837,
+              408.1217062593711,
+              625.2487781001072,
+              420.7007282912129
+            ],
+            "iou": 0.004862,
+            "math_marker": false,
+            "native_ref": [
+              8,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              651.7156962475746,
+              408.3042722759825,
+              674.4763742085375,
+              421.94520584260573
+            ],
+            "iou": 0.013963,
+            "math_marker": false,
+            "native_ref": [
+              8,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              627.1977144129136,
+              425.4418190079506,
+              699.8091554330065,
+              439.08402414032906
+            ],
+            "iou": 0.044548,
+            "math_marker": false,
+            "native_ref": [
+              8,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              701.7581416111367,
+              404.6322215687145,
+              730.0033569335938,
+              420.7006512266217
+            ],
+            "iou": 0.020411,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              733.5244970383987,
+              416.81301232540244,
+              758.3984674191943,
+              429.3920343572443
+            ],
+            "iou": 0.014071,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              758.3954256344465,
+              408.1216291947798,
+              770.6045013627196,
+              420.7006512266217
+            ],
+            "iou": 0.006907,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              2
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              770.6045512280433,
+              416.6499821826665,
+              783.2694458805657,
+              429.2290042145084
+            ],
+            "iou": 0.007165,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              3
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              803.9493436127706,
+              406.6878039427478,
+              818.2419421626072,
+              420.8819456774779
+            ],
+            "iou": 0.009124,
+            "math_marker": false,
+            "native_ref": [
+              9,
+              4
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              785.2189307119332,
+              416.6500207149621,
+              856.0161715239482,
+              439.08402414032906
+            ],
+            "iou": 0.071428,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              872.1502964792688,
+              406.6878424750434,
+              910.6912051930148,
+              421.9451673103101
+            ],
+            "iou": 0.026445,
+            "math_marker": false,
+            "native_ref": [
+              10,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              861.5833357268689,
+              425.4418190079506,
+              922.0678790722018,
+              439.08402414032906
+            ],
+            "iou": 0.037108,
+            "math_marker": false,
+            "native_ref": [
+              11,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              924.0198073044322,
+              408.1216291947798,
+              936.2288331673815,
+              420.7006512266217
+            ],
+            "iou": 0.006907,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              936.228932898029,
+              416.81301232540244,
+              940.7544104881536,
+              429.3920343572443
+            ],
+            "iou": 0.00256,
+            "math_marker": false,
+            "native_ref": [
+              12,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              892.8727293326185,
+              437.63312908134077,
+              919.9932821435866,
+              450.21218964547825
+            ],
+            "iou": 0.01508,
+            "math_marker": false,
+            "native_ref": [
+              13,
+              0
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_sha256": "fbe2c4c816f11cfffc44567e6c6394ca9a0e629ec554eedb1aa8f30a3ca4a741",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              509.7679686702155,
+              416.8130893899937,
+              615.8448761584712,
+              430.4552945223722
+            ],
+            "equation_seed": false,
+            "iou": 0.06508,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 7,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              616.6535919787837,
+              408.1217062593711,
+              699.8091554330065,
+              439.08402414032906
+            ],
+            "equation_seed": false,
+            "iou": 0.115789,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 8,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              701.7581416111367,
+              404.6322215687145,
+              818.2419421626072,
+              429.3920343572443
+            ],
+            "equation_seed": false,
+            "iou": 0.129705,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 9,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              785.2189307119332,
+              406.6878424750434,
+              910.6912051930148,
+              439.08402414032906
+            ],
+            "equation_seed": false,
+            "iou": 0.182804,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 10,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              861.5833357268689,
+              425.4418190079506,
+              922.0678790722018,
+              439.08402414032906
+            ],
+            "equation_seed": false,
+            "iou": 0.037108,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 11,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              924.0198073044322,
+              408.1216291947798,
+              940.7544104881536,
+              429.3920343572443
+            ],
+            "equation_seed": false,
+            "iou": 0.016008,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 12,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              509.76811826618666,
+              437.63312908134077,
+              919.9932821435866,
+              481.17362128363715
+            ],
+            "equation_seed": false,
+            "iou": 0.144848,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 13,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 11
+          }
+        ],
+        "reference_bbox": [
+          505,
+          399,
+          941,
+          450
+        ],
+        "reference_id": "P007-p6-04"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "128a35fa881c14f2c5603c1dd26776086d3d9d4bb43f201dd1d07dfabc4894ab",
+        "equation_continuations": [],
+        "label": "15",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              619.0783930759804,
+              628.2043842354207,
+              664.4655115464154,
+              642.6710263647215
+            ],
+            "iou": 0.051827,
+            "math_marker": true,
+            "native_ref": [
+              18,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              668.9836090686274,
+              614.6177812056108,
+              685.2623434627758,
+              627.1968032374526
+            ],
+            "iou": 0.016163,
+            "math_marker": false,
+            "native_ref": [
+              19,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              714.2369388754851,
+              619.009807856396,
+              777.1899154762816,
+              634.5588221694484
+            ],
+            "iou": 0.077264,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              0
+            ],
+            "number_suffix": true,
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              687.2156679240707,
+              628.2044227677162,
+              810.685600330627,
+              650.4741630168876
+            ],
+            "iou": 0.217037,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              892.8725298713235,
+              628.4954957287721,
+              919.9930826822916,
+              641.0745562929096
+            ],
+            "iou": 0.026928,
+            "math_marker": false,
+            "native_ref": [
+              20,
+              2
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_sha256": "fbe2c4c816f11cfffc44567e6c6394ca9a0e629ec554eedb1aa8f30a3ca4a741",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              509.76791880489174,
+              585.8736134538747,
+              919.9883953418607,
+              614.6092270359849
+            ],
+            "equation_seed": false,
+            "iou": 0.033747,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 17,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 8
+          },
+          {
+            "bbox": [
+              619.0783930759804,
+              628.2043842354207,
+              664.4655115464154,
+              642.6710263647215
+            ],
+            "equation_seed": false,
+            "iou": 0.051827,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 18,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          },
+          {
+            "bbox": [
+              668.9836090686274,
+              614.6177812056108,
+              685.2623434627758,
+              627.1968032374526
+            ],
+            "equation_seed": false,
+            "iou": 0.016163,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 19,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              687.2156679240707,
+              619.009807856396,
+              919.9930826822916,
+              650.4741630168876
+            ],
+            "equation_seed": false,
+            "iou": 0.578119,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 20,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 1
+          }
+        ],
+        "reference_bbox": [
+          614,
+          612,
+          923,
+          653
+        ],
+        "reference_id": "P007-p6-07"
+      },
+      {
+        "candidate_intersections": [],
+        "category": "RAW_TEXT_INTERSECTION_WITHOUT_SEED",
+        "detail_sha256": "128a35fa881c14f2c5603c1dd26776086d3d9d4bb43f201dd1d07dfabc4894ab",
+        "equation_continuations": [],
+        "label": "16",
+        "native_line_intersections": [
+          {
+            "bbox": [
+              615.818497402216,
+              714.2801766443735,
+              694.2531610626021,
+              727.9223817767519
+            ],
+            "iou": 0.083115,
+            "math_marker": true,
+            "native_ref": [
+              22,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              695.0602313272315,
+              696.5440692323627,
+              744.0674725700827,
+              719.4122930969855
+            ],
+            "iou": 0.072937,
+            "math_marker": false,
+            "native_ref": [
+              23,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              705.6045532226562,
+              722.9090218592172,
+              745.1996647454555,
+              736.5499168935448
+            ],
+            "iou": 0.041954,
+            "math_marker": false,
+            "native_ref": [
+              24,
+              0
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              747.1486509235856,
+              702.099424419981,
+              775.3954619364022,
+              718.1678540778883
+            ],
+            "iou": 0.035256,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              776.2025322010314,
+              714.2801766443735,
+              783.7884441699857,
+              726.8591986762153
+            ],
+            "iou": 0.007412,
+            "math_marker": false,
+            "native_ref": [
+              25,
+              1
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              785.7352362738716,
+              704.5516967773438,
+              805.8435278001175,
+              713.3791374437736
+            ],
+            "iou": 0.013788,
+            "math_marker": false,
+            "native_ref": [
+              26,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              785.9836653167126,
+              712.9266912286931,
+              813.9470916947508,
+              726.8591986762153
+            ],
+            "iou": 0.030263,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              0
+            ],
+            "number_suffix": false,
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              892.872629601971,
+              714.5712496054293,
+              919.9931824129392,
+              727.1502716372712
+            ],
+            "iou": 0.026499,
+            "math_marker": false,
+            "native_ref": [
+              27,
+              1
+            ],
+            "number_suffix": true,
+            "word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_sha256": "fbe2c4c816f11cfffc44567e6c6394ca9a0e629ec554eedb1aa8f30a3ca4a741",
+        "raw_text_intersections": [
+          {
+            "bbox": [
+              509.767868939568,
+              659.9247479679609,
+              919.9975705614277,
+              702.6932070953677
+            ],
+            "equation_seed": false,
+            "iou": 0.028315,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 21,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 16
+          },
+          {
+            "bbox": [
+              615.818497402216,
+              714.2801766443735,
+              694.2531610626021,
+              727.9223817767519
+            ],
+            "equation_seed": false,
+            "iou": 0.083115,
+            "math_marker": true,
+            "number_suffix": false,
+            "ordinal": 22,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              695.0602313272315,
+              696.5440692323627,
+              744.0674725700827,
+              719.4122930969855
+            ],
+            "equation_seed": false,
+            "iou": 0.072937,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 23,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              705.6045532226562,
+              722.9090218592172,
+              745.1996647454555,
+              736.5499168935448
+            ],
+            "equation_seed": false,
+            "iou": 0.041954,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 24,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              747.1486509235856,
+              702.099424419981,
+              783.7884441699857,
+              726.8591986762153
+            ],
+            "equation_seed": false,
+            "iou": 0.070467,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 25,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              785.7352362738716,
+              704.5516967773438,
+              805.8435278001175,
+              713.3791374437736
+            ],
+            "equation_seed": false,
+            "iou": 0.013788,
+            "math_marker": false,
+            "number_suffix": false,
+            "ordinal": 26,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          },
+          {
+            "bbox": [
+              785.9836653167126,
+              712.9266912286931,
+              919.9931824129392,
+              727.1502716372712
+            ],
+            "equation_seed": false,
+            "iou": 0.148058,
+            "math_marker": false,
+            "number_suffix": true,
+            "ordinal": 27,
+            "semantic_kind": "unknown",
+            "semantic_reason": "insufficient_text_evidence",
+            "word_count": 0
+          }
+        ],
+        "reference_bbox": [
+          609,
+          700,
+          923,
+          741
+        ],
+        "reference_id": "P007-p6-08"
+      }
+    ],
+    "scope": "geometric intersection diagnostics against draft; not established causal proof"
+  },
+  "trace_features": {
+    "no_seed": 20,
+    "no_seed_with_math_marker": 19,
+    "no_seed_with_strict_number_suffix": 13,
+    "no_seed_with_starred_reference": 4,
+    "no_seed_with_unnumbered_reference": 2,
+    "with_native_line_intersection": 21
+  },
+  "gate": {
+    "context_sha256": "ae0e153acf1e39c09f899635781197560519a66fe5bd1ef6629def7cb816bfd4",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T13:49:46.8943655Z SHA256 digest of uploaded artifact zip is 812d2eb30191a81e37c4238a368a21d37cb685b62f3cc6082353a4e7df11f7aa",
+      "2026-12-11T13:49:47.3017609Z Artifact rev04e04c-evidence.zip successfully finalized. Artifact ID 16528146512",
+      "2026-12-11T13:49:47.3018826Z Artifact rev04e04c-evidence has been successfully uploaded! Final size is 94787 bytes. Artifact ID is 16528146512"
+    ],
+    "corpus": [
+      "2026-12-11T13:50:06.8862743Z SHA256 digest of uploaded artifact zip is 612c1a2a950332c505c0bc77cf8251210d95d2ea08048637db125af98d165503",
+      "2026-12-11T13:50:07.2002398Z Artifact rev04e04c-corpus-report.zip successfully finalized. Artifact ID 16526404599",
+      "2026-12-11T13:50:07.2003901Z Artifact rev04e04c-corpus-report has been successfully uploaded! Final size is 18303 bytes. Artifact ID is 16526404599"
+    ]
+  },
+  "new_tests": 8,
+  "new_papers": 0,
+  "product_extraction_changed": false,
+  "next": "Independent reference review; REV-04E-05 design only pending adjudication"
+}
