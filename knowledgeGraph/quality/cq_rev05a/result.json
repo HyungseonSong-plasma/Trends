@@ -1,0 +1,189 @@
+{
+  "revision": "CQ-REV-05A",
+  "baseline_commit": "1a7cd01d3d8fcc9b5215af28538014fc01905a24",
+  "verified_commit": "dae05ac7d9d733e1c12eeae28df4551c055529cf",
+  "status": "PASS_SCOPED",
+  "initial_run": {
+    "id": 48783528509,
+    "self_tests": 110,
+    "product_tests": 193,
+    "reader_tests": 23
+  },
+  "reinforced_run": {
+    "id": 48783701474,
+    "self_tests": 114,
+    "existing_self_tests": 99,
+    "new_self_tests": 15,
+    "product_tests": 193,
+    "reader_tests": 23,
+    "artifact_id": 16520568690,
+    "artifact_sha256": "4141d070890717999cabab6491ef9f16f0cc472c2af514c1d1681b4d0b0e607a"
+  },
+  "audit": {
+    "architecture": {
+      "algorithm_correctness": "NOT_EVALUATED",
+      "candidate_modules": [
+        "verification.fine_geometry_candidate",
+        "verification.graphics_candidate",
+        "verification.metadata_candidate",
+        "verification.physical_coordinates",
+        "verification.reader_candidate",
+        "verification.render_candidate",
+        "verification.text_candidate",
+        "verification.text_grouping"
+      ],
+      "dynamic_imports": "NOT_EVALUATED",
+      "errors": [],
+      "product_modules": [
+        "cli",
+        "collection",
+        "collection.paper_downloader",
+        "core",
+        "core.contracts",
+        "core.ingestion_service",
+        "document",
+        "document.contracts",
+        "document.equations",
+        "document.evidence",
+        "document.figures",
+        "document.hierarchy",
+        "document.integrated_parser",
+        "document.layout",
+        "document.objects",
+        "document.regions",
+        "document.scientific_objects",
+        "document.semantic",
+        "document.structure_parser",
+        "document.tables",
+        "document.text_geometry",
+        "document.validation",
+        "reader",
+        "reader.geometry",
+        "reader.pdf_reader",
+        "storage",
+        "storage.document_repository",
+        "storage.source_storage",
+        "storage.structure_repository",
+        "storage.structure_schema"
+      ],
+      "scope": "static root-layout imports only",
+      "status": "PASS"
+    },
+    "inspectors": [
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Mutation campaigns and retirement/discovery records",
+        "limitation": "Explicit mutants only; trusted fixtures; no sufficiency guarantee",
+        "path": "adequacy.py",
+        "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy static import boundaries and shared AST import parser",
+        "limitation": "Legacy research_app layout; not current acceptance",
+        "path": "architecture.py",
+        "sha256": "86087c3114e778f349fd3deae53269d93c7e68c4d59041a50e6820eb95f550da"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Root-layout import boundary and cycle checks",
+        "limitation": "Static only; no dynamic independence or scientific correctness",
+        "path": "architecture_current.py",
+        "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Requirement/test/case/implementation traceability",
+        "limitation": "Requires current specs; registered evidence is not validated",
+        "path": "conformance.py",
+        "sha256": "d56b5c82686cbfdac0b0b8f3b8c58add5ca91b9af95cd1463709f233b633ae68"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Isolated declared unittest execution and result validity",
+        "limitation": "Requires trusted target, matching current cases and fixture pins",
+        "path": "execution.py",
+        "sha256": "56076e0232428905a6031e236da301e32d41b0572348b437087099a2728073ad"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Roadmap linkage and closure records",
+        "limitation": "Does not discover missing requirements or authenticate evidence",
+        "path": "improvements.py",
+        "sha256": "63991f3420d10a7265e98a93a5d6d525295a0fc3efc1067e6d6561c8a463292f"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Static oracle dependency and dataset exposure review",
+        "limitation": "Dynamic imports and shared derivation not proven independent",
+        "path": "independence.py",
+        "sha256": "9d43b9c1b95e99de1823dbbd967f531321b2fee601234e601e1af205a06b2796"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "CURRENT_STATIC",
+        "capability": "Inventory completeness, source fingerprints and root architecture report",
+        "limitation": "No gate or full runtime adequacy",
+        "path": "inspector_audit.py",
+        "sha256": "66ef9027b5af084a85c7daff5a2563323d81db5c22f2e76edcc8e2373aae0f75"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "CLI for snapshots, history, independence, roadmap",
+        "limitation": "Current applicable inputs needed; no mandatory orchestration",
+        "path": "lifecycle.py",
+        "sha256": "d794c211066f6428ff8da226f8e207b80c33abb5136f508f7e352b5ba6927d4e"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy layout behavioral probes",
+        "limitation": "Old imports and historical fixtures",
+        "path": "profiles/layout_probe.py",
+        "sha256": "3439128d4c6e9d4df583017c12ed24aac8c2634a51d2fc64b2a4abfdea16e828"
+      },
+      {
+        "acceptance": "NOT_APPLICABLE",
+        "applicability": "HISTORICAL",
+        "capability": "Legacy aggregate layout review",
+        "limitation": "Old root, protected source hashes and old profile; not current acceptance",
+        "path": "review.py",
+        "sha256": "24a7245c6fa123d3c9b860e911ebff0d1ea53add6a8bfc4f0d7ac1509143d54a"
+      },
+      {
+        "acceptance": "NOT_EVALUATED",
+        "applicability": "GENERIC",
+        "capability": "Artifact hashes and specification version history",
+        "limitation": "Hashes detect change, not authenticity or adequacy",
+        "path": "versioning.py",
+        "sha256": "7063f030df0c8e96fb50d145788e1b0b285e91b60d3d405bc64add7e00230336"
+      }
+    ],
+    "inventory_status": "PASS",
+    "missing": [],
+    "quality_gate": "NOT_EVALUATED",
+    "self_test_modules": [
+      "tests/test_adequacy.py",
+      "tests/test_conformance.py",
+      "tests/test_execution.py",
+      "tests/test_execution_reinforcement.py",
+      "tests/test_independence_reinforcement.py",
+      "tests/test_inspector_audit.py",
+      "tests/test_lifecycle.py",
+      "tests/test_review.py"
+    ],
+    "unknown": []
+  },
+  "product_source_changed": false,
+  "new_papers": 0,
+  "quality_gate": "NOT_EVALUATED",
+  "next": "CQ-REV-05B"
+}
