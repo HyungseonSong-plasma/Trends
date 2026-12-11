@@ -22,7 +22,11 @@ class QualitySpecificationTests(unittest.TestCase):
                 {'criterion_id':k,'criterion_version':v['version'],'applicability':'APPLICABLE',
                  'reason':'synthetic applicability','approval_ref':None}
                 for k,v in self.criteria.items()]}
-        self.context = {k:'0'*64 for k in ('target_sha256','inspector_sha256','environment_sha256','case_sha256','fixture_sha256')}
+        self.bindings = {k:k+'.json' for k in ('target_sha256','inspector_sha256','environment_sha256','case_sha256','fixture_sha256')}
+        self.context = {}
+        for k,path in self.bindings.items():
+            (self.root/path).write_text('synthetic snapshot '+k)
+            self.context[k] = artifact(self.root,path)['sha256']
         self.context.update(policy_sha256=fingerprint(self.policy),plan_sha256=fingerprint(self.plan))
     def pin_plan(self):
         self.context['plan_sha256']=fingerprint(self.plan)
@@ -35,7 +39,7 @@ class QualitySpecificationTests(unittest.TestCase):
                 'run_id':'synthetic-run','context':copy.deepcopy(self.context),'status':status,
                 'reason':'synthetic expected result','evidence':[self.ref(kind) for kind in self.criteria[k]['evidence']]}
     def check(self,rows):
-        return validate_results(rows,self.policy,self.inventory,self.plan,self.context,self.root)
+        return validate_results(rows,self.policy,self.inventory,self.plan,self.context,self.root,self.bindings)
     def test_actual_policy(self):
         self.assertEqual(len(self.criteria),22)
         self.assertEqual(len(self.policy['domains']),8)
@@ -116,3 +120,27 @@ class QualitySpecificationTests(unittest.TestCase):
         self.assertEqual(self.check([row])['contract_status'],'VALID')
     def test_na_cannot_replace_applicable(self):
         with self.assertRaises(ValueError): self.check([self.record(status='NOT_APPLICABLE')])
+    def test_snapshot_artifact_bytes_must_match(self):
+        (self.root/self.bindings['target_sha256']).write_text('changed snapshot')
+        with self.assertRaisesRegex(ValueError,'Snapshot artifact hash mismatch'): self.check([])
+    def test_missing_snapshot_binding(self):
+        del self.bindings['environment_sha256']
+        with self.assertRaisesRegex(ValueError,'Missing snapshot binding'): self.check([])
+    def test_duplicate_snapshot_binding(self):
+        self.bindings['fixture_sha256']=self.bindings['case_sha256']
+        with self.assertRaisesRegex(ValueError,'duplicate snapshot paths'): self.check([])
+    def test_snapshot_symlink_rejected(self):
+        p=self.root/self.bindings['target_sha256']
+        alias=self.root/'alias.json'; alias.symlink_to(p)
+        self.bindings['target_sha256']='alias.json'
+        with self.assertRaises(ValueError): self.check([])
+    def test_duplicate_json_keys_rejected(self):
+        p=self.root/'duplicate.json'; p.write_text('{"status":"FAIL","status":"PASS"}')
+        with self.assertRaises(ValueError): load(p)
+    def test_status_counts_distinguish_unknown_and_missing(self):
+        row=self.record(status='UNKNOWN'); row['evidence']=[]
+        r=self.check([row])
+        self.assertEqual(r['status_counts']['UNKNOWN'],1)
+        self.assertEqual(r['status_counts']['PASS'],0)
+        self.assertEqual(len(r['missing']),21)
+        self.assertEqual(r['snapshot_artifact_hashes'],'MATCH')

@@ -125,10 +125,29 @@ def validate_context(context, policy, plan):
     need(context['policy_sha256'] == fingerprint(policy) and context['plan_sha256'] == fingerprint(plan), 'Stale specification/plan')
 
 
-def validate_results(records, policy, inventory, plan, expected_context, evidence_root):
+SNAPSHOT_KEYS = {'target_sha256', 'inspector_sha256', 'environment_sha256', 'case_sha256', 'fixture_sha256'}
+
+
+def verify_snapshot_bindings(context, bindings, root):
+    """Check actual snapshot manifest bytes, not merely matching submitted pins.
+
+    The contents of manifests still need independent assessment against reality.
+    """
+    need(isinstance(bindings, dict) and set(bindings) == SNAPSHOT_KEYS, 'Missing snapshot binding')
+    need(all(string(p) for p in bindings.values()) and len(set(bindings.values())) == len(bindings), 'Invalid or duplicate snapshot paths')
+    resolved = set()
+    for key, path in bindings.items():
+        actual = artifact(root, path)
+        need(actual['path'] not in resolved, 'Duplicate snapshot path')
+        resolved.add(actual['path'])
+        need(actual['sha256'] == context[key], 'Snapshot artifact hash mismatch: ' + key)
+
+
+def validate_results(records, policy, inventory, plan, expected_context, evidence_root, snapshot_bindings):
     criteria = validate_policy(policy, inventory)
     decisions = validate_plan(plan, policy, inventory)
     validate_context(expected_context, policy, plan)
+    verify_snapshot_bindings(expected_context, snapshot_bindings, evidence_root)
     results = keyed(records, 'criterion_id')
     need(set(results) <= set(criteria), 'Unknown criterion result')
     for k, row in results.items():
@@ -159,6 +178,8 @@ def validate_results(records, policy, inventory, plan, expected_context, evidenc
                  'N/A approval artifact required')
     missing = sorted(set(criteria) - set(results))
     return {'contract_status': 'VALID', 'recorded': len(results), 'missing': missing,
+            'status_counts': {s: sum(r['status'] == s for r in results.values()) for s in sorted(STATUSES)},
+            'snapshot_artifact_hashes': 'MATCH',
             'missing_required_applicable': [k for k in missing if criteria[k]['required'] and decisions[k]['applicability'] == 'APPLICABLE'],
             'evidence_authenticity': 'NOT_EVALUATED', 'criterion_truth': 'NOT_EVALUATED',
             'gate_status': 'NOT_EVALUATED'}
