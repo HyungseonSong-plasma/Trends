@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+  "baseline": "677e94f7e091a53c9527d26ff9882b4f71f4f66d",
+  "scope": "Audit observations, not authoritative gate result; do not relabel D controller records without criterion-level bindings and approval.",
+  "criteria": [
+    {
+      "criterion_id": "QA-01-001",
+      "criterion_version": 1,
+      "gate": "G1",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Current scientific object requirement-to-test traceability incomplete; historical layout profiles do not cover whole product.",
+      "improvements": [
+        "RI17",
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-01-002",
+      "criterion_version": 1,
+      "gate": "G1",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Focused audit found counterexamples; independent complete requirements review not established.",
+      "improvements": [
+        "RI18",
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-01-003",
+      "criterion_version": 1,
+      "gate": "G1",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Scientific and resource thresholds remain undefined.",
+      "improvements": [
+        "RI17",
+        "RI23",
+        "RI33",
+        "RI34",
+        "RI35"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-02-001",
+      "criterion_version": 1,
+      "gate": "G2",
+      "assessment": "PASS_SCOPED",
+      "observation": "Actual static root-layout architecture scan passed; no dynamic independence or external approval.",
+      "improvements": [
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-02-002",
+      "criterion_version": 1,
+      "gate": "G4",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Static inspection alone cannot establish transitive/dynamic boundaries or independence.",
+      "improvements": [
+        "RI21"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-03-001",
+      "criterion_version": 1,
+      "gate": "G2",
+      "assessment": "NOT_EVALUATED",
+      "observation": "193 product tests pass, exact current criterion/case binding and independent review absent.",
+      "improvements": [
+        "RI17",
+        "RI29"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-03-002",
+      "criterion_version": 1,
+      "gate": "G4",
+      "assessment": "NOT_EVALUATED",
+      "observation": "PA006 identical geometry predicate and three native traversal implementations; review unresolved.",
+      "improvements": [
+        "RI07",
+        "RI39"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-04-001",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Frozen source and object hashes match across seven PDFs; aggregate DB/CLI absent (PA007), full roundtrip not established.",
+      "improvements": [
+        "RI31",
+        "RI40"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-04-002",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "FAIL_OBSERVED",
+      "observation": "PA002–PA004 accepted out-of-range fragment, contradictory parent, duplicate page identity.",
+      "improvements": [
+        "RI31",
+        "RI38"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-05-001",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Product/Reader and frozen corpus match, but complete approved suite-to-criterion bindings absent.",
+      "improvements": [
+        "RI17",
+        "RI29"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-05-002",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "31/31 meta cases and seven selected inspector mutants killed; scientific product mutation representativeness not established.",
+      "improvements": [
+        "RI18",
+        "RI29"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-05-003",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Known static alias dependency checks and pairwise overlap oracle; independent derivation and transitive/dynamic coverage unproven.",
+      "improvements": [
+        "RI21",
+        "RI06"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-05-004",
+      "criterion_version": 1,
+      "gate": "G4",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Audit discovered issues, no independent reviewer or comprehensive discovery evidence.",
+      "improvements": [
+        "RI18",
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-06-001",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "PA005 misses unnumbered displayed equation in synthetic fixture; no adjudicated precision/recall or fresh holdout.",
+      "improvements": [
+        "RI15",
+        "RI25",
+        "RI28",
+        "RI33"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-06-002",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Source hypotheses not scientific interpretation; table/figure/units and AST fidelity unassessed.",
+      "improvements": [
+        "RI24",
+        "RI26",
+        "RI30",
+        "RI34",
+        "RI35"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-07-001",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "FAIL_OBSERVED",
+      "observation": "PA001 measured three full validations and eighteen page validations for three pages.",
+      "improvements": [
+        "RI37"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-07-002",
+      "criterion_version": 1,
+      "gate": "G3",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Historical cost observations only; no new paired latency/RSS/storage measurements or agreed budgets.",
+      "improvements": [
+        "RI02",
+        "RI20",
+        "RI23",
+        "RI27",
+        "RI32"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-08-001",
+      "criterion_version": 1,
+      "gate": "G2",
+      "assessment": "PASS_SCOPED",
+      "observation": "Current registered inventory and architecture checks passed; actual acceptance pending independent review.",
+      "improvements": [
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-08-002",
+      "criterion_version": 1,
+      "gate": "G5",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Gate evaluator and CI fail closed, but policy remains frozen with NOT_IMPLEMENTED binding, branch protection/reviewer authentication absent.",
+      "improvements": [
+        "RI17",
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-08-003",
+      "criterion_version": 1,
+      "gate": "G5",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Historical roadmap sources/evidence not reachable in this checkout; registry needs reconciliation.",
+      "improvements": [
+        "RI09",
+        "RI41"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-08-004",
+      "criterion_version": 1,
+      "gate": "G5",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Repeated regressions and meta cases; no external closure assessment or complete affected scientific criteria.",
+      "improvements": [
+        "RI18",
+        "RI36"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    },
+    {
+      "criterion_id": "QA-08-005",
+      "criterion_version": 1,
+      "gate": "G1",
+      "assessment": "NOT_EVALUATED",
+      "observation": "Current bundle/checkouts and hashes pinned; approved full execution manifests and historical archives incomplete.",
+      "improvements": [
+        "RI17",
+        "RI41"
+      ],
+      "independent_review": "NOT_EVALUATED",
+      "acceptance": "BLOCKED"
+    }
+  ],
+  "counts": {
+    "PASS_SCOPED": 2,
+    "FAIL_OBSERVED": 2,
+    "NOT_EVALUATED": 18
+  },
+  "gate_status": "BLOCKED"
+}
