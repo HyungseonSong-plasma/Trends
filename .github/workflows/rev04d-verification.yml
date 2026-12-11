@@ -2,13 +2,16 @@ name: REV-04D verification
 on:
   push:
     branches: [rev04d-scientific-object-integration]
+    paths-ignore:
+      - 'verification/rev04d/*.json'
+      - 'verification/rev04d/*.md'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   regression:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -16,10 +19,53 @@ jobs:
           python-version: '3.11'
       - name: Install pinned dependencies
         run: python -m pip install . -r requirements-verification.txt
-      - name: Product regression
-        run: python -B -m unittest discover -s tests -v
+      - name: New scientific object tests
+        run: python -B -m unittest discover -s tests -p test_scientific_objects.py -v
       - name: Reader candidate regression
         run: |
-          for suite in test_reader_candidate test_render_candidate test_graphics_candidate test_text_candidate test_text_grouping; do
-            python -B -m unittest discover -s verification -p "$suite.py" -v || exit 1
-          done
+          python -B -m unittest -v verification.test_reader_candidate verification.test_render_candidate verification.test_graphics_candidate verification.test_text_candidate verification.test_text_grouping
+      - name: Acquire pinned original regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned product dependencies
+        run: python -m pip install .
+      - name: Acquire and verify frozen development and regression corpus
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path('local_corpus')
+          root.mkdir(exist_ok=True)
+          for ident, name, role, pages, size, sha in json.loads(pathlib.Path('verification/rev04c/corpus_subset.json').read_text())['papers']:
+              assert role in ('regression', 'development')
+              path = root / name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(path)],check=True)
+              if path.stat().st_size != size or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                  raise SystemExit('Frozen PDF identity mismatch: '+ident)
+              print(ident, 'SHA-256 and size match', flush=True)
+          PY
+      - name: Frozen extraction comparison
+        run: |
+          python -B -m verification.scientific_object_probe local_corpus --output rev04d-corpus.json
+          python - <<'PY'
+          import json
+          from collections import Counter
+          rows = json.load(open('rev04d-corpus.json'))
+          print(json.dumps([{'id':r['id'],'pages':r['pages'],'frozen_comparison':r['frozen_comparison'],'equations':r['equation_hypotheses'],'tables':r['table_hypotheses'],'figures':r['figure_hypotheses'],'overlaps':r['overlap_counts'],'result_sha256':r['result_sha256']} for r in rows],indent=2))
+          PY
+      - name: Save text-free comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04d-corpus-report
+          path: rev04d-corpus.json
