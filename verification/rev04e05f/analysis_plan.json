@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04E-05F",
+  "baseline": "2955efc3132acb48ae46304fd9abb1df327dd543",
+  "scope": "Read-only actual-layout diagnostic, exposed seven PDFs. No detector tuning, no reference corrections or promotion.",
+  "targets": {
+    "lost_legacy_matches": 11,
+    "unmatched_prototype_candidates": 26
+  },
+  "trace": "Resolve exact frozen candidate IDs and geometry, compare glyph identities, native line eligibility, lexical/label predicates, grouping/context diagnostics; record lost-reference and unmatched-candidate observations separately. Positive area draft table/figure intersection diagnostic only. Distinguish label-only agreement and partial source coverage from correct equation.",
+  "counterfactuals": [
+    "Legacy only",
+    "Naive concatenation of legacy and prototype",
+    "Legacy plus nonconflicting prototype review queue (shared glyph OR positive-area same-page bbox intersection with any legacy candidate marks conflict); queue not accepted"
+  ],
+  "matching": "unchanged same-page one-to-one maximum cardinality IoU >= 0.5, no thresholds tuned. Counterfactual metrics describe what would happen if queue were promoted, not approval.",
+  "preservation": "Keep exact legacy candidates, preserve all prototype observations and conflicts, no default changes. Do not use reference annotations to decide queue membership.",
+  "limits": "No independent adjudication, 21/170 draft pages; not scientific accuracy. No new papers or main merge."
+}
