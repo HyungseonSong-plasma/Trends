@@ -1,0 +1,3051 @@
+{
+  "revision": "REV-04E-05D",
+  "baseline_commit": "cfdcccaa8d4ac83f3b3dc4e94828cc852d64dabc",
+  "verified_commit": "5f78914f7a93d832e11b8bb8534b5e3c6f9076a0",
+  "frozen_stage_commit": "c96d1313acb3847d0dbd9059747bfe1a137ee63b",
+  "status": "CONTEXT_PASS_SCOPED",
+  "initial_run": {
+    "id": 48799883343,
+    "required_matches": 42,
+    "product_tests": 281,
+    "controller": "PASS",
+    "gate": "BLOCKED"
+  },
+  "reinforcement_failed_run": {
+    "id": 48800217660,
+    "controller": "FAIL",
+    "product_tests": 284,
+    "errors": 2,
+    "reason": "C historical output comparison used canonical JSON strings, numeric representation differed; structured numeric equality required; exact mismatch diagnostics added",
+    "gate": "SKIPPED"
+  },
+  "run_id": 48800464603,
+  "controller": {
+    "bundle_sha256": "0f89718425ba3459457ff676bfec15ac546d4ea954f348c74c607680a259006e",
+    "checkout_sha": "5f78914f7a93d832e11b8bb8534b5e3c6f9076a0",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 284
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "localization_metrics": {
+    "equation": {
+      "complete_page_scopes": 21,
+      "fn": 21,
+      "fp": 1,
+      "precision": 0.9230769230769231,
+      "recall": 0.36363636363636365,
+      "tp": 12
+    },
+    "figure": {
+      "complete_page_scopes": 20,
+      "fn": 11,
+      "fp": 0,
+      "precision": 1,
+      "recall": 0.42105263157894735,
+      "tp": 8
+    },
+    "table": {
+      "complete_page_scopes": 21,
+      "fn": 1,
+      "fp": 1,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "tp": 2
+    }
+  },
+  "synthetic": {
+    "acceptance": "NOT_EVALUATED",
+    "c_api_matches": 30,
+    "context_counts": {
+      "MATCH": 12
+    },
+    "context_sha256": "de68a27abb1170cd94fd07d16e2a0c578c1505e59e2b29834fa960d29aef25c6",
+    "counts": {
+      "MATCH": 20
+    },
+    "default_changed": false,
+    "external_review": "NOT_EVALUATED",
+    "extra_counts": {
+      "MATCH": 10
+    },
+    "extra_sha256": "3463a29cacbb67e1d20f146b21579401e9afc659e9c42fa8a0dd932b69d78c7f",
+    "improved": [
+      "EQ018"
+    ],
+    "plan_sha256": "3572f1fe4d1625a1101aabae64c995b89decfab5c160f19502e434ba7463b077",
+    "previous_result_sha256": "455354a4e987df2cf7feba86867f8d606ab8a81bbd65c9f783965161520ba33b",
+    "regressed": [],
+    "required_count": 42,
+    "required_matches": 42,
+    "rows": [
+      {
+        "abstentions": [],
+        "family": "numbered",
+        "id": "EQ001",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "1",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "numbered",
+        "id": "EQ002",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "2a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "starred",
+        "id": "EQ003",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "3*",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "split_label",
+        "id": "EQ004",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "4",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "split_label",
+        "id": "EQ005",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "5",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "multiblock",
+        "id": "EQ006",
+        "observed": [
+          {
+            "bbox": [
+              70,
+              40,
+              240,
+              65
+            ],
+            "exact_glyph_coverage": true,
+            "label": "6",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "unnumbered",
+        "id": "EQ007",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              48,
+              200,
+              58
+            ],
+            "exact_glyph_coverage": true,
+            "label": null,
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "marker_variants",
+        "id": "EQ008",
+        "observed": [
+          {
+            "bbox": [
+              70,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "8",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "mixed_block",
+        "id": "EQ009",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              45,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "9",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "two_equations",
+        "id": "EQ010",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              65,
+              70,
+              240,
+              80
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10b",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "two_columns",
+        "id": "EQ011",
+        "observed": [
+          {
+            "bbox": [
+              55,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "11",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              355,
+              40,
+              540,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "12",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_prose",
+        "id": "EQ012",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_inline",
+        "id": "EQ013",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_label",
+        "id": "EQ014",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_reference",
+        "id": "EQ015",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_heading",
+        "id": "EQ016",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "d4f2851c04e33c4e8de5ced4b8fe62cbd92d88d577258eb3de43d71ae9d3176b",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ017",
+            "raw_sha256": "fcad4204990ed83e61813972d2d1b78bdeb5035c0761e3fbd7d271904321acb4",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "5ba2b773aec2fcc95e1d77bbb20bab2594c1999b0c49d3a8e630fb640a2ce82a",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-EQ017"
+          }
+        ],
+        "family": "negative_caption",
+        "id": "EQ017",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2a4e686f14cc9a04725ddba8a6e982b7d51c85a242d26e4b28de895ebf13bd1",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ018",
+            "raw_sha256": "46f9834202b96038e1506bf42067f5463a57cb82d901ac7cd02f71e88892beb2",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "0a2eec89b29c3185057d3d8c5a9cad4ce469bd25d4a6889186797e3a6e00ccbf",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-EQ018"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2a4e686f14cc9a04725ddba8a6e982b7d51c85a242d26e4b28de895ebf13bd1",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ018",
+            "raw_sha256": "46f9834202b96038e1506bf42067f5463a57cb82d901ac7cd02f71e88892beb2",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "0a2eec89b29c3185057d3d8c5a9cad4ce469bd25d4a6889186797e3a6e00ccbf",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-EQ018"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2a4e686f14cc9a04725ddba8a6e982b7d51c85a242d26e4b28de895ebf13bd1",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ018",
+            "raw_sha256": "46f9834202b96038e1506bf42067f5463a57cb82d901ac7cd02f71e88892beb2",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "0a2eec89b29c3185057d3d8c5a9cad4ce469bd25d4a6889186797e3a6e00ccbf",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-EQ018"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2a4e686f14cc9a04725ddba8a6e982b7d51c85a242d26e4b28de895ebf13bd1",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ018",
+            "raw_sha256": "46f9834202b96038e1506bf42067f5463a57cb82d901ac7cd02f71e88892beb2",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "0a2eec89b29c3185057d3d8c5a9cad4ce469bd25d4a6889186797e3a6e00ccbf",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-EQ018"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2a4e686f14cc9a04725ddba8a6e982b7d51c85a242d26e4b28de895ebf13bd1",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ018",
+            "raw_sha256": "46f9834202b96038e1506bf42067f5463a57cb82d901ac7cd02f71e88892beb2",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "0a2eec89b29c3185057d3d8c5a9cad4ce469bd25d4a6889186797e3a6e00ccbf",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-EQ018"
+          }
+        ],
+        "family": "negative_table_context",
+        "id": "EQ018",
+        "observed": [],
+        "previous": "FALSE_POSITIVE",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "negative_cross_column",
+        "id": "EQ019",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [
+              "20a",
+              "20b"
+            ],
+            "detail_sha256": "c1a3aa2518cc38e7bcbed51f9c38e5cfa7a6bf15ac007e733c3d171c67652cad",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-EQ020",
+            "raw_sha256": "de49bfa0002032c010beec801e627b8ca64b0140c9743929304fdff010e89312",
+            "reason": "COMPETING_LABELS",
+            "record_sha256": "35b1774755eb0abc31453919e08754a1aec3a5503ae0bdb8a446b0910d9c30ba",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-EQ020"
+          }
+        ],
+        "family": "ambiguity",
+        "id": "EQ020",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "shifted_label",
+        "id": "GC001",
+        "observed": [
+          {
+            "bbox": [
+              410,
+              100,
+              580,
+              114
+            ],
+            "exact_glyph_coverage": true,
+            "label": "31B*",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "far_label",
+        "id": "GC002",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [
+              "33"
+            ],
+            "detail_sha256": "b9c2f2711e648e6f9ec651585825ac588e0a65cb88e8e306acbb691c3f30c2a1",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-GC003",
+            "raw_sha256": "e2e40de806daca3982367a524bdfef2a0c80067c27dbc2cb961210eb351afeed",
+            "reason": "SHARED_LABEL",
+            "record_sha256": "be639550cc1b1c253d2acfb547cd92a3d01a9dd6ea411249d9a54e4ce945d50d",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-GC003"
+          },
+          {
+            "competing_labels": [
+              "33"
+            ],
+            "detail_sha256": "b9c2f2711e648e6f9ec651585825ac588e0a65cb88e8e306acbb691c3f30c2a1",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-GC003",
+            "raw_sha256": "e2e40de806daca3982367a524bdfef2a0c80067c27dbc2cb961210eb351afeed",
+            "reason": "SHARED_LABEL",
+            "record_sha256": "be639550cc1b1c253d2acfb547cd92a3d01a9dd6ea411249d9a54e4ce945d50d",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-GC003"
+          }
+        ],
+        "family": "shared_label",
+        "id": "GC003",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [
+              "34a",
+              "34b"
+            ],
+            "detail_sha256": "a6a39dbe577ffcc3ba70b68c0e969eec5d1e7fdf6085188afc990d50b0a417bd",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-GC004",
+            "raw_sha256": "2c1d03e31dd0dd1b420b9bbb44cbda450e06fe7906632cf2017bcbbd5dc727ef",
+            "reason": "COMPETING_LABELS",
+            "record_sha256": "3ad7d93fecd5cfd18ed011ce90e51a6e46cec930c88d1385987eac06cb17591e",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-GC004"
+          }
+        ],
+        "family": "competing_labels",
+        "id": "GC004",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "multiline",
+        "id": "GC005",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              148
+            ],
+            "exact_glyph_coverage": true,
+            "label": "35",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "2699e20744f288144c1a9119050121604979c35df59999925703580e87db8d1a",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-GC006",
+            "raw_sha256": "cbdf5b50a70c09a29eba65e0c39cd0ceb5b08c6c5a527f2670f02e575d925342",
+            "reason": "INCOMPLETE_CHAIN",
+            "record_sha256": "5b1a6584ad48861ddea49462479cfef5da7ceaa3722880cd3c475f89bad8e93f",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-GC006"
+          }
+        ],
+        "family": "intervening_prose",
+        "id": "GC006",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "independent_numbered",
+        "id": "GC007",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              112
+            ],
+            "exact_glyph_coverage": true,
+            "label": "37a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              100,
+              118,
+              280,
+              130
+            ],
+            "exact_glyph_coverage": true,
+            "label": "37b",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "e6db16fc29b38b06deabe5934474ec755cc1baaddc6a4c53a2509e6ffd495706",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-GC008",
+            "raw_sha256": "d987ee4239626f1632d831d93853eb9bd39ec7c56fd5c05edc29af70ab634ccd",
+            "reason": "INCOMPLETE_CHAIN",
+            "record_sha256": "78a6db8a56306d69e06288c13d72dde6d60474df3b90015cb3bafb90b832fd81",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-GC008"
+          }
+        ],
+        "family": "nonadjacent_body",
+        "id": "GC008",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "label_left",
+        "id": "GC009",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "reordered_blocks",
+        "id": "GC010",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              130
+            ],
+            "exact_glyph_coverage": true,
+            "label": "40",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "621d8b7ac187fb8a3e98ba9946f92477c408690aac89504adacff81430328a83",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC001",
+            "raw_sha256": "aec1e549d3d43a6080a16bc777586af437e6428569537e7a58e604a1f32afd5c",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "feb8805b561f1369fc69123702b439ccf6c7abe60182c257b5ab9eca0a1d62f3",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC001"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "621d8b7ac187fb8a3e98ba9946f92477c408690aac89504adacff81430328a83",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC001",
+            "raw_sha256": "aec1e549d3d43a6080a16bc777586af437e6428569537e7a58e604a1f32afd5c",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "feb8805b561f1369fc69123702b439ccf6c7abe60182c257b5ab9eca0a1d62f3",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC001"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "621d8b7ac187fb8a3e98ba9946f92477c408690aac89504adacff81430328a83",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC001",
+            "raw_sha256": "aec1e549d3d43a6080a16bc777586af437e6428569537e7a58e604a1f32afd5c",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "feb8805b561f1369fc69123702b439ccf6c7abe60182c257b5ab9eca0a1d62f3",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC001"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "621d8b7ac187fb8a3e98ba9946f92477c408690aac89504adacff81430328a83",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC001",
+            "raw_sha256": "aec1e549d3d43a6080a16bc777586af437e6428569537e7a58e604a1f32afd5c",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "feb8805b561f1369fc69123702b439ccf6c7abe60182c257b5ab9eca0a1d62f3",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC001"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "621d8b7ac187fb8a3e98ba9946f92477c408690aac89504adacff81430328a83",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC001",
+            "raw_sha256": "aec1e549d3d43a6080a16bc777586af437e6428569537e7a58e604a1f32afd5c",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "feb8805b561f1369fc69123702b439ccf6c7abe60182c257b5ab9eca0a1d62f3",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC001"
+          }
+        ],
+        "family": "table_shifted",
+        "id": "DC001",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b9f6c71840d1ab0e5f72d998b5f9677a8711137cd51eefc41b564a352197feb",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC002",
+            "raw_sha256": "e3d7d2ab0ab5835973bbf6e294ab0aa9aa7af170d03be5e58dc5f323435c1ae0",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "9cb5103d65093c528ed3e4e5b8eda9102cfd08ce035ca90764ba8672737fd7a8",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC002"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b9f6c71840d1ab0e5f72d998b5f9677a8711137cd51eefc41b564a352197feb",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC002",
+            "raw_sha256": "e3d7d2ab0ab5835973bbf6e294ab0aa9aa7af170d03be5e58dc5f323435c1ae0",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "9cb5103d65093c528ed3e4e5b8eda9102cfd08ce035ca90764ba8672737fd7a8",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC002"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b9f6c71840d1ab0e5f72d998b5f9677a8711137cd51eefc41b564a352197feb",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC002",
+            "raw_sha256": "e3d7d2ab0ab5835973bbf6e294ab0aa9aa7af170d03be5e58dc5f323435c1ae0",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "9cb5103d65093c528ed3e4e5b8eda9102cfd08ce035ca90764ba8672737fd7a8",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC002"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b9f6c71840d1ab0e5f72d998b5f9677a8711137cd51eefc41b564a352197feb",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC002",
+            "raw_sha256": "e3d7d2ab0ab5835973bbf6e294ab0aa9aa7af170d03be5e58dc5f323435c1ae0",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "9cb5103d65093c528ed3e4e5b8eda9102cfd08ce035ca90764ba8672737fd7a8",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC002"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b9f6c71840d1ab0e5f72d998b5f9677a8711137cd51eefc41b564a352197feb",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC002",
+            "raw_sha256": "e3d7d2ab0ab5835973bbf6e294ab0aa9aa7af170d03be5e58dc5f323435c1ae0",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "9cb5103d65093c528ed3e4e5b8eda9102cfd08ce035ca90764ba8672737fd7a8",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC002"
+          }
+        ],
+        "family": "equation_after_table",
+        "id": "DC002",
+        "observed": [
+          {
+            "bbox": [
+              410,
+              140,
+              700,
+              152
+            ],
+            "exact_glyph_coverage": true,
+            "label": "43",
+            "lines": [
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2e235609b58803926e0925e90a122f24b731e9839936fcea7cebf2ed64a564c",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC003",
+            "raw_sha256": "e945f79f1c6c90f3394ede14aeeeb6a8bea57049f7e00a09235b522b05b0cd18",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "69d302e6ab5086d436a4b940a46a678da0f19450c2cb7875e640319eb0d2788c",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC003"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2e235609b58803926e0925e90a122f24b731e9839936fcea7cebf2ed64a564c",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC003",
+            "raw_sha256": "e945f79f1c6c90f3394ede14aeeeb6a8bea57049f7e00a09235b522b05b0cd18",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "69d302e6ab5086d436a4b940a46a678da0f19450c2cb7875e640319eb0d2788c",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC003"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "b2e235609b58803926e0925e90a122f24b731e9839936fcea7cebf2ed64a564c",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC003",
+            "raw_sha256": "e945f79f1c6c90f3394ede14aeeeb6a8bea57049f7e00a09235b522b05b0cd18",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "69d302e6ab5086d436a4b940a46a678da0f19450c2cb7875e640319eb0d2788c",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC003"
+          }
+        ],
+        "family": "caption_continuation",
+        "id": "DC003",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "dc356bf68e540d6991f4b39c455af3344be5d0b418dcd2545f4bbd6b155bdb81",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC004",
+            "raw_sha256": "2ed7e42ead4f817ed2b1fdc18362f0b14cd63a023bd170f27397d7a320d3d594",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "cfeea5d0c12b219c7d057d1688eed8f2a1a444639b44ef90c2c915e12fa42b40",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC004"
+          }
+        ],
+        "family": "separate_caption",
+        "id": "DC004",
+        "observed": [
+          {
+            "bbox": [
+              90,
+              100,
+              260,
+              112
+            ],
+            "exact_glyph_coverage": true,
+            "label": "45",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "1ee1d353ce1b4a6b690d0e5c8f13482427fe3c02faa468b684424999f9876ad8",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC005",
+            "raw_sha256": "babd32d9b64be1fe528ec4904ca8550b85a8683dc3239b23125081d98313a1a8",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "06b35e5f76539b965766128324c49313b945d482ce1f6d93971ec5834330155f",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC005"
+          }
+        ],
+        "family": "single_numeric_neighbor",
+        "id": "DC005",
+        "observed": [
+          {
+            "bbox": [
+              90,
+              56,
+              220,
+              68
+            ],
+            "exact_glyph_coverage": true,
+            "label": "46",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "unanchored_parallel_equations",
+        "id": "DC006",
+        "observed": [
+          {
+            "bbox": [
+              90,
+              56,
+              220,
+              68
+            ],
+            "exact_glyph_coverage": true,
+            "label": "47",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              90,
+              76,
+              220,
+              88
+            ],
+            "exact_glyph_coverage": true,
+            "label": "48",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b345e9b577ebd17796b194e4dd7e51ee34d4c1038e341764b98b4864965f00a",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC007",
+            "raw_sha256": "0556903e1efbd4a8f70fa306207c61477a75b8ca937fda41d16dd0ed1ec3d942",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "1a6fd3dfaeb0b183e44d5998cb32c1381b2a5e6aa51041896c7867e2c8abbd4a",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC007"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b345e9b577ebd17796b194e4dd7e51ee34d4c1038e341764b98b4864965f00a",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC007",
+            "raw_sha256": "0556903e1efbd4a8f70fa306207c61477a75b8ca937fda41d16dd0ed1ec3d942",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "1a6fd3dfaeb0b183e44d5998cb32c1381b2a5e6aa51041896c7867e2c8abbd4a",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC007"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b345e9b577ebd17796b194e4dd7e51ee34d4c1038e341764b98b4864965f00a",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC007",
+            "raw_sha256": "0556903e1efbd4a8f70fa306207c61477a75b8ca937fda41d16dd0ed1ec3d942",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "1a6fd3dfaeb0b183e44d5998cb32c1381b2a5e6aa51041896c7867e2c8abbd4a",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC007"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b345e9b577ebd17796b194e4dd7e51ee34d4c1038e341764b98b4864965f00a",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC007",
+            "raw_sha256": "0556903e1efbd4a8f70fa306207c61477a75b8ca937fda41d16dd0ed1ec3d942",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "1a6fd3dfaeb0b183e44d5998cb32c1381b2a5e6aa51041896c7867e2c8abbd4a",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC007"
+          },
+          {
+            "competing_labels": [],
+            "detail_sha256": "4b345e9b577ebd17796b194e4dd7e51ee34d4c1038e341764b98b4864965f00a",
+            "disposition": "CANDIDATE_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                1
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC007",
+            "raw_sha256": "0556903e1efbd4a8f70fa306207c61477a75b8ca937fda41d16dd0ed1ec3d942",
+            "reason": "ALIGNED_TABLE_ROWS",
+            "record_sha256": "1a6fd3dfaeb0b183e44d5998cb32c1381b2a5e6aa51041896c7867e2c8abbd4a",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC007"
+          }
+        ],
+        "family": "other_column",
+        "id": "DC007",
+        "observed": [
+          {
+            "bbox": [
+              450,
+              50,
+              710,
+              62
+            ],
+            "exact_glyph_coverage": true,
+            "label": "51",
+            "lines": [
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [
+              "52a",
+              "52b"
+            ],
+            "detail_sha256": "84d178c7608d34b3c9397793db277b3c563c2711a33dc19949872e14eb0b15a8",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC008",
+            "raw_sha256": "09d2e01690e18cc4b8342e67091cbd337f0cd2e5f7431e613e13d549b25f31eb",
+            "reason": "COMPETING_LABELS",
+            "record_sha256": "79d1b83f189d3a2dbaf7e559c9e4b90c99edc7b6aba537d232a826b507c7b747",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC008"
+          }
+        ],
+        "family": "competing_labels",
+        "id": "DC008",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [
+              "53"
+            ],
+            "detail_sha256": "183e669e0e1cf19613138c736e8b82d5931ee2bd53fdc468e8d394f794c3da20",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC009",
+            "raw_sha256": "1cd06ecec268241c4dd6406523c9a249bc80115ab3672010d93d5f46e77b0881",
+            "reason": "SHARED_LABEL",
+            "record_sha256": "27df4f6e3597325c2ad5a6a5a266e6b5fb612305df28cc7936a945bbbd38e47a",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC009"
+          },
+          {
+            "competing_labels": [
+              "53"
+            ],
+            "detail_sha256": "183e669e0e1cf19613138c736e8b82d5931ee2bd53fdc468e8d394f794c3da20",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [
+              [
+                2,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                1,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC009",
+            "raw_sha256": "1cd06ecec268241c4dd6406523c9a249bc80115ab3672010d93d5f46e77b0881",
+            "reason": "SHARED_LABEL",
+            "record_sha256": "27df4f6e3597325c2ad5a6a5a266e6b5fb612305df28cc7936a945bbbd38e47a",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC009"
+          }
+        ],
+        "family": "shared_label",
+        "id": "DC009",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "ae5402df780f1b1726544b8972d5bd2dee859f93aaf0da5aecf3a9bb3dd601d2",
+            "disposition": "GROUPING_ABSTENTION",
+            "evidence_line_refs": [],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC010",
+            "raw_sha256": "1d26ea367bbc22883a3b17ee91f6a50cbf70bc6d557aff2fd9c28d14e7cce35c",
+            "reason": "INCOMPLETE_CHAIN",
+            "record_sha256": "3a4f76b38aba0adda0b227029a245eb54b7409f93f65e09810bd0ca98632d5f6",
+            "semantic_region_indices": [],
+            "status": "ABSTAINED",
+            "structure_run_id": "synthetic-DC010"
+          }
+        ],
+        "family": "incomplete_chain",
+        "id": "DC010",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [
+          {
+            "competing_labels": [],
+            "detail_sha256": "41704d52bc4cfbc8492bf400ae046c906fa8cb2df7f1e4e9fce61b97753ab7de",
+            "disposition": "CONTEXT_OBSERVATION",
+            "evidence_line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "line_refs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "page": 1,
+            "raw_block_ordinals": [],
+            "raw_run_id": "raw-DC011",
+            "raw_sha256": "a8696366c78c125cee671263e976acd72ad832cdbc9881593dce3f03c9776602",
+            "reason": "CAPTION_BLOCK_CONTEXT",
+            "record_sha256": "3029f8e7589762b5c1052b1f5d1d8ca52c7a2111338c30cfee74c6cb7ee55e31",
+            "semantic_region_indices": [],
+            "status": "OBSERVED",
+            "structure_run_id": "synthetic-DC011"
+          }
+        ],
+        "family": "caption_prefix",
+        "id": "DC011",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "abstentions": [],
+        "family": "inline",
+        "id": "DC012",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      }
+    ],
+    "scope": "synthetic-only context detector; no corpus prototype run",
+    "stage_sha256": "18eb3a15a5d68191eb0a6b5c6ddfe7060cecb9e1c0122dc32a26d95c8ce1fd3f"
+  },
+  "gate": {
+    "context_sha256": "3ce14da79f3e5f26852e073fb38d0d3a903661a607475079a877a25546ad3d2d",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T14:16:15.7259966Z SHA256 digest of uploaded artifact zip is 17d16aabd1798bbb4e4bd3e822ee8f931b18674425f3384c16acc3cfd5109941",
+      "2026-12-11T14:16:16.1445627Z Artifact rev04e05d-evidence.zip successfully finalized. Artifact ID 16530146181",
+      "2026-12-11T14:16:16.1447070Z Artifact rev04e05d-evidence has been successfully uploaded! Final size is 98417 bytes. Artifact ID is 16530146181"
+    ],
+    "corpus": [
+      "2026-12-11T14:16:25.5656185Z SHA256 digest of uploaded artifact zip is c5794331f87c53f7cff72b74dc159dc9b32e9ccc236b9ffd7d070d8eeef15829",
+      "2026-12-11T14:16:25.9225724Z Artifact rev04e05d-corpus-report.zip successfully finalized. Artifact ID 16529603438",
+      "2026-12-11T14:16:25.9226466Z Artifact rev04e05d-corpus-report has been successfully uploaded! Final size is 10552 bytes. Artifact ID is 16529603438"
+    ]
+  },
+  "new_tests": 12,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "prototype_real_corpus_executed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05E preparation and reference adjudication; approved actual-corpus evaluation blocked until independent review"
+}
