@@ -1,0 +1,2 @@
+# REV-04E-05L structured table export
+Machine-readable source-first JSON. Preserve original pieces and glyph geometry; no scientific string reconstruction or normalization. Explicit review-only status, header/group span hypotheses and ledger ownership. Reuse one verified snapshot, validate source replay; local source export only, CI logs hashes and counts, not article text. Existing K and legacy behavior unchanged. No default promotion or independent reference approval.
