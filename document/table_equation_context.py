@@ -82,6 +82,9 @@ def reconcile_table_equations(document,raw_pages,configuration,evidence):
     return _reconcile_verified(document,raw_pages,evidence.verify(document,raw_pages,configuration,_snapshot=True))
 
 def _reconcile_verified(document,raw_pages,snap):
+    return _reconcile_with_tables(document,raw_pages,snap)[0]
+
+def _reconcile_with_tables(document,raw_pages,snap):
     records={p.number:(p,r,s) for p,r,s in zip(raw_pages,snap.pages,snap.manifest['page_sha256'],strict=True)}
     legacy=_extract_verified(document,raw_pages,snap)
     prototype=_assess_verified(document,raw_pages,snap)
@@ -93,4 +96,4 @@ def _reconcile_verified(document,raw_pages,snap):
         serialized=_encode(t,raw,record)
         tables.append((digest(serialized),json.loads(serialized)))
     decisions=tuple(_decision(i,o,legacy,tables) for i,o in enumerate(prototype.candidates))
-    return ReconciliationReport(legacy,prototype,decisions,tuple(sha for sha,_ in tables))
+    return ReconciliationReport(legacy,prototype,decisions,tuple(sha for sha,_ in tables)),tuple(tables)
