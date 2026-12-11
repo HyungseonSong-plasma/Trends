@@ -87,11 +87,16 @@ def _label_near(body,label):
     return 0<=gap<=6*h and vertical<=0.75*h
 
 
-def _page(document,raw,record,sha):
+def _page(document,raw,record,sha,*,lines=None,diagnostics=None):
+    def note(reason,chain,options=()):
+        if diagnostics is not None:
+            diagnostics.append((reason,tuple(l.ref for l in chain),tuple(l.ref for l in options),
+                                tuple(_LABEL.fullmatch(l.text.strip())[1] for l in options if _LABEL.fullmatch(l.text.strip()))))
     if raw.geometry.rotation!=0:
         return ()
     x0,y0,x1,y1=raw.geometry.cropbox
-    lines=tuple(_lines(record['detail'],x1-x0,y1-y0))
+    if lines is None:
+        lines=tuple(_lines(record['detail'],x1-x0,y1-y0))
     regions=[r for r in record['semantic']['regions'] if r['kind'] in ('table','figure')]
     eligible=tuple(l for l in lines if not any(valid_bbox(r['bbox']) and _intersection(l.bbox,r['bbox'])>0 for r in regions))
     labels=[l for l in eligible if _LABEL.fullmatch(l.text.strip())]
@@ -111,6 +116,7 @@ def _page(document,raw,record,sha):
                 break
             chain.append(options[0])
         if _open(chain[-1]):
+            note('INCOMPLETE_CHAIN',chain,options)
             continue
         chains.append(tuple(chain))
     # Count all plausible connections, not just the closest label. Shared
@@ -121,7 +127,12 @@ def _page(document,raw,record,sha):
     proposals=list(fixed)
     for chain,options in zip(chains,links,strict=True):
         if any(line_use[l.ref]!=1 for l in chain):
+            note('SHARED_BODY',chain,options)
             continue
+        if len(options)>1:
+            note('COMPETING_LABELS',chain,options)
+        elif len(options)==1 and label_use[options[0].ref]!=1:
+            note('SHARED_LABEL',chain,options)
         if len(options)==1 and label_use[options[0].ref]==1:
             label=options[0]
             proposals.append((chain,label,_LABEL.fullmatch(label.text.strip())[1],
@@ -133,6 +144,7 @@ def _page(document,raw,record,sha):
     for chain,label,value,reason in proposals:
         group=(*chain,*((label,) if label else ()))
         if any(used[l.ref]!=1 for l in group):
+            note('SHARED_PROPOSAL',group)
             continue
         parts=tuple(EquationLinePart(l.ref,
             'LABEL' if l is label else 'BODY_WITH_LABEL' if reason=='same_line_numbered_math' else 'BODY',
