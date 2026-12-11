@@ -1,6 +1,7 @@
 """Static architecture checks for the installed root-layout product, not legacy profiles."""
 import ast
 import sys
+import tomllib
 from pathlib import Path
 from architecture import imports, module_name
 
@@ -25,6 +26,14 @@ DEVELOPMENT = {'verification', 'quality', 'code_quality', 'tests'}
 def inspect(root: Path) -> dict:
     root = root.resolve()
     errors = []
+    # The packaging declaration is an independent source of product scope.
+    try:
+        config = tomllib.loads((root / 'pyproject.toml').read_text(encoding='utf-8'))
+        setuptools = config['tool']['setuptools']
+        if set(setuptools['packages']['find']['include']) != set(PUBLIC) or setuptools['py-modules'] != ['cli']:
+            errors.append('Packaging scope differs from registered product modules')
+    except (OSError, KeyError, TypeError, ValueError):
+        errors.append('Missing or invalid packaging declaration')
     product = [root / 'cli.py']
     for layer in PUBLIC:
         directory = root / layer

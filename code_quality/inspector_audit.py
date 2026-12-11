@@ -15,6 +15,12 @@ def audit(root, registry):
     declared = [r['path'] for r in registry['inspectors']] + registry['self_tests']
     if len(declared) != len(set(declared)):
         raise ValueError('Duplicate inventory path')
+    for name in declared:
+        p = Path(name)
+        if p.is_absolute() or '..' in p.parts or p.suffix != '.py':
+            raise ValueError('Unsafe inventory path')
+        if any(q.is_symlink() for q in ((quality / p), *(quality / p).parents) if q.is_relative_to(quality)):
+            raise ValueError('Symlink inventory path')
     actual = {p.relative_to(quality).as_posix() for p in quality.rglob('*.py')}
     expected = set(declared)
     missing, unknown = sorted(expected-actual), sorted(actual-expected)

@@ -19,6 +19,7 @@ class InspectorAuditTests(unittest.TestCase):
         self.write('document/evidence.py','')
         self.write('document/validation.py','')
         self.write('cli.py','from document.contracts import X\n')
+        self.write('pyproject.toml','[tool.setuptools]\npy-modules = ["cli"]\n[tool.setuptools.packages.find]\ninclude = ["collection", "core", "reader", "document", "storage"]\n')
         for n in CANDIDATES:
             self.write('verification/'+n+'.py','')
     def write(self,path,source):
@@ -69,3 +70,17 @@ class InspectorAuditTests(unittest.TestCase):
         self.assertEqual(r['inventory_status'],'FAIL')
         self.assertEqual(r['missing'],['old.py'])
         self.assertEqual(r['unknown'],['new.py'])
+    def test_packaging_scope_drift(self):
+        self.write('pyproject.toml','[tool.setuptools]\npy-modules = ["cli","extra"]\n[tool.setuptools.packages.find]\ninclude = ["collection","core","reader","document","storage"]\n')
+        self.assertIn('Packaging scope differs',self.errors())
+    def test_missing_packaging_declaration(self):
+        (self.root/'pyproject.toml').unlink()
+        self.assertIn('Missing or invalid packaging declaration',self.errors())
+    def test_unsafe_test_inventory_path(self):
+        with self.assertRaises(ValueError):
+            audit(self.root,{'schema_version':'1.0','inspectors':[],'self_tests':['../cli.py']})
+    def test_symlink_test_inventory_path(self):
+        self.write('code_quality/test_real.py','')
+        (self.root/'code_quality/test_alias.py').symlink_to(self.root/'code_quality/test_real.py')
+        with self.assertRaises(ValueError):
+            audit(self.root,{'schema_version':'1.0','inspectors':[],'self_tests':['test_alias.py']})
