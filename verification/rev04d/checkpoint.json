@@ -1,13 +1,46 @@
 {
   "revision": "REV-04D",
   "baseline_commit": "082ab4d2b0fee7037d48c80c7b32653b7a747fbf",
-  "implementation": "IMPLEMENTED_PENDING_VERIFICATION",
-  "synthetic_tests": "NOT_EXECUTED",
-  "product_regression": "NOT_EXECUTED",
-  "corpus": "NOT_EXECUTED",
+  "verified_commit": "51804a50d94bb139e500d7bb292c68288c11be10",
+  "implementation": "PASS_SCOPED",
+  "synthetic_tests": {
+    "status": "PASS",
+    "count": 9
+  },
+  "product_regression": {
+    "status": "PASS",
+    "count": 193
+  },
+  "reader_candidate": {
+    "status": "PASS",
+    "count": 23
+  },
+  "corpus": {
+    "status": "PASS_SCOPED",
+    "papers": 7,
+    "pages": 170,
+    "equations": 38,
+    "tables": 11,
+    "figures": 32,
+    "object_hash_matches": 21,
+    "source_hash_matches": 7,
+    "cross_kind_overlaps": 0,
+    "pairwise_oracle": "PASS",
+    "repeat_hash_matches": 7
+  },
+  "run_id": 48708858833,
+  "artifact_id": 16484503062,
+  "artifact_sha256": "dd8246a2c9f63e5fc4e1929c8e5764dc736d0ee3f5f3ba180d2b5acb7cb98ed3",
+  "comparison_run_id": 48708668452,
+  "first_run": {
+    "id": 48708524897,
+    "status": "FAIL",
+    "reason": "Missing original PDF fixture; new tests 7/7 passed"
+  },
   "fresh_holdout": "NOT_ACQUIRED",
   "semantic_precision": "NOT_EVALUATED",
   "resource_budgets": "UNDEFINED",
   "quality_gate": "NOT_EVALUATED",
-  "roadmap_status": "REV-04 remains NEXT"
+  "roadmap_status": "REV-04 remains NEXT",
+  "next": "Acquire and annotate difficult cases and fresh holdout; retain all original RI acceptance criteria"
 }

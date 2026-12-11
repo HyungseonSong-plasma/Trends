@@ -1,0 +1,78 @@
+{
+  "source": "GitHub Actions job 149726807371 stdout summary",
+  "verified_commit": "51804a50d94bb139e500d7bb292c68288c11be10",
+  "rows": [
+    {
+      "id": "P001",
+      "pages": 16,
+      "frozen_comparison": "PASS",
+      "equations": 5,
+      "tables": 0,
+      "figures": 0,
+      "overlaps": {},
+      "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7"
+    },
+    {
+      "id": "P002",
+      "pages": 22,
+      "frozen_comparison": "PASS",
+      "equations": 5,
+      "tables": 3,
+      "figures": 0,
+      "overlaps": {},
+      "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe"
+    },
+    {
+      "id": "P003",
+      "pages": 31,
+      "frozen_comparison": "PASS",
+      "equations": 2,
+      "tables": 1,
+      "figures": 0,
+      "overlaps": {},
+      "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814"
+    },
+    {
+      "id": "P004",
+      "pages": 31,
+      "frozen_comparison": "PASS",
+      "equations": 9,
+      "tables": 1,
+      "figures": 6,
+      "overlaps": {},
+      "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63"
+    },
+    {
+      "id": "P005",
+      "pages": 17,
+      "frozen_comparison": "PASS",
+      "equations": 0,
+      "tables": 3,
+      "figures": 10,
+      "overlaps": {},
+      "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d"
+    },
+    {
+      "id": "P006",
+      "pages": 45,
+      "frozen_comparison": "PASS",
+      "equations": 4,
+      "tables": 0,
+      "figures": 9,
+      "overlaps": {},
+      "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af"
+    },
+    {
+      "id": "P007",
+      "pages": 8,
+      "frozen_comparison": "PASS",
+      "equations": 13,
+      "tables": 3,
+      "figures": 7,
+      "overlaps": {},
+      "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46"
+    }
+  ],
+  "repeat_summary_exact": true,
+  "comparison_run": 48708668452
+}
