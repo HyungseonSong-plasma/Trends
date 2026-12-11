@@ -67,7 +67,7 @@ def run(root,out):
     # Fixed trusted command set. Exact case IDs are recorded, not inferred from counts.
     specs=[
       ('inspector_tests', [py,'-B','-c',_CHILD,json.dumps(['discover',['code_quality/tests']]),str(out/'inspector_tests.json')], 'inspector_tests.json', 165),
-      ('product_tests',[py,'-B','-c',_CHILD,json.dumps(['discover',['tests']]),str(out/'product_tests.json')],'product_tests.json',297),
+      ('product_tests',[py,'-B','-c',_CHILD,json.dumps(['discover',['tests']]),str(out/'product_tests.json')],'product_tests.json',301),
       ('reader_tests',[py,'-B','-c',_CHILD,json.dumps(['modules',READER]),str(out/'reader_tests.json')],'reader_tests.json',23),
       ('inventory',[py,'-B','code_quality/inspector_audit.py','.', '--output',str(out/'audit.json')],None,None),
       ('policy',[py,'-B','code_quality/quality_specification.py','.'],None,None),
