@@ -22,7 +22,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m pip install . -r requirements-verification.txt
+      - name: Install from separate tracked-source copy
+        run: |
+          mkdir -p "$RUNNER_TEMP/cq05d-build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/cq05d-build"
+          python -m pip install "$RUNNER_TEMP/cq05d-build" -r requirements-verification.txt
       - name: Frozen trusted regression fixture
         run: |
           mkdir -p sample_workspace/sources/p001

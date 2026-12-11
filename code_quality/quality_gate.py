@@ -20,7 +20,8 @@ def checkout_snapshot(root):
     need(bool(names) and len(names)==len(set(names)),'Invalid tracked source inventory')
     untracked=subprocess.run(['git','ls-files','--others','--exclude-standard','-z'],cwd=root,capture_output=True,check=True)
     extra=[x.decode('utf-8') for x in untracked.stdout.split(b'\x00') if x]
-    need(not any(x.endswith('.py') or x.startswith(('code_quality/','knowledgeGraph/quality/')) for x in extra),'Untracked inspection input')
+    unexpected=[x for x in extra if x.endswith('.py') or x.startswith(('code_quality/','knowledgeGraph/quality/'))]
+    need(not unexpected,'Untracked inspection input: '+', '.join(unexpected))
     return head,[artifact(root,n) for n in sorted(names)]
 
 def verify_bundle_pin(root,pin):
