@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-05D",
+  "required_count": 42,
+  "required": "all frozen A 20, C 10, D 12 cases; D reason codes when specified",
+  "scope": "synthetic-only; no real corpus prototype inference or approval"
+}

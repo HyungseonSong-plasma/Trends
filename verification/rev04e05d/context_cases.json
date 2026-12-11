@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-05D",
+  "frame": {
+    "width": 800,
+    "height": 400,
+    "rotation": 0
+  },
+  "cases": [
+    {
+      "id": "DC001",
+      "family": "table_shifted",
+      "blocks": [
+        [
+          {
+            "text": "Table 4: Measured rates",
+            "bbox": [
+              400,
+              30,
+              740,
+              42
+            ]
+          }
+        ],
+        [
+          {
+            "text": "u = v (41)",
+            "bbox": [
+              410,
+              58,
+              550,
+              70
+            ]
+          },
+          {
+            "text": "x = y (42)",
+            "bbox": [
+              410,
+              76,
+              550,
+              88
+            ]
+          }
+        ],
+        [
+          {
+            "text": "1.25",
+            "bbox": [
+              620,
+              58,
+              670,
+              70
+            ]
+          },
+          {
+            "text": "2.50",
+            "bbox": [
+              620,
+              76,
+              670,
+              88
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "ALIGNED_TABLE_ROWS"
+      ]
+    },
+    {
+      "id": "DC002",
+      "family": "equation_after_table",
+      "blocks": [
+        [
+          {
+            "text": "Table 4: Measured rates",
+            "bbox": [
+              400,
+              30,
+              740,
+              42
+            ]
+          }
+        ],
+        [
+          {
+            "text": "u = v (41)",
+            "bbox": [
+              410,
+              58,
+              550,
+              70
+            ]
+          },
+          {
+            "text": "x = y (42)",
+            "bbox": [
+              410,
+              76,
+              550,
+              88
+            ]
+          }
+        ],
+        [
+          {
+            "text": "1.25",
+            "bbox": [
+              620,
+              58,
+              670,
+              70
+            ]
+          },
+          {
+            "text": "2.50",
+            "bbox": [
+              620,
+              76,
+              670,
+              88
+            ]
+          }
+        ],
+        [
+          {
+            "text": "z = q (43)",
+            "bbox": [
+              410,
+              140,
+              700,
+              152
+            ]
+          }
+        ]
+      ],
+      "expected": [
+        {
+          "label": "43",
+          "lines": [
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "required_reasons": [
+        "ALIGNED_TABLE_ROWS"
+      ]
+    },
+    {
+      "id": "DC003",
+      "family": "caption_continuation",
+      "blocks": [
+        [
+          {
+            "text": "Figure 3: Results",
+            "bbox": [
+              80,
+              40,
+              310,
+              52
+            ]
+          },
+          {
+            "text": "u = v (44)",
+            "bbox": [
+              90,
+              56,
+              260,
+              68
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "CAPTION_BLOCK_CONTEXT"
+      ]
+    },
+    {
+      "id": "DC004",
+      "family": "separate_caption",
+      "blocks": [
+        [
+          {
+            "text": "Figure 3: Results",
+            "bbox": [
+              80,
+              40,
+              310,
+              52
+            ]
+          }
+        ],
+        [
+          {
+            "text": "u = v (45)",
+            "bbox": [
+              90,
+              100,
+              260,
+              112
+            ]
+          }
+        ]
+      ],
+      "expected": [
+        {
+          "label": "45",
+          "lines": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DC005",
+      "family": "single_numeric_neighbor",
+      "blocks": [
+        [
+          {
+            "text": "Table 8: Other values",
+            "bbox": [
+              80,
+              20,
+              320,
+              32
+            ]
+          }
+        ],
+        [
+          {
+            "text": "u = v (46)",
+            "bbox": [
+              90,
+              56,
+              220,
+              68
+            ]
+          }
+        ],
+        [
+          {
+            "text": "2.0",
+            "bbox": [
+              260,
+              56,
+              300,
+              68
+            ]
+          }
+        ]
+      ],
+      "expected": [
+        {
+          "label": "46",
+          "lines": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DC006",
+      "family": "unanchored_parallel_equations",
+      "blocks": [
+        [
+          {
+            "text": "u = v (47)",
+            "bbox": [
+              90,
+              56,
+              220,
+              68
+            ]
+          },
+          {
+            "text": "x = y (48)",
+            "bbox": [
+              90,
+              76,
+              220,
+              88
+            ]
+          }
+        ],
+        [
+          {
+            "text": "2.0",
+            "bbox": [
+              260,
+              56,
+              300,
+              68
+            ]
+          },
+          {
+            "text": "3.0",
+            "bbox": [
+              260,
+              76,
+              300,
+              88
+            ]
+          }
+        ]
+      ],
+      "expected": [
+        {
+          "label": "47",
+          "lines": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "label": "48",
+          "lines": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DC007",
+      "family": "other_column",
+      "blocks": [
+        [
+          {
+            "text": "Table 9: Measured rates",
+            "bbox": [
+              40,
+              20,
+              310,
+              32
+            ]
+          }
+        ],
+        [
+          {
+            "text": "u = v (49)",
+            "bbox": [
+              50,
+              50,
+              180,
+              62
+            ]
+          },
+          {
+            "text": "x = y (50)",
+            "bbox": [
+              50,
+              70,
+              180,
+              82
+            ]
+          }
+        ],
+        [
+          {
+            "text": "2.0",
+            "bbox": [
+              230,
+              50,
+              270,
+              62
+            ]
+          },
+          {
+            "text": "3.0",
+            "bbox": [
+              230,
+              70,
+              270,
+              82
+            ]
+          }
+        ],
+        [
+          {
+            "text": "z = q (51)",
+            "bbox": [
+              450,
+              50,
+              710,
+              62
+            ]
+          }
+        ]
+      ],
+      "expected": [
+        {
+          "label": "51",
+          "lines": [
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "required_reasons": [
+        "ALIGNED_TABLE_ROWS"
+      ]
+    },
+    {
+      "id": "DC008",
+      "family": "competing_labels",
+      "blocks": [
+        [
+          {
+            "text": "u = v",
+            "bbox": [
+              100,
+              100,
+              200,
+              112
+            ]
+          }
+        ],
+        [
+          {
+            "text": "(52a)",
+            "bbox": [
+              240,
+              98,
+              270,
+              110
+            ]
+          }
+        ],
+        [
+          {
+            "text": "(52b)",
+            "bbox": [
+              240,
+              104,
+              270,
+              116
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "COMPETING_LABELS"
+      ]
+    },
+    {
+      "id": "DC009",
+      "family": "shared_label",
+      "blocks": [
+        [
+          {
+            "text": "u = v",
+            "bbox": [
+              100,
+              100,
+              200,
+              112
+            ]
+          }
+        ],
+        [
+          {
+            "text": "x = y",
+            "bbox": [
+              100,
+              108,
+              200,
+              120
+            ]
+          }
+        ],
+        [
+          {
+            "text": "(53)",
+            "bbox": [
+              240,
+              104,
+              270,
+              116
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "SHARED_LABEL"
+      ]
+    },
+    {
+      "id": "DC010",
+      "family": "incomplete_chain",
+      "blocks": [
+        [
+          {
+            "text": "u = v +",
+            "bbox": [
+              100,
+              100,
+              200,
+              112
+            ]
+          }
+        ],
+        [
+          {
+            "text": "(54)",
+            "bbox": [
+              240,
+              100,
+              270,
+              112
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "INCOMPLETE_CHAIN"
+      ]
+    },
+    {
+      "id": "DC011",
+      "family": "caption_prefix",
+      "blocks": [
+        [
+          {
+            "text": "Fig. 5: u = v (55)",
+            "bbox": [
+              80,
+              40,
+              310,
+              52
+            ]
+          }
+        ]
+      ],
+      "expected": [],
+      "required_reasons": [
+        "CAPTION_BLOCK_CONTEXT"
+      ]
+    },
+    {
+      "id": "DC012",
+      "family": "inline",
+      "blocks": [
+        [
+          {
+            "text": "For u = v, the measured value is used (56)",
+            "bbox": [
+              80,
+              40,
+              310,
+              52
+            ]
+          }
+        ]
+      ],
+      "expected": []
+    }
+  ]
+}
