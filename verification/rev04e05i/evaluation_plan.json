@@ -1,0 +1,19 @@
+{
+  "revision": "REV-04E-05I",
+  "scope": "review-only, exposed development corpus, not independent acceptance",
+  "rule": "Preserve alternative grid rows exactly. Support envelope is union of anchor, alternative and other unknown grids sharing at least one alternative fragment, excluding other typed regions. Only consider unused fragments contained within envelope. Recover outer rows using first-column start alignment and vertical center, require each column has a start-aligned fragment and additional same-column pieces only if uniquely owned; reject ambiguous ownership, overlapping row bands, typed region conflict. No inference of missing cell values, no automatic header/section spanning. Preserve unassigned fragments explicitly. Reuse existing native glyph mapping and source references. Compare fragment/glyph counts, recovered row count, geometry, prior reaction boxes, and local visual review separately. No runtime reference input, no default changes.",
+  "thresholds": {
+    "x_start_tolerance_height": 0.5,
+    "y_center_tolerance_height": 0.5
+  },
+  "visual_observation": {
+    "paper": "P002",
+    "page": 6,
+    "data_rows": 22,
+    "body_columns": 5,
+    "header_text_groups": 4,
+    "section_headings": 6,
+    "review": "same assistant visual inspection, not independent; no cell-level oracle"
+  },
+  "limits": "Source exposure before design; synthetic test geometry authored with implementation, no post-run adjustment without new revision. No automatic promotion, header spans, chemical semantics, numerical interpretation or new papers."
+}
