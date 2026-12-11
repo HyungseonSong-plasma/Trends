@@ -1,0 +1,10 @@
+{
+  "revision": "REV-04E-05P",
+  "scope": "Read-only failure trace; no detector change or tuning",
+  "targets": {
+    "missed": 17,
+    "unmatched": 11
+  },
+  "protocol": "Replay full O diagnostic exactly; compare stored JSON; for each residual reference inspect source native line glyph centers in unchanged approximate draft box, O literal label decision (match by exact label and intersecting label line), per-line geometry/eligibility/context/lexical/graph reachability, union blockers, label-like punctuation fragments and existing candidate intersection. For unmatched candidates trace glyph refs, draft overlaps, best IoU, same-label and source containment, O conflicting proposals and counterfactual replacing only unique conflicting candidate for localization diagnostics (no promotion). No reference coordinates used in runtime detector. Report no text except short literal label-like fragments. All metrics unchanged; independent adjudication pending.",
+  "limits": "Draft geometry and same-author exposure; line center membership is not true equation membership. Counterfactual replacement is not an approved policy. No new papers, default change or main merge."
+}

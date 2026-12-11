@@ -1,0 +1,2 @@
+# REV-04E-05P residual equation failure analysis
+Freeze all 17 missed and 11 unmatched identities from O. Replay unchanged detector outputs. Distinguish missing literal label, window clipping, connectivity, lexical/context exclusion, union blockers and existing conflicts; measure overlaps rather than assert causes. Inspect competing source hypotheses, not merely expand a window. No detector tuning, reference correction, promotion or independent acceptance. Record next corrective design based on observed failure classes.
