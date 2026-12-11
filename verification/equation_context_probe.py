@@ -38,7 +38,9 @@ def run():
                 for o in c_out:
                     exact=all([g.ref for g in p.glyphs]==[(p.line_ref[0],p.line_ref[1],0,i) for i in range(len(case['blocks'][p.line_ref[0]][p.line_ref[1]]['text']))] and p.text==case['blocks'][p.line_ref[0]][p.line_ref[1]]['text'] for p in o.parts)
                     c_observed.append({'label':o.label,'lines':[p.line_ref for p in o.parts],'status':o.status,'bbox':o.bbox,'exact_glyph_coverage':exact,'parts':[{'line_ref':p.line_ref,'role':p.role,'raw_ordinal_options':p.raw_ordinal_options} for p in o.parts]})
-                need(canonical(c_observed)==canonical(prior_rows[case['id']]['observed']),'C API output drift')
+                # Compare decoded JSON values, preserving numeric equality (65 and 65.0).
+                actual=json.loads(canonical(c_observed));expected=prior_rows[case['id']]['observed']
+                need(actual==expected,f"C API output drift {case['id']}: {actual!r} != {expected!r}")
                 c_api_matches+=1
             report=assess_grouped_equations(*args);out=report.candidates
             need(report==assess_grouped_equations(*args) and before==source(),'Source mutation or nondeterminism')
