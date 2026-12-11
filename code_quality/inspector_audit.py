@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from architecture_current import inspect
 
-REGISTRY = 'knowledgeGraph/quality/cq_rev05a/inspector_inventory.json'
+REGISTRY = 'knowledgeGraph/quality/cq_rev05b/inspector_inventory.json'
 
 def audit(root, registry):
     root = root.resolve()
