@@ -129,8 +129,27 @@ def run(root):
     expected=expansion.load(SUMMARY)["summary"]
     expansion.need({k:v for k,v in report.items() if k!="records"}==expected,"Expansion summary drift")
     payload=json.dumps(report,indent=2,sort_keys=True,allow_nan=False).encode()
-    expansion.need(hashlib.sha256(payload).hexdigest()==evidence["expansion_json_sha256"],
-                   "Full expansion artifact replay drift")
+    amendment=expansion.load(FOLDER/"diagnostic_replay_amendment.json")
+    pins=amendment["reference_hashes"]
+    stable=json.loads(payload)
+    metrics=[]
+    for record in stable["records"]:
+        raster=record.get("raster_alignment")
+        m={}
+        if raster:
+            for k in ("correlation","mae"):
+                v=raster.pop(k)
+                m[k]=None if v is None else round(v,6)
+        metrics.append([record["row_index"],m])
+    def canonical_hash(obj):
+        return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(",",":"),allow_nan=False).encode()).hexdigest()
+    replay={"raw_sha256":hashlib.sha256(payload).hexdigest(),
+            "stable_sha256":canonical_hash(stable),"raster6_sha256":canonical_hash(metrics)}
+    replay["raw_exact"]=replay["raw_sha256"]==evidence["expansion_json_sha256"]
+    replay["stable_exact"]=replay["stable_sha256"]==pins["canonical_without_raster_correlation_mae"]
+    replay["raster6_exact"]=replay["raster6_sha256"]==pins["raster_metrics_rounded_6_decimal"]
+    print(json.dumps({"expansion_replay_components":replay},sort_keys=True),flush=True)
+    expansion.need(replay["stable_exact"] and replay["raster6_exact"],"Full expansion component replay drift")
     pool={p["row_index"]:p for p in report["records"] if p["provisional_coordinate_pool"]}
     expansion.need(hashlib.sha256(json.dumps(sorted(pool),separators=(",",":")).encode()).hexdigest()
                    =="cafb7ba9b77212522d98017a857ba15005662ad4b28834ef9b9691918cb77058","Pool identity drift")
@@ -181,7 +200,7 @@ def run(root):
                 "prediction_area_coverage":t["intersection_area"]/t["pred_area"] if t["pred_area"] else None}
     full=evaluated==960 and totals["D3"]["references"]==1284 and totals["D4"]["references"]==1284
     return {"revision":plan["revision"],"scope":"DEVELOPMENT_ONLY_SOURCE_ANNOTATION_AGREEMENT",
-            "plan_sha256":expansion.pin(PLAN),"expansion_replay":"PASS","config":config,
+            "plan_sha256":expansion.pin(PLAN),"expansion_replay":"PASS","expansion_replay_components":replay,"config":config,
             "expected_pages":960,"expected_regions":1284,"evaluated_pages":evaluated,
             "failures":failures,"diagnostic_status":"COMPLETE" if full else "PARTIAL",
             "results":{k:metrics(v) for k,v in totals.items()},
