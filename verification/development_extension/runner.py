@@ -48,7 +48,7 @@ def run(root):
         c=pair['train']['config'];need(by_id[c['id']]==c,'Y config drift');old_y_ids.append(c['id'])
         for split,ids in (('train',yp['train']),('exposed_check',yp['exposed_check'])):
             row,_=evaluate(c,[p for p in old if p.paper in ids],old_refs,prepared,split)
-            need(all(row[k]==v for k,v in pair[split].items()),'Y replay drift')
+            need(all(json.loads(json.dumps(row[k]))==v for k,v in pair[split].items()),'Y replay drift')
     need(len(fixed_ids)==3 and len(old_y_ids)==2,'Control count drift')
     # No prior recovered reference may disappear compared with the old precision-priority rule.
     guard=next(s for s in y['shortlist'] if s['train']['config']['id']==263)
