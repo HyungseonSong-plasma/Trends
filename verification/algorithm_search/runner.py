@@ -14,14 +14,14 @@ def init(pages,refs,train,check):
     global _STATE
     _STATE=pages,refs,train,check
 
-def evaluate(task):
+def evaluate(task,*,generator=generate):
     c,split=task;pages,refs,train,check=_STATE;ids=train if split=='train' else check
     total={'discovery':Counter(),'safe_additive':Counter(),'baseline':Counter()}
     per={};work=0;start=time.perf_counter();lost=[];recovered=[]
     for page in pages:
         if page.paper not in ids:continue
         reference=refs[page.paper,page.page]
-        proposals,w=generate(page,c);work+=w
+        proposals,w=generator(page,c);work+=w
         def candidate(p):return {'object_id':f'{page.paper}-{page.page}-search-'+','.join(map(str,p[0])),'bbox':normalize(p[1],page.width,page.height)}
         baseline=[{'object_id':i,'bbox':b} for i,b in page.baseline]
         before=match(reference,baseline);after=match(reference,baseline+[candidate(p) for p in additions(page,proposals)])
