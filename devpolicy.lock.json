@@ -1,0 +1,10 @@
+{
+  "commit": "88ebed51aa519529e12c35010366d4cff59226f8",
+  "mode": "CANDIDATE",
+  "package_sha256": "c32e63782de6cf2ba1509af863841d809c5aa5a0d41da825e009625143f1451f",
+  "product_tests": 193,
+  "profile": "trends",
+  "repository": "HyungseonSong-plasma/devpolicy",
+  "schema_version": "1.0",
+  "version": "0.6.0"
+}

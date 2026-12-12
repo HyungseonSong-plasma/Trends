@@ -1,0 +1,14 @@
+# Managed by devpolicy; detach refuses modified files.
+name: DevPolicy
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    uses: HyungseonSong-plasma/devpolicy/.github/workflows/project-verification.yml@88ebed51aa519529e12c35010366d4cff59226f8
+    with:
+      devpolicy_commit: 88ebed51aa519529e12c35010366d4cff59226f8
