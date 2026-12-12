@@ -1,0 +1,15 @@
+{
+  "revision": "REV-04E-05Z-R1D2-DEVELOPMENT-DIAGNOSTIC",
+  "owner_decision": "APPROVED",
+  "owner_reply": "승인",
+  "date": "2026-12-12",
+  "approved_proposal_commit": "55adc5b261774b36e41801217c27d9400edfe238",
+  "scope": "Ephemeral development-only D3/D4 frozen baseline diagnostic on provisional 960-page official training pool; agreement with upstream Formula layout annotations only.",
+  "constraints": [
+    "No raw PDF/images/text/source annotation export; aggregate derived metrics and provenance only.",
+    "No detector tuning, holdout/test split, ML, product runtime/default change or benchmark adoption.",
+    "Exact source rights/version and independent annotation adjudication remain unresolved; owner approval is not a third-party rights determination."
+  ],
+  "formal_benchmark": "BLOCKED",
+  "detector_evaluation": "NOT_EVALUATED"
+}

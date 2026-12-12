@@ -1,0 +1,62 @@
+name: REV-04E-05Z-R1D2 source rights metadata preflight
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/rights.py'
+      - 'verification/rev04e05z_r1d2/rights_preflight_plan.json'
+      - '.github/workflows/rev04e05z-r1d2-rights.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect existing product and frozen evidence
+        run: |
+          git diff --exit-code c6bfb43e4fe5d4b0db33f9ffad53defedb07846c HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d1 verification/rev04e05z_d2 verification/rev04e05z_d3 verification/rev04e05z_d4
+      - name: Verify license classification and identity handling
+        run: |
+          python - <<'PY'
+          from verification.doclaynet_pilot.rights import parse, classify
+          assert classify('https://creativecommons.org/licenses/by/4.0/')=='EXPLICIT_CC_METADATA'
+          assert classify('http://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html')=='ARXIV_DISTRIBUTION_ONLY'
+          assert classify(None)=='UNKNOWN'
+          assert classify('https://example.org/licenses/by/4.0/')=='UNKNOWN'
+          xml=b'<OAI-PMH><GetRecord><record><metadata><arXivRaw><id>1002.0011</id><license>https://creativecommons.org/licenses/by/4.0/</license><version version="v1"><date>2010</date></version></arXivRaw></metadata></record></GetRecord></OAI-PMH>'
+          r=parse(xml,'1002.0011')
+          assert r['rights_decision']=='PENDING' and r['source_pdf_version']=='UNKNOWN'
+          assert r['versions'][0]['version']=='v1'
+          try:
+              parse(xml,'1002.0012')
+          except ValueError:
+              pass
+          else:
+              raise AssertionError('identity mismatch accepted')
+          PY
+      - name: Retrieve bounded official source metadata
+        run: python -B -m verification.doclaynet_pilot.rights --output "$RUNNER_TEMP/rights-preflight.json"
+      - name: Check non-adoption invariants
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'rights-preflight.json').read_text())
+          assert len(r['records'])==30
+          assert all(p['rights_decision']=='PENDING' for p in r['records'])
+          assert r['benchmark_eligibility']=='NOT_EVALUATED' and not r['holdout_access']
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-rights-metadata-preflight
+          path: ${{ runner.temp }}/rights-preflight.json
+          if-no-files-found: error

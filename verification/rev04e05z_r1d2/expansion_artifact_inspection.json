@@ -1,0 +1,56 @@
+{
+  "revision": "REV-04E-05Z-R1D2-EXPANSION",
+  "artifact_id": 16613957319,
+  "zip_sha256": "3fcbdb3d0816ce3e368bc0c5834d1bc1e80223325aeeb321cd53fe72b09dea75",
+  "expansion_json_sha256": "aebd3ec0ec344642c074adf98a8a7f72efa84b3ba3e8d368f5092475624279c3",
+  "verification": "Downloaded artifact; zip SHA matches Actions metadata; independently inspected all 964 JSON records (not independent PDF re-audit).",
+  "records": 964,
+  "duplicate_page_hashes": 0,
+  "duplicate_pdf_hashes": 0,
+  "known_manifest_overlap_rows": 0,
+  "unresolved_arxiv_ids": 0,
+  "excluded": [
+    {
+      "row_index": 36,
+      "original_filename": "1001.4221.pdf",
+      "reasons": [
+        "NO_NATIVE_TEXT",
+        "RASTER_ALIGNMENT_FAILED"
+      ]
+    },
+    {
+      "row_index": 117,
+      "original_filename": "1002.2484.pdf",
+      "reasons": [
+        "RASTER_ALIGNMENT_FAILED"
+      ]
+    },
+    {
+      "row_index": 179,
+      "original_filename": "1002.1124.pdf",
+      "reasons": [
+        "ROTATED_PDF"
+      ]
+    },
+    {
+      "row_index": 615,
+      "original_filename": "1002.4760.pdf",
+      "reasons": [
+        "RASTER_ALIGNMENT_FAILED"
+      ]
+    }
+  ],
+  "excluded_formula_annotations": 0,
+  "provisional_pool": {
+    "pages": 960,
+    "documents": 246,
+    "formula_pages": 398,
+    "formula_regions": 1284,
+    "no_formula_annotation_pages": 562
+  },
+  "complete_corpus_overlap": "UNKNOWN",
+  "rights_review": "PENDING",
+  "independent_annotation_review": "PENDING",
+  "benchmark_eligibility": "NOT_EVALUATED",
+  "detector_evaluation": "NOT_EVALUATED"
+}

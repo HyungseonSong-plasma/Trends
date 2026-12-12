@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05Z-R1D2-REVIEW",
+  "baseline": "a061248a5de6012b88f4bf4c2574f5084c5c284e",
+  "source_evidence": "verification/rev04e05z_r1d2/science_ci_log_evidence.json",
+  "scope": "All 30 pinned pilot pages; all 65 Formula annotations; display/layout formulas only; no detector or holdout access.",
+  "protocol": [
+    "Replay exact verified shard and compare all 30 page, image, annotation hashes and selected indices with CI evidence before preparing review.",
+    "Review pass A: inspect original PDF render without boxes, independently enumerate displayed mathematical regions; record omissions and uncertainty, not inline recall.",
+    "Review pass B: compare the same page with source Formula boxes numbered by upstream annotation index; judge each box MATCH, PARTIAL, WRONG, or UNKNOWN; capture rationale and any missing display region with native PDF bounds.",
+    "Page decisions require explicit reviewer identity, reviewer independence declaration, and assessment of completeness; disagreements or unresolved items remain pending. Do not infer correctness from page raster correlation or use detector predictions as gold.",
+    "Raw renders are generated only in a local review directory on explicit request, never committed or uploaded by CI. CI publishes only blank review manifest and geometry metadata. Source rights and full corpus deduplication remain separate gates."
+  ],
+  "acceptance": "Review packet completeness PASS iff all 30 pages and 65 regions are represented and frozen evidence replay matches. Benchmark eligibility remains NOT_EVALUATED until actual independent adjudication, rights review and corpus overlap checks are complete."
+}

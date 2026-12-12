@@ -1,0 +1,63 @@
+{
+  "revision": "REV-04E-05Z-R1D2-USE-SCOPE",
+  "evidence": {
+    "dataset_card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2",
+    "license": "https://cdla.dev/permissive-1-0/",
+    "sections": [
+      "1.2",
+      "1.10",
+      "1.12",
+      "2.1",
+      "2.3",
+      "3.1",
+      "3.4",
+      "4.1",
+      "6.1",
+      "7.1"
+    ],
+    "metadata_preflight": "verification/rev04e05z_r1d2/rights_and_matching_ci_evidence.json",
+    "identity_closure": "verification/rev04e05z_r1d2/corpus_identity_closure.json"
+  },
+  "findings": {
+    "dataset_declared_license": "CDLA-Permissive-1.0",
+    "declared_computational_use": "PERMITTED_SUBJECT_TO_LICENSE_AND_APPLICABLE_LAW",
+    "third_party_title_and_noninfringement": "NOT_WARRANTED",
+    "individual_source_version": "UNKNOWN",
+    "pilot_license_metadata": {
+      "arxiv_distribution_only": 28,
+      "cc_by_nc_sa_3_0": 1,
+      "cc_by_3_0": 1
+    },
+    "cc_by_candidate": {
+      "arxiv_id": "1001.5157",
+      "pages": 3,
+      "formula_regions": 3,
+      "source_version": "UNKNOWN"
+    }
+  },
+  "scopes": {
+    "synthetic_metrics": "PASS",
+    "metadata_coordinate_feasibility": "PASS",
+    "ephemeral_development_diagnostic": {
+      "status": "PROPOSED_PENDING_OWNER_SCOPE_DECISION",
+      "constraints": [
+        "Use only pinned official training shard, no holdout/test split.",
+        "No raw PDF, images, text, or source annotation export; aggregate derived metrics and provenance only.",
+        "No tuning before frozen baseline comparison, no default promotion.",
+        "Report agreement with upstream Formula regions, not scientific accuracy or independent generalization."
+      ]
+    },
+    "formal_benchmark": {
+      "status": "BLOCKED",
+      "reasons": [
+        "Exact source rights/version pending",
+        "Independent annotation adjudication pending",
+        "Alternate-identifier near-duplicate overlap unknown"
+      ]
+    },
+    "redistribution_or_product_adoption": "NOT_APPROVED"
+  },
+  "decision": "Do not silently change the previously frozen benchmark eligibility gate. Dataset-level computational use and formal benchmark adoption are separate decisions.",
+  "detector_evaluation": "NOT_EVALUATED",
+  "holdout_pdf_or_labels_accessed": false
+}

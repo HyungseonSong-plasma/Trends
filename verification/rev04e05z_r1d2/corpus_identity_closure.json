@@ -1,0 +1,126 @@
+{
+  "revision": "REV-04E-05Z-R1D2-IDENTITY-CLOSURE",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "manifests": [
+    {
+      "path": "verification/rev03_03c/corpus_manifest.json",
+      "git_blob_sha": "b67c7d642c7e33ccdd9f0f6da5f454a5c25b99f0",
+      "papers": [
+        {
+          "id": "P001",
+          "source_identity": "2612.01003",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P002",
+          "source_identity": "2305.03674",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P003",
+          "source_identity": "1211.5246",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P004",
+          "source_identity": "2210.16608",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P005",
+          "source_identity": "1604.08753",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P006",
+          "source_identity": "2401.06057",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P007",
+          "source_identity": "2101.09299",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P008",
+          "source_identity": "2205.06443",
+          "resolution": "DOI cross-reference"
+        },
+        {
+          "id": "P009",
+          "source_identity": "2506.21524",
+          "resolution": "filename version-normalized"
+        }
+      ]
+    },
+    {
+      "path": "verification/rev04e05z_d1/manifest.json",
+      "git_blob_sha": "c22a447325771cf94d4b88fa65af96e6258a0c63",
+      "papers": [
+        {
+          "id": "P010",
+          "source_identity": "2304.05968",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P011",
+          "source_identity": "2607.27234",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P012",
+          "source_identity": "1612.07268",
+          "resolution": "filename version-normalized"
+        }
+      ]
+    },
+    {
+      "path": "verification/rev04e05z_g1/manifest.json",
+      "git_blob_sha": "925ec617dd5b82b426fbfec80b37cf1f9bf57774",
+      "papers": [
+        {
+          "id": "P013",
+          "source_identity": "2102.03319",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P014",
+          "source_identity": "2110.14494",
+          "resolution": "filename version-normalized"
+        },
+        {
+          "id": "P015",
+          "source_identity": "1904.13092",
+          "resolution": "filename version-normalized"
+        }
+      ]
+    }
+  ],
+  "p008_cross_reference": {
+    "doi": "10.1088/1361-6595/ac7b45",
+    "arxiv_id": "2205.06443",
+    "evidence": "https://arxiv.org/abs/2205.06443",
+    "scope": "Related DOI metadata only; no PDF/reference read"
+  },
+  "source_artifact": {
+    "id": 16613957319,
+    "zip_sha256": "3fcbdb3d0816ce3e368bc0c5834d1bc1e80223325aeeb321cd53fe72b09dea75",
+    "json_sha256": "aebd3ec0ec344642c074adf98a8a7f72efa84b3ba3e8d368f5092475624279c3"
+  },
+  "comparison": {
+    "existing_ids": 15,
+    "external_ids": 246,
+    "external_rows": 964,
+    "external_prefix_counts": {
+      "1001": 122,
+      "1002": 124
+    },
+    "matches": [],
+    "duplicate_pdf_hashes": 0,
+    "method": "Downloaded artifact verified by SHA256 and compared all canonical arXiv IDs in container; metadata-only"
+  },
+  "known_p001_p015_identity_overlap": "PASS",
+  "other_identity_or_near_duplicate_overlap": "UNKNOWN",
+  "benchmark_eligibility": "NOT_EVALUATED",
+  "holdout_pdf_or_labels_accessed": false
+}

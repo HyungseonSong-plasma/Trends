@@ -1,0 +1,72 @@
+name: REV-04E-05Z-R1D2 full scientific shard feasibility
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/expansion.py'
+      - 'verification/rev04e05z_r1d2/expansion_plan.json'
+      - '.github/workflows/rev04e05z-r1d2-expansion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  expansion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install isolated acquisition dependencies
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Check frozen inputs and original product
+        run: |
+          git diff --exit-code 7731644faa5f76ae0488761fa29c379e7d94f6b3 HEAD -- document reader verification/rev04e05z_r1d2/expansion_plan.json verification/rev04e05z_r1d2/science_pilot_plan.json verification/rev04e05z_r1d2/science_ci_log_evidence.json verification/rev04e05z_r1d2/science_identity_preflight.json verification/rev04e05z_r1d2/annotation_review_pass_b_visual.json verification/doclaynet_pilot/runner.py verification/doclaynet_pilot/science.py verification/rev04e05z_g1 verification/rev04e05z_d1 verification/rev04e05z_d2 verification/rev04e05z_d3 verification/rev04e05z_d4
+          python -B -m unittest verification.doclaynet_pilot.test_pilot -v
+      - name: Test identity normalization and duplicate conflict handling
+        run: |
+          python - <<'PY'
+          from verification.doclaynet_pilot.expansion import canonical_id, duplicate_groups, verify_grouping_examples, PLAN, VISUAL, load
+          assert canonical_id('1002.0011v2.pdf') == '1002.0011'
+          assert canonical_id('not-an-id.pdf') is None
+          rows = [
+              {'row_index': 0, 'page_hash': 'a', 'pdf_sha256': 'x', 'annotation_sha256': 'p'},
+              {'row_index': 1, 'page_hash': 'b', 'pdf_sha256': 'x', 'annotation_sha256': 'q'},
+              {'row_index': 2, 'page_hash': 'a', 'pdf_sha256': 'y', 'annotation_sha256': 'p'},
+              {'row_index': 3, 'page_hash': 'c', 'pdf_sha256': 'z', 'annotation_sha256': 'r'},
+          ]
+          d = duplicate_groups(rows)
+          assert d[0] == {'DUPLICATE_PDF_SHA256', 'DUPLICATE_PAGE_HASH', 'DUPLICATE_ANNOTATION_CONFLICT'}
+          assert d[1] == {'DUPLICATE_PDF_SHA256', 'DUPLICATE_ANNOTATION_CONFLICT'}
+          assert d[2] == {'DUPLICATE_PAGE_HASH'} and not d[3]
+          verify_grouping_examples(load(PLAN), load(VISUAL))
+          PY
+      - name: Verify full pinned training shard
+        run: python -B -m verification.doclaynet_pilot.expansion "$RUNNER_TEMP/expansion-data" --output "$RUNNER_TEMP/expansion.json"
+      - name: Verify coverage and non-adoption invariants
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r = json.loads((Path(os.environ['RUNNER_TEMP'])/'expansion.json').read_text())
+          assert r['all_rows']['pages']==964 and r['all_rows']['formula_pages']==398
+          assert r['pilot_replay']=='PASS' and r['grouping_regression']=='PASS'
+          assert len(r['records'])==964
+          assert [p['row_index'] for p in r['records']]==list(range(964))
+          assert r['provisional_pool']['pages']<=r['coordinate_feasible']['pages']<=964
+          assert all(not p['pool_exclusion_reasons'] for p in r['records'] if p['provisional_coordinate_pool'])
+          assert r['benchmark_eligibility']=='NOT_EVALUATED' and r['detector_evaluation']=='NOT_EVALUATED'
+          assert not r['holdout_access']
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-full-shard-feasibility
+          path: ${{ runner.temp }}/expansion.json
+          if-no-files-found: error

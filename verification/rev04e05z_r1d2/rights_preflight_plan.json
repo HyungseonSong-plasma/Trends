@@ -1,0 +1,26 @@
+{
+  "revision": "REV-04E-05Z-R1D2-RIGHTS-PREFLIGHT",
+  "baseline": "cac38ddd3c6500f4000e9d47f12553b03b4d4614",
+  "scope": "30 pilot source identities only, metadata only; no additional PDF acquisition, no detector or holdout data access.",
+  "source": "verification/rev04e05z_r1d2/science_identity_preflight.json",
+  "endpoint": "https://oaipmh.arxiv.org/oai",
+  "metadata_prefix": "arXivRaw",
+  "request_policy": {
+    "serial": true,
+    "minimum_interval_seconds": 3.5,
+    "timeout_seconds": 20,
+    "stop_on_http": [
+      429,
+      503
+    ],
+    "no_retry_on_rate_limit": true
+  },
+  "classification": {
+    "explicit_cc_license": "Record exact URI and version history; candidate rights evidence, not permission decision.",
+    "nonexclusive": "arXiv distribution permission only; do not infer downstream rights.",
+    "missing_or_unknown": "UNKNOWN",
+    "source_version": "UNKNOWN unless pinned DocLayNet original version can be identified independently; even current CC license does not prove exact source version."
+  },
+  "corpus_inventory": "List tracked manifest/corpus paths at frozen main without reading holdout PDFs, labels or manifests not already reviewed; record metadata inventory gaps only.",
+  "acceptance": "Report each 30 pilot IDs including unqueried/failed items. Never set benchmark eligibility PASS; no raw material redistribution."
+}

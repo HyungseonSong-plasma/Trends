@@ -1,0 +1,87 @@
+{
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "c594cc0b1c323fa632cbcac85c042116e0598d2a",
+  "run_id": 48971802434,
+  "job_id": 150624074617,
+  "artifact_id": 16615353046,
+  "artifact_zip_sha256": "6f9ee6036d3fed09a67bbd21c523c3b905a53495cdd03d01c5d377f0a7383e60",
+  "summary": {
+    "baseline_replay": "PASS",
+    "default_changed": false,
+    "formal_benchmark": "BLOCKED",
+    "holdout_access": false,
+    "limitations": [
+      "Independent per-region hit diagnostics, not a causal proof.",
+      "Reference-conditioned glyph envelope is an oracle, not detector output.",
+      "Single-gate presence is a static diagnostic, not a selected new configuration.",
+      "Native eligible glyphs only; no source annotation adjudication."
+    ],
+    "plan_sha256": "a756d011ba053c35a3106e5343fe497979cce947f33aab8310f0bb393917f43f",
+    "revision": "REV-04E-05Z-R1D2-FAILURE-TRACE",
+    "rule_tuning": false,
+    "trace": {
+      "D3_best_iou_bands": {
+        "0.25_TO_LT_0.40": 6,
+        "0.40_TO_LT_0.50": 7,
+        "LT_0.25": 1
+      },
+      "D3_reference_conditioned_glyph_envelope_iou_bands": {
+        "0.25_TO_LT_0.40": 2,
+        "GE_0.50": 9,
+        "LT_0.25": 3
+      },
+      "D3_touched_line_counts": {
+        "1": 3,
+        "4": 2,
+        "5": 2,
+        "68": 1,
+        "70": 1,
+        "72": 1,
+        "74": 1,
+        "80": 1,
+        "88": 1,
+        "101": 1
+      },
+      "D4_gate_mask_reference_presence": {
+        "blocked": 5,
+        "blocked+mean_words": 3,
+        "blocked+mean_words+seed": 1,
+        "blocked+seed": 3,
+        "labels": 7,
+        "labels+mean_words": 3,
+        "mean_words": 17,
+        "mean_words+seed": 7,
+        "seed": 33
+      },
+      "D4_minimum_rejected_gates": {
+        "1": 61,
+        "3": 1
+      },
+      "D4_single_gate_candidate_present": {
+        "blocked": 5,
+        "labels": 7,
+        "mean_words": 17,
+        "seed": 33
+      },
+      "D4_universal_gate_rejection": {
+        "blocked": 6,
+        "labels": 7,
+        "mean_words": 17,
+        "seed": 33
+      },
+      "counts": {
+        "D3_independent_hits": 1270,
+        "D3_minimum_touched_line_span_over_24": 7,
+        "D3_more_than_24_touched_lines": 7,
+        "D3_no_hit": 14,
+        "D3_reference_conditioned_glyph_envelope_ge_0.5": 9,
+        "D3_zero_eligible_glyph_centers": 0,
+        "D3_zero_eligible_line_intersections": 0,
+        "D4_additional_no_hit": 62,
+        "D4_independent_hits": 1208,
+        "pages": 960,
+        "references": 1284
+      }
+    }
+  }
+}

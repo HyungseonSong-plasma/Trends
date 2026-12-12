@@ -1,0 +1,53 @@
+name: REV-04E-05Z-R1D2 annotation review packet
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/review.py'
+      - 'verification/rev04e05z_r1d2/annotation_review_plan.json'
+      - '.github/workflows/rev04e05z-r1d2-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install isolated review dependencies
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Verify frozen inputs
+        run: |
+          git diff --exit-code 21b58900884ddd83f8fe453b694b8aca4a84fa6e HEAD -- document reader verification/rev04e05z_r1d2 verification/doclaynet_pilot/science.py verification/doclaynet_pilot/runner.py verification/rev04e05z_g1 verification/rev04e05z_d1 verification/rev04e05z_d2 verification/rev04e05z_d3 verification/rev04e05z_d4
+          python -B -m unittest verification.doclaynet_pilot.test_pilot -v
+      - name: Replay evidence and generate blank review packet
+        run: python -B -m verification.doclaynet_pilot.review "$RUNNER_TEMP/review-data" --output "$RUNNER_TEMP/annotation-review.json"
+      - name: Verify packet has no adjudication or eligibility claim
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=json.loads((Path(os.environ['RUNNER_TEMP'])/'annotation-review.json').read_text())
+          assert p['replay']=='PASS' and p['packet_coverage']=='PASS'
+          assert p['page_count']==30 and p['region_count']==65
+          assert p['reviewed_pages']==0 and p['reviewed_regions']==0
+          assert p['independent_annotation_review']=='NOT_EVALUATED'
+          assert p['benchmark_eligibility']=='NOT_EVALUATED'
+          assert all(x['page_decision']=='NOT_REVIEWED' and x['reviewer_id'] is None for x in p['pages'])
+          assert all(b['decision']=='NOT_REVIEWED' for x in p['pages'] for b in x['pass_b_formula_boxes'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-annotation-review-template
+          path: ${{ runner.temp }}/annotation-review.json
+          if-no-files-found: error

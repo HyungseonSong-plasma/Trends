@@ -1,0 +1,63 @@
+name: REV-04E-05Z-R1D2 additive screening experiment
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/screening_experiment.py'
+      - '.github/workflows/rev04e05z-r1d2-screening-experiment.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect frozen detector, diagnostic and experiment plan
+        run: |
+          git diff --exit-code 3d67c334bdcc30e0d735b2330f3c02e4cf16da9d HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py verification/doclaynet_pilot/development_diagnostic.py verification/doclaynet_pilot/failure_trace.py
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Synthetic positive and negative screening controls
+        run: |
+          python -B -m unittest verification.doclaynet_pilot.test_region_matching -v
+          python - <<'PY'
+          from types import SimpleNamespace as N
+          from verification.doclaynet_pilot.screening_experiment import line_evidence, accepted, ARMS
+          from verification.recall_screening.screen import Features
+          def line(roles,words):
+              return N(features=[N(role=r) for r in roles],words=words)
+          assert line_evidence(line(['symbol','operator','symbol'],0))==(True,False)
+          assert line_evidence(line(['symbol','bar','digit'],0))==(False,False)
+          assert line_evidence(line(['symbol','digit','digit'],0))==(False,False)
+          assert line_evidence(line(['operator','relation']+['symbol']*14,2))==(False,True)
+          assert line_evidence(line(['operator','relation']+['symbol']*15,2))==(False,False)
+          f=Features(2,True,False,0,3,0,True)
+          assert accepted(f,set(),False,False)==frozenset(ARMS)
+          assert accepted(f,{'seed'},True,False)=={'EXTENDED_SEED_CONTROL','TYPED_SEED','TYPED_UNION'}
+          assert accepted(f,{'mean_words'},False,True)=={'WORDS2_CONTROL','TYPED_WORDS','TYPED_UNION'}
+          for gate in ('blocked','labels','max_lines','gutter'):
+              assert not accepted(f,{gate},True,True)
+              assert not accepted(f,{gate,'seed'},True,True)
+          assert not accepted(f,{'seed','mean_words'},True,True)
+          assert not accepted(Features(2,True,True,0,5,0,True),{'mean_words'},True,True)
+          PY
+      - name: Replay baseline and compare fixed additive arms
+        run: |
+          umask 077
+          python -B -m verification.doclaynet_pilot.screening_experiment "$RUNNER_TEMP/screening-data" --output "$RUNNER_TEMP/screening-experiment.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-additive-screening-experiment
+          path: ${{ runner.temp }}/screening-experiment.json
+          if-no-files-found: error
+      - name: Remove ephemeral source
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/screening-data"

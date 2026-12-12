@@ -1,0 +1,68 @@
+name: REV-04E-05Z-R1D2 owner-approved development diagnostic
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/development_diagnostic.py'
+      - '.github/workflows/rev04e05z-r1d2-diagnostic.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify unchanged frozen detector and source evidence
+        run: |
+          git diff --exit-code 845825b345c7139ee135ac2c3686cdb53e972e0c HEAD -- document reader verification/rev04e05z_r1d2 ':!verification/rev04e05z_r1d2/diagnostic_replay_amendment.json' verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py
+          git diff --exit-code 0683e557d9d7e70b214d1a22f7b69356e177f7d7 HEAD -- verification/rev04e05z_r1d2/diagnostic_replay_amendment.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Synthetic area and assignment oracle
+        run: |
+          python -B -m unittest verification.doclaynet_pilot.test_region_matching -v
+          python - <<'PY'
+          import random
+          from verification.doclaynet_pilot.development_diagnostic import sweep_union,assess
+          from verification.doclaynet_pilot.region_matching import box,union_area,evaluate
+          rng=random.Random(869)
+          for i in range(200):
+              a=[box((x,y,x+w,y+h)) for x,y,w,h in [tuple(rng.randrange(1,12) for _ in range(4)) for _ in range(rng.randrange(20))]]
+              assert sweep_union(a)==union_area(a)
+              b=[box((x,y,x+w,y+h)) for x,y,w,h in [tuple(rng.randrange(1,12) for _ in range(4)) for _ in range(rng.randrange(8))]]
+              got=assess(a,b,30,30)
+              ref=evaluate(a,b)
+              assert got['matched']==ref['strict']['tp']
+              assert abs(got['intersection_area']-ref['coverage']['intersection_union_area']/900)<1e-12
+          PY
+      - name: Frozen D3/D4 development-only evaluation
+        run: |
+          umask 077
+          python -B -m verification.doclaynet_pilot.development_diagnostic "$RUNNER_TEMP/diagnostic-data" --output "$RUNNER_TEMP/development-diagnostic.json"
+      - name: Upload aggregate report only
+        uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-development-diagnostic
+          path: ${{ runner.temp }}/development-diagnostic.json
+          if-no-files-found: error
+      - name: Enforce complete diagnostic coverage
+        run: |
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'development-diagnostic.json').read_text())
+          assert r['diagnostic_status']=='COMPLETE' and r['evaluated_pages']==960
+          assert all(s['references']==1284 for s in r['results'].values())
+          assert r['formal_benchmark']=='BLOCKED' and not r['holdout_access'] and not r['rule_tuning'] and not r['default_changed']
+          PY
+      - name: Remove ephemeral source
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/diagnostic-data"

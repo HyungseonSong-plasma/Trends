@@ -1,0 +1,27 @@
+name: REV-04E-05Z-R1D2 synthetic region matching
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/region_matching.py'
+      - 'verification/doclaynet_pilot/test_region_matching.py'
+      - '.github/workflows/rev04e05z-r1d2-matching.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect product, frozen plans and held-out evidence
+        run: git diff --exit-code 2ffc8cd28aa5f4f1f0bd795f3d2ba3cbc32779fd HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d1 verification/rev04e05z_d2 verification/rev04e05z_d3 verification/rev04e05z_d4
+      - name: Synthetic matching and exhaustive assignment oracle
+        run: python -B -m unittest verification.doclaynet_pilot.test_region_matching -v
