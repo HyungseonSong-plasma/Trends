@@ -21,7 +21,7 @@ def label_piece(text):
     t=text.strip()
     return t if 0<len(t)<=16 and re.fullmatch(r'[()0-9*∗⁎⋆†‡a-zA-Z\s]+',t) and not re.search(r'[a-zA-Z]{2}',t) else None
 
-def gate_trace(label,labels,lines,blocked,gutter):
+def gate_trace(label,labels,lines,blocked,gutter,label_pattern=_LABEL):
     """Independent trace of the fixed O gates, checked against the actual routine."""
     b=label.bbox;h=b[3]-b[1];cy=_cy(b);left=max(0,b[0]-30*h);gutter_conflict=False
     if gutter is not None:
@@ -44,7 +44,7 @@ def gate_trace(label,labels,lines,blocked,gutter):
         if not x:flags.append('HORIZONTAL_WINDOW')
         if not y:flags.append('VERTICAL_WINDOW')
         if l.ref in blocked:flags.append('CONTEXT')
-        if not _body_allowed(l):flags.append('LEXICAL_OR_LABEL')
+        if not _body_allowed(l,label_pattern):flags.append('LEXICAL_OR_LABEL')
         direct=_gap(l.bbox,b,0)<=10*h and _gap(l.bbox,b,1)<=.75*h
         gates[l.ref]={'in_window':x and y,'exclusions':flags,'direct_edge':direct,'marker':any(c in _MARKERS for c in l.text)}
         if not flags:eligible[l.ref]=l
@@ -62,7 +62,7 @@ def gate_trace(label,labels,lines,blocked,gutter):
             'NO_MATH_SEED' if not any(gates[r]['marker'] for r in reached) else
             'INTERVENING_OR_EXCLUDED_LINE' if blockers else 'PROPOSED')
     for r,g in gates.items():g['reachable']=r in reached
-    actual,near,group=_neighborhood(label,labels,lines,blocked,gutter)
+    actual,near,group=_neighborhood(label,labels,lines,blocked,gutter,label_pattern)
     need(status==actual,'Gate trace disposition mismatch')
     if status not in ('GUTTER_CONFLICT','COMPETING_LABEL_BAND'):
         need(set(near)=={r for r,g in gates.items() if g['in_window']},'Window trace mismatch')
