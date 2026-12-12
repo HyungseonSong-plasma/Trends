@@ -1,0 +1,55 @@
+name: REV-04E-05Z-R1D2 training shard discovery
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_discovery/**'
+      - '.github/workflows/rev04e05z-r1d2-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install discovery-only dependencies
+        run: python -m pip install pyarrow==19.0.1 fsspec==2025.3.0 aiohttp==3.11.18
+      - name: Check immutable product and benchmark inputs
+        run: |
+          git diff --exit-code b989834b58634089229ec5c2df4f4596337db537 HEAD -- document reader verification/rev04e05z_r1d2/acquisition_plan.json verification/rev04e05z_r1d1 verification/rev04e05z_g1 verification/rev04e05z_d1 verification/rev04e05z_d2 verification/rev04e05z_d3 verification/rev04e05z_d4
+      - name: Verify discovery summary logic
+        run: |
+          python - <<'PY'
+          from verification.doclaynet_discovery.scan import summarize, path_for
+          rows = [
+              {'metadata': {'doc_category': 'scientific_articles', 'original_filename': 'a.pdf'}, 'category_id': [3, 10]},
+              {'metadata': {'doc_category': 'scientific_articles', 'original_filename': 'a.pdf'}, 'category_id': [10]},
+              {'metadata': {'doc_category': 'financial_reports'}, 'category_id': [3]},
+          ]
+          result = summarize(rows)
+          assert result['scientific_document_names'] == 1
+          assert result['scientific_formula_document_names'] == 1
+          assert result['formula_pages_by_category'] == {'scientific_articles': 1, 'financial_reports': 1}
+          assert path_for(60) == 'data/train-00060-of-00072.parquet'
+          try:
+              path_for(0)
+          except ValueError:
+              pass
+          else:
+              raise AssertionError('Out-of-protocol index accepted')
+          PY
+      - name: Probe only pinned train metadata and category columns
+        run: python -B -m verification.doclaynet_discovery.scan --output "$RUNNER_TEMP/doclaynet-discovery.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-train-discovery
+          path: ${{ runner.temp }}/doclaynet-discovery.json
+          if-no-files-found: error
