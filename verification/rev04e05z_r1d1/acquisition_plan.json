@@ -1,0 +1,1071 @@
+{
+  "revision": "REV-04E-05Z-R1D1",
+  "baseline": "287ee969178fd0eb775aa3b76c75ce46b9afb82e",
+  "scope": "Acquisition-only external benchmark pilot before R1C. No detector, no holdout evaluation or tuning.",
+  "synthetic": {
+    "repo": "phorn1/pdf-parse-bench",
+    "commit": "de72a161a67a8e17afc7a413142fed340af4776b",
+    "license": "Code MIT; dataset CC BY-SA 4.0 per LICENSE; preserve attribution; no redistribution in Trends. Formula source Wikipedia.",
+    "files": [
+      {
+        "path": "LICENSE",
+        "git_blob_sha1": "07b9f34a7bb47e35adb34ea18e56df2dcf5ce775",
+        "bytes": 1582
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/000.json",
+        "git_blob_sha1": "73ca5567bf23293cdc45619a1a10999ebba33cae",
+        "bytes": 6802
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/001.json",
+        "git_blob_sha1": "ff615046e39e3048db275e8b1e05c4ed94ef6fdb",
+        "bytes": 4484
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/002.json",
+        "git_blob_sha1": "450595054a08d83740d6ab883261e3f118d5c60a",
+        "bytes": 5018
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/003.json",
+        "git_blob_sha1": "d8a6b406f125e3c362e12e53b3bfe21ee7517ea6",
+        "bytes": 4554
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/004.json",
+        "git_blob_sha1": "32d04ddc5286b32a161bbd74576d632f8482fe1a",
+        "bytes": 5012
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/005.json",
+        "git_blob_sha1": "c92ac2e8ebf17c7a4b1f9e12463bd73ad7643788",
+        "bytes": 4271
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/006.json",
+        "git_blob_sha1": "dd9e43d270676a2cb4a66ef9bf7b82383ff8eebf",
+        "bytes": 3437
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/007.json",
+        "git_blob_sha1": "aa947fead275d142da0ec8f138ae5b2d8ffdc936",
+        "bytes": 4705
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/008.json",
+        "git_blob_sha1": "926859804606ede8e19bcfe5452f3743f43c4a07",
+        "bytes": 5230
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/009.json",
+        "git_blob_sha1": "d9f4faae0fd70fc8c2a4616152d42daa2b7da963",
+        "bytes": 3904
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/010.json",
+        "git_blob_sha1": "c23409482fc1da61c65d85775ba920d3e44322da",
+        "bytes": 6952
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/011.json",
+        "git_blob_sha1": "3b259ca99cb4a123a2a1449da7395e9dab9d147f",
+        "bytes": 5338
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/012.json",
+        "git_blob_sha1": "6050eb302929521f0be2f9fcc7c2be452e76fe11",
+        "bytes": 7500
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/013.json",
+        "git_blob_sha1": "34e8c07cf1ba31e7fd3e57ce7e4c972f7cd252d1",
+        "bytes": 6376
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/014.json",
+        "git_blob_sha1": "5875514bdcddef76a193eadbaf6979ebdc7f145c",
+        "bytes": 6289
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/015.json",
+        "git_blob_sha1": "111b90ae47df0ef54e7a6a6886449153752ce730",
+        "bytes": 2814
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/016.json",
+        "git_blob_sha1": "1904e26640f4ce2e1722975bdd8254cb7818e3cc",
+        "bytes": 5142
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/017.json",
+        "git_blob_sha1": "6f9261e779c02af4504be4be5c441da9463d31e5",
+        "bytes": 6136
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/018.json",
+        "git_blob_sha1": "81aa358022d121778b205c0ffcafd802c0f4b5d3",
+        "bytes": 8049
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/019.json",
+        "git_blob_sha1": "938012b6cc7bb9595f5ef515746f195456d2485a",
+        "bytes": 5478
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/020.json",
+        "git_blob_sha1": "35d82ad3c432fc558c556c6882c67c1c7a2ebfca",
+        "bytes": 4703
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/021.json",
+        "git_blob_sha1": "de5d3a70e928699c500cca3ff70ee3e85ba09bc2",
+        "bytes": 4025
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/022.json",
+        "git_blob_sha1": "945c3262980cb9f45b91dc8c082dc1a15f7826b7",
+        "bytes": 6667
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/023.json",
+        "git_blob_sha1": "4324301b4ebb6f8686c9a256f01f40b942cc3fd8",
+        "bytes": 7735
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/024.json",
+        "git_blob_sha1": "1fdecacc26d254471704242668ba1b25f9f25063",
+        "bytes": 9978
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/025.json",
+        "git_blob_sha1": "975cfa3518668fff6378284743d463cef75ff325",
+        "bytes": 11045
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/026.json",
+        "git_blob_sha1": "0fc8b93bf60ecf2c722fc2020421d82645cb2844",
+        "bytes": 5332
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/027.json",
+        "git_blob_sha1": "7f58a245530488ed1313cef88ca55601304abaef",
+        "bytes": 5111
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/028.json",
+        "git_blob_sha1": "d30d0e993a5c590db6685ee907eab8ce48bd6c60",
+        "bytes": 7155
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/029.json",
+        "git_blob_sha1": "5e0b978b9e70f22f4a3e2621cf0a6f9d35dc8e18",
+        "bytes": 6479
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/030.json",
+        "git_blob_sha1": "19f6bed8ed6513d84abcb5255c99d330353e7b18",
+        "bytes": 4505
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/031.json",
+        "git_blob_sha1": "b797618b1aec410de76943122eb9274638aed79e",
+        "bytes": 6612
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/032.json",
+        "git_blob_sha1": "10a670c0227bdc23cd41d7e7ddca8f58073e09ba",
+        "bytes": 5188
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/033.json",
+        "git_blob_sha1": "cf272455645f534f56293a5b061343d34a0ab6b7",
+        "bytes": 6459
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/034.json",
+        "git_blob_sha1": "4859f14dceeac866cface20ce97789625ba0dd77",
+        "bytes": 6094
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/035.json",
+        "git_blob_sha1": "3204dd13e72ff58b1ac39ed3c309073f32dfc51a",
+        "bytes": 5063
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/036.json",
+        "git_blob_sha1": "d2a0cd5ac202e4a656a6486b068a9997ffb9f034",
+        "bytes": 4486
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/037.json",
+        "git_blob_sha1": "d4c9783d725f39c356cfe2b7281a62ab5a3a32e8",
+        "bytes": 6711
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/038.json",
+        "git_blob_sha1": "2d449a5b0d3792dbe17b707c492b01775520b5b4",
+        "bytes": 5399
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/039.json",
+        "git_blob_sha1": "e9da2927479eb58ae289206decd27214787298e3",
+        "bytes": 5995
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/040.json",
+        "git_blob_sha1": "fcb5afec837b75327aaf34c32fdfef5bfb36da9a",
+        "bytes": 5705
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/041.json",
+        "git_blob_sha1": "128ca80a40ec957949f07294907a6f5023d1f7fa",
+        "bytes": 7677
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/042.json",
+        "git_blob_sha1": "ab6bcc7667f1d41b4d6b3b5a2721a1a012a479da",
+        "bytes": 8463
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/043.json",
+        "git_blob_sha1": "3cbc41e38d123679511d43bf2f92962b70118a2b",
+        "bytes": 7976
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/044.json",
+        "git_blob_sha1": "2d87198997eb2e9d8d60375725e6dfeb749b0dc2",
+        "bytes": 7228
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/045.json",
+        "git_blob_sha1": "259cb6728a47c6bec0ac109464ba84100b76ddff",
+        "bytes": 5804
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/046.json",
+        "git_blob_sha1": "cb428abd75ee91537473c406fb7d688b219c9e97",
+        "bytes": 6463
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/047.json",
+        "git_blob_sha1": "53a0554ffc4ecd0ddc5f1e28503340487a20fe04",
+        "bytes": 5166
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/048.json",
+        "git_blob_sha1": "57f8a042797079122fd95d60bad43b37213913be",
+        "bytes": 6421
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/049.json",
+        "git_blob_sha1": "2f6a22b4066b0c282d3afb496cbc7b3a03a8edb2",
+        "bytes": 8730
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/050.json",
+        "git_blob_sha1": "1305e42d0f4fb72aab30f1ab04a5131a5a54660d",
+        "bytes": 8423
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/051.json",
+        "git_blob_sha1": "63a52e311a881b89c5d29e62f9b901e3a39aeeb3",
+        "bytes": 6829
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/052.json",
+        "git_blob_sha1": "57906445d91c7c42bc8c3d67a969a1d0c0230bdb",
+        "bytes": 3790
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/053.json",
+        "git_blob_sha1": "dfb6d1593cf1d40193ddffb81a56bb988f22eaac",
+        "bytes": 6919
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/054.json",
+        "git_blob_sha1": "ec8958c8099afd4aef7c5585c8fe68328851e4c0",
+        "bytes": 8442
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/055.json",
+        "git_blob_sha1": "3ceb0fb1069eb141ec0af2ad72151f2014ea7406",
+        "bytes": 8110
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/056.json",
+        "git_blob_sha1": "d19191444440a44bc169303bc81b99bd1252df4a",
+        "bytes": 4651
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/057.json",
+        "git_blob_sha1": "e5b989b98469b718228ae1a0b1f51358c45026d5",
+        "bytes": 4901
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/058.json",
+        "git_blob_sha1": "bb44d797e3e82d4de07bed644bb54ee5c38e9d20",
+        "bytes": 6180
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/059.json",
+        "git_blob_sha1": "4e22b877a104551148101fecd13f61d79f4e3272",
+        "bytes": 3950
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/060.json",
+        "git_blob_sha1": "5e38f22877186aef2819d2ce0bbc19d082314374",
+        "bytes": 3786
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/061.json",
+        "git_blob_sha1": "d6f22aa6ce93548488f1b99c0b7d74ff96b0e0fc",
+        "bytes": 10358
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/062.json",
+        "git_blob_sha1": "04ce858f59a2e9588678a38fdf5c0a4c86b55d2f",
+        "bytes": 6750
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/063.json",
+        "git_blob_sha1": "51050c0b0557181322635fe0d1aaf92501ec48c4",
+        "bytes": 7148
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/064.json",
+        "git_blob_sha1": "93cc8eaef90cbba8ae8ec9649269f1e9f0346a4e",
+        "bytes": 5744
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/065.json",
+        "git_blob_sha1": "87121c698845b1efd21eb31e7b2125aa6f74ffcb",
+        "bytes": 4426
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/066.json",
+        "git_blob_sha1": "b2bbda3dd83f688806fc83a52be8aecda889b595",
+        "bytes": 4681
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/067.json",
+        "git_blob_sha1": "b9c14cf4ce1a7d76bad1ffcd9fa005be3800311f",
+        "bytes": 3970
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/068.json",
+        "git_blob_sha1": "46d103d0ddc27fb08ed0b6dc9f8c696feb7eac42",
+        "bytes": 3437
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/069.json",
+        "git_blob_sha1": "3d91aee9329a03a9a6307e7867eb28fe5c5147fa",
+        "bytes": 5271
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/070.json",
+        "git_blob_sha1": "3c6eeec7599b4b88fd2986c57ce9187c89ac8782",
+        "bytes": 5005
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/071.json",
+        "git_blob_sha1": "9a9f1a925cc83bd04e432468ce02d254752bd955",
+        "bytes": 6091
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/072.json",
+        "git_blob_sha1": "b9fcba08277326dad3a665ed98814f85a2f56d01",
+        "bytes": 3371
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/073.json",
+        "git_blob_sha1": "f49edc766adb2c41be857cbb0ab40ccef3970961",
+        "bytes": 5716
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/074.json",
+        "git_blob_sha1": "fa31c6f6ba306600c491501eb3bb348c69acd939",
+        "bytes": 5674
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/075.json",
+        "git_blob_sha1": "4ca5d92c9f22d3d78008aa491e3b969dcdd40c87",
+        "bytes": 4612
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/076.json",
+        "git_blob_sha1": "9d23b05f2cef962b8a61b039a3730921b3a182c1",
+        "bytes": 4552
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/077.json",
+        "git_blob_sha1": "db015e53e7992751162718fe6251953feaabbeae",
+        "bytes": 5389
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/078.json",
+        "git_blob_sha1": "778cf4d7bf7ddb2558ba79d389645e2bb72eb3fd",
+        "bytes": 5428
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/079.json",
+        "git_blob_sha1": "fd48d2acaf77d04280f8c262e3e8b7992f45e79e",
+        "bytes": 5322
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/080.json",
+        "git_blob_sha1": "cd0795d7513a13b45a24d86616a0831702ab47e3",
+        "bytes": 3652
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/081.json",
+        "git_blob_sha1": "7cd9b595dc480a66a428605bbd86f2d0c0192edb",
+        "bytes": 5274
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/082.json",
+        "git_blob_sha1": "be0434a5fea4e17ee0537afc97353a68d05632af",
+        "bytes": 7847
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/083.json",
+        "git_blob_sha1": "2a563db6e2025d60d3defcccbea599536fecefc6",
+        "bytes": 7732
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/084.json",
+        "git_blob_sha1": "5a056d7b6b98c67fe84f4791fe4dc6ef98aab28e",
+        "bytes": 7325
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/085.json",
+        "git_blob_sha1": "ae1b15fefa1fa5c8508fe38785d2e300dc725057",
+        "bytes": 3412
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/086.json",
+        "git_blob_sha1": "bccd8b5c4b89f1fc9773e76c65904de17150a249",
+        "bytes": 5274
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/087.json",
+        "git_blob_sha1": "06b041ca0d76ad19568fada1bc8ecebdcee09c0d",
+        "bytes": 5054
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/088.json",
+        "git_blob_sha1": "b47fd7e900fef39618144792abed28b8094110fd",
+        "bytes": 3839
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/089.json",
+        "git_blob_sha1": "799352ab66a0c089cdf1ea599f61c60c154d85dc",
+        "bytes": 5377
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/090.json",
+        "git_blob_sha1": "4d1e2e33c20bc83a35202c3fcb860eb85e5b7455",
+        "bytes": 4288
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/091.json",
+        "git_blob_sha1": "1be5cc8f1468debd89c5b328db539094f12a189b",
+        "bytes": 5790
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/092.json",
+        "git_blob_sha1": "128485524df2a15ecde1f72c8bf639f6e880a766",
+        "bytes": 6435
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/093.json",
+        "git_blob_sha1": "f7a2872eecbed6598aff6a2e75c519e9caf8f49f",
+        "bytes": 7460
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/094.json",
+        "git_blob_sha1": "f5198a4e2cca73cf364527737f007cfc37276202",
+        "bytes": 5832
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/095.json",
+        "git_blob_sha1": "a963486467df0937a707b7b4e22d106c7d556c7b",
+        "bytes": 6311
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/096.json",
+        "git_blob_sha1": "3b73415411a81fc4efc469714cd2f5adf40de99a",
+        "bytes": 1809
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/097.json",
+        "git_blob_sha1": "820bf98cdfa3ce47614d2cb2f8632a8992796e82",
+        "bytes": 5274
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/098.json",
+        "git_blob_sha1": "998739926ec659e8283357c677dd5ed128d2d66e",
+        "bytes": 5353
+      },
+      {
+        "path": "data/2026-q1-formulas-only/ground_truth/099.json",
+        "git_blob_sha1": "165ae985ed7acd693c8b278e6dc553681c3c75bb",
+        "bytes": 4149
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/000.pdf",
+        "git_blob_sha1": "453ce1430a22bd474b0ca381840f725f1eb7fdba",
+        "bytes": 169543
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/001.pdf",
+        "git_blob_sha1": "5c512a5a1952fc2099a6634425e165baf8cb5327",
+        "bytes": 70911
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/002.pdf",
+        "git_blob_sha1": "fd5fb29b0a68645fd3fc958e153b270a64f8d95b",
+        "bytes": 55830
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/003.pdf",
+        "git_blob_sha1": "e711663cb0c19fd2dca5e246b63baebe6ff0acce",
+        "bytes": 48732
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/004.pdf",
+        "git_blob_sha1": "b4301cb17f95000d43316f3718ba5b59e8853052",
+        "bytes": 54769
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/005.pdf",
+        "git_blob_sha1": "c3f7c31a8b33de8336812d35da550fe41b1eb1de",
+        "bytes": 54166
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/006.pdf",
+        "git_blob_sha1": "8b3dacfaa2a4d53d59befe93a41e33d06f988a80",
+        "bytes": 103654
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/007.pdf",
+        "git_blob_sha1": "5defb8110eeb2cf799d3699ad028d04ab536a57e",
+        "bytes": 294058
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/008.pdf",
+        "git_blob_sha1": "af4e74e871bcc3cf8257e927ececf8d528a3bc64",
+        "bytes": 107212
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/009.pdf",
+        "git_blob_sha1": "8c3117c9bf1a8f6d21ca81a671543ccf4b73eb41",
+        "bytes": 61085
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/010.pdf",
+        "git_blob_sha1": "3ef95266f01f644ffb37195cf884e890f3cb2da9",
+        "bytes": 66681
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/011.pdf",
+        "git_blob_sha1": "ad56999cdb514aca3230d3fa4dc9bd5033b6ce3b",
+        "bytes": 291682
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/012.pdf",
+        "git_blob_sha1": "ae80249f7bb246b4ad94a0de91ee73462857ef10",
+        "bytes": 67792
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/013.pdf",
+        "git_blob_sha1": "61376afc73bb89c6ca372d5c1652bf62fae8217f",
+        "bytes": 65361
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/014.pdf",
+        "git_blob_sha1": "c633e410a3212d8a4e7917573e621a7c27fdbce9",
+        "bytes": 63145
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/015.pdf",
+        "git_blob_sha1": "0de78d2aa6ea0696284cf32ae5876e212178a753",
+        "bytes": 48604
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/016.pdf",
+        "git_blob_sha1": "c8c1d7c685213e20e112e42e0cff1bc40d555d77",
+        "bytes": 148206
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/017.pdf",
+        "git_blob_sha1": "1cd8b10db2a03604730371cee79b7be0efea6645",
+        "bytes": 59872
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/018.pdf",
+        "git_blob_sha1": "cd32fc7dbd0ca3b6c2738fce2b22dea023ca16ee",
+        "bytes": 65368
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/019.pdf",
+        "git_blob_sha1": "4903619e3c15bae7c59e42310f8fc239ab098fde",
+        "bytes": 75387
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/020.pdf",
+        "git_blob_sha1": "aa4ada8d6a1b8910e643520fdb1b662bb7ea58e9",
+        "bytes": 89801
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/021.pdf",
+        "git_blob_sha1": "338b064ecabccbe1f2ee11340344022e4ecbf2bb",
+        "bytes": 63339
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/022.pdf",
+        "git_blob_sha1": "6009b0561f9b417a63524d284678c0bb59eb0126",
+        "bytes": 48967
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/023.pdf",
+        "git_blob_sha1": "4779c1d23842f264135282942cc504b73ff4edea",
+        "bytes": 334513
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/024.pdf",
+        "git_blob_sha1": "558d007629012e607a0fac07047bba4423ff05b8",
+        "bytes": 78786
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/025.pdf",
+        "git_blob_sha1": "daf7fdac351a1ef030bc985d428df1f2f16adcbe",
+        "bytes": 77706
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/026.pdf",
+        "git_blob_sha1": "a227ae753c09e578d8c7211feb200b70e47108e8",
+        "bytes": 67604
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/027.pdf",
+        "git_blob_sha1": "d1d5175622d4cd0da9e5fd1fe59bbc30123c33df",
+        "bytes": 49733
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/028.pdf",
+        "git_blob_sha1": "cf5cd0153cdc46f3b4780bc0ee882a39896aac27",
+        "bytes": 300579
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/029.pdf",
+        "git_blob_sha1": "4b544314603d49580bc2e536587d9285d3a63a98",
+        "bytes": 64058
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/030.pdf",
+        "git_blob_sha1": "af3726277db24a92517d3dc2529d4516c6792edc",
+        "bytes": 299381
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/031.pdf",
+        "git_blob_sha1": "0907ca185b545869247bfb7fa7cb22d35990dd8a",
+        "bytes": 166120
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/032.pdf",
+        "git_blob_sha1": "9b002dd81d65f37f61b03edbcf0badeb8eabab27",
+        "bytes": 53751
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/033.pdf",
+        "git_blob_sha1": "64a1f43d228999b1562b6f37382d43c97fd40247",
+        "bytes": 57377
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/034.pdf",
+        "git_blob_sha1": "6d45187787d8efae4f10d39795bc76253991f875",
+        "bytes": 52908
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/035.pdf",
+        "git_blob_sha1": "e0615cf2834ef2d081cb29f81e5fdc2e3471e371",
+        "bytes": 59845
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/036.pdf",
+        "git_blob_sha1": "9c68f748644dd7f7f1828dd84dcba60417d2e727",
+        "bytes": 58278
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/037.pdf",
+        "git_blob_sha1": "2b07e96685a3a7a8db772bf3983342004018fb62",
+        "bytes": 166370
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/038.pdf",
+        "git_blob_sha1": "b4e62d6e56b5d58a67fec625d0e60d5ea6f03f50",
+        "bytes": 92668
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/039.pdf",
+        "git_blob_sha1": "fb019a1ea257b1cb11a44db9bca69a4542e08ff6",
+        "bytes": 58728
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/040.pdf",
+        "git_blob_sha1": "3d8167fa7a7d03f69be60bcece65f3d402e30c12",
+        "bytes": 110647
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/041.pdf",
+        "git_blob_sha1": "448c512f8481547e1ff046c327582684c6da1301",
+        "bytes": 68672
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/042.pdf",
+        "git_blob_sha1": "1f08542941c5787e79bb38a2f2b2080bdb074102",
+        "bytes": 68717
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/043.pdf",
+        "git_blob_sha1": "cca0a093c5ad7f0179734013152d17ad9ca0c183",
+        "bytes": 308696
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/044.pdf",
+        "git_blob_sha1": "0708eeff1667a94daaa81649ad2b571f35c94700",
+        "bytes": 66274
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/045.pdf",
+        "git_blob_sha1": "d7f65e7bfe6665994b21500fb2e29b5566dcb7df",
+        "bytes": 296027
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/046.pdf",
+        "git_blob_sha1": "7932630d28adeffd24df915a1e559186f6f2df13",
+        "bytes": 52943
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/047.pdf",
+        "git_blob_sha1": "a1e510fb30a6ee40c692c960bcdb99c8e226b1ce",
+        "bytes": 58504
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/048.pdf",
+        "git_blob_sha1": "2d24bc0aeea9ff2f2612c22bf20a9dce07cf1b91",
+        "bytes": 290001
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/049.pdf",
+        "git_blob_sha1": "edf7e9a1fb61fb15beb4fea846f013a73db6ea5d",
+        "bytes": 308176
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/050.pdf",
+        "git_blob_sha1": "d397a306e5af47e7fcfabd82642f7e513e99c314",
+        "bytes": 145622
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/051.pdf",
+        "git_blob_sha1": "ebb6ba721ecfa2a65c60ae323009b3e77598daf5",
+        "bytes": 306961
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/052.pdf",
+        "git_blob_sha1": "e0663f7c9118f233a67a949f8e7becca3b776d4b",
+        "bytes": 58895
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/053.pdf",
+        "git_blob_sha1": "f5f930500815af66912432a2d777e62ebd5c344a",
+        "bytes": 67521
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/054.pdf",
+        "git_blob_sha1": "fbecb6395de61071efcd00a991897044ac825454",
+        "bytes": 134184
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/055.pdf",
+        "git_blob_sha1": "66ef38a5660d22fe1b0761ef7ddfb90bf2eeaacc",
+        "bytes": 305686
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/056.pdf",
+        "git_blob_sha1": "bed56f2a4df414f9a2fa264228b8e0a2606c113c",
+        "bytes": 55294
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/057.pdf",
+        "git_blob_sha1": "7b96ca04ff2a5a925944dd0d3f380c43a73b7011",
+        "bytes": 97227
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/058.pdf",
+        "git_blob_sha1": "3048d7aafad9e40721cbbcd67ff2d96b4afd3aa5",
+        "bytes": 60129
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/059.pdf",
+        "git_blob_sha1": "731dcffcaf4d83dc8ae1cd04d4017e2ca55e19b4",
+        "bytes": 140734
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/060.pdf",
+        "git_blob_sha1": "5e76fa673d2313c29e7c8de43b05c99780a2edf7",
+        "bytes": 53122
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/061.pdf",
+        "git_blob_sha1": "00db60157bc7a6c1b6e13bccec34c5fd7c37de23",
+        "bytes": 110922
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/062.pdf",
+        "git_blob_sha1": "11b1dfbcc83ba017fcc505da8547b5f85efc0f0c",
+        "bytes": 136458
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/063.pdf",
+        "git_blob_sha1": "e48c6dde0df491758172917b9a538e24d1eeaf5f",
+        "bytes": 71097
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/064.pdf",
+        "git_blob_sha1": "1b414e3c5c2bda61e46b951d18a27feb7142e581",
+        "bytes": 54855
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/065.pdf",
+        "git_blob_sha1": "0d52dd2b13727ca5b277d9c2e9b2861536a6e2dd",
+        "bytes": 63936
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/066.pdf",
+        "git_blob_sha1": "a0cb05f0b1cd2a6f0ef71f3b8192aab6f9d6a30c",
+        "bytes": 63511
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/067.pdf",
+        "git_blob_sha1": "49e5b9c4394825157199cc669baea91932789296",
+        "bytes": 75775
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/068.pdf",
+        "git_blob_sha1": "0a4ecdd016b5d0a01c949ee5faf03a7f4eb05f61",
+        "bytes": 53753
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/069.pdf",
+        "git_blob_sha1": "aca4cbb3bbf470962bab98b8cc9c9ed01c2f8da4",
+        "bytes": 60726
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/070.pdf",
+        "git_blob_sha1": "ba80024bfa83dc400be1fc25db1c3809f3e5cbaa",
+        "bytes": 294996
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/071.pdf",
+        "git_blob_sha1": "7184d94564c3a02f886b9c5d9a8fd47274f99560",
+        "bytes": 130260
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/072.pdf",
+        "git_blob_sha1": "5d36c76a3ab80c8a203e0384d568cd59f3c5a3c0",
+        "bytes": 50864
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/073.pdf",
+        "git_blob_sha1": "5e17972ed55cc8dc35c765cdfb43346aab9cabe6",
+        "bytes": 51440
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/074.pdf",
+        "git_blob_sha1": "1f19395daf63296c33596b4b081d971eda18552f",
+        "bytes": 306118
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/075.pdf",
+        "git_blob_sha1": "a85ab8883971d74e3814d0801ad487dc07cc6a05",
+        "bytes": 62799
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/076.pdf",
+        "git_blob_sha1": "0d7c8b9beb2a03a3e28a14ca06c6fa97cde57b8e",
+        "bytes": 60135
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/077.pdf",
+        "git_blob_sha1": "f70fa4b7a786247e5a995a6263d73147221ddd41",
+        "bytes": 99474
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/078.pdf",
+        "git_blob_sha1": "340363b1721473765f086881c859c9857f52d2e8",
+        "bytes": 66429
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/079.pdf",
+        "git_blob_sha1": "322449dbd1f21489a4fc7f9837ab8d1ca026da7a",
+        "bytes": 57968
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/080.pdf",
+        "git_blob_sha1": "01b3cca564dcf6d3d5ea40ee530c15140043345f",
+        "bytes": 55157
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/081.pdf",
+        "git_blob_sha1": "e8b28175ef45909d89b40d87a1eb625fc1261b5c",
+        "bytes": 137812
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/082.pdf",
+        "git_blob_sha1": "fcca3076abd9c50c792fa7df6dd8fac53e522b1c",
+        "bytes": 164842
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/083.pdf",
+        "git_blob_sha1": "9ea90878aecc81d8bd3a0ca383d378125d3032bb",
+        "bytes": 151631
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/084.pdf",
+        "git_blob_sha1": "93aa1bb31ee67ed0dabe476672b8c1878904ba70",
+        "bytes": 65769
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/085.pdf",
+        "git_blob_sha1": "945cffca4a7e64c67ba5c9937eefb1e75a1bc0de",
+        "bytes": 279932
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/086.pdf",
+        "git_blob_sha1": "ef0af1749c15229e8d19e8365f6f4693bdae022c",
+        "bytes": 64283
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/087.pdf",
+        "git_blob_sha1": "36474c7756ca1d6c3a4914b312036d008328aae4",
+        "bytes": 149902
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/088.pdf",
+        "git_blob_sha1": "8744fe778d5726b74036af56ba2dcf725d8e64f1",
+        "bytes": 59249
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/089.pdf",
+        "git_blob_sha1": "4ea646ce54243e676f53a60901027777c19dc7c7",
+        "bytes": 119732
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/090.pdf",
+        "git_blob_sha1": "34dcf1555145ba67fa7ef3d7233fb2148bd1885a",
+        "bytes": 51960
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/091.pdf",
+        "git_blob_sha1": "2d11a7fb095ffafcbb405f9fd5e1aa86a9281e48",
+        "bytes": 303139
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/092.pdf",
+        "git_blob_sha1": "2df5252c57930d60ca3a21261ae7123ea3bb7824",
+        "bytes": 57610
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/093.pdf",
+        "git_blob_sha1": "e8599cf075c7073e8a3eaaeb761d0664ff877da1",
+        "bytes": 68388
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/094.pdf",
+        "git_blob_sha1": "090ba1f784c1c03f192b9d7e70209e2fb4858ed1",
+        "bytes": 59131
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/095.pdf",
+        "git_blob_sha1": "e8b34f956abafec70237eb25dcf04579fd57b448",
+        "bytes": 142033
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/096.pdf",
+        "git_blob_sha1": "9fe8ca9f8dd1cd6f9857fbf025045f8d1ee6236d",
+        "bytes": 130696
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/097.pdf",
+        "git_blob_sha1": "bd4e76a993d14eebec3859e1e99d75e1238dd6f0",
+        "bytes": 60210
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/098.pdf",
+        "git_blob_sha1": "81efdb8d30157bde1fc9561474b77b6ffc6cebc1",
+        "bytes": 81275
+      },
+      {
+        "path": "data/2026-q1-formulas-only/pdfs/099.pdf",
+        "git_blob_sha1": "3f702927c41290708e61a8684cb2f4e06480a10f",
+        "bytes": 66395
+      }
+    ],
+    "split": "IDs 000-079 future development, 080-099 reserved external test, chosen before inference; same source expression overlap must be audited before test. Acquisition reads all files for integrity/aggregate counts only; no test inference. No coordinate gold in JSON; do not claim localization-ready."
+  },
+  "tfd": {
+    "repo": "MaliParag/TFD-ICDAR2019",
+    "commit": "5743db87b0284712ae57ea86eeae567164f1572e",
+    "license": "CC BY-NC-ND icon and GTDB permissions; research-only acquisition and read-only schema audit; do not redistribute, derive public assets or adopt for commercial evaluation without permission.",
+    "docs": [
+      {
+        "id": "AIF_1970_493_498",
+        "url": "https://aif.centre-mersenne.org/article/AIF_1970__20_1_493_0.pdf"
+      },
+      {
+        "id": "AIF_1999_375_404",
+        "url": "https://aif.centre-mersenne.org/article/AIF_1999__49_2_375_0.pdf"
+      }
+    ],
+    "files": [
+      {
+        "path": "README.md",
+        "git_blob_sha1": "abd83c9d8b218705aad7e3bddd5fb3733c2fb5e5",
+        "bytes": 7403
+      },
+      {
+        "path": "TFD-ICDAR2019v2/Train/char_gt/AIF_1970_493_498.char",
+        "git_blob_sha1": "7f50f8a29c642dc727e222117b7c9330e212683e",
+        "bytes": 408247
+      },
+      {
+        "path": "TFD-ICDAR2019v2/Train/char_gt/AIF_1999_375_404.char",
+        "git_blob_sha1": "d2ee203e7efca854a28fe1955852f219a4916b2c",
+        "bytes": 1723903
+      },
+      {
+        "path": "TFD-ICDAR2019v2/Train/math_gt/AIF_1970_493_498.csv",
+        "git_blob_sha1": "0759a27532871bace4349f646ffb00ab9e93dc8c",
+        "bytes": 7634
+      },
+      {
+        "path": "TFD-ICDAR2019v2/Train/math_gt/AIF_1999_375_404.csv",
+        "git_blob_sha1": "4418afd5af21e13c8f09c2fe575328d14fc85096",
+        "bytes": 32149
+      },
+      {
+        "path": "TFD-ICDAR2019v2/file_sizes",
+        "git_blob_sha1": "06faa9d96614e52cb1e8748211b34a10dff7714e",
+        "bytes": 70839
+      }
+    ],
+    "scope": "Two official Train docs, one historical scan and one newer, acquisition/format/coordinate feasibility only. Compare native text counts and page frame vs 600dpi annotation dimensions. No inferred relation truth; no algorithm evaluation."
+  },
+  "acceptance": [
+    "All 100 synthetic PDF/JSON pairs and license bytes match pinned Git blobs; PDF opens, JSON types counted; SHA256 and per-document page counts recorded. No raw files committed; temporary CI acquisition, reproducible pinned downloader.",
+    "TFD pinned annotation bytes checked, attempt both original source PDFs; record actual PDF hashes, page counts, text-layer availability, aspect alignment, data schema and relation columns. If source access or native alignment fails, explicit blocked status; never substitute sources or claim coordinate match based on page dimensions alone.",
+    "CI artifact contains acquisition report only. No public test evaluation, product/ML changes, or final holdout. R1B merged normally."
+  ]
+}
