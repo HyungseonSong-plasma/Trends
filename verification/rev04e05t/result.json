@@ -1,0 +1,1295 @@
+{
+  "approval": "NOT_EVALUATED",
+  "baseline": {
+    "fn": 14,
+    "fp": 8,
+    "tp": 19
+  },
+  "default_changed": false,
+  "family_counts": {
+    "bottom_up": 85,
+    "hybrid": 85,
+    "label": 86
+  },
+  "holdout": "NOT_EVALUATED",
+  "pareto_ids": [
+    9,
+    21,
+    24,
+    26,
+    30,
+    39,
+    45,
+    60,
+    61,
+    69,
+    72,
+    79,
+    87,
+    93,
+    117,
+    135,
+    141,
+    144,
+    155,
+    156,
+    162,
+    165,
+    174,
+    181,
+    183,
+    195,
+    207,
+    214,
+    217,
+    228,
+    243,
+    246,
+    249,
+    250,
+    255
+  ],
+  "parse_count": 7,
+  "plan_sha256": "b708ef7a6373e3006211c886f2e6788c4dda8eb41726d240325e9874fc4cce53",
+  "preparation_seconds": 14.680550049999994,
+  "prepared_pages": 21,
+  "revision": "REV-04E-05T",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 1.466769198999998,
+  "shortlist": [
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "bottom_up",
+          "horizontal_gap": 4,
+          "id": 61,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 2
+        },
+        "discovery": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0018552960000022267,
+        "split": "exposed_check",
+        "work": 310
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "bottom_up",
+          "horizontal_gap": 4,
+          "id": 61,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 2
+        },
+        "discovery": {
+          "fn": 10,
+          "fp": 4,
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 3,
+              "fp": 2,
+              "tp": 5
+            },
+            "safe_additive": {
+              "fn": 5,
+              "fp": 6,
+              "tp": 3
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 1,
+              "tp": 3
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 2
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 1,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 1,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 6,
+              "fp": 0,
+              "tp": 11
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "safe_additive": {
+          "fn": 9,
+          "fp": 11,
+          "precision": 0.65625,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "seconds": 0.011979390999997008,
+        "split": "train",
+        "work": 9661
+      }
+    },
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "hybrid",
+          "horizontal_gap": 6,
+          "id": 155,
+          "radius": 6,
+          "seed_marker": "strict",
+          "vertical_gap": 2,
+          "vertical_overlap": 0.75,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0014348200000000588,
+        "split": "exposed_check",
+        "work": 296
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "hybrid",
+          "horizontal_gap": 6,
+          "id": 155,
+          "radius": 6,
+          "seed_marker": "strict",
+          "vertical_gap": 2,
+          "vertical_overlap": 0.75,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 11,
+          "fp": 2,
+          "precision": 0.9047619047619048,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 3,
+              "fp": 2,
+              "tp": 5
+            },
+            "safe_additive": {
+              "fn": 6,
+              "fp": 6,
+              "tp": 2
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 2,
+              "fp": 0,
+              "tp": 2
+            },
+            "safe_additive": {
+              "fn": 3,
+              "fp": 1,
+              "tp": 1
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 6,
+              "fp": 0,
+              "tp": 11
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "seconds": 0.012273903000007635,
+        "split": "train",
+        "work": 9496
+      }
+    },
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "hybrid",
+          "horizontal_gap": 2,
+          "id": 26,
+          "radius": 6,
+          "seed_marker": "strict",
+          "vertical_gap": 2,
+          "vertical_overlap": 0.75,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0006868579999945723,
+        "split": "exposed_check",
+        "work": 296
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "hybrid",
+          "horizontal_gap": 2,
+          "id": 26,
+          "radius": 6,
+          "seed_marker": "strict",
+          "vertical_gap": 2,
+          "vertical_overlap": 0.75,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 13,
+          "fp": 1,
+          "precision": 0.9444444444444444,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 4
+            },
+            "safe_additive": {
+              "fn": 6,
+              "fp": 6,
+              "tp": 2
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 3,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 3,
+              "fp": 1,
+              "tp": 1
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 6,
+              "fp": 0,
+              "tp": 11
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "seconds": 0.012111966000006191,
+        "split": "train",
+        "work": 9496
+      }
+    },
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "bottom_up",
+          "horizontal_gap": 6,
+          "id": 181,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 0
+        },
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0006160619999917571,
+        "split": "exposed_check",
+        "work": 296
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "bottom_up",
+          "horizontal_gap": 6,
+          "id": 181,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 0
+        },
+        "discovery": {
+          "fn": 16,
+          "fp": 2,
+          "precision": 0.875,
+          "recall": 0.4666666666666667,
+          "tp": 14
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 6,
+              "fp": 1,
+              "tp": 2
+            },
+            "safe_additive": {
+              "fn": 6,
+              "fp": 5,
+              "tp": 2
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 4,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 6,
+              "fp": 1,
+              "tp": 11
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 3,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "seconds": 0.009450098999991496,
+        "split": "train",
+        "work": 7412
+      }
+    },
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "label",
+          "horizontal_gap": 6,
+          "id": 21,
+          "radius": 8,
+          "seed_marker": "extended",
+          "vertical_gap": 1.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0006069180000025653,
+        "split": "exposed_check",
+        "work": 296
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "label",
+          "horizontal_gap": 6,
+          "id": 21,
+          "radius": 8,
+          "seed_marker": "extended",
+          "vertical_gap": 1.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 1
+        },
+        "discovery": {
+          "fn": 18,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.4,
+          "tp": 12
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 5,
+              "fp": 0,
+              "tp": 3
+            },
+            "safe_additive": {
+              "fn": 6,
+              "fp": 5,
+              "tp": 2
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 4,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 8,
+              "fp": 0,
+              "tp": 9
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "seconds": 0.01022767599999952,
+        "split": "train",
+        "work": 9496
+      }
+    },
+    {
+      "exposed_check": {
+        "baseline": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "config": {
+          "family": "label",
+          "horizontal_gap": 6,
+          "id": 9,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 0
+        },
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "paper_counts": {
+          "P003": {
+            "baseline": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P006": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          }
+        },
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "seconds": 0.0005906060000029356,
+        "split": "exposed_check",
+        "work": 296
+      },
+      "train": {
+        "baseline": {
+          "fn": 13,
+          "fp": 8,
+          "precision": 0.68,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "config": {
+          "family": "label",
+          "horizontal_gap": 6,
+          "id": 9,
+          "radius": 8,
+          "seed_marker": "strict",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.5,
+          "word_limit": 0
+        },
+        "discovery": {
+          "fn": 20,
+          "fp": 1,
+          "precision": 0.9090909090909091,
+          "recall": 0.3333333333333333,
+          "tp": 10
+        },
+        "lost": [],
+        "paper_counts": {
+          "P001": {
+            "baseline": {
+              "fn": 7,
+              "fp": 5,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 7,
+              "fp": 1,
+              "tp": 1
+            },
+            "safe_additive": {
+              "fn": 6,
+              "fp": 5,
+              "tp": 2
+            }
+          },
+          "P002": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 0
+            }
+          },
+          "P004": {
+            "baseline": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            },
+            "discovery": {
+              "fn": 4,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 4,
+              "fp": 1,
+              "tp": 0
+            }
+          },
+          "P005": {
+            "baseline": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            },
+            "discovery": {
+              "fn": 1,
+              "fp": 0,
+              "tp": 0
+            },
+            "safe_additive": {
+              "fn": 0,
+              "fp": 0,
+              "tp": 1
+            }
+          },
+          "P007": {
+            "baseline": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            },
+            "discovery": {
+              "fn": 8,
+              "fp": 0,
+              "tp": 9
+            },
+            "safe_additive": {
+              "fn": 2,
+              "fp": 2,
+              "tp": 15
+            }
+          }
+        },
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "seconds": 0.008169387000009465,
+        "split": "train",
+        "work": 7412
+      }
+    }
+  ],
+  "workers": 2,
+  "verified_commit": "f3d12341f5f921268007f4a34c0eff9e72b2ff25",
+  "run_id": 48926137114,
+  "artifact": {
+    "id": 16595083425,
+    "digest": "sha256:2106d4a521c3aef825ac6c372c5433c6e435cfd6e37cd870bd6a7310b7881ab5"
+  },
+  "synthetic_tests": 6,
+  "status": "SEARCH_EXECUTION_PASS_EXPOSED_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "note": "35 nondominated configurations, six distinct objective vectors evaluated on exposed check papers. No new holdout, no runtime/default promotion. Search objective is discovery TP/FP/pair checks; safe-additive path separate; geometry matching is not scientific fidelity."
+}

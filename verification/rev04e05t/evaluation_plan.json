@@ -1,0 +1,72 @@
+{
+  "revision": "REV-04E-05T",
+  "baseline": "54004cf8f59fced30e152f240f40ea7fd0fac848",
+  "scope": "Development-only Monte Carlo algorithm search; no default change or automatic adoption",
+  "seed": 20261212,
+  "trials": 256,
+  "workers": 2,
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "shortlist_limit": 12,
+  "space": {
+    "family": [
+      "label",
+      "bottom_up",
+      "hybrid"
+    ],
+    "horizontal_gap": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "vertical_gap": [
+      0.5,
+      1,
+      1.5,
+      2
+    ],
+    "vertical_overlap": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "radius": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "word_limit": [
+      0,
+      1,
+      2
+    ],
+    "seed_marker": [
+      "strict",
+      "extended"
+    ]
+  },
+  "fixed": [
+    "Verified native Glyphs and original context exclusion, gutter boundary, no invented glyphs, maximum 24 lines, reject omitted intersecting lines and competing labels",
+    "Use S4 as baseline: TP 19 FP 8 FN 14. Evaluate raw discovery and conservative source-disjoint additions separately; do not replace S4 objects in search.",
+    "Search train papers only; shortlist on Pareto dominance of TP, FP, deterministic graph edge evaluations; then check exposed papers. Existing all seven papers previously inspected, no true holdout; do not promote winner."
+  ],
+  "acceptance": [
+    "256 distinct deterministic configurations, all three algorithm families represented; two workers share one prepared source cache per worker, one PDF parsing per paper overall",
+    "Exact frozen source hashes and S4 localization aggregate; original source and baseline unchanged; no reference coordinates passed to candidate generation",
+    "Persist per-trial configurations, paper-level results, shortlist, measured preparation/search elapsed time, work counts, source fingerprints; fail on any worker exception",
+    "Synthetic controls for context, gutter, geometry, deterministic sampler and Pareto; full DevPolicy and S4 cumulative checks before merge"
+  ],
+  "holdout": "NOT_EVALUATED; new untouched annotated PDFs required for generalization and selection. Existing check split is exposed only.",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER"
+}
