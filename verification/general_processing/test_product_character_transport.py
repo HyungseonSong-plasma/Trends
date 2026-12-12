@@ -58,7 +58,7 @@ class ProductTransportTests(unittest.TestCase):
                    side_effect=subprocess.TimeoutExpired("worker",10)):
             r=capture_operands(data,1)
             self.assertEqual((r["status"],r["reason"],r["rows"]),("UNSUPPORTED","WORKER_TIMEOUT",[]))
-        with patch("reader.native_character_transport.sys.platform","win32"):
+        with patch("reader.native_character_transport.sys.platform","freebsd"):
             self.assertEqual(capture_operands(data,1)["reason"],"UNSUPPORTED_PLATFORM")
 
     def test_source_limits_and_tamper(self):
