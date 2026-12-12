@@ -1,0 +1,56 @@
+name: REV-04E-05Y deterministic adaptive selection
+on:
+  push:
+    branches: [rev04e05y-adaptive-selection, main]
+    paths:
+      - 'verification/adaptive_search/**'
+      - 'verification/rev04e05y/evaluation_plan.json'
+      - '.github/workflows/rev04e05y-adaptive.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/adaptive_search/**'
+      - 'verification/rev04e05y/evaluation_plan.json'
+      - '.github/workflows/rev04e05y-adaptive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product and check frozen plan
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+          git diff --exit-code 72a8d95f7f7a635a3e2507bc82f26fd28dca6533 HEAD -- document verification/ensemble_search verification/rev04e05x verification/algorithm_search verification/rev04e05w verification/rev04e05y/evaluation_plan.json verification/rev04e04 verification/rev04e04b verification/rev04c/corpus_subset.json
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+      - name: Acquire pinned corpus
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('local_corpus');root.mkdir()
+          for ident,name,role,pages,size,sha in json.load(open('verification/rev04c/corpus_subset.json'))['papers']:
+              assert role in ('regression','development')
+              p=root/name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(p)],check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==sha,ident
+          PY
+      - name: Run all 972 adaptive settings
+        run: python -B -m verification.adaptive_search.runner local_corpus --output "$RUNNER_TEMP/adaptive-search.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adaptive-search-evidence
+          path: ${{ runner.temp }}/adaptive-search.json
+          if-no-files-found: error
