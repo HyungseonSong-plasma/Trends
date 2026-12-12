@@ -6,14 +6,14 @@ on:
       - 'verification/general_processing/native_image_baseline.py'
       - 'verification/general_processing/compare_native_image_baseline.py'
       - 'knowledgeGraph/development/general_image_native_cache_remediation_v1.json'
-      - '.github/workflows/rev04g-g03-cache-r1-cache-remediation.yml'
+      - '.github/workflows/rev04g-g03-native-cache-remediation.yml'
   pull_request:
     branches: [main]
     paths:
       - 'verification/general_processing/native_image_baseline.py'
       - 'verification/general_processing/compare_native_image_baseline.py'
       - 'knowledgeGraph/development/general_image_native_cache_remediation_v1.json'
-      - '.github/workflows/rev04g-g03-cache-r1-cache-remediation.yml'
+      - '.github/workflows/rev04g-g03-native-cache-remediation.yml'
 permissions:
   contents: read
 jobs:
