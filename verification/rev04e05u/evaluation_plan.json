@@ -1,0 +1,188 @@
+{
+  "revision": "REV-04E-05U",
+  "baseline": "bdbe2be8c7ac0288e3506c744c5b5a3bca52062a",
+  "scope": "Exhaustive conditional registry and density clustering experiment, development-only",
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "workers": 2,
+  "registry": {
+    "label": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "bottom_up": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "hybrid": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "dbscan": {
+      "engine": "density",
+      "parameters": {
+        "epsilon": [
+          0.5,
+          1,
+          2,
+          4
+        ],
+        "min_samples": [
+          1,
+          2,
+          3
+        ],
+        "metric": [
+          "gap_l1",
+          "gap_l2",
+          "center_l2"
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "expected_counts": {
+    "label": 1152,
+    "bottom_up": 1152,
+    "hybrid": 1152,
+    "dbscan": 432
+  },
+  "selection": {
+    "objectives": [
+      "discovery TP maximize, FP minimize",
+      "additive TP maximize, FP minimize, zero lost reference IDs"
+    ],
+    "cost": "pair evaluations reported separately, not a proxy for total CPU across algorithms",
+    "shortlist": "one representative per distinct (TP,FP) Pareto vector per family and objective, then exposed check; ties lower pair count then canonical ID; also replay all six frozen T representatives; check never used for selection"
+  },
+  "fixed": [
+    "Original T graph generator unchanged; DBSCAN density reachability with deterministic ambiguous border abstention, same-column only; reject blocked or omitted overlapping native lines, >24 lines, multiple labels, require marker; attach unique detached label with bounded gap and center tolerance; no reference geometry used by generators.",
+    "All 3888 configurations evaluated on same train split. Preserve all old objects; additive evaluation cannot replace baseline. No default changes, no holdout claim."
+  ],
+  "acceptance": [
+    "Exact registry counts and no duplicate signatures, invalid parameter rejection, deterministic DBSCAN controls including noise, border ambiguity, gutter, context, competing labels, duplicate glyphs; frozen T six representatives reproduce counts and lost/recovered IDs",
+    "One source preparation for all trials; all seven source hashes and S4 baseline preserved; report full per-trial data, separate Pareto objectives, timings and per-family counts; fail on exceptions",
+    "Current DevPolicy, S4 and T regression on actual prospective main before integration; independent review owner waiver; no scientific acceptance."
+  ],
+  "holdout": "NOT_EVALUATED"
+}
