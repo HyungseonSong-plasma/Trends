@@ -1,0 +1,53 @@
+name: REV-04E-05Z-R1D1 benchmark acquisition
+on:
+  push:
+    branches: [rev04e05z-r1d-benchmark-acquisition, main]
+    paths:
+      - 'verification/benchmark_acquisition/**'
+      - 'verification/rev04e05z_r1d1/acquisition_plan.json'
+      - '.github/workflows/rev04e05z-r1d1.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/benchmark_acquisition/**'
+      - 'verification/rev04e05z_r1d1/acquisition_plan.json'
+      - '.github/workflows/rev04e05z-r1d1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product and check frozen plan
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+          git diff --exit-code eb5943763b150f5c2bf6560f5be21a7952cf491b HEAD -- document verification/native_primitives verification/rev04e05z_r1b verification/rev04e05z_r1d1/acquisition_plan.json verification/failure_audit verification/rev04e05z_r1 verification/rev04e05z_r1b/evaluation_plan.json reader verification/generalization_check verification/rev04e05z_g1 verification/rev04e05z_r1/audit_plan.json verification/recall_screening verification/rev04e05z_d4 verification/rev04e05z_g1/evaluation_plan.json verification/rev04e05z_g1/manifest.json verification/rev04e05z_g1/reference_draft.json verification/recall_first verification/rev04e05z_d3 verification/rev04e05z_d4/evaluation_plan.json verification/detector_research verification/rev04e05z_d2 verification/rev04e05z_d3/evaluation_plan.json verification/development_extension verification/rev04e05z_d1 verification/rev04e05z_d2/evaluation_plan.json verification/adaptive_search verification/rev04e05y verification/rev04e05z_d1/manifest.json verification/rev04e05z_d1/reference_draft.json verification/rev04e05z_d1/evaluation_plan.json verification/ensemble_search verification/rev04e05x verification/algorithm_search verification/rev04e05w verification/rev04e05y/evaluation_plan.json verification/rev04e04 verification/rev04e04b verification/rev04c/corpus_subset.json
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+      - name: Acquire and audit pinned external benchmark bytes
+        run: python -B -m verification.benchmark_acquisition.runner "$RUNNER_TEMP/benchmark-data" --output "$RUNNER_TEMP/benchmark-acquisition.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-acquisition-evidence
+          path: ${{ runner.temp }}/benchmark-acquisition.json
+          if-no-files-found: error
