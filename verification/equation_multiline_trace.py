@@ -36,7 +36,9 @@ def separation(label,labels,line):
 
 def trace_label(label,labels,lines,reasons,gutter,selected_refs):
     # No reference bbox used to establish neighborhood or graph.
-    status,gates,reached,blockers=gate_trace(label,labels,lines,reasons,gutter,_PATTERN)
+    pattern=_LABEL if _LABEL.fullmatch(label.text.strip()) else _PATTERN
+    labels=tuple(l for l in labels if pattern.fullmatch(l.text.strip()))
+    status,gates,reached,blockers=gate_trace(label,labels,lines,reasons,gutter,pattern)
     rows=[]
     for l in lines:
         if l.ref==label.ref or (l.ref not in selected_refs and l.ref not in blockers):continue
@@ -107,6 +109,14 @@ def evaluate(root):
                         features.append(feature)
                 matching=[l for l in labels if ref['label'] is not None and _PATTERN.fullmatch(l.text.strip())[1].replace('∗','*')==ref['label']]
                 traces=[trace_label(l,labels,lines,reasons,gutter,set(selected)) for l in matching]
+                previous={d.label_ref:d for d in (*report.baseline.baseline.decisions,*report.decisions) if d.page==n}
+                for t in traces:
+                    d=previous[t['label_ref']]
+                    expected='PROPOSED' if d.proposal is not None else d.disposition
+                    need(t['status']==expected,'Actual seed disposition drift')
+                    if d.proposal is not None:
+                        need(set(t['reached'])=={x.line_ref for x in d.proposal.parts if x.role=='BODY'},'Actual seed components drift')
+                    t['prior_disposition']=d.disposition
                 rows.append({'paper':ident,'page':n,'reference_id':ref['object_id'],'label':ref['label'],
                     'record_sha256':s,'native_lines':features,'label_traces':traces,
                     'label_state':'UNNUMBERED' if ref['label'] is None else 'ABSENT' if not matching else 'UNIQUE' if len(matching)==1 else 'AMBIGUOUS'})
