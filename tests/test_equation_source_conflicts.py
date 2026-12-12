@@ -1,10 +1,10 @@
-import unittest
+import unittest,json
 from types import SimpleNamespace as S
 from pathlib import Path
 from dataclasses import replace
 from document.equations import Glyph
 from document.equation_containment import QueueKey
-from verification.equation_source_conflicts import membership,preference
+from verification.equation_source_conflicts import membership,preference,serializable_trace
 from verification.reference_localization import load
 
 FIX=Path(__file__).resolve().parents[1]/'verification/rev04e05s3/fixtures.json'
@@ -32,3 +32,11 @@ class SourceConflictTests(unittest.TestCase):
                 if name=='multiple_targets':owners.append(owner(obj([1]),new,1))
                 if name=='inactive_partial':owners.append(owner(obj([1,3]),new,1,preferred=False))
                 self.assertEqual(preference(new,owners,name=='competing'),expected)
+
+    def test_serializable_trace(self):
+        k=QueueKey('prototype',1)
+        r={'targets':(k,),'owners':[{'key':k,'membership':{'relation':'STRICT_SUBSET'}}]}
+        out=json.loads(json.dumps(serializable_trace(r)))
+        self.assertEqual(out['targets'],[{'kind':'prototype','index':1}])
+        self.assertEqual(out['owners'][0]['key'],out['targets'][0])
+        self.assertEqual(r['targets'],(k,))

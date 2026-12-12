@@ -76,6 +76,10 @@ def inspect(report):
                 for other in accepted):row['status']='COMPETING_TRIAL'
     return output
 
+def serializable_trace(row):
+    return {**row,'targets':[asdict(k) for k in row['targets']],
+        'owners':[{**o,'key':asdict(o['key'])} for o in row['owners']]}
+
 def evaluate(root):
     qf=load(Q)['diagnostic'];s2=load(S2);_,pages=inputs()
     frozen={(r['paper'],r['page']):r['after'] for r in qf['rows']}
@@ -85,7 +89,7 @@ def evaluate(root):
         q=report.baseline.baseline;decisions=inspect(report)
         need(decisions==inspect(report),'Ownership nondeterminism')
         for d in decisions:
-            traces.append({'paper':ident,'candidate_id':f"{ident}-component-{d['index']}",**d})
+            traces.append({'paper':ident,'candidate_id':f"{ident}-component-{d['index']}",**serializable_trace(d)})
         replacements={d['targets'][0]:d['index'] for d in decisions if d['status']=='PREFERRED_REVIEW'}
         need(len(replacements)==sum(d['status']=='PREFERRED_REVIEW' for d in decisions),'Competing target')
         by_page={p.number:p for p in raw}
