@@ -1,0 +1,23 @@
+{
+  "revision": "REV-04E-05Z-D3",
+  "baseline": "7006aa3a3a1ed1f7396bde473db0721655b6567a",
+  "scope": "Recall-first native candidate generation, separate from classification. Development only; target 69/69, no holdout or ML.",
+  "reference": "verification/rev04e05z_d1/reference_draft.json plus frozen old draft",
+  "pages": 33,
+  "references": 69,
+  "stages": [
+    "existing Y560 + D2 #1443 (control only)",
+    "union of raw proposals from all 5004 frozen detector settings (before additive guards)",
+    "native contiguous line windows, in full page and each gutter-defined column; sort by vertical center then left edge and native index; emit lengths 1..24, including blocked, overlapping, multi-label, no marker",
+    "native row-band windows: group consecutive sorted lines with center within 0.5 median positive line height of band first line; emit 1..8 consecutive bands, <=48 lines, full page and columns; also exact native glyph union",
+    "glyph-run windows for embedded material: within each native line, sort nonspace glyphs by x center then native ref, contiguous lengths 1..32, only lines with relation/operator/bar or native label, include full line; no synthetic padding; exact glyph bounding boxes"
+  ],
+  "constraints": [
+    "Candidates are unclassified hypotheses; overlaps, multiple labels, protected collisions and blocked context are retained as features, not rejection. Never change source or product ownership. No reference access in generation. No invented glyphs or geometry; stable identity by exact native glyph set, bbox exact union of glyphs for native windows; existing raw detector bbox may be line-union, preserve and validate exact source line membership. Deduplicate exact glyph membership plus bbox only, aggregate generator provenance.",
+    "Measure per-stage and cumulative per-reference IoU>=0.5 coverage and maximum-cardinality matching, separate from final Precision/Recall. Record candidate count per page, candidate burden, unmatched IDs, max IoU, source traces. Existing control boxes not considered new source candidates; cumulative combined coverage explicitly separate. Do not call unmatched hypotheses false positives or matched candidates classified equations.",
+    "All 10 development PDFs, same frozen 69 draft groups. No annotation edits, P008/P009 untouched. No optimization against holdout or product adoption. If <100% document residuals, no claim of 100%."
+  ],
+  "acceptance": [
+    "Synthetic tests for exact glyph provenance, reference-free generation, blocked and overlapping retention, deduplication, row and column windows, one-to-one vs independent coverage. Reproduce frozen Y/D2 control and all 32 W reps; all applicable prospective CI before merge. Owner waiver independent review only."
+  ]
+}
