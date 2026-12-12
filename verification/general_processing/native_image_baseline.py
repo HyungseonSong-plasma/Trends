@@ -68,9 +68,14 @@ def image_payload(doc,xref):
 
 
 def observe(doc,page,cache):
-    native=page.get_image_info()
-    resolved=page.get_image_info(xrefs=True)
-    resources=page.get_images(full=True)
+    # A Page instance caches image-info after xrefs=True, including extra
+    # digest/xref keys. Do not share the cache between observation channels.
+    # Preserve the entire native result from each fresh Page, no field filtering.
+    plain_page=doc[page.number]
+    resolved_page=doc[page.number]
+    native=plain_page.get_image_info()
+    resolved=resolved_page.get_image_info(xrefs=True)
+    resources=resolved_page.get_images(full=True)
     refs=sorted({x for r in resources for x in r[:2] if type(x) is int and x>0} |
                 {r["xref"] for r in resolved if r["xref"]>0})
     for x in refs:
@@ -109,8 +114,28 @@ def extended_fixture():
     ])
 
 
+def cache_diagnostic(doc):
+    p=doc[0]
+    cold=evidence(p.get_image_info())
+    resolved=evidence(p.get_image_info(xrefs=True))
+    warm=evidence(p.get_image_info())
+    fresh=evidence(doc[0].get_image_info())
+    additions=[sorted(set(b)-set(a)) for a,b in zip(cold,warm)]
+    changed=[sorted(k for k in a if k not in b or a[k]!=b[k])
+             for a,b in zip(cold,warm)]
+    return {"cold":cold,"resolved":resolved,"warm":warm,"fresh":fresh,
+            "added_fields":additions,"changed_or_missing_cold_fields":changed,
+            "naive_replay":"PASS" if cold==warm else "FAIL",
+            "checks":{"expected_three_records":len(cold)==len(warm)==len(resolved)==len(fresh)==3,
+                      "known_cache_enrichment":additions==[["digest","xref"]]*3 and changed==[[]]*3,
+                      "warm_equals_resolved":warm==resolved,
+                      "fresh_equals_cold":fresh==cold,
+                      "historical_naive_replay_failure_preserved":cold!=warm}}
+
+
 def authored_controls():
     checks={}
+    diagnostic=None
     with TemporaryDirectory() as tmp:
         path=Path(tmp)/"fixture.pdf"
         path.write_bytes(authored_pdf())
@@ -145,9 +170,11 @@ def authored_controls():
                     tuple(b["bbox"])==(100,170,110,180)]
             checks["inline_pixel_sample"]=len(blocks)==1 and pymupdf.Pixmap(blocks[0]["image"]).samples==b"\x7f"
             checks["extended_replay"]=obs==observe(doc,p,{})
+            diagnostic=cache_diagnostic(doc)
+            checks.update({"cache_"+k:v for k,v in diagnostic["checks"].items()})
             checks["extended_payloads"]=all(x["status"]=="OBSERVED" for x in obs["payloads"])
     return {"checks":checks,"status":"PASS" if all(checks.values()) else "FAIL",
-            "known_occurrences":11,"native_api":"get_image_info/get_images/extract_image/Pixmap"}
+            "cache_diagnostic":diagnostic,"known_occurrences":11,"native_api":"get_image_info/get_images/extract_image/Pixmap"}
 
 
 def evaluate(root):
@@ -203,7 +230,7 @@ def evaluate(root):
     for v in paper_counts.values():
         totals.update(v)
     passed=(controls["status"]=="PASS" and totals["pass_pages"]==69 and totals["occurrences"]>0)
-    return {"revision":"REV-04G-G03-NATIVE-01","platform":sys.platform,"engine_version":pymupdf.VersionBind,
+    return {"revision":"REV-04G-G03-NATIVE-01-R1","platform":sys.platform,"engine_version":pymupdf.VersionBind,
             "engine_role":"INTERIM_ENGINE","target_engine":"RBE_OWNED","transition_status":"REPLACEMENT_REQUIRED_DEFERRED",
             "scope":"NATIVE_IMAGE_OCCURRENCE_PRESERVATION_AND_AUDIT_ONLY_RESOURCE_PAYLOAD",
             "status":"PASS" if passed else "FAIL","authored":controls,"papers":paper_counts,"totals":dict(totals),"rows":rows,
