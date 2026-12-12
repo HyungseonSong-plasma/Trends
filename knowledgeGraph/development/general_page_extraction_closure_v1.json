@@ -1,0 +1,93 @@
+{
+  "revision": "REV-04G-G01",
+  "status": "PASS",
+  "disposition": "SCOPED_DEVELOPMENT_FREEZE",
+  "frozen_at_commit": "c9be5dfab56adfd6428966886220a12361b5ecc2",
+  "engine": "PyMuPDF 1.26.7",
+  "scope": "Page enumeration for the named authored classic, nested, xref stream, object stream and classic incremental fixtures, unlocked documents within configured cap. Not universal PDF support.",
+  "metrics": {
+    "page_occurrences": {
+      "expected": 2021,
+      "observed": 2021
+    },
+    "ordered_identity": {
+      "expected": 2021,
+      "observed": 2021
+    },
+    "repeat_identity": {
+      "expected": 2021,
+      "observed": 2021
+    },
+    "defined_rejection_checks": {
+      "expected": 18,
+      "observed": 18
+    },
+    "baseline_tests": {
+      "expected": 13,
+      "observed": 13
+    },
+    "product_regression": {
+      "expected": 372,
+      "observed": 372
+    }
+  },
+  "source_evidence": [
+    48980180931,
+    48981322090
+  ],
+  "frozen_files": [
+    {
+      "path": "reader/pdf_reader.py",
+      "git_blob_sha": "c7a1a0e3d7b90aeab017c373ea17981ca4aff2e2"
+    },
+    {
+      "path": "core/contracts.py",
+      "git_blob_sha": "d578095e6f01295506c390a4438d664285d7ca31"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob_sha": "92f76b08d312e12b5508caee0a9bc2bbb84f7dea"
+    },
+    {
+      "path": "verification/general_processing/page_extraction_audit.py",
+      "git_blob_sha": "ca34119930d2cc02884faf13e58a6b17eb5ceb21"
+    },
+    {
+      "path": "verification/general_processing/page_storage_audit.py",
+      "git_blob_sha": "4046856ac8eeaaaeac99f3712bd72cad70057f3d"
+    },
+    {
+      "path": "knowledgeGraph/development/general_page_extraction_contract_v1.json",
+      "git_blob_sha": "aaa74532e8463b31e57213cf386130c2cd405b3d"
+    },
+    {
+      "path": "knowledgeGraph/development/general_page_storage_contract_v1.json",
+      "git_blob_sha": "7a164b9b700fb16dde33c5e98131961d22f2d204"
+    },
+    {
+      "path": "verification/general_processing/g01_page_ci_evidence.json",
+      "git_blob_sha": "dd7511290458498b2d01c41efd78e110ef1ca4d1"
+    },
+    {
+      "path": "verification/general_processing/g01_storage_ci_evidence.json",
+      "git_blob_sha": "af9c3a603f4999f665d949b99fda320a49383eb7"
+    }
+  ],
+  "unverified": [
+    "Hybrid-reference and incremental xref-stream combinations",
+    "Arbitrary malformed document recovery and extreme page tree nesting",
+    "All encryption/permissions variants",
+    "Universal PDF completeness",
+    "Independent human review"
+  ],
+  "policy": "Reopen G01 only for demonstrated regression, an explicit new support scope, engine or relevant contract changes. Do not rewrite or duplicate validated page enumeration. Future revisions must replay frozen tests and record any intentional file changes with impact assessment. This is development evidence, not production deployment or universal validation.",
+  "sequence": {
+    "G01": "PASS_SCOPED_FROZEN",
+    "G02": "NEXT_NOT_STARTED_IN_THIS_STEP",
+    "G03_to_G12": "PENDING",
+    "prior_G02_G06": "PARKED_PARTIAL_EVIDENCE_REUSABLE"
+  },
+  "general_acceptance": "BLOCKED",
+  "main_changed": false,
+  "product_changed": false
+}
