@@ -1,0 +1,23 @@
+{
+  "revision": "REV-04E-05Z-R1D2",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "scope": "Acquisition and coordinate feasibility pilot; no detector inference. Official train shard only; all validation/test shards untouched.",
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2/blob/main/README.md",
+    "commit": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+    "path": "data/train-00000-of-00072.parquet",
+    "sha256": "5aa0eb1e70b586e70c47cc9116c9c6a233a51bac142b47d738a92b507b83a675",
+    "bytes": 519150134,
+    "license": "CDLA-Permissive-1.0 per dataset card; underlying PDF source rights separately respected; no raw redistribution",
+    "class_id": 3
+  },
+  "protocol": [
+    "Download exact shard bytes, verify size and SHA256 before reading; temporary CI storage only. Inspect metadata, class counts and original document names, reject duplicate page hashes for sample selection. No validation/test rows read.",
+    "Choose first up to 64 unique formula-bearing pages and first up to 16 formula-free pages by ascending shard row index, independent of any detector output. Record category and document identities, native text-layer presence, PDF SHA256 and annotation hash. If first shard has no positives, report blocker, no localization readiness claim.",
+    "Verify page PNG size vs metadata COCO dimensions, embedded PDF single page and rotation 0, PDF frame vs original metadata dimensions (relative error <=1%). Check formula bbox schema against polygon envelope and area: xywh or xyxy uniquely supported within 1 image px (area tolerance max(2,0.01*area)); ambiguous or inconsistent boxes flagged, no guessing. Scale image coordinate to visible PDF top-left normalized frame only after raster alignment evidence.",
+    "Raster alignment sanity check: render embedded PDF, resize both original PNG and render to 256x256 grayscale; correlation >=0.90 and mean absolute grayscale difference <=25 (predeclared conservative engineering checks, not mathematical proof of glyph alignment). Require nonconstant images. Report exact values and all failures. If matched, record original formula regions normalized to thousandths without changing annotation semantics. This validates page-level mapping feasibility, not annotation correctness or relation/LaTeX truth.",
+    "Record shard hash and row index, metadata, source PDF hash and exact annotation hash for reproducible acquisition. Raw PDF/PNG not uploaded, only reports. No candidate recall until later separate frozen evaluation protocol. Data from official train only, no ML, final holdout or product changes."
+  ],
+  "acceptance": "Pinned shard acquisition and sample audit complete; report verified-ready pages/formula regions and failure reasons independently; no claims of whole-dataset acquisition. All existing tests and prospective checks before merge."
+}
