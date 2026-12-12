@@ -21,7 +21,7 @@ MAX_CODE_RECORDS=300_000
 MAX_FONT_COUNT=1024
 MAX_CMAP_TOTAL=8*1024*1024
 # Standard fixture prologue/epilogue only, no executable PostScript or usecmap.
-HEADER=re.compile(rb"/CIDInit /ProcSet findresource begin\s+12 dict begin\s+begincmap\s+/CIDSystemInfo << /Registry \(Adobe\) /Ordering \(UCS\) /Supplement 0 >> def\s+/CMapName /[A-Za-z0-9_-]+ def\s+/CMapType 2 def\s+")
+HEADER=re.compile(rb"/CIDInit\s+/ProcSet\s+findresource\s+begin\s+[0-9]{1,3}\s+dict\s+begin\s+begincmap\s+/CIDSystemInfo\s*<<\s*/Registry\s*\(Adobe\)\s*/Ordering\s*\(UCS\)\s*/Supplement\s+[0-9]{1,6}\s*>>\s*def\s+/CMapName\s*/[A-Za-z0-9_.+-]+\s+def\s+/CMapType\s+2\s+def\s+(?:/WMode\s+[01]\s+def\s+)?")
 TAIL=re.compile(rb"endcmap\s+CMapName currentdict /CMap defineresource pop\s+end\s+end\s*")
 HEX=rb"<([0-9A-Fa-f]+)>"
 BLOCK=re.compile(rb"([0-9]+)\s+begin(bfchar|bfrange)\s+(.*?)\s+end\2\s*",re.S)
@@ -106,14 +106,20 @@ def _encoding(data):
     return spaces,table
 
 
-def parse_cmap(data,width,*,expected_spaces=None):
+def parse_cmap(data,width,*,expected_spaces=None,simple_subset=False):
     require(width in (1,2) or (width is None and expected_spaces is not None),"UNSUPPORTED_CODE_WIDTH")
     require(isinstance(data,bytes) and len(data)<=262144,"CMAP_SIZE")
+    # Remove comments only from the supported declarative grammar; it has no
+    # arbitrary literal strings other than the fixed Adobe/UCS prologue.
+    data=re.sub(rb"%[^\r\n]*",b"",data).strip()+b"\n"
     head=HEADER.match(data)
     require(head is not None,"UNSUPPORTED_CMAP_HEADER")
     spaces,pos=_spaces(data,head.end())
     if expected_spaces is None:
-        require(spaces==((b"\x00"*width,b"\xff"*width),),"UNSUPPORTED_CODESPACE")
+        if simple_subset:
+            require(width==1 and all(len(lo)==1 for lo,hi in spaces),"UNSUPPORTED_CODESPACE")
+        else:
+            require(spaces==((b"\x00"*width,b"\xff"*width),),"UNSUPPORTED_CODESPACE")
     else:
         require(spaces==expected_spaces,"CODESPACE_DISAGREEMENT")
     result={}
@@ -136,8 +142,24 @@ def parse_cmap(data,width,*,expected_spaces=None):
         require(block is not None,"UNSUPPORTED_CMAP_BLOCK")
         count=int(block[1])
         require(0<count<=LIMIT,"INVALID_BLOCK_COUNT")
-        lines=block[3].splitlines()
-        lines=[line.strip() for line in lines if line.strip()]
+        # Entries are token sequences, not physical lines. Never use line
+        # breaks as a semantic separator in declarative CMap blocks.
+        entry=(HEX+rb"\s+"+HEX if block[2]==b"bfchar" else
+               HEX+rb"\s+"+HEX+rb"\s+(?:<[^>]*>|\[\s*(?:<[^>]*>\s*)+\])")
+        pattern=re.compile(entry)
+        body=block[3]
+        lines=[]
+        pos2=0
+        while pos2<len(body):
+            ws=re.match(rb"\s*",body[pos2:])
+            pos2+=ws.end()
+            if pos2==len(body):
+                break
+            match=pattern.match(body,pos2)
+            require(match is not None,"INVALID_CMAP_ENTRY")
+            lines.append(match.group())
+            require(len(lines)<=count,"CMAP_BLOCK_COUNT_MISMATCH")
+            pos2=match.end()
         require(len(lines)==count,"CMAP_BLOCK_COUNT_MISMATCH")
         for line in lines:
             if block[2]==b"bfchar":
@@ -199,9 +221,10 @@ def _font_mapping(doc,ref):
     enc_table=None
     spaces=None
     enc_bytes=0
-    if subtype in ("/Type1","/TrueType"):
+    if subtype in ("/Type1","/MMType1","/TrueType","/Type3"):
+        # PDF simple-font codes are one byte regardless of Encoding.
+        # ToUnicode maps those original codes, not the glyph names or CIDs.
         width=1
-        require(encoding_kind=="name" and encoding=="/WinAnsiEncoding","UNSUPPORTED_SIMPLE_ENCODING")
     elif subtype=="/Type0":
         width=2
         if encoding_kind=="xref":
@@ -230,7 +253,7 @@ def _font_mapping(doc,ref):
         cmap_ref=_xref(value,doc)
         require(doc.xref_is_stream(cmap_ref),"UNSUPPORTED_CMAP_REFERENCE")
         data=doc.xref_stream(cmap_ref)
-        table=parse_cmap(data,width,expected_spaces=spaces)
+        table=parse_cmap(data,width,expected_spaces=spaces,simple_subset=(width==1))
         evidence={"xref":cmap_ref,"generation":0,"sha256":hashlib.sha256(data).hexdigest(),
                   "decoded_b64":base64.b64encode(data).decode("ascii")}
         if enc_table is not None:
@@ -238,6 +261,12 @@ def _font_mapping(doc,ref):
             evidence["encoding"]=enc_evidence
         return width,table,"EXPLICIT_TOUNICODE",evidence,len(data)+enc_bytes,enc_table,spaces
     require(width==1,"MISSING_COMPOSITE_CMAP")
+    table=_simple_encoding(doc,xref,encoding_kind,encoding)
+    return width,table,("WINANSI_SUBSET" if encoding_kind=="name" and
+                       encoding=="/WinAnsiEncoding" else "DECLARED_ENCODING_SUBSET"),None,0,None,None
+
+
+def _winansi_subset():
     table={}
     for i in list(range(32,127))+list(range(128,160))+list(range(161,256)):
         if i==173:
@@ -246,7 +275,52 @@ def _font_mapping(doc,ref):
             table[bytes([i])]=bytes([i]).decode("cp1252",errors="strict")
         except UnicodeDecodeError:
             pass
-    return width,table,"WINANSI_SUBSET",None,0,None,None
+    return table
+
+
+def _simple_encoding(doc,xref,kind,value):
+    if kind=="name" and value=="/WinAnsiEncoding":
+        return _winansi_subset()
+    # Do not guess the built-in encoding of embedded or symbolic fonts.
+    # Resolve explicit Encoding dictionaries with typed native objects.
+    require(kind in ("dict","xref"),"UNSUPPORTED_SIMPLE_ENCODING")
+    m=pymupdf.mupdf
+    pdf=m.pdf_document_from_fz_document(doc.this)
+    obj=m.pdf_load_object(pdf,xref)
+    enc=m.pdf_dict_gets(obj,"Encoding")
+    require(m.pdf_is_dict(enc),"UNSUPPORTED_SIMPLE_ENCODING")
+    base=m.pdf_dict_gets(enc,"BaseEncoding")
+    if m.pdf_is_name(base) and m.pdf_to_name(base)=="WinAnsiEncoding":
+        table=_winansi_subset()
+    else:
+        # Unqualified base encodings are intentionally not synthesized.
+        table={}
+    dif=m.pdf_dict_gets(enc,"Differences")
+    require(m.pdf_is_array(dif),"UNSUPPORTED_SIMPLE_ENCODING")
+    count=m.pdf_array_len(dif)
+    require(0<count<=512,"INVALID_DIFFERENCES_COUNT")
+    code=None
+    seen=set()
+    for i in range(count):
+        item=m.pdf_array_get(dif,i)
+        if m.pdf_is_int(item):
+            code=m.pdf_to_int(item)
+            require(0<=code<=255,"INVALID_DIFFERENCES_CODE")
+        elif m.pdf_is_name(item):
+            require(code is not None and 0<=code<=255 and code not in seen,
+                    "INVALID_OR_DUPLICATE_DIFFERENCES_CODE")
+            name=m.pdf_to_name(item)
+            # Strict AGL lookup; no CID/GID fallback or uniXXXX guessing.
+            cp=m.fz_unicode_from_glyph_name_strict(name)
+            require(type(cp) is int and 0<cp<=0x10ffff and not 0xd800<=cp<=0xdfff,
+                    "UNKNOWN_DECLARED_GLYPH_NAME")
+            table[bytes([code])]=chr(cp)
+            seen.add(code)
+            code+=1
+        else:
+            raise Unsupported("INVALID_DIFFERENCES_OPERAND")
+    require(bool(seen),"EMPTY_DIFFERENCES")
+    return table
 
 
 def _rejected(data,page,reason,transport=None):
