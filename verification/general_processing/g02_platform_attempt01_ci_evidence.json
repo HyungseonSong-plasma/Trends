@@ -1,0 +1,128 @@
+{
+  "revision": "REV-04G-G02-06E4",
+  "head_sha": "b8c21963ba3bd808cae016cc682b2d73eeed6234",
+  "run_id": 49038075430,
+  "status": "FAIL",
+  "jobs": {
+    "page_audit": {
+      "id": 150837592063,
+      "status": "PASS",
+      "tests": 75
+    },
+    "macos": {
+      "id": 150837592273,
+      "status": "FAIL",
+      "passed": 2,
+      "failed": 4
+    },
+    "linux": {
+      "id": 150837592320,
+      "status": "PASS",
+      "tests": 6
+    },
+    "regression": {
+      "id": 150837592372,
+      "status": "PASS",
+      "baseline": 13,
+      "product": 372,
+      "g01": "PASS"
+    },
+    "windows": {
+      "id": 150837592391,
+      "status": "PASS",
+      "tests": 6
+    },
+    "comparison": {
+      "id": 150838268835,
+      "status": "NOT_EVALUATED",
+      "reason": "skipped after macOS failure"
+    }
+  },
+  "logs": [
+    {
+      "job_id": 150837592063,
+      "lines": [
+        "2026-12-12T23:07:29.3557543Z Ran 5 tests in 0.034s",
+        "2026-12-12T23:07:29.3558293Z OK",
+        "2026-12-12T23:07:30.5809521Z Ran 6 tests in 0.012s",
+        "2026-12-12T23:07:30.5810049Z OK",
+        "2026-12-12T23:07:30.8168794Z Ran 7 tests in 0.048s",
+        "2026-12-12T23:07:30.8169277Z OK",
+        "2026-12-12T23:07:31.0222418Z Ran 6 tests in 0.023s",
+        "2026-12-12T23:07:31.0222666Z OK",
+        "2026-12-12T23:07:31.2244246Z Ran 5 tests in 0.007s",
+        "2026-12-12T23:07:31.2244694Z OK",
+        "2026-12-12T23:07:31.4924593Z Ran 4 tests in 0.053s",
+        "2026-12-12T23:07:31.4924868Z OK",
+        "2026-12-12T23:07:31.7251622Z Ran 6 tests in 0.046s",
+        "2026-12-12T23:07:31.7251875Z OK",
+        "2026-12-12T23:07:31.9343446Z Ran 6 tests in 0.013s",
+        "2026-12-12T23:07:31.9343718Z OK",
+        "2026-12-12T23:07:34.3707776Z Ran 5 tests in 1.973s",
+        "2026-12-12T23:07:34.3708230Z OK",
+        "2026-12-12T23:07:35.8805877Z Ran 6 tests in 1.294s",
+        "2026-12-12T23:07:35.8806309Z OK",
+        "2026-12-12T23:07:37.5933141Z Ran 6 tests in 1.502s",
+        "2026-12-12T23:07:37.5933370Z OK",
+        "2026-12-12T23:07:38.6698338Z Ran 6 tests in 0.917s",
+        "2026-12-12T23:07:38.6698592Z OK",
+        "2026-12-12T23:07:40.8324308Z Ran 7 tests in 1.959s",
+        "2026-12-12T23:07:40.8325645Z OK"
+      ]
+    },
+    {
+      "job_id": 150837592273,
+      "lines": [
+        "2026-12-12T23:06:11.4413720Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... FAIL",
+        "2026-12-12T23:06:11.4574220Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... FAIL",
+        "2026-12-12T23:06:12.0424390Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... FAIL",
+        "2026-12-12T23:06:12.0931110Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok",
+        "2026-12-12T23:06:12.1123090Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... FAIL",
+        "2026-12-12T23:06:12.6399310Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok",
+        "2026-12-12T23:06:12.6453100Z AssertionError: b'READY' not found in b'' : b'Traceback (most recent call last):\\n  File \"<string>\", line 2, in <module>\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 95, in install_limits\\n    _posix(memory,cpu,output)\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 21, in _posix\\n    resource.setrlimit(kind,(value,value))\\nValueError: current limit exceeds maximum limit\\n'",
+        "2026-12-12T23:06:12.6459170Z AssertionError: b'READY' not found in b'' : b'Traceback (most recent call last):\\n  File \"<string>\", line 1, in <module>\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 95, in install_limits\\n    _posix(memory,cpu,output)\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 21, in _posix\\n    resource.setrlimit(kind,(value,value))\\nValueError: current limit exceeds maximum limit\\n'",
+        "2026-12-12T23:06:12.6463970Z AssertionError: 'UNSUPPORTED' != 'CONDITIONAL_MATCH'",
+        "2026-12-12T23:06:12.6468500Z AssertionError: 1 != 0 : b'Traceback (most recent call last):\\n  File \"<string>\", line 1, in <module>\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 95, in install_limits\\n    _posix(memory,cpu,output)\\n  File \"/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/reader/native_worker_limits.py\", line 21, in _posix\\n    resource.setrlimit(kind,(value,value))\\nValueError: current limit exceeds maximum limit\\n'",
+        "2026-12-12T23:06:12.6470180Z Ran 6 tests in 1.223s",
+        "2026-12-12T23:06:12.6470360Z FAILED (failures=4)"
+      ]
+    },
+    {
+      "job_id": 150837592320,
+      "lines": [
+        "2026-12-12T23:07:27.8543273Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... ok",
+        "2026-12-12T23:07:27.8655331Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... ok",
+        "2026-12-12T23:07:30.0051725Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... ok",
+        "2026-12-12T23:07:30.0272067Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok",
+        "2026-12-12T23:07:30.0370853Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... ok",
+        "2026-12-12T23:07:30.5522273Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok",
+        "2026-12-12T23:07:30.5525286Z Ran 6 tests in 3.700s",
+        "2026-12-12T23:07:30.5525771Z OK"
+      ]
+    },
+    {
+      "job_id": 150837592372,
+      "lines": [
+        "2026-12-12T23:07:28.9413774Z Ran 13 tests in 0.081s",
+        "2026-12-12T23:07:28.9413985Z OK",
+        "2026-12-12T23:07:29.0688591Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+        "2026-12-12T23:07:32.2387029Z Ran 372 tests in 2.762s",
+        "2026-12-12T23:07:32.2387241Z OK"
+      ]
+    },
+    {
+      "job_id": 150837592391,
+      "lines": [
+        "2026-12-12T23:05:59.3636941Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... ok\r",
+        "2026-12-12T23:05:59.4009042Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... ok\r",
+        "2026-12-12T23:06:02.4649802Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... ok\r",
+        "2026-12-12T23:06:02.5160642Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok\r",
+        "2026-12-12T23:06:02.5565847Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... ok\r",
+        "2026-12-12T23:06:03.0945338Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok\r",
+        "2026-12-12T23:06:03.0948668Z Ran 6 tests in 5.059s\r",
+        "2026-12-12T23:06:03.0949406Z OK\r"
+      ]
+    }
+  ],
+  "blocker": "macOS setrlimit rejected before worker source decode; failing log does not identify resource kind. No platform acceptance."
+}
