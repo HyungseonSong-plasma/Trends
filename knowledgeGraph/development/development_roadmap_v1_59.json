@@ -1,0 +1,1744 @@
+{
+  "schema_version": "1.0",
+  "roadmap_version": "1.59",
+  "as_of": "2026-12-12",
+  "baseline": {
+    "product": "REV-03-03B",
+    "quality": "CQ-REV-02",
+    "layout": "0.3.0",
+    "full_quality_gate": "NOT_EVALUATED",
+    "candidate_reader_adoption": "BLOCKED",
+    "region": "0.1.0",
+    "physical_objects": "0.1.0"
+  },
+  "sources": [
+    {
+      "path": "research_app_v05_rev03_02a.zip",
+      "sha256": "edd9d2ff9308d0e9cbd201ba02fdb878877c0c237adb53754605597eea3010c7"
+    },
+    {
+      "path": "rev03_02a_verification.zip",
+      "sha256": "93b4d1c70e50dcd4277dda562bcb9bcd91494db9b7fcf9aaa0cb0d324ac563a0"
+    },
+    {
+      "path": "code_quality_cq_rev01.zip",
+      "sha256": "d06fbbe3591bdec2641ef825ec7a8c2504e167063c0d2a8a514cee063023e517"
+    },
+    {
+      "path": "rev03_02a_evidence/REVIEW.md",
+      "sha256": "d8c05481c6e9896c084b78be5fc15ed25bc9b4efcda5a1a2dfb0d114c6fa5771"
+    },
+    {
+      "path": "rev03_02a_evidence/DESIGN.md",
+      "sha256": "d63013af27058c17ca4d20cbf9cd6b440bb18d94b93f40e00edeab5043bf9a2c"
+    },
+    {
+      "path": "code_quality_cq_rev01/IMPROVEMENT_REGISTER.md",
+      "sha256": "edce39935b6909ba3a191b1aedcda07fc1f058ea0ac5890e90880972e2ee7f23"
+    },
+    {
+      "path": "code_quality_cq_rev01/CQ_REV01_REVIEW.md",
+      "sha256": "c8d1d2a2e86905626bdf8c1f16431e920a0ecf1e8d8da399d017df19f9e3df48"
+    },
+    {
+      "path": "research_app_v05_rev03_02b.zip",
+      "sha256": "b4aceab7f1c2c6e49ddf998d7df5a15848a71f814b177c2604dd613134528f20"
+    },
+    {
+      "path": "rev03_02b_verification.zip",
+      "sha256": "42d46803aab9d067c69ba88eac05e419152888e7a88db98a7da6fdcfc5970e35"
+    },
+    {
+      "path": "rev03_02b_evidence/REVIEW.md",
+      "sha256": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f"
+    },
+    {
+      "path": "rev03_02b_evidence/DESIGN.md",
+      "sha256": "11aae9d1e9aca91cb86215c09982561a52c624d37e91db09cf1bb9fcedeeca19"
+    },
+    {
+      "path": "knowledgeGraph/development/development_roadmap_v1_2.json",
+      "sha256": "1a715e42ac3daf07b2eac5d7b4272c3f6d065d9a27dd5d637354c094521b0ae8"
+    },
+    {
+      "path": "code_quality_cq_rev02/CQ_REV02_REVIEW.md",
+      "sha256": "ab33b91ed67aab87de693928daf6ded5991544178fc307bc2b8c7dd62d4b9827"
+    },
+    {
+      "path": "code_quality_cq_rev02/reports/cq_rev02/history_final.json",
+      "sha256": "e91555bd5249e92767a0bee56f156342b0c7a11427685a37cc4b4095589e3923"
+    },
+    {
+      "path": "code_quality_cq_rev02/reports/cq_rev02/independence_final.json",
+      "sha256": "a00ae3dac0576a67300ab970f5704655f29fa68e253049eb2032e02170b4bb9c"
+    },
+    {
+      "path": "code_quality_cq_rev02/reports/cq_rev02/comparison.json",
+      "sha256": "9e16a591e213be184dfcf94153d6cead2d1972ae62aa38a038ced9054d8b9db8"
+    },
+    {
+      "path": "knowledgeGraph/development/development_roadmap_v1_3.json",
+      "sha256": "2c040b4ed103ab1438312a52ce36ab0e54302f6d20e1b00a01b05b3893f8f776"
+    },
+    {
+      "path": "research_app_v05_rev03_03a.zip",
+      "sha256": "6913fc56c5b5585ac1d78fc02f60ea1d1cd93e2b249ca091763259977100d0ac"
+    },
+    {
+      "path": "rev03_03a_evidence/DESIGN.md",
+      "sha256": "563c3bca55249c05638a37ab59d0b7c93a631b34b580c31d6b97e531f5236ede"
+    },
+    {
+      "path": "rev03_03a_evidence/REVIEW.md",
+      "sha256": "97ae570fd37b54a5e314fbfac09cf70dd403d17dddc9fc19300d3e3ff5397f77"
+    },
+    {
+      "path": "rev03_03a_evidence/comparison.json",
+      "sha256": "f24bce3c8a4f0db98903213c7fcee1f585710a163a511c1a3829aeaed7220160"
+    },
+    {
+      "path": "rev03_03a_evidence/traceability.json",
+      "sha256": "21353827139272612a6c2b3d814ad606f4f4f918e6e83b591b78d33f64f04c39"
+    },
+    {
+      "path": "research_app_v05_rev03_03b.zip",
+      "sha256": "028fdafbd3532fd854a5a7c12c086257893b0fea81c0e21a3a39a06e585f3ae0"
+    },
+    {
+      "path": "rev03_03b_evidence/DESIGN.md",
+      "sha256": "96ba4e1cf1e2c184c214ddb3c09f4c4f1be0bc19c5ff44e4f55906dd8c6bfb15"
+    },
+    {
+      "path": "rev03_03b_evidence/REVIEW.md",
+      "sha256": "87bc2511e543b5619b6ef1fba6af41345d331009ccbfe209a24245f12c7bb28e"
+    },
+    {
+      "path": "rev03_03b_evidence/CORPUS_PLAN.md",
+      "sha256": "18c8a5d4a40a5a2a4261f5ab4a6498b07e583cbd23231885a92f3202c79719b3"
+    },
+    {
+      "path": "rev03_03b_evidence/comparison.json",
+      "sha256": "33ff23767b73a083ee9478e87feca744e8df16075b823cc47ba8675448145c05"
+    },
+    {
+      "path": "rev03_03b_evidence/traceability.json",
+      "sha256": "a887fb4f3cddfb0e1b5f3975a9ad1cb47822caa9864211b4d98ec3cb17fde76e"
+    },
+    {
+      "path": "knowledgeGraph/development/development_roadmap_v1_4.json",
+      "sha256": "bfa3659d27730a3ccdbbee35e2933462f5ffb478cab1381795015c1131eb5bfd"
+    }
+  ],
+  "policy": {
+    "cycle": [
+      "Design",
+      "Implementation",
+      "Verification",
+      "Review",
+      "Main Integration",
+      "Integration Verification",
+      "Reinforcement"
+    ],
+    "workload_target": {
+      "product": 70,
+      "quality_tool_development": 30
+    },
+    "scope_note": "70:30은 작업량 목표이며 제품 검증은 product 작업에 포함. 날짜·소요 시간 약속 아님.",
+    "closure_states": [
+      "RESOLVED",
+      "SCHEDULED",
+      "UNPLANNED"
+    ],
+    "closure_rule": "RESOLVED requires independent evidence for the exact scoped criterion; SCHEDULED requires revision and acceptance; no unplanned critical issues may be bypassed. Critical gates block the affected scope, not unrelated trusted-fixture research.",
+    "measurement_rule": "비교 기준과 허용 오차를 구현 전 정의; 미정인 기준은 UNDEFINED, 미실행 NOT_EVALUATED, 도구/환경 차단 BLOCKED. 측정값 또는 연결 coverage를 정합성 PASS와 혼동하지 않음.",
+    "baseline_rule": "원본 checkpoint 및 frozen regression 불변; 의도된 변경은 delta와 설계 근거 검토. Quality Tool은 별도 코드베이스 유지.",
+    "main_integration": {
+      "specification": "knowledgeGraph/development/main_integration_policy_v1.json",
+      "checkpoint": "Every revision review",
+      "scope": "Conditional reviewed integration, not automatic promotion or acceptance",
+      "pre_merge": "Verify prospective merged tree and required gates; no bypass",
+      "post_merge": "Verify actual main, record merge and CI evidence",
+      "current_status": "NOT_EVALUATED",
+      "next": "Integration preflight before REV-04E-05S"
+    }
+  },
+  "revisions": [
+    {
+      "id": "REV-03-02A",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Gutter Algorithm Improvement",
+      "scope": "완료된 사이클. 전체 Gate는 미평가.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-02B",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Reading Order & Spanning Region",
+      "scope": "복수 band 중첩을 명시하고 좌표 편차를 처리하되 의미적 순서는 잠정 상태 유지. partition 복잡도, 소규모 latency 및 memory를 이전 버전과 비교. 일부 외부 block의 partition 영향 검증. 설계 참조 갱신. Cycle completed; latency follow-up retained, no full gate approval.",
+      "improvements": [
+        "RI01",
+        "RI03",
+        "RI11",
+        "RI12",
+        "RI13"
+      ]
+    },
+    {
+      "id": "CQ-REV-02",
+      "track": "quality",
+      "status": "COMPLETED",
+      "title": "Independence & Versioning (TL05–06)",
+      "scope": "독립 Oracle, provenance 및 버전 관리. 개선 등록부와 Revision 연결 및 상태 검증. 기존 검사와 신규 검사 자체를 독립 검증. Cycle completed; bounded metadata/history and oracle screening only; independent semantic assessment remains open.",
+      "improvements": [
+        "RI09",
+        "RI14"
+      ]
+    },
+    {
+      "id": "REV-03-03A",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Region Segmentation",
+      "scope": "Physical region segmentation implemented and rule-verified. Synthetic vertical-support sensitivity and order examples only; RI04/05/06 remain open and move to next product revision.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-03B",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Physical Object Detection",
+      "scope": "Physical candidates implemented and rule verified. Real aligned grids zero, no semantic accuracy; unresolved corpus criteria transferred to 03C.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-03C",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Corpus Expansion & Physical Detection Validation",
+      "scope": "Six new PDFs acquired and SHA-256 split frozen (9 papers / 219 pages). Expanded baseline: 340 regression/development reader-pages processed, 12 development pages annotated, zero aligned-grid matches for six tables; three are raster tables. Continue development-side calibration and full reading-order/region reference; freeze design before holdout evaluation. Acquisition blocker removed; validation not complete. Supplemental legacy text geometry now detects all three annotated text tables (IoU 0.908096, 0.913311, 0.914054); three raster tables remain undetected by the grid proxy. Existing raw/layout hashes unchanged across 7 papers. Supplemental column detection unchanged on 11 labels. Complete independent reference, candidate adapter, semantic distinction, holdout evaluation and integration before closure. Bounded corpus-expansion and physical-evidence implementation checkpoint complete: frozen two-reader holdout evaluation on 98 reader-pages, 5 table boxes and one negative page; 4/5 legacy and 2/5 candidate grid proxy hits vs 2/5 and 1/5 respectively. This is a scope-limited handoff, not closure of original semantic accuracy, independent reference, full layout calibration or integration acceptance. Outstanding criteria unchanged and reassigned below. P008/P009 are now evaluated holdout; reserve fresh holdouts for future tuned designs.",
+      "improvements": [
+        "RI05"
+      ]
+    },
+    {
+      "id": "CQ-REV-03",
+      "track": "quality",
+      "status": "COMPLETED",
+      "title": "Execution & Validity (TL07–09)",
+      "scope": "실행 기록, provenance 검증, stale evidence, 변경 영향 분석 및 보수적 재실행. Scope-limited TL07–09 foundation: trusted unittest runner, frozen input and record hashes, bounded validity and conservative suite rerun; 87 quality tests and 134 product/verification tests passed. Remaining case-level binding, complete environment and external oracle/benchmark execution evidence retained as RI17, reassigned CQ-REV-05.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-04A",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Semantic Object Classification",
+      "scope": "독립 reference 기반 분류. 미확정 객체 및 source location 보존. Use 03C reference and explicitly retain unknowns; no semantic accuracy claim if corpus checkpoint blocked. Distinguish grid-shaped prose, equations and tables; preserve overlapping hypotheses and UNKNOWN; P008/P009 are evaluation-exposed, not fresh holdouts. Scope-limited semantic candidate layer implemented (semantic.py 0.1.0), separate per-raw-block labels and caption-linked region hypotheses. 340 regression/development reader-pages and 19,983 blocks preserved, 14/14 raw/layout hashes and repeat semantic hashes match. Table region references 6/6 legacy, 3/6 candidate; figure 5/7 each, incomplete visual labels. 117 product + 23 reader tests passed; eight previous corpus tests and full quality gate not executed. Original RI15/RI28 acceptance not waived; move remaining disambiguation and class accuracy criteria to REV-04. No old parser/CLI/DB integration; next hierarchy.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-04B",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Document Hierarchy Reconstruction",
+      "scope": "구조 및 parent 관계 검증, tree 불변 조건, source provenance. Independent reading-order precedence labels and ambiguous cases (RI06). Add source-preserving associations and reconstruction of fragmented semantic evidence under RI30; maintain explicit unknown/ambiguous relations. Scoped hierarchy milestone: provisional tree, explicit-number ancestry, unique caption ownership, non-merging fragment associations. 340 reader-pages, 20,297 nodes; 19,983 raw references and 314 region hypotheses conserved, all 14 raw/layout and semantic baseline hashes matched. Candidate equation location proxy 0/2 to 2/2. Two-page precedence sample only, not adjudicated; RI06 and RI30 acceptance remains open and transferred. No parser/DB integration.",
+      "improvements": []
+    },
+    {
+      "id": "REV-03-05",
+      "track": "product",
+      "status": "COMPLETED",
+      "title": "Structured Document Integration",
+      "scope": "Layout 구현 복잡도 및 중복 재검토; parser/CLI/DB 계약과 legacy DB/render regression. Reader migration gate는 별도. Reassess small-page overhead and sparse memory allocation, downstream unresolved-block behavior. Profile and integrate the optional text geometry evidence without repeated PDF open/extraction; quantify complexity and RSS; persist detail snapshot identity. Carry forward column support calibration, >2-column/mixed layout and physical region validation (RI04/RI16/RI22) without changing acceptance criteria. Integrate semantic candidate layer, verify detail snapshot persistence and source provenance, profile repeated extraction; existing parser compatibility and DB/render regression. Integrate provisional hierarchy with persistent contracts, validate exact raw/semantic snapshot identity and section ancestry, complete RI06 precedence reference scope. Preserve ambiguity, unknowns and continuation references; keep legacy parser compatibility. Scoped legacy integration complete: 7 PDFs, 170 pages, 316 render checks, existing DB rows preserved; optional parser with v4 evidence. Original residual acceptance criteria moved to explicit follow-up, not waived.",
+      "improvements": [
+        "RI08"
+      ]
+    },
+    {
+      "id": "CQ-REV-04",
+      "track": "quality",
+      "status": "COMPLETED",
+      "title": "Adequacy & Lifecycle (TL10–12)",
+      "scope": "Mutation, test adequacy, 발견 방법 축적, retirement 정책. Oracle/runner separation and dependency review (RI21). Reinforce uncovered execution paths and assess test adequacy (RI29). Initial adequacy checkpoint: explicit pinned single-site mutation campaign, criterion-linked retirement review and discovery records implemented. Six new self-tests and sixteen existing synthetic integration tests passed; three declared evidence-validation mutants killed with no errors/skips. Full prior quality suite timed out, broader independent oracle/CLI coverage and retirement lifecycle acceptance remain open. Do not count this revision complete. Scoped adequacy tooling and reinforcement complete: 93 baseline and 99 final quality tests, 16 baseline integration tests, five pinned mutations killed with identical executed case IDs. Local dependency screening and CLI checks added. Not full criterion adequacy, retirement approval or semantic independence; original residual acceptance reassigned without waiver.",
+      "improvements": []
+    },
+    {
+      "id": "REV-04",
+      "track": "product",
+      "status": "NEXT",
+      "title": "Scientific Object Extraction",
+      "scope": "Equation, Table, Figure의 구조와 원본 provenance 보존. Add 3–6 new hard cases and fresh holdouts; vector/figure evidence contingent on raw contract and reader gate. Include raster and hybrid table evidence, OCR/cell extraction assessment under RI26. Validate semantic table detection against broader adjudicated labels and fresh holdout; distinguish geometry proxy from per-class precision/recall (RI25). Complete RI15/RI28 semantic disambiguation and per-class precision/recall/abstention with adjudicated references and fresh holdouts, including text/raster/hybrid structures. Complete source-traceable multi-block/cross-page fragment reconstruction and evaluation under RI30; no forced merges. Partial REV-04A equation source checkpoint: verified integrated evidence -> versioned raw parts and exact native glyph references, 38 hypotheses/1329 glyph refs on seven development/regression PDFs. 32 provisional, six incomplete; numbered location proxy 8/13 unchanged. Full repeat timed out, P007 exact repeat. No candidate equation extraction, fresh holdout, AST, table/figure extraction or database integration yet. Partial REV-04B table source checkpoint: 11 hypotheses/192 cells/1815 native glyph references on 7 development/regression PDFs; 3/3 regular text table shapes match (60 cells), 3 raster regions NEEDS_OCR, one text grid incomplete (73 unassigned glyphs). 168 product and 23 reader tests passed. Existing 7 document/evidence hashes match and no PDF reopen in extraction. No cell-level transcription accuracy, validated units, merged cells, fresh holdout, candidate table extraction, DB/CLI integration or full quality gate. Partial REV-04C figure source checkpoint: 32 existing figure hypotheses, 32 image occurrence references, 32 captions/3700 glyph references, 11 caption panel mentions and one continuation on 7 development/regression PDFs. All 32 caption mappings match excluding whitespace; zero in-region native glyphs, axes/legend/panel geometry NOT_EVALUATED. Prior location proxy 5/7 unchanged. 184 product and 23 reader tests passed; all 7 document/evidence hashes match prior baseline; final P005/P007 repeat exact except timing. No candidate figure extraction, OCR/vector analysis, digitization, fresh holdout or DB/CLI integration. Next scientific object integrated validation and fresh corpus. Partial REV-04D integrated extraction checkpoint: versioned source aggregate and cross-kind raw/glyph reuse index implemented; 193 product (9 new) and 23 Reader tests passed on GitHub Actions run 48708858833, with 7 frozen PDFs / 170 pages / 81 hypotheses (38 equations, 11 tables, 32 figures), 21/21 object hashes and 7/7 source hashes matched REV-04A/B/C; independent pairwise index oracle passed, zero cross-kind shared references in frozen corpus; synthetic same-page positive and same-kind negative tests pass. All seven aggregate hashes match run 48708668452. Scope only, no fresh holdouts, independent expert adjudication, resource budget or quality gate. REV-04 remains NEXT; next new difficult case and holdout acquisition/annotation before scientific acceptance. Paused after REV-04D pending CQ-REV-05A–E quality framework and current product audit; resume product reinforcement before new corpus, without relaxing existing scientific criteria. After CQ-REV-05E resume REV-04E product reinforcement with current audit evidence. Prioritize critical RI38 source reference integrity (REV-04E-01) before RI37 shared verification optimization (REV-04E-02), then RI39 glyph/geometry consolidation (REV-04E-03). Retain original extractor API, raw fidelity and frozen corpus, then adjudicated development annotation and detection/reconstruction improvements, fresh holdout after freeze. New papers deferred until existing defects addressed. RI40 integration in REV-03-05B; historical evidence recovery RI41 on quality track. Full gates remain blocked; work to fix defects is not acceptance. REV-04E-01 scoped source integrity reinforcement: PA002–004 negative cases reject, 12 new product tests, 205/205 product, 165/165 inspector, 23/23 Reader and all seven frozen corpus aggregate hashes unchanged in run 48790871944. RI38 remains SCHEDULED pending exact fragment geometry/segmentation provenance and independent review; G5 BLOCKED. Next REV-04E-02 RI37 repeated verification removal without weakening integrity. REV-04E-02 scoped optimization: one full and one per-page verification shared across three extractors; standalone full checks preserved; 211 product, 165 inspector, 23 Reader and all seven frozen corpus hashes match in run 48791780378. Paired P004/P006 extraction median wall time reductions 74.4%/74.8%, process peak RSS nearly unchanged but extraction-only memory not isolated. RI37 remains SCHEDULED pending independent review and broader resource bounds. G5 BLOCKED; next REV-04E-03 RI39 glyph/geometry consolidation. REV-04E-03 scoped glyph/geometry consolidation: shared native reference traversal, geometry validation/selection/containment/union, distinct origin/invalid/empty-line semantics preserved; 220 product, 165 inspector, 23 Reader, 30/30 adapter outcomes on 10 differential cases and seven frozen corpus hashes match in run 48792632761. RI39 remains SCHEDULED pending full independent approval; G5 BLOCKED. Next REV-04E-04 existing corpus reference annotation with frozen schema and reference protocol before algorithm tuning. REV-04E-04 pilot: frozen Poppler visual draft of 7/170 original pages and 14 objects, 21 draft-complete page/type scopes, diagnostic IoU>=0.5 one-to-one matching equation TP/FP/FN 0/0/4, table 1/0/0, figure 4/0/5; no external adjudication or transcription/scientific metrics. 229 product, 165 inspector, 23 Reader, frozen corpus 7/7 match in run 48793725028; G5 BLOCKED. Full E04 remains partial; next REV-04E-04B expand reference coverage and review before E05 detection tuning. No new papers or changed RI acceptance. REV-04E-04B scoped expansion: 21/170 pages, 55 visual draft objects (33 equation/3 table/19 figure), 62 complete draft scopes and one partial excluded; combined diagnostic TP/FP/FN equation 12/1/21, table 2/1/1, figure 8/0/11. No product extraction change or independent adjudication. Pilot metrics unchanged, 237 product, 165 inspector, 23 Reader and frozen corpus 7/7 match, run 48794962395; G5 BLOCKED. Full E04 partial. Next E04C prepare reference review package and obtain adjudication before E05 tuning; E05 design/failure analysis may proceed without claiming approval. No new papers or RI closure. REV-04E-04C scoped review package and failure tracing: 55 pending objects/63 scopes on 21 pages, no external review received. Actual trace of all 21 unmatched equation references: 20 raw text intersections without seed, 1 candidate intersection below IoU threshold (0.360773). Existing draft metrics unchanged; 245 product, 165 inspector, 23 Reader, all seven frozen corpus hashes match, run 48795824499; G5 BLOCKED. E04 remains partial. E05 design proposal prepared; independent source review and adjudication needed before tuning/approved evaluation; no algorithm change or RI closure. REV-04E-05A scoped design and synthetic baseline: 20 frozen cases, legacy matches 11/20, 5 FN, 2 FP, 1 membership/label mismatch, 1 ambiguity-policy violation; no extraction changes. 254 product, 165 inspector, 23 Reader, seven frozen corpus hashes and draft localization metrics unchanged in run 48796805484; G5 BLOCKED. Next E05B synthetic-only opt-in prototype subject to review, real corpus tuning and approval remain blocked pending independent reference adjudication. No RI closure. REV-04E-05B scoped opt-in native-line detector: 15/15 stage-required matches, full frozen oracle 15/20 vs legacy 11/20, seven improved and four regressed cases; four FN (split/multiblock) and one FP (table context) remain. EQ020 abstention not resolved association. No default or real-corpus prototype run. 263 product, 165 inspector, 23 Reader, all frozen legacy corpus hashes and draft metrics unchanged, run 48797808327; G5 BLOCKED. Next E05C label association and multiline grouping, E05D context/ambiguity; external adjudication required before real-corpus tuning/approval. No RI closure. REV-04E-05C scoped grouped prototype: original frozen oracle 19/20 vs B 15/20, four improved and zero regressed, ten new geometry cases 10/10, all 29 required matches. EQ018 remains FP with two table-row candidates. Ambiguous labels abstain. Correct B narrative: eight newly matched, four regressed, net +4 (actual rows unchanged). 272 product, 165 inspector, 23 Reader, all seven frozen legacy corpus hashes and draft metrics unchanged in run 48798925067; G5 BLOCKED. No default change, prototype real-corpus run, independent adjudication, RI closure or main merge. Next E05D context filtering and ambiguity reinforcement. REV-04E-05D scoped context and ambiguity prototype: original A 20/20, C 10/10, D 12/12, total 42/42; EQ018 two table candidates excluded, no previous 30-case regression. Provenance and disposition reinforcement, C historical comparison first failed on JSON number representation then structured value comparison 30/30. Final 284 product, 165 inspector, 23 Reader, frozen seven legacy corpus hashes and draft metrics unchanged, run 48800464603; G5 BLOCKED. No default change or real corpus prototype execution, independent adjudication pending. E05E preparation and reference adjudication next; actual-corpus approved evaluation and tuning remain blocked, no RI closure or main merge. REV-04E-05E exploratory actual-PDF diagnostic executed without tuning: 7 pinned PDFs/170 pages, 21 draft pages/33 equations, legacy vs prototype TP/FP/FN 12/1/21 -> 2/26/31, 1 recovered/11 lost/1 retained/20 still missed. P002 p6 twelve reaction-table false candidates. Candidate count 38->84 not accuracy. Sum of per-paper median wall times 6.770->8.101 s (+19.7%). Prototype regression observed: do not promote; legacy default unchanged. 287 product, 165 inspector, 23 Reader, legacy hashes unchanged, synthetic 42/42, G5 BLOCKED; CI 48801954666. External adjudication pending. Next E05F actual-layout failure analysis/corrective design before approved tuning; no RI closure/new papers/merge. Product-facing report prioritizes actual effect over test counts. REV-04E-05F actual-layout failure analysis: exact E05E source/output hashes replayed; 11 lost traced (7 no intersecting, 4 partial), 26 unmatched traced (12 wholly inside draft table with UNKNOWN regions/no_caption_evidence, 11 intersect draft equation, 3 neither). Counterfactual legacy TP/FP/FN 12/1/21, naive union 13/28/20, conflict-separated queue if promoted 13/23/20. 16 conflicting and 68 nonconflicting review-only hypotheses over 170 pages. No promotion or product change; independent adjudication pending. 291 product, 165 inspector, 23 Reader, frozen hashes unchanged, run 48803725881, G5 BLOCKED. Next E05G shared region evidence and full source reconstruction design, prioritize table/figure context dependencies before promotion; no RI closure or merge. REV-04E-05G scoped shared region inspection API: source-bound RAW_BLOCK/PHYSICAL_CANDIDATE/SEMANTIC_REGION and semantic overlaps, unknown kept. Actual 7 PDFs/170 pages: 4140 raw blocks, 498 physical, 163 semantic (120 unknown), 84 overlaps; 21 draft-page best IoU>=0.5 typed vs any geometry equation 12/33 vs 18/33, table 2/3 vs 3/3, figure 8/19 vs 10/19. P002 p6 unknown 20x5 grid IoU .752 vs typed 23x2 .385; 12 reaction candidates intersect unknown regions. No new classifier or extraction accuracy improvement; 297 product, 165 inspector, 23 Reader, frozen hashes unchanged, run 48804707168, G5 BLOCKED. Next E05H region classification/grid-caption association design with independent reference review, retain alternatives; no RI closure or merge. REV-04E-05H review-only competing grid association: one proposal across seven exposed PDFs/170 pages, P002 p6 23x2->20x5, 40/46 shared anchor fragments, IoU .385099->.751933. Draft table original TP/FP/FN 2/1/1, hypothetical replacement 3/0/0, additive 3/1/0; alternative contains 10/12 prior unmatched reaction candidates, no actual filtering or promotion. 301 product, 165 inspector, 23 Reader, legacy hashes unchanged, run 48808599318, G5 BLOCKED. Next E05I source-bound table fragment reconstruction and negative controls; independent adjudication pending, no RI closure or merge. REV-04E-05I review-only outer-row reconstruction P002 p6: 20x5->22x5, 100->111 fragments, 822->939 distinct glyphs, IoU .751933->.874255; two rows recovered, no duplicate glyphs. Actual visual review finds R13/R14 detached subscripts residual and R22 second piece outside envelope missing; cell fidelity incomplete, 12 in-envelope residual fragments, no equation filtering. 306 product, 165 inspector, 23 Reader, frozen hashes unchanged, CI 48890611043, G5 BLOCKED. Next E05J exhaustive fragment ownership/boundary completion and header/group roles before promotion; independent adjudication pending, no RI closure/merge. REV-04E-05J scoped review-only cell fragment completion: P002 p6 22x5 unchanged, 111->114 fragments, 939->957 distinct glyphs, recovered all three known missing fragments R13/R14/R22, no duplicates; 158-fragment page ledger, 10 unresolved within envelope (4 header groups/6 headings), 34 outside. Local same-author source mapping reproduction 808/823->823/823 nonblank body glyphs, not independent semantic fidelity. IoU .874255->.878723; no equation filtering. 313 product, 165 inspector, 23 Reader, legacy hashes unchanged, CI 48891814122, G5 BLOCKED. Next E05K header/process group reconstruction; independent adjudication pending, no promotion/RI closure/merge. REV-04E-05K scoped review-only header/group structure: P002 p6 J body 22x5 unchanged, 4 inferred header spans/2 literal units/6 inferred group ranges (22 rows), 10 metadata fragments assigned, total 124 fragments/1199 glyphs, no duplicates, zero in-envelope residuals, 34 outside tracked. Structure IoU .964358 vs body .878723; same-author visual match, not scientific fidelity. 320 product, 165 inspector, 23 Reader, frozen hashes unchanged, CI 48893038281, G5 BLOCKED. Next E05L structured export and source-fidelity review package, then table-context impact on equations. Independent adjudication pending; no promotion/RI closure/merge. REV-04E-05L scoped canonical structured export: P002 p6 22x5/4 headers/2 units/6 groups/124 fragments/1199 glyphs/158 ledger records; 305209-byte JSON local exact CI SHA match, canonical round trip and tamper rejection pass. Local source crop browser; no paper text committed. 327 product,165 inspector,23 Reader, frozen hashes unchanged, CI 48894170335, G5 BLOCKED. No general table export/default/CLI/database promotion, semantic fidelity unassessed, independent adjudication pending. Next E05M review-only table-context impact on equation candidates; no RI closure/new papers/merge. REV-04E-05M scoped review-only source ownership reconciliation: 12/12 P002 reaction candidates redirected, no other redirects/no lost matched reference; 38 legacy/84 prototype preserved, 16 legacy-protected, 56 no table evidence. Draft legacy+queue before TP/FP/FN 13/23/20 -> 13/11/20 after (precision 36.1->54.2%, recall 39.4 unchanged). D retained 2/14/31. One verified snapshot, exact E05E and L hashes, no bbox-only exclusion. 334 product,165 inspector,23 Reader, frozen hashes unchanged, CI 48895280737, G5 BLOCKED. Next E05N native equation component reconstruction design and source diagnostic; independent adjudication pending, no promotion/RI closure/new papers/merge. REV-04E-05N native component review: 5 strict-source-subset proposals, 8 glyphs restored from existing legacy hypotheses; 4 draft matches restored in D (TP/FP/FN 2/14/31->6/10/27), M legacy-preserving queue unchanged 13/11/20. All 20 missing refs contain native glyph centers and unknown raw block intersections, 19 marker lines, 15 matching isolated labels. No new seeds, AST or independent approval. 341 product,165 inspector,23 Reader, frozen hashes unchanged, CI 48900576097, G5 BLOCKED. Next E05O label-centered multi-block seed proposals and ambiguity controls; no default change/RI closure/new papers/merge. REV-04E-05O review-only detached-label multi-block seeds: 95 label decisions, 7 new disjoint proposals (3 reviewed-page matches P007 4a/4b/15, 4 unreviewed); draft TP/FP/FN 13/11/20->16/11/17, exact labels 3/3, no lost matches or added unmatched on draft pages. One snapshot, exact E/M/L replay, N current equality and historical disposition counts. 348 product,165 inspector,23 Reader, legacy hashes unchanged, CI 48901550990, G5 BLOCKED. Next E05P remaining missed/unmatched trace and corrective design; no independent approval/default change/RI closure/new papers/merge. REV-04E-05P read-only exact O replay, 17 missed/11 unmatched traces: 4 starred literal labels U+2217 not ASCII *, 7 NO_MATH_SEED, 3 union blockers, 2 existing conflicts, 1 unnumbered; 8 unmatched intersect draft equations, 3 no hits. Six individual replacement trials, 2 gains/no losses (P001 21 IoU .361->.899, P007 16 .083->.798), no actual replacement or combined trial; actual queue 16/11/17 unchanged. 352 product,165 inspector,23 Reader, legacy hashes unchanged, CI 48902423326, G5 BLOCKED. Next Q strict source-containment reconciliation then R literal label aliasing and bounded geometry reconstruction; no independent approval/default change/RI closure/new papers/merge. REV-04E-05Q strict source-containment preferred review queue: 4 preferences among 95 label decisions, 2 reviewed and 2 unreviewed; simultaneous draft TP/FP/FN 16/11/17->18/9/15, no lost matched IDs, precision 66.7%, recall 54.5%, original objects and queue cardinality preserved. 12 frozen synthetic cases, 354 product,165 inspector,23 Reader, exact O replay/legacy hashes unchanged, CI 48903230792, G5 BLOCKED. Next R Unicode label alias-only recognition then bounded geometry; no independent approval/default change/RI closure/new papers/merge. REV-04E-05R scoped Unicode trailing-star recognition: 15 alias labels, four known labels recognized, 5 disjoint review proposals (2 reviewed partial IoU .361/.364, 3 unreviewed), zero new matches; additive draft TP/FP/FN 18/9/15->18/11/15, precision 66.7->62.1%, recall unchanged 54.5%. Retain Q preferred queue; R lexical evidence only. 13 frozen lexical cases,357 product,165 inspector,23 Reader, exact Q replay and frozen hashes unchanged, CI 48904886535, G5 BLOCKED. Next S bounded multi-line reconstruction with source gate trace and frozen controls; independent approval pending, no default change/RI closure/new papers/merge. Development cycle updated per user request: Main Integration and Integration Verification after Review, before Reinforcement. Main preflight next before E05S; baseline main 1a7cd01, candidate 976f3c6 (100 ahead, 0 behind, 277 files reported). No merge performed, no gate bypass, no default promotion. See knowledgeGraph/development/main_integration_policy_v1.json. REV-04E-05S1 source diagnostic: 15/15 Q misses traced (14 unique labels, one unnumbered); all 15 R alias decisions and 21 draft page Q match records replayed. 44 line-level vertical-window exclusions all attributable to fixed radius, four also upper neighboring label separator; horizontal 8, lexical/label 5, context 2 (non-exclusive). 8 NO_MATH_SEED, 4 INTERVENING_OR_EXCLUDED_LINE, 2 PROPOSED partial. Q retained TP/FP/FN 18/9/15, R 18/11/15; no product extraction change. 363 product tests, frozen 42 synthetic cases, all seven corpus aggregate hashes match (CI 48918763791). Reader and inspector suites not rerun in this diagnostic-only workflow. G5 not evaluated here; prior blocked status remains. Next S2 bounded component reconstruction using source adjacency and explicit separator negative controls; no global widening or reference coordinates at runtime. Independent adjudication pending; no RI closure or main merge. REV-04E-05S2 scoped opt-in component graph: 110 label decisions, 3 existing conflicts, 12 intervening/excluded line, 42 no extension, 51 no math seed, 2 context blocked; no disjoint additions. Q TP/FP/FN 18/9/15 unchanged, precision 66.7%, recall 54.5%. P007-p2-01 previously missed reference has new conflicting candidate P007-component-0 IoU .924833; not accepted or promoted, requires source ownership/strict-containment review. S2 first run 48919275201 failed two synthetic assertions: S207 gutter excludes all seeds (original oracle retained, corrected disposition); S211 diagonal overconnection (strengthened edges with exact original expected membership retained). Frozen amendment precedes corpus result use. Final 365 product tests, 12/12 new synthetic controls, 42/42 frozen synthetic cases and seven frozen legacy corpus hashes match, Q/R replay and determinism checked (CI 48919456508). No actual additive localization gain, no default change, independent review, holdout, RI closure or main merge. Reader and legacy inspector suites not run this revision; G5 remains blocked from prior status. Next S3 source-conflict diagnosis for P007-component-0, strict membership comparisons and explicit failure trace for remaining misses; do not relax or tune windows solely from draft coordinates. REV-04E-05S3 final CI 48920335158: 368 tests, 16 frozen ownership controls plus serialization check, 42 frozen synthetic cases and seven aggregate hashes PASS. P007-component-0 strictly contains sole preferred prototype-4 (44 retained, 35 added, 0 lost; 79 total), counterfactual TP/FP/FN 19/8/14, no matched reference lost. Two P001 candidates have multiple preferred targets; abstain. All 15 original misses traced; one counterfactually recovered. Actual Q and default unchanged. First CI 48920104802 failed JSON QueueKey serialization; corrected evidence serialization only. Owner instruction 2026-12-12 indefinitely waives independent human review for development integration; no independent verification, G4/G5, scientific acceptance, or branch-protection bypass asserted. S4 implement opt-in candidate preference; test cumulative prospective main, not default adoption. S4 merged main 54004cf with postmerge DevPolicy/S4 CI 48921672677/48921672427 PASS, 372 product cases and review queue TP/FP/FN 19/8/14. REV-04E-05T: development-only Monte Carlo search, 256 distinct stratified configurations over 3456 possible, 3 seed families, 7 PDFs parsed once, 21 reference pages, six synthetic tests PASS, 35 Pareto configurations (six distinct objective vectors), search 1.47 s plus 14.68 s source preparation on first run 48926137114. Config 61 raw discovery 22/4/11 across exposed papers; additive 23/11/10, four additional matches, no loss, three added false positives. Config 21 additive 20/8/13, one additional match, no additional FP. Exposed two-paper check has only three draft equations; no true holdout or scientific fidelity evaluation. Keep S4 default unchanged; next evaluate provenance-preserving alternatives, expand untouched annotated corpus, then select. No RI closure or G5 approval. REV-04E-05U: all 3888 conditional configurations evaluated (3456 graph and 432 density), six T representatives exactly replayed, 13 synthetic tests passed; one source preparation 17.93 s, search 26.25 s. DBSCAN #3712 plus S4 on exposed draft gives TP/FP/FN 22/8/11 (3 additional matches, zero added FP or lost reference), bottom-up #1738 gives 23/11/10. Per-family Pareto fronts independently selected on train for discovery and safe-additive. Check split only three exposed equations, no fresh holdout, no product runtime/default changes. Next: source-bound review queue integration of selected density candidate, new annotated papers and holdout before generalization. No scientific approval or RI closure. REV-04E-05V: 4644 finite configurations evaluated (432 hierarchy,324 XY-cut added); 18 search tests PASS, six T and 22 U representatives replayed. Seven pinned PDFs, 21 draft reference pages; source preparation 16.90 s, search 27.46 s. Hierarchy #3928 adds 3 matches with zero new FP or lost references, identical recovered reference set to DBSCAN #3712, combined 22/8/11. XY-cut #4552 discovery 20/1/13, additive 22/9/11, same three recovered IDs. No increase in best zero-extra-FP additive recall over U. Complementary algorithm experiment only; no new holdout, product default unchanged; next W mathematical grammar search and later ensemble comparison. No scientific approval or RI closure. REV-04E-05W: 5004 finite configurations, 360 typed native relation settings, 25 search tests PASS, T/U/V representative replays 6/22/30 exact. Seven pinned PDFs/21 exposed draft pages, preparation 19.46 s, search 34.28 s. Structure #4957 discovery 8/15/25 and additive 19/16/14; #4669 additive 19/16/14. Zero new matches, eight additional FP, no lost prior match. Selected full-profile trace contains two bracket enclosures, two superscript hypotheses, one operator bridge, no fraction/subscript. No structural truth annotation, vector paths absent, no AST or scientific acceptance. Baseline relation profile has inactive vertical_gap values retained in frozen space; 48 redundant parameter settings, 5004 distinct serialized settings not necessarily unique behaviors. No default change. Next X ensemble evaluation of frozen existing candidates with overlap-aware source membership, agreement and abstention; evaluate post-detection structural evidence separately. No holdout or RI closure. REV-04E-05X: source-safe ensemble search over 11 frozen W train Pareto members, 6959 settings, 32 W individual representatives replayed on both splits, 25 prior and 6 ensemble tests PASS. Seven pinned PDFs/21 exposed draft pages, preparation 21.05 s, member cache 0.62 s, search 4.67 s. Three global train TP/FP Pareto vectors. S4+ensemble #1080 (Label 582, Hybrid 2884, DBSCAN 3712; exact support, one vote minimum, vote dominance) 24/11/9, five new matches, three extra FP; #37 (Label 582, Hybrid 2594; exact, one vote, containment dominance) 23/10/10, four new matches, two extra FP; #6 DBSCAN 3712 22/8/11, three new matches, zero extra FP. No prior matched reference lost. All gains in exposed train papers, check split unchanged. Agreement is not statistical independence, no true holdout or scientific validity, no runtime/default adoption. Next Y conditional routing on source/layout features, evaluate incremental benefit against these fixed comparators; Z untouched annotated corpus before promotion. No RI closure. REV-04E-05Y: owner defers machine learning; rule-only page routing and candidate gates. 972 serialized settings, 40 distinct train selection behaviors, 25 algorithm + 6 ensemble + 6 adaptive tests PASS. All 32 W and three X representatives plus unfiltered controls replayed. Seven pinned PDFs/21 exposed reference pages; preparation 20.58 s, cache 0.52 s, search 0.90 s. Train Pareto #263 uses fixed X1080 plus native label requirement, combined TP/FP/FN 23/8/10 (four additional matches, zero added FP vs S4; one additional match vs X6); #560 uses X1080 on pages with >=2 unblocked detached labels and X6 otherwise, combined 24/10/9 (same five additional matches as X1080, one fewer FP). No prior matched reference lost. Both check papers unchanged; only eight additional candidates in X1080 over 21 pages, no independent holdout or semantic fidelity. No runtime/default or ML changes. Next Z build fresh source-pinned annotation set with explicit coverage and separate freeze before evaluation of fixed candidates. No scientific/G5 acceptance or RI closure. REV-04E-05Z-D1: owner chooses development extension before holdout; P010-P012 exact uploaded PDF hashes verified, 77 pages, 12 systematic visually drafted reference pages (5 zero-equation), 36 new displayed equation groups, 69 total on 33 pages. No P008/P009 access. Frozen source-only draft before evaluation; not independently adjudicated. First CI 48954611144 failed serialized Y route key comparison; corrected 48954696751 PASS, 40 tests, 32 W,3 X,2 Y exact replays. 972 Y settings, 58 observed combined selection behaviors, 48 preserve prior Y263 recoveries. S4 new 17/6/19, Y263/Y560 new 19/6/17. Combined S4 36/14/33; Y263 42/14/27, Y560 43/16/26, same Pareto representatives as Y, no new rule improvement. Old vs new Y560 recall 72.73% vs 52.78%; not an independent generalization estimate. No ML/default/holdout changes. Next D2 re-search candidate generation on expanded development data, examine misses and provenance-safe replacement candidates; annotate additional pages before later holdout. No scientific/G5 approval or RI closure. REV-04E-05Z-D2: 5004 detector settings x two protected Y anchors x two gates, 20016 trials, all preserve matched references, 43 search tests PASS. 33 pages/69 frozen development draft groups. 892 settings strictly improve Y263 and 914 improve Y560. Bottom-up #1443 native_label adds P011-p9-03 without new FP: Y263 43/14/26, Y560 44/16/25. Maximum recall Y560 + math_structure #4806 native_label 45/21/24, five extra FP. Miss diagnostic for Y560 26 FN: 9 have any raw proposal IoU>=0.5, 4 survive independent S4 safety and anchor safety, 17 have no qualifying raw proposal across the space. These are coverage proxies not causal attribution; all drafts exposed, no independent truth. Preparation 30.31 s/search 83.44 s. Next D3 inspect 5 raw-only misses for source-safe strict-subset replacement and 17 no-hit misses for generation/annotation issues; preserve original hypotheses and compare separately. No ML, holdout, default change, scientific/G5 acceptance or RI closure.",
+      "improvements": [
+        "RI24",
+        "RI26",
+        "RI25",
+        "RI15",
+        "RI28",
+        "RI30",
+        "RI33",
+        "RI34",
+        "RI35",
+        "RI37",
+        "RI38",
+        "RI39"
+      ]
+    },
+    {
+      "id": "REV-03-05B",
+      "track": "product",
+      "status": "PLANNED",
+      "title": "Document Integration Reinforcement",
+      "scope": "Before data-contract integration: remaining layout calibration, reading-order reference, sparse and small input performance, complexity, exact external snapshot provenance and bounded evidence storage/memory. Maintain original acceptance, add fresh fixtures where required. No forced semantic claims.",
+      "improvements": [
+        "RI07",
+        "RI02",
+        "RI20",
+        "RI23",
+        "RI27",
+        "RI04",
+        "RI16",
+        "RI22",
+        "RI06",
+        "RI31",
+        "RI32",
+        "RI40"
+      ]
+    },
+    {
+      "id": "REV-05",
+      "track": "product",
+      "status": "PLANNED",
+      "title": "Scientific Data Contract",
+      "scope": "Expression AST, Symbol, Quantity 및 Scientific Validation.",
+      "improvements": []
+    },
+    {
+      "id": "CQ-REV-05",
+      "track": "quality",
+      "status": "PLANNED",
+      "title": "Integrated Quality Verification",
+      "scope": "전 단계 통합 검증; 독립 배포 및 환경 유지. Complete original RI17 acceptance (case-level execution/criterion binding, exact environment and external oracle/benchmark provenance), retain conservative rerun until independently verified transitive impact model; back up full record/log evidence without redistributing PDFs. Complete RI18/RI21/RI29 residual acceptance (representative criterion-linked mutation adequacy, independent oracle derivation and external/dynamic dependencies, retirement/replacement evidence and remaining execution paths); no blanket quality PASS. Advance quality framework before new scientific corpus acquisition. CQ-REV-05A scoped compatibility checkpoint: 12 registered modules (7 generic, 3 historical, 2 current static), 8 self-test modules, 30 product and 8 candidate modules checked; 114 quality-tool tests (99 existing + 15 new), 193 product and 23 reader tests pass on run 48783701474. Historical checkers and specifications preserved; no blanket inspector acceptance. Next B: machine-readable quality specification, eight QA domains, status/evidence contracts; C: independent fault fixtures and meta verification; D: mandatory gate/CI; E: full current product audit. Existing RI17/18/21/29 acceptance unchanged. CQ-REV-05B scoped specification checkpoint: versioned QA policy v1 with 8 domains, 22 initial criteria, 5 gates, 3 modes, 6 result statuses, 8 failure patterns, 11 binding candidates, 6 manual reviews and 5 unimplemented criteria; 3 undefined thresholds. Explicit applicability, separate result contract, canonical policy/plan pins, artifact byte checks and snapshot manifest byte binding. 143 quality self-tests (114 previous + 29 new), 193 product and 23 reader tests pass in run 48784519723. No actual criterion adjudication, independent manifest authenticity or mandatory gate. Next CQ-REV-05C representative meta-verification; preserve RI acceptance and product pause. CQ-REV-05C scoped meta-verification checkpoint: frozen 31 synthetic normal/defect cases before harness, baseline run 48785529752 identified 5 false negatives despite 143 self-tests PASS (aliased dynamic imports, invalid inventory state, numeric policy booleans, duplicate test IDs). Reinforced inspectors; exact case matrix 31/31 matched on runs 48785731550 and 48785965677, zero FN/FP/errors. Seven preselected exact-site inspector mutants KILLED with expected case identity, zero survivors/inconclusive; final 151 inspector, 193 product, 23 Reader tests pass. No externally independent authorship, broad mutation representativeness, scientific accuracy or gate approval. Next CQ-REV-05D mandatory controller/gates; E full audit. Original RI acceptance unchanged. CQ-REV-05D scoped controller/gate checkpoint: seven fixed executions with case IDs and counts, checkout identity, fixture hash, environment and cross-job evidence manifest and bundle pin; G1–G5 cumulative gate evaluates required criteria and externally pinned review records. Initial 48786716484 controller PASS and G5 BLOCKED; reinforced preflight 48786960013 blocked installation-created untracked Python files, then install isolated from checkout. Final run 48787094798 all seven checks PASS (165 inspector, 193 product, 23 reader; C meta and mutation rerun); exact checkout unchanged, separate acceptance job independently validates transferred evidence and returns BLOCKED exit 1, contract VALID, two narrowly scoped PASS results pending review, 20 NOT_EVALUATED, all 22 criteria blocked. No independent approvals, scientific truth or branch protection; workflow status intentionally non-green. Next E full product audit, before product reinforcement. Original RI acceptance unchanged. CQ-REV-05E current product audit scoped checkpoint: run 48789611777 controller 7/7, 165 inspector, 193 product, 23 Reader tests, seven frozen PDFs/170 pages/81 hypotheses and aggregate hashes unchanged; four observed counterexamples and three static/limited observations recorded. Full 22-criterion assessment separate from frozen controller records: 2 scoped PASS, 2 observed criterion FAIL, 18 NOT_EVALUATED; 22 blocked approval, G5 exit 1. Historical roadmap check NEEDS_REVIEW, RI41 scheduled. Five framework implementation/audit checkpoints reached, original RI17/18/21/29/36/41 remain open; no full quality or release approval. Defer outstanding CQ work while scoped product reinforcement addresses failures, return to CQ before full acceptance.",
+      "improvements": [
+        "RI17",
+        "RI18",
+        "RI21",
+        "RI29",
+        "RI36",
+        "RI41"
+      ]
+    },
+    {
+      "id": "REV-06",
+      "track": "product",
+      "status": "PLANNED",
+      "title": "Scientific Knowledge Graph",
+      "scope": "과학 객체 관계 및 모델 구성.",
+      "improvements": []
+    },
+    {
+      "id": "REV-07",
+      "track": "product",
+      "status": "PLANNED",
+      "title": "Benchmark Data Extraction",
+      "scope": "논문과 benchmark 조건 및 데이터 연결.",
+      "improvements": []
+    },
+    {
+      "id": "REV-08",
+      "track": "product",
+      "status": "PLANNED",
+      "title": "Benchmark Comparison & Visualization",
+      "scope": "비교·동등성·평가 분리, provenance 유지.",
+      "improvements": []
+    },
+    {
+      "id": "GATE-READER",
+      "track": "gate",
+      "status": "BLOCKED",
+      "title": "Reader Migration Gate",
+      "scope": "후보 Reader 제품 채택 이전 필수. 보안, Unicode, layout fidelity, repair detection, CLI 계약 및 native license 검증.",
+      "improvements": [
+        "RI19"
+      ]
+    },
+    {
+      "id": "GATE-RELEASE",
+      "track": "gate",
+      "status": "BLOCKED",
+      "title": "Commercial Release Gate",
+      "scope": "상용 배포 전 보안·라이선스 감사 및 필수 검사 통과. 일정상 마지막에만 실행한다는 의미가 아님.",
+      "improvements": [
+        "RI10"
+      ]
+    }
+  ],
+  "improvements": [
+    {
+      "id": "RI01",
+      "related": [
+        "CQ-01",
+        "CQ-05"
+      ],
+      "priority": "High",
+      "revision": "REV-03-02B",
+      "status": "RESOLVED",
+      "finding": "partition 반복 탐색 및 전체 page scaling",
+      "acceptance": "독립 reference로 band 배정 검증; B(장벽 수)와 N을 변화시킨 합성 입력에서 시간·복잡도 비교. 최악 조건 및 잔여 한계 기록.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json"
+      ],
+      "closure_note": "Partition scoped binary search and direct oracle validated; actual latency regression remains RI02.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "rev03_02b_evidence/comparison.json": "77cc5b816927a14342fa274b95445a886ea47320d86803690710d65181703c2b"
+      }
+    },
+    {
+      "id": "RI02",
+      "related": [
+        "CQ-01"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "소규모 입력 latency 저하",
+      "acceptance": "동일 환경/fixture, warm-up 및 반복 측정; 실제 corpus와 합성 소규모 입력의 중앙값·분산 비교. 허용 회귀 기준은 구현 전 정의하거나 UNDEFINED 기록; 개선 없는 경우 follow-up 지정. Six actual corpus medians worsened in REV-03-02B; investigate row grouping overhead and retest paired distributions without reducing correctness.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ],
+      "previous_revision": "REV-03-02B"
+    },
+    {
+      "id": "RI03",
+      "related": [
+        "CQ-01",
+        "CQ-07"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-02B",
+      "status": "RESOLVED",
+      "finding": "메모리 사용량 미측정",
+      "acceptance": "동일 입력에서 peak Python allocation 및 가능하면 process RSS 분리 측정. native 메모리 측정 범위 명시; budget 미정이면 결과만 보고.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json"
+      ],
+      "closure_note": "Scoped measurement complete, Python allocations only; RSS/native not measured, budget undefined. RI20 follow-up.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "rev03_02b_evidence/comparison.json": "77cc5b816927a14342fa274b95445a886ea47320d86803690710d65181703c2b"
+      }
+    },
+    {
+      "id": "RI04",
+      "related": [
+        "CQ-02",
+        "CQ-07"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Vertical Support 8% 기준 미보정",
+      "acceptance": "임계값 민감도와 false positive/negative를 독립 라벨 및 개발 데이터로 평가; 선택 기준을 먼저 정의하고 고정 후 holdout 평가. REV-03-03A synthetic-only evidence is insufficient for closure; maintain original acceptance. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "rev03_03a_evidence/REVIEW.md",
+        "rev03_03a_evidence/comparison.json",
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/CORPUS_PLAN.md",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI05",
+      "related": [
+        "CQ-08"
+      ],
+      "priority": "High",
+      "revision": "REV-03-03C",
+      "status": "RESOLVED",
+      "finding": "새로운 holdout 부재",
+      "acceptance": "새 논문/페이지 출처와 SHA-256 및 사용 이력 기록; 기존 세 논문은 regression 역할 유지. 개발에 사용한 holdout은 재분류. REV-03-03A synthetic-only evidence is insufficient for closure; maintain original acceptance. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "verification/rev03_03c/corpus_manifest.json",
+        "verification/rev03_03c/expanded_baseline.json"
+      ],
+      "closure_note": "Nine distinct PDF hashes verified locally; four new development and two held-out papers with identities and roles frozen before product inference. No product evaluation or threshold tuning on holdout. Scope limited to acquisition and split, not accuracy or thematic independence.",
+      "evidence_sha256": {
+        "verification/rev03_03c/corpus_manifest.json": "e815c4ad32b5ae14c97de1d465bad20f9e013146723a39317539c76aad7af882",
+        "verification/rev03_03c/expanded_baseline.json": "40be1488f69b269a87ab9bf0f588b27f09213cad15bff8e4803c212097de1d02"
+      }
+    },
+    {
+      "id": "RI06",
+      "related": [
+        "CQ-03",
+        "CQ-06",
+        "CQ-08"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "독립 Reading Order Reference 부재",
+      "acceptance": "독립 주석으로 검증 가능한 선후 관계와 모호한 관계 구분; 라벨 출처 및 검토 기록; 일치/불일치/미확정 별도 보고. Include the 71 changed reader-pages as regression-review candidates (not holdout). Evaluate provisional row heuristic and unresolved assignments using independent labels. REV-03-03A synthetic-only evidence is insufficient for closure; maintain original acceptance. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "rev03_02b_evidence/comparison.json",
+        "rev03_03a_evidence/REVIEW.md",
+        "rev03_03a_evidence/comparison.json",
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/CORPUS_PLAN.md",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_04b/precedence.json",
+        "verification/rev03_04b/result_final.json",
+        "verification/rev03_04b/review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI07",
+      "related": [
+        "CQ-07"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Layout 구현 복잡도 증가",
+      "acceptance": "LOC, branches, 책임·중복·내부 상태 검토. 단순화가 가능하면 적용하고 독립 oracle 및 regression 재실행; 불필요한 추상화 금지. Review duplicate rotated page-height calculation shared by layout and regions; avoid unnecessary abstractions.",
+      "evidence_refs": [
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI08",
+      "related": [
+        "CQ-08"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05",
+      "status": "RESOLVED",
+      "finding": "전체 DB·Rendering Regression 미평가",
+      "acceptance": "기준 DB 보존, integrity/foreign keys, legacy raw/structured 및 render hashes, 의도적 변경의 delta 검증. 원본 불변.",
+      "evidence_refs": [
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ],
+      "closure_note": "Scoped legacy v3 to v4 migration and old-run row hashes across seven PDFs; integrity/foreign keys and 316 paired rendering checks pass in preserved local verification. Original PDF bytes and legacy outputs preserved. Candidate integration remains outside scope."
+    },
+    {
+      "id": "RI09",
+      "related": [],
+      "priority": "High",
+      "revision": "CQ-REV-02",
+      "status": "RESOLVED",
+      "finding": "개선 사항의 후속 일정 연결 및 종료 관리",
+      "acceptance": "모든 열린 finding의 담당 revision, 완료 조건, evidence 참조 및 상태 검증. 미배정은 UNPLANNED로 표시. 근거 없이 RESOLVED 금지.",
+      "evidence_refs": [
+        "code_quality_cq_rev02/CQ_REV02_REVIEW.md",
+        "code_quality_cq_rev02/reports/cq_rev02/roadmap_before_final.json",
+        "code_quality_cq_rev02/reports/cq_rev02/tool_tests.log"
+      ],
+      "closure_note": "Structural scheduling/closure validator implemented and independently tested. Evidence hashes bind bytes; semantic adequacy still NOT_EVALUATED.",
+      "evidence_sha256": {
+        "code_quality_cq_rev02/CQ_REV02_REVIEW.md": "ab33b91ed67aab87de693928daf6ded5991544178fc307bc2b8c7dd62d4b9827",
+        "code_quality_cq_rev02/reports/cq_rev02/roadmap_before_final.json": "b7039956d84c71bad929c8fb47fb18ef1a23ca2d60c0189c7a996845837ac6f4",
+        "code_quality_cq_rev02/reports/cq_rev02/tool_tests.log": "bee472d1df211e2ea82d6f2ba6c5867560b547ce614c2076849faa1140b0394b"
+      }
+    },
+    {
+      "id": "RI10",
+      "related": [],
+      "priority": "Critical",
+      "revision": "GATE-RELEASE",
+      "status": "SCHEDULED",
+      "finding": "보안/라이선스/정적 검사 미완료",
+      "acceptance": "지원되는 도구·의존성으로 보안 및 라이선스 감사, 미설치 Ruff/mypy/Vulture 및 필수 검사의 적용 여부 확인. 상용 배포 전 차단 항목 해결; 도구 누락을 PASS 처리 금지.",
+      "evidence_refs": []
+    },
+    {
+      "id": "RI11",
+      "related": [
+        "CQ-05"
+      ],
+      "priority": "High",
+      "revision": "REV-03-02B",
+      "status": "RESOLVED",
+      "finding": "복수 spanning band 충돌",
+      "acceptance": "두 band 관통 block 반례에서 불확실성 명시, ordinal 정확히 한 번 보존, 원본 불변. 의미적 소속을 추정해 확정하지 않음.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json"
+      ],
+      "closure_note": "Scoped geometric conflict rule: multiple spanning regions -> unresolved, ordinal preserved. Prior REV-03-02B report; no semantic claim.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "rev03_02b_evidence/comparison.json": "77cc5b816927a14342fa274b95445a886ea47320d86803690710d65181703c2b"
+      }
+    },
+    {
+      "id": "RI12",
+      "related": [
+        "CQ-06"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-02B",
+      "status": "RESOLVED",
+      "finding": "좌표 jitter 및 잠정 Reading Order",
+      "acceptance": "행/baseline 근거가 있는 사례 및 반례 검증. 좌표만으로 확정 불가능한 경우 provisional 유지. semantic gold 평가는 RI06.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json"
+      ],
+      "closure_note": "Provisional geometric rule verified; semantic validity remains RI06.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "rev03_02b_evidence/comparison.json": "77cc5b816927a14342fa274b95445a886ea47320d86803690710d65181703c2b"
+      }
+    },
+    {
+      "id": "RI13",
+      "related": [
+        "CQ-04"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-02B",
+      "status": "RESOLVED",
+      "finding": "일부 페이지 외부 block의 partition 영향",
+      "acceptance": "완전 외부와 부분 교차, tolerance 경계에서 원본과 ordinal 보존; 부분 외부 block의 spanning/partition 사용 정책 명시 및 검증.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json"
+      ],
+      "closure_note": "Scoped geometric partial-outside handling: excluded from gutter/spanning, retained as undetermined; previous REV-03-02B evidence. No semantic claim.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "rev03_02b_evidence/comparison.json": "77cc5b816927a14342fa274b95445a886ea47320d86803690710d65181703c2b"
+      }
+    },
+    {
+      "id": "RI14",
+      "related": [],
+      "priority": "High",
+      "revision": "CQ-REV-02",
+      "status": "RESOLVED",
+      "finding": "기존 draft trace의 삭제된 symbol 및 설계 정합성 부족",
+      "acceptance": "다음 product revision에서 실제 trace 갱신; CQ-REV-02에서 version/history 및 독립성 검사. 소급 DRAFT를 APPROVED로 자동 변경 금지. undefined criteria 별도 기록.",
+      "evidence_refs": [
+        "rev03_02b_evidence/traceability.json",
+        "rev03_02b_evidence/REVIEW.md",
+        "code_quality_cq_rev02/CQ_REV02_REVIEW.md",
+        "code_quality_cq_rev02/reports/cq_rev02/history_final.json",
+        "code_quality_cq_rev02/reports/cq_rev02/independence_final.json",
+        "code_quality_cq_rev02/reports/cq_rev02/traceability.json"
+      ],
+      "closure_note": "Scoped static trace repair and ordered metadata version/history and oracle screening implemented. DRAFT preserved; independent correctness not proved (RI21), actual run provenance RI17.",
+      "evidence_sha256": {
+        "rev03_02b_evidence/traceability.json": "8ce3a0d44029cbad46bd027adb212019ef6191bd0e86668043d596d982c239db",
+        "rev03_02b_evidence/REVIEW.md": "f50cce7a5b4f3449258b6cea113e74c5d31fcad6aeb80e8087b54f825f2ca52f",
+        "code_quality_cq_rev02/CQ_REV02_REVIEW.md": "ab33b91ed67aab87de693928daf6ded5991544178fc307bc2b8c7dd62d4b9827",
+        "code_quality_cq_rev02/reports/cq_rev02/history_final.json": "e91555bd5249e92767a0bee56f156342b0c7a11427685a37cc4b4095589e3923",
+        "code_quality_cq_rev02/reports/cq_rev02/independence_final.json": "a00ae3dac0576a67300ab970f5704655f29fa68e253049eb2032e02170b4bb9c",
+        "code_quality_cq_rev02/reports/cq_rev02/traceability.json": "8ce3a0d44029cbad46bd027adb212019ef6191bd0e86668043d596d982c239db"
+      }
+    },
+    {
+      "id": "RI15",
+      "related": [
+        "CQ-03"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Table/Column 기하학적 모호성",
+      "acceptance": "동일 좌표를 가진 서로 다른 semantic fixture 및 실제 주석 비교. 근거 부족 시 분류/순서 UNKNOWN 또는 provisional. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/CORPUS_PLAN.md",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_04a/reference.json",
+        "verification/rev03_04a/checkpoint.json",
+        "verification/rev03_04a/review.md",
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e04c/reviewer_packet.json",
+        "verification/rev04e04c/result.json",
+        "verification/rev04e04c/review.md",
+        "verification/rev04e04c/equation_detection_proposal.md",
+        "verification/rev04e05a/design.md",
+        "verification/rev04e05a/fixture_plan.json",
+        "verification/rev04e05a/result.json",
+        "verification/rev04e05a/review.md",
+        "verification/rev04e05b/design.md",
+        "verification/rev04e05b/stage_acceptance.json",
+        "verification/rev04e05b/result.json",
+        "verification/rev04e05b/review.md",
+        "verification/rev04e05c/design.md",
+        "verification/rev04e05c/stage_acceptance.json",
+        "verification/rev04e05c/grouping_cases.json",
+        "verification/rev04e05c/result.json",
+        "verification/rev04e05c/review.md",
+        "verification/rev04e05d/design.md",
+        "verification/rev04e05d/stage_acceptance.json",
+        "verification/rev04e05d/context_cases.json",
+        "verification/rev04e05d/result.json",
+        "verification/rev04e05d/review.md",
+        "verification/rev04e05e/evaluation_plan.json",
+        "verification/rev04e05e/result.json",
+        "verification/rev04e05e/review.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md",
+        "verification/rev04e05p/analysis_plan.json",
+        "verification/rev04e05p/result.json",
+        "verification/rev04e05p/review.md",
+        "verification/rev04e05p/corrective_design.md",
+        "verification/rev04e05q/evaluation_plan.json",
+        "verification/rev04e05q/fixtures.json",
+        "verification/rev04e05q/result.json",
+        "verification/rev04e05q/review.md",
+        "verification/rev04e05r/evaluation_plan.json",
+        "verification/rev04e05r/fixtures.json",
+        "verification/rev04e05r/result.json",
+        "verification/rev04e05r/review.md"
+      ]
+    },
+    {
+      "id": "RI16",
+      "related": [
+        "CQ-03"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "2단 이상/mixed layout 지원 미확정",
+      "acceptance": "3단 이상 및 혼합 영역 입력으로 지원 범위를 평가; 미지원 영역을 명시하고 데이터 누락 금지. 완전 지원이 필요하면 후속 revision 명시. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/CORPUS_PLAN.md",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI17",
+      "related": [],
+      "priority": "High",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "실행 근거·유효성·전체 외부 CLI 완료 부족",
+      "acceptance": "run ID와 실제 hash/환경/결과 연결 및 stale/blocked/invalid 구분. 시간 제한 발생 시 미완료 명시하고 재현 가능한 분리 실행 기록. Include exact code/fixture/environment snapshots and binding of actual test implementation to recorded revision; no complete historical or authenticity claim from metadata alone. Support external oracle/benchmark references with execution evidence; current product-scope RTM does not cover RG-R004/R005.",
+      "evidence_refs": [
+        "code_quality/reports/cq_rev03/comparison.json",
+        "code_quality/CQ_REV03_REVIEW.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI18",
+      "related": [
+        "CQ-08"
+      ],
+      "priority": "High",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "검증 충분성 및 발견 방법 축적",
+      "acceptance": "잔여 branch 및 새 반례 검토, mutation/negative test, 자동화 가능 발견 방법의 독립 테스트; 불필요 테스트 폐기 이력.",
+      "evidence_refs": [
+        "code_quality/CQ_REV04_REVIEW.md",
+        "code_quality/reports/cq_rev04/integration_mutations/campaign.json",
+        "code_quality/reports/cq_rev04/tests.log",
+        "code_quality/reports/cq_rev04/reinforcement_checkpoint.json",
+        "code_quality/reports/cq_rev04/expanded_mutations/campaign.json",
+        "code_quality/CQ_REV04_FINAL_REVIEW.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI19",
+      "related": [],
+      "priority": "Critical",
+      "revision": "GATE-READER",
+      "status": "SCHEDULED",
+      "finding": "후보 Reader 제품 채택 미승인",
+      "acceptance": "지원되고 보안 검토된 PDF 의존성, Unicode 및 layout fidelity 독립 정답, repair/CLI 호환성, native license 및 full regression 확인. 실패/미평가 시 후보 상태 유지.",
+      "evidence_refs": []
+    },
+    {
+      "id": "RI20",
+      "related": [
+        "CQ-01",
+        "CQ-07"
+      ],
+      "priority": "Medium",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Sparse-barrier Python allocation increase; RSS/native memory and budget undefined; downstream unresolved integration",
+      "acceptance": "Measure paired memory and latency including N=4000/B=10 and actual corpus, define applicable memory budget or record UNDEFINED, measure RSS if feasible; verify unresolved IDs retained during integration. No semantic claim.",
+      "evidence_refs": [
+        "rev03_02b_evidence/REVIEW.md",
+        "rev03_02b_evidence/comparison.json",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI21",
+      "related": [],
+      "priority": "High",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "Oracle independence not established; shared runner includes target namespace imports; static checker has bounded visibility",
+      "acceptance": "Separate reference computation from target execution harness where useful; review transitive/dynamic dependencies and independent derivation, test known circular/aliased cases; keep semantic oracle assessment separate and no auto PASS. RI06 covers independent reading-order annotations.",
+      "evidence_refs": [
+        "code_quality_cq_rev02/CQ_REV02_REVIEW.md",
+        "code_quality_cq_rev02/reports/cq_rev02/independence_final.json",
+        "code_quality/CQ_REV04_REVIEW.md",
+        "code_quality/reports/cq_rev04/integration_mutations/campaign.json",
+        "code_quality/reports/cq_rev04/tests.log",
+        "code_quality/reports/cq_rev04/reinforcement_checkpoint.json",
+        "code_quality/reports/cq_rev04/expanded_mutations/campaign.json",
+        "code_quality/CQ_REV04_FINAL_REVIEW.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI22",
+      "related": [],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Physical region 2.5% gap and vertical-only grouping are uncalibrated; distant horizontal objects may merge in undetermined parent.",
+      "acceptance": "Use independent physical region labels and mixed-layout examples; evaluate gap sensitivity, horizontal ambiguity, over/under-segmentation. If insufficient data preserve provisional status; no semantic classification claim. 03B synthetic rule evidence only; keep open pending real corpus labels.",
+      "evidence_refs": [
+        "rev03_03a_evidence/REVIEW.md",
+        "rev03_03a_evidence/comparison.json",
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/CORPUS_PLAN.md",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI23",
+      "related": [],
+      "priority": "Medium",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Segmentation adds latency and Python peak allocation; no approved resource budget.",
+      "acceptance": "Measure layout vs segmentation and integrated end-to-end cost on same corpus, profile incremental allocation/latency, define applicable resource budget or record UNDEFINED. Preserve correctness and compare RSS/native memory where feasible. Include incremental physical object stage time and Python/native memory where measurable.",
+      "evidence_refs": [
+        "rev03_03a_evidence/REVIEW.md",
+        "rev03_03a_evidence/comparison.json",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI24",
+      "related": [],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Vector paths absent from raw readers; raster occurrence is not figure.",
+      "acceptance": "Define source contract and independent vector/figure assembly reference; no reader adoption until gate. Preserve unknowns and raw provenance.",
+      "evidence_refs": [
+        "rev03_03b_evidence/REVIEW.md",
+        "verification/rev04c/checkpoint.json",
+        "verification/rev04c/final_result.json",
+        "verification/rev04c/review.md"
+      ]
+    },
+    {
+      "id": "RI25",
+      "related": [
+        "CQ-03"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Zero aligned grids in real regression outputs; cross-region tables and strict row evidence not validated.",
+      "acceptance": "Independent labeled development and untouched holdout, report per-class precision/recall, false negatives and abstention; assess cross-parent evidence without semantic overclaim.",
+      "evidence_refs": [
+        "rev03_03b_evidence/REVIEW.md",
+        "rev03_03b_evidence/comparison.json",
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e04c/reviewer_packet.json",
+        "verification/rev04e04c/result.json",
+        "verification/rev04e04c/review.md",
+        "verification/rev04e04c/equation_detection_proposal.md",
+        "verification/rev04e05a/design.md",
+        "verification/rev04e05a/fixture_plan.json",
+        "verification/rev04e05a/result.json",
+        "verification/rev04e05a/review.md",
+        "verification/rev04e05b/design.md",
+        "verification/rev04e05b/stage_acceptance.json",
+        "verification/rev04e05b/result.json",
+        "verification/rev04e05b/review.md",
+        "verification/rev04e05c/design.md",
+        "verification/rev04e05c/stage_acceptance.json",
+        "verification/rev04e05c/grouping_cases.json",
+        "verification/rev04e05c/result.json",
+        "verification/rev04e05c/review.md",
+        "verification/rev04e05d/design.md",
+        "verification/rev04e05d/stage_acceptance.json",
+        "verification/rev04e05d/context_cases.json",
+        "verification/rev04e05d/result.json",
+        "verification/rev04e05d/review.md",
+        "verification/rev04e05e/evaluation_plan.json",
+        "verification/rev04e05e/result.json",
+        "verification/rev04e05e/review.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md",
+        "verification/rev04e05p/analysis_plan.json",
+        "verification/rev04e05p/result.json",
+        "verification/rev04e05p/review.md",
+        "verification/rev04e05p/corrective_design.md",
+        "verification/rev04e05q/evaluation_plan.json",
+        "verification/rev04e05q/fixtures.json",
+        "verification/rev04e05q/result.json",
+        "verification/rev04e05q/review.md",
+        "verification/rev04e05r/evaluation_plan.json",
+        "verification/rev04e05r/fixtures.json",
+        "verification/rev04e05r/result.json",
+        "verification/rev04e05r/review.md"
+      ]
+    },
+    {
+      "id": "RI26",
+      "related": [
+        "RI24",
+        "RI25"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "P005 p10 and p12 contain three raster scientific tables. Aligned-text-grid alone cannot recover their cells; physical image location does not establish semantic Table.",
+      "acceptance": "Preserve original raster source and geometry; distinguish text/raster/hybrid candidates without forced classification; validate raster/hybrid table region and cell extraction against independent annotated examples, record unknowns and OCR errors; audit OCR dependency and license before adoption.",
+      "evidence_refs": [
+        "verification/rev03_03c/development_labels.json",
+        "verification/rev03_03c/expanded_baseline.json",
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md"
+      ]
+    },
+    {
+      "id": "RI27",
+      "related": [
+        "RI07",
+        "RI20",
+        "RI23",
+        "RI25"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Supplemental text geometry requires a second PDF detail extraction for each page and scans active tracks; worst-case pair matching may be quadratic. Snapshot-local references need persistent provenance.",
+      "acceptance": "Profile extraction and matching separately; measure peak allocation and RSS, define budgets before acceptance; verify deterministic source identity, preserve old raw and structure contracts, and validate integration without repeated per-page open. No unmeasured performance or conformance PASS.",
+      "evidence_refs": [
+        "verification/rev03_03c/text_geometry_repeat.json",
+        "verification/rev03_03c/text_geometry_review.md",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json"
+      ]
+    },
+    {
+      "id": "RI28",
+      "related": [
+        "RI15",
+        "RI25",
+        "RI27"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Generalized geometry generates overlapping pair and multi-column hypotheses; in development exact prior row-reference sets changed (44 legacy, 22 candidate), and holdout negative page P008 p2 produced four candidate grids. Default center-pair API preserved; no semantic precision established.",
+      "acceptance": "Compare optional and default geometry on independently labeled text, table and equation cases; resolve or retain ambiguous overlapping hypotheses without dropping raw data; report per-class precision/recall and abstention. No forced table classification. New untouched holdout needed for tuned changes.",
+      "evidence_refs": [
+        "verification/rev03_03c/general_repeat.json",
+        "verification/rev03_03c/holdout_result.json",
+        "verification/rev03_03c/general_review.md",
+        "verification/rev03_04a/reference.json",
+        "verification/rev03_04a/checkpoint.json",
+        "verification/rev03_04a/review.md",
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md",
+        "verification/rev04c/checkpoint.json",
+        "verification/rev04c/final_result.json",
+        "verification/rev04c/review.md",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e04c/reviewer_packet.json",
+        "verification/rev04e04c/result.json",
+        "verification/rev04e04c/review.md",
+        "verification/rev04e04c/equation_detection_proposal.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md"
+      ]
+    },
+    {
+      "id": "RI29",
+      "related": [
+        "RI17",
+        "RI18"
+      ],
+      "priority": "Medium",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "New execution module has 121/150 statement and 41/50 branch coverage; CLI entry and exception paths untested. Suite-level counts cannot establish case or criterion adequacy.",
+      "acceptance": "Add independent tests for missing CLI and failure paths; verify per-case/criterion adequacy where supported, document uncovered paths and limits. No selective test omission without independently verified dependency closure (RI17).",
+      "evidence_refs": [
+        "code_quality/reports/cq_rev03/comparison.json",
+        "code_quality/CQ_REV03_REVIEW.md",
+        "code_quality/CQ_REV04_REVIEW.md",
+        "code_quality/reports/cq_rev04/integration_mutations/campaign.json",
+        "code_quality/reports/cq_rev04/tests.log",
+        "code_quality/reports/cq_rev04/reinforcement_checkpoint.json",
+        "code_quality/reports/cq_rev04/expanded_mutations/campaign.json",
+        "code_quality/CQ_REV04_FINAL_REVIEW.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI30",
+      "related": [
+        "RI06",
+        "RI15",
+        "RI25",
+        "RI28"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Block-local text labels and page-local unique caption adjacency cannot reconstruct multi-block captions/equations/paragraphs; candidate misses all three text-based table references and two labeled equations, and both readers miss two figure associations.",
+      "acceptance": "Construct source-traceable multi-block object hypotheses and explicit ambiguous associations without forced merges; evaluate independently labeled fragment relations and reading-order precedence, preserve raw ordinals and detail snapshot identity. If source evidence is insufficient, retain unresolved and schedule remaining extraction/calibration in REV-03-05 or REV-04 with original criteria. No claim of full semantic precision.",
+      "evidence_refs": [
+        "verification/rev03_04a/reference.json",
+        "verification/rev03_04a/checkpoint.json",
+        "verification/rev03_04a/review.md",
+        "verification/rev03_04b/precedence.json",
+        "verification/rev03_04b/result_final.json",
+        "verification/rev03_04b/review.md",
+        "verification/rev04a/checkpoint.json",
+        "verification/rev04a/final_result.json",
+        "verification/rev04a/review.md",
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md",
+        "verification/rev04c/checkpoint.json",
+        "verification/rev04c/final_result.json",
+        "verification/rev04c/review.md"
+      ]
+    },
+    {
+      "id": "RI31",
+      "related": [
+        "RI06",
+        "RI27",
+        "RI30"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Hierarchy pairs accept page and semantic objects with matching ordinal sets but do not cryptographically bind the semantic evidence to the exact raw snapshot; section ancestry and cross-page context are provisional. Hierarchy also retains page semantic snapshots in memory.",
+      "acceptance": "Bind every derived run to exact raw/detail snapshot identity and version; reject mismatched same-ordinal snapshots, persist tree/continuations without ambiguous ownership or data loss; validate provisional section ancestry and reading precedence against independent references; profile memory and complete DB/render regression without claiming semantic correctness from structural validity.",
+      "evidence_refs": [
+        "verification/rev03_04b/design.md",
+        "verification/rev03_04b/result_final.json",
+        "verification/rev03_04b/review.md",
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI32",
+      "related": [
+        "RI20",
+        "RI23",
+        "RI27",
+        "RI31"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "Evidence compressed DB still 20,140,032 bytes vs migrated 4,538,368 bytes; whole-document snapshots and evidence reads increase memory; single-page lookup verifies all pages.",
+      "acceptance": "Retain exact lossless roundtrip and hash verification; measure paired peak allocation/RSS and storage overhead; implement bounded memory and scoped evidence reads without weakening integrity. Define resource budgets or explicitly mark UNDEFINED.",
+      "evidence_refs": [
+        "verification/rev03_05/checkpoint.json",
+        "verification/rev03_05/review.md",
+        "verification/rev03_05/integration_result.json",
+        "verification/rev03_05/render_regression.json",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI33",
+      "related": [
+        "RI30",
+        "RI27",
+        "RI31"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Equation source extraction maps glyph centers to raw boxes; six of 40 parts mismatch text, five of thirteen numbered reference boxes miss IoU threshold. Existing seeds miss multiline/piecewise and fragmented equations. No independent fresh holdout or candidate extraction.",
+      "acceptance": "Improve multi-block and glyph association without modifying raw evidence; compare complete source character/geometry references with independently annotated equations, report mismatches and ambiguity, numbered and unnumbered cases, and evaluate on new untouched holdout; profile costs and bind provenance. Do not infer AST fidelity from location or whitespace-excluded text equality.",
+      "evidence_refs": [
+        "verification/rev04a/checkpoint.json",
+        "verification/rev04a/final_result.json",
+        "verification/rev04a/review.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e04c/reviewer_packet.json",
+        "verification/rev04e04c/result.json",
+        "verification/rev04e04c/review.md",
+        "verification/rev04e04c/equation_detection_proposal.md",
+        "verification/rev04e05a/design.md",
+        "verification/rev04e05a/fixture_plan.json",
+        "verification/rev04e05a/result.json",
+        "verification/rev04e05a/review.md",
+        "verification/rev04e05b/design.md",
+        "verification/rev04e05b/stage_acceptance.json",
+        "verification/rev04e05b/result.json",
+        "verification/rev04e05b/review.md",
+        "verification/rev04e05c/design.md",
+        "verification/rev04e05c/stage_acceptance.json",
+        "verification/rev04e05c/grouping_cases.json",
+        "verification/rev04e05c/result.json",
+        "verification/rev04e05c/review.md",
+        "verification/rev04e05d/design.md",
+        "verification/rev04e05d/stage_acceptance.json",
+        "verification/rev04e05d/context_cases.json",
+        "verification/rev04e05d/result.json",
+        "verification/rev04e05d/review.md",
+        "verification/rev04e05e/evaluation_plan.json",
+        "verification/rev04e05e/result.json",
+        "verification/rev04e05e/review.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md",
+        "verification/rev04e05p/analysis_plan.json",
+        "verification/rev04e05p/result.json",
+        "verification/rev04e05p/review.md",
+        "verification/rev04e05p/corrective_design.md",
+        "verification/rev04e05q/evaluation_plan.json",
+        "verification/rev04e05q/fixtures.json",
+        "verification/rev04e05q/result.json",
+        "verification/rev04e05q/review.md",
+        "verification/rev04e05r/evaluation_plan.json",
+        "verification/rev04e05r/fixtures.json",
+        "verification/rev04e05r/result.json",
+        "verification/rev04e05r/review.md",
+        "verification/rev04e05s/evaluation_plan.json",
+        "verification/rev04e05s/result.json",
+        "verification/rev04e05s/review.md",
+        "verification/rev04e05s2/evaluation_plan.json",
+        "verification/rev04e05s2/fixtures.json",
+        "verification/rev04e05s2/amendment.json",
+        "verification/rev04e05s2/fixtures_corrected.json",
+        "verification/rev04e05s2/result.json",
+        "verification/rev04e05s2/review.md",
+        "verification/rev04e05s3/evaluation_plan.json",
+        "verification/rev04e05s3/fixtures.json",
+        "verification/rev04e05s3/result.json",
+        "verification/rev04e05s3/review.md",
+        "verification/rev04e05s4/evaluation_plan.json",
+        "verification/rev04e05t/evaluation_plan.json",
+        "verification/rev04e05t/result.json",
+        "verification/algorithm_search/README.md",
+        "verification/rev04e05u/evaluation_plan.json",
+        "verification/rev04e05u/result.json",
+        "verification/rev04e05v/evaluation_plan.json",
+        "verification/rev04e05v/result.json",
+        "verification/rev04e05w/evaluation_plan.json",
+        "verification/rev04e05w/result.json",
+        "verification/rev04e05x/evaluation_plan.json",
+        "verification/rev04e05x/result.json",
+        "verification/rev04e05y/evaluation_plan.json",
+        "verification/rev04e05y/result.json",
+        "verification/rev04e05z_d1/evaluation_plan.json",
+        "verification/rev04e05z_d1/manifest.json",
+        "verification/rev04e05z_d1/reference_draft.json",
+        "verification/rev04e05z_d1/result.json",
+        "verification/rev04e05z_d2/evaluation_plan.json",
+        "verification/rev04e05z_d2/result.json"
+      ]
+    },
+    {
+      "id": "RI34",
+      "related": [
+        "RI25",
+        "RI26",
+        "RI28",
+        "RI30",
+        "RI33"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "Regular grid fragments yielded 192 provisional cell hypotheses; P003 leaves 73 unassigned native nonwhite glyphs. Header inference and numeric-unit suffix detection are heuristic. Merged/multiline/empty cells, row headers, compound unit/scientific notation and complete table extents are not established.",
+      "acceptance": "Use adjudicated cell-level references including merged/multiline and empty cells, multilevel header and units; preserve every original glyph/region association or mark unresolved. Validate table structure, header/unit association, transcription and precision/recall on diverse development and fresh holdout. Never infer a missing value or normalize units without verified context. Keep OCR license and fidelity requirements under RI26; persist exact evidence in integration.",
+      "evidence_refs": [
+        "verification/rev04b/checkpoint.json",
+        "verification/rev04b/final_result.json",
+        "verification/rev04b/review.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md"
+      ]
+    },
+    {
+      "id": "RI35",
+      "related": [
+        "RI24",
+        "RI26",
+        "RI28",
+        "RI30",
+        "RI33",
+        "RI34"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "All 32 promoted figure regions have raster occurrence references but zero extracted native in-region glyphs; axis/legend/panel geometry and complete caption extent remain unverified. Figure location proxy 5/7 unchanged.",
+      "acceptance": "Validate raster/vector/hybrid figure source identity and complete caption associations with adjudicated and fresh holdout references. Identify panel regions, axis labels/scales/units and legend-to-series links with explicit uncertainty and source references; OCR and digitization fidelity separately evaluated; no inferred scientific values without calibration, audit dependencies and license; report precision/recall and abstention.",
+      "evidence_refs": [
+        "verification/rev04c/checkpoint.json",
+        "verification/rev04c/final_result.json",
+        "verification/rev04c/review.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e04/annotation_plan.json",
+        "verification/rev04e04/reference_draft.json",
+        "verification/rev04e04/result.json",
+        "verification/rev04e04/review.md",
+        "verification/rev04e04b/annotation_plan.json",
+        "verification/rev04e04b/reference_draft.json",
+        "verification/rev04e04b/result.json",
+        "verification/rev04e04b/review.md",
+        "verification/rev04e05f/analysis_plan.json",
+        "verification/rev04e05f/result.json",
+        "verification/rev04e05f/review.md",
+        "verification/rev04e05f/corrective_design.md",
+        "verification/rev04e05g/evaluation_plan.json",
+        "verification/rev04e05g/result.json",
+        "verification/rev04e05g/review.md",
+        "verification/rev04e05h/evaluation_plan.json",
+        "verification/rev04e05h/result.json",
+        "verification/rev04e05h/review.md",
+        "verification/rev04e05i/evaluation_plan.json",
+        "verification/rev04e05i/result.json",
+        "verification/rev04e05i/review.md",
+        "verification/rev04e05j/evaluation_plan.json",
+        "verification/rev04e05j/result.json",
+        "verification/rev04e05j/review.md",
+        "verification/rev04e05k/evaluation_plan.json",
+        "verification/rev04e05k/result.json",
+        "verification/rev04e05k/review.md",
+        "verification/rev04e05l/evaluation_plan.json",
+        "verification/rev04e05l/result.json",
+        "verification/rev04e05l/review.md",
+        "verification/rev04e05m/evaluation_plan.json",
+        "verification/rev04e05m/result.json",
+        "verification/rev04e05m/review.md",
+        "verification/rev04e05n/evaluation_plan.json",
+        "verification/rev04e05n/result.json",
+        "verification/rev04e05n/review.md",
+        "verification/rev04e05o/evaluation_plan.json",
+        "verification/rev04e05o/result.json",
+        "verification/rev04e05o/review.md"
+      ]
+    },
+    {
+      "id": "RI36",
+      "related": [
+        "RI17",
+        "RI18",
+        "RI21",
+        "RI29"
+      ],
+      "priority": "High",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "Legacy inspector target paths and stale specifications, missing mandatory inspector execution; current static compatibility restored only for root-layout scope.",
+      "acceptance": "Inventory all inspectors and declared target scope, maintain current specifications, distinguish historical and current applicability, validate positive/negative fault fixtures and independent evidence, enforce required inspector execution at revision gates and record explicit non-pass states. No acceptance from inventory or self-tests alone.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05a/design.md",
+        "knowledgeGraph/quality/cq_rev05a/result.json",
+        "knowledgeGraph/quality/cq_rev05a/review.md",
+        "knowledgeGraph/quality/cq_rev05b/design.md",
+        "knowledgeGraph/quality/cq_rev05b/quality_policy.json",
+        "knowledgeGraph/quality/cq_rev05b/result.json",
+        "knowledgeGraph/quality/cq_rev05b/review.md",
+        "knowledgeGraph/quality/cq_rev05c/design.md",
+        "knowledgeGraph/quality/cq_rev05c/fault_plan.json",
+        "knowledgeGraph/quality/cq_rev05c/baseline_result.json",
+        "knowledgeGraph/quality/cq_rev05c/result.json",
+        "knowledgeGraph/quality/cq_rev05c/review.md",
+        "knowledgeGraph/quality/cq_rev05d/design.md",
+        "knowledgeGraph/quality/cq_rev05d/result.json",
+        "knowledgeGraph/quality/cq_rev05d/review.md",
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI37",
+      "related": [
+        "RI23",
+        "RI27",
+        "RI32"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "PA001: mixed three-page scientific aggregate calls Evidence.verify 3 times and verify_page 18 times; redundant whole-document and per-page verification.",
+      "acceptance": "Design verified immutable snapshot boundary; one full Evidence.verify per aggregate and no more than one verify_page per source page, preserve standalone extractor API/negative cases, exact all seven frozen corpus source/object/aggregate hashes; paired timing/resource measures reported separately; no integrity bypass.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/review.md",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e02/design.md",
+        "verification/rev04e02/result.json",
+        "verification/rev04e02/review.md"
+      ]
+    },
+    {
+      "id": "RI38",
+      "related": [
+        "RI31",
+        "RI33",
+        "RI34",
+        "RI35"
+      ],
+      "priority": "Critical",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "PA002–PA004: rehashed out-of-range native fragment, contradictory manifest parent and duplicate page identity accepted by evidence/structure validation.",
+      "acceptance": "Reject out-of-range block/line/fragment references under documented fragment contract, contradictory node/projection/parent/continuation relations and duplicate raw page identities. Preserve positive fixtures, unambiguous omission semantics, original raw data and all frozen regression hashes unless reviewed versioned delta; independently validate negative fixtures before shared snapshot optimization.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/review.md",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e01/design.md",
+        "verification/rev04e01/result.json",
+        "verification/rev04e01/review.md"
+      ]
+    },
+    {
+      "id": "RI39",
+      "related": [
+        "RI07",
+        "RI37"
+      ],
+      "priority": "High",
+      "revision": "REV-04",
+      "status": "SCHEDULED",
+      "finding": "PA006: identical _valid geometry predicates in equation/table/figure modules and separate native glyph traversal.",
+      "acceptance": "Consolidate only proven shared geometry and glyph reference semantics, preserve extractor-specific handling of invalid glyphs/origins, avoid unnecessary abstraction, verify exact outputs and edge cases with all seven frozen PDFs.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/review.md",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json",
+        "verification/rev04e03/design.md",
+        "verification/rev04e03/result.json",
+        "verification/rev04e03/review.md"
+      ]
+    },
+    {
+      "id": "RI40",
+      "related": [
+        "RI08",
+        "RI31",
+        "RI32",
+        "RI34",
+        "RI35"
+      ],
+      "priority": "High",
+      "revision": "REV-03-05B",
+      "status": "SCHEDULED",
+      "finding": "PA007: aggregate source object contract/extractor not referenced by CLI, storage repository or schema.",
+      "acceptance": "Version and persist/retrieve scientific source hypotheses with exact source/run/evidence binding and explicit unresolved status; CLI exposure, transaction rollback, migration and lossless DB/CLI roundtrip against independent references, without interpreting unverified physical quantities.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/review.md",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    },
+    {
+      "id": "RI41",
+      "related": [
+        "RI09",
+        "RI17",
+        "RI36"
+      ],
+      "priority": "High",
+      "revision": "CQ-REV-05",
+      "status": "SCHEDULED",
+      "finding": "Roadmap inspector returned NEEDS_REVIEW for historical source and evidence references not available or safe in current checkout; one historical closure hash mapping unbound.",
+      "acceptance": "Reconcile historical archive/source paths to accessible content with matching original hashes, retain missing or unavailable status where recovery is impossible; verify actual evidence and closure adequacy separately, do not silently remove refs or claim old closures revalidated. Include explicit scope/path and independent review of any remapping.",
+      "evidence_refs": [
+        "knowledgeGraph/quality/cq_rev05e/result.json",
+        "knowledgeGraph/quality/cq_rev05e/review.md",
+        "knowledgeGraph/quality/cq_rev05e/criterion_assessment.json"
+      ]
+    }
+  ],
+  "original_findings": [
+    {
+      "id": "CQ-01",
+      "scope_assessment": "gutter O(N log N) 개선 검증; 전체 page는 미해결",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI01",
+        "RI02",
+        "RI03",
+        "RI20"
+      ],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-02",
+      "scope_assessment": "수직 중첩 반례 해소; threshold 미보정",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI04"
+      ],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-03",
+      "scope_assessment": "기하학적 모호성 OPEN",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI06",
+        "RI15",
+        "RI16"
+      ],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-04",
+      "scope_assessment": "완전 외부 처리 개선; 부분 교차 영향 OPEN; scoped REV-03-02B geometric handling verified",
+      "remaining_status": "RESOLVED",
+      "follow_up": [
+        "RI13"
+      ],
+      "evidence_ref": "rev03_02b_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-05",
+      "scope_assessment": "복수 band 충돌 OPEN; scoped REV-03-02B geometric handling verified",
+      "remaining_status": "RESOLVED",
+      "follow_up": [
+        "RI01",
+        "RI11"
+      ],
+      "evidence_ref": "rev03_02b_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-06",
+      "scope_assessment": "Provisional row handling verified; semantic reference still RI06",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI12",
+        "RI06"
+      ],
+      "evidence_ref": "rev03_02b_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-07",
+      "scope_assessment": "상수 및 중복 개선; 복잡도 검토 필요",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI03",
+        "RI04",
+        "RI07",
+        "RI20"
+      ],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-08",
+      "scope_assessment": "독립 oracle/coverage 개선; 검증 충분성 잔여",
+      "remaining_status": "SCHEDULED",
+      "follow_up": [
+        "RI05",
+        "RI06",
+        "RI08",
+        "RI18"
+      ],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    },
+    {
+      "id": "CQ-09",
+      "scope_assessment": "stale README 명령 제거 확인 (범위 한정 RESOLVED)",
+      "remaining_status": "RESOLVED",
+      "follow_up": [],
+      "evidence_ref": "rev03_02a_evidence/REVIEW.md"
+    }
+  ]
+}

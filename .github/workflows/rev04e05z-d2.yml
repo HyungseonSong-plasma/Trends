@@ -1,0 +1,63 @@
+name: REV-04E-05Z-D2 detector re-search
+on:
+  push:
+    branches: [rev04e05z-d2-detector-search, main]
+    paths:
+      - 'verification/detector_research/**'
+      - 'verification/rev04e05z_d2/evaluation_plan.json'
+      - '.github/workflows/rev04e05z-d2.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/detector_research/**'
+      - 'verification/rev04e05z_d2/evaluation_plan.json'
+      - '.github/workflows/rev04e05z-d2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product and check frozen plan
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+          git diff --exit-code 1331855d09adf7dc20965f3585513cfb4e6800b8 HEAD -- document verification/development_extension verification/rev04e05z_d1 verification/rev04e05z_d2/evaluation_plan.json verification/adaptive_search verification/rev04e05y verification/rev04e05z_d1/manifest.json verification/rev04e05z_d1/reference_draft.json verification/rev04e05z_d1/evaluation_plan.json verification/ensemble_search verification/rev04e05x verification/algorithm_search verification/rev04e05w verification/rev04e05y/evaluation_plan.json verification/rev04e04 verification/rev04e04b verification/rev04c/corpus_subset.json
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+      - name: Acquire pinned corpus
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('local_corpus');root.mkdir()
+          for ident,name,role,pages,size,sha in json.load(open('verification/rev04c/corpus_subset.json'))['papers']:
+              assert role in ('regression','development')
+              p=root/name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(p)],check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==sha,ident
+          for ident,name,version,role,pages,size,sha in json.load(open('verification/rev04e05z_d1/manifest.json'))['papers']:
+              assert role=='development'
+              p=root/name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','60','https://arxiv.org/pdf/'+version,'-o',str(p)],check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==sha,ident
+          PY
+      - name: Run 5004 detectors against two protected anchors
+        run: python -B -m verification.detector_research.runner local_corpus --workers 2 --output "$RUNNER_TEMP/detector-research.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: detector-research-evidence
+          path: ${{ runner.temp }}/detector-research.json
+          if-no-files-found: error

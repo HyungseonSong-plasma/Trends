@@ -1,0 +1,476 @@
+{
+  "annotation_sha256": "c9ee47a1176af6787e145c2606ac31860d9dae45af59e63a36420216106d9f9d",
+  "controls": {
+    "263": {
+      "config": {
+        "id": 263,
+        "label_support": "label",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed1080",
+          "no": 1080,
+          "test": "always",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 27,
+        "fp": 14,
+        "precision": 0.75,
+        "recall": 0.6086956521739131,
+        "tp": 42
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 10,
+        "fp": 8,
+        "precision": 0.7419354838709677,
+        "recall": 0.696969696969697,
+        "tp": 23
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "1080": 33
+      },
+      "split": "development"
+    },
+    "560": {
+      "config": {
+        "id": 560,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "labels2_broad",
+          "no": 6,
+          "test": "labels2",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 26,
+        "fp": 16,
+        "precision": 0.7288135593220338,
+        "recall": 0.6231884057971014,
+        "tp": 43
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 9,
+        "fp": 10,
+        "precision": 0.7058823529411765,
+        "recall": 0.7272727272727273,
+        "tp": 24
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p8-02",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "6": 20,
+        "1080": 13
+      },
+      "split": "development"
+    }
+  },
+  "default_changed": false,
+  "detectors": 5004,
+  "diagnostic_hits": {
+    "anchor": 0,
+    "anchor_safe": 4,
+    "raw": 9,
+    "safe": 4
+  },
+  "eligible_count": 20016,
+  "fronts": {
+    "263": [
+      {
+        "anchor": 263,
+        "detector": {
+          "family": "bottom_up",
+          "horizontal_gap": 6,
+          "id": 2019,
+          "radius": 2,
+          "seed_marker": "extended",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.25,
+          "word_limit": 1
+        },
+        "gate": "all",
+        "lost": [],
+        "metrics": {
+          "fn": 25,
+          "fp": 17,
+          "precision": 0.7213114754098361,
+          "recall": 0.6376811594202898,
+          "tp": 44
+        },
+        "new": {
+          "fn": 16,
+          "fp": 7,
+          "precision": 0.7407407407407407,
+          "recall": 0.5555555555555556,
+          "tp": 20
+        },
+        "old": {
+          "fn": 9,
+          "fp": 10,
+          "precision": 0.7058823529411765,
+          "recall": 0.7272727272727273,
+          "tp": 24
+        },
+        "recovered": [
+          "P001-p8-02",
+          "P011-p9-03"
+        ],
+        "work": 21899
+      },
+      {
+        "anchor": 263,
+        "detector": {
+          "family": "bottom_up",
+          "horizontal_gap": 2,
+          "id": 1443,
+          "radius": 2,
+          "seed_marker": "extended",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.25,
+          "word_limit": 1
+        },
+        "gate": "native_label",
+        "lost": [],
+        "metrics": {
+          "fn": 26,
+          "fp": 14,
+          "precision": 0.7543859649122807,
+          "recall": 0.6231884057971014,
+          "tp": 43
+        },
+        "new": {
+          "fn": 16,
+          "fp": 6,
+          "precision": 0.7692307692307693,
+          "recall": 0.5555555555555556,
+          "tp": 20
+        },
+        "old": {
+          "fn": 10,
+          "fp": 8,
+          "precision": 0.7419354838709677,
+          "recall": 0.696969696969697,
+          "tp": 23
+        },
+        "recovered": [
+          "P011-p9-03"
+        ],
+        "work": 21899
+      }
+    ],
+    "560": [
+      {
+        "anchor": 560,
+        "detector": {
+          "family": "math_structure",
+          "horizontal_gap": 3,
+          "id": 4806,
+          "label_tolerance": 1,
+          "relation_profile": "fraction_script",
+          "script_ratio": 0.85,
+          "seed_policy": "label_or_relation",
+          "vertical_gap": 3,
+          "word_limit": 1
+        },
+        "gate": "native_label",
+        "lost": [],
+        "metrics": {
+          "fn": 24,
+          "fp": 21,
+          "precision": 0.6818181818181818,
+          "recall": 0.6521739130434783,
+          "tp": 45
+        },
+        "new": {
+          "fn": 16,
+          "fp": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.5555555555555556,
+          "tp": 20
+        },
+        "old": {
+          "fn": 8,
+          "fp": 11,
+          "precision": 0.6944444444444444,
+          "recall": 0.7575757575757576,
+          "tp": 25
+        },
+        "recovered": [
+          "P003-p8-02",
+          "P011-p15-03"
+        ],
+        "work": 21899
+      },
+      {
+        "anchor": 560,
+        "detector": {
+          "family": "bottom_up",
+          "horizontal_gap": 2,
+          "id": 1443,
+          "radius": 2,
+          "seed_marker": "extended",
+          "vertical_gap": 0.5,
+          "vertical_overlap": 0.25,
+          "word_limit": 1
+        },
+        "gate": "native_label",
+        "lost": [],
+        "metrics": {
+          "fn": 25,
+          "fp": 16,
+          "precision": 0.7333333333333333,
+          "recall": 0.6376811594202898,
+          "tp": 44
+        },
+        "new": {
+          "fn": 16,
+          "fp": 6,
+          "precision": 0.7692307692307693,
+          "recall": 0.5555555555555556,
+          "tp": 20
+        },
+        "old": {
+          "fn": 9,
+          "fp": 10,
+          "precision": 0.7058823529411765,
+          "recall": 0.7272727272727273,
+          "tp": 24
+        },
+        "recovered": [
+          "P011-p9-03"
+        ],
+        "work": 21899
+      }
+    ]
+  },
+  "holdout": "NOT_EVALUATED",
+  "individual_replayed": [
+    582,
+    656,
+    906,
+    1053,
+    1734,
+    1736,
+    1738,
+    1774,
+    1880,
+    1958,
+    2058,
+    2594,
+    2744,
+    2822,
+    2870,
+    2884,
+    2890,
+    3110,
+    3446,
+    3568,
+    3676,
+    3712,
+    3904,
+    3913,
+    3916,
+    3928,
+    4552,
+    4561,
+    4609,
+    4612,
+    4669,
+    4957
+  ],
+  "machine_learning": "DEFERRED",
+  "pages": 33,
+  "plan_sha256": "172e10c11c36249586a2d69c871ce024600682e7cb268a93fcc79170668fdd92",
+  "preparation_seconds": 30.314196521999996,
+  "references": 69,
+  "revision": "REV-04E-05Z-D2",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 83.43640536400001,
+  "shortlist": [
+    {
+      "anchor": 560,
+      "detector": {
+        "family": "math_structure",
+        "horizontal_gap": 3,
+        "id": 4806,
+        "label_tolerance": 1,
+        "relation_profile": "fraction_script",
+        "script_ratio": 0.85,
+        "seed_policy": "label_or_relation",
+        "vertical_gap": 3,
+        "word_limit": 1
+      },
+      "gate": "native_label",
+      "lost": [],
+      "metrics": {
+        "fn": 24,
+        "fp": 21,
+        "precision": 0.6818181818181818,
+        "recall": 0.6521739130434783,
+        "tp": 45
+      },
+      "new": {
+        "fn": 16,
+        "fp": 10,
+        "precision": 0.6666666666666666,
+        "recall": 0.5555555555555556,
+        "tp": 20
+      },
+      "old": {
+        "fn": 8,
+        "fp": 11,
+        "precision": 0.6944444444444444,
+        "recall": 0.7575757575757576,
+        "tp": 25
+      },
+      "recovered": [
+        "P003-p8-02",
+        "P011-p15-03"
+      ],
+      "work": 21899
+    },
+    {
+      "anchor": 560,
+      "detector": {
+        "family": "bottom_up",
+        "horizontal_gap": 2,
+        "id": 1443,
+        "radius": 2,
+        "seed_marker": "extended",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "gate": "native_label",
+      "lost": [],
+      "metrics": {
+        "fn": 25,
+        "fp": 16,
+        "precision": 0.7333333333333333,
+        "recall": 0.6376811594202898,
+        "tp": 44
+      },
+      "new": {
+        "fn": 16,
+        "fp": 6,
+        "precision": 0.7692307692307693,
+        "recall": 0.5555555555555556,
+        "tp": 20
+      },
+      "old": {
+        "fn": 9,
+        "fp": 10,
+        "precision": 0.7058823529411765,
+        "recall": 0.7272727272727273,
+        "tp": 24
+      },
+      "recovered": [
+        "P011-p9-03"
+      ],
+      "work": 21899
+    },
+    {
+      "anchor": 263,
+      "detector": {
+        "family": "bottom_up",
+        "horizontal_gap": 2,
+        "id": 1443,
+        "radius": 2,
+        "seed_marker": "extended",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "gate": "native_label",
+      "lost": [],
+      "metrics": {
+        "fn": 26,
+        "fp": 14,
+        "precision": 0.7543859649122807,
+        "recall": 0.6231884057971014,
+        "tp": 43
+      },
+      "new": {
+        "fn": 16,
+        "fp": 6,
+        "precision": 0.7692307692307693,
+        "recall": 0.5555555555555556,
+        "tp": 20
+      },
+      "old": {
+        "fn": 10,
+        "fp": 8,
+        "precision": 0.7419354838709677,
+        "recall": 0.696969696969697,
+        "tp": 23
+      },
+      "recovered": [
+        "P011-p9-03"
+      ],
+      "work": 21899
+    }
+  ],
+  "strict_improvements": {
+    "263": 892,
+    "560": 914
+  },
+  "trial_count": 20016,
+  "worker_seconds": 165.9116549830001,
+  "workers": 2,
+  "verified_commit": "41b418ab1706be5682616c67609ee7a39a0dd119",
+  "run_id": 48955321131,
+  "artifacts": [
+    {
+      "id": 16609121030,
+      "name": "detector-research-evidence",
+      "digest": "sha256:2448001d1d49b0765e5f3e0e3f62c6e6688776ad9123d8e76b78235cb88cec7f"
+    }
+  ],
+  "synthetic_tests": 43,
+  "status": "DETECTOR_RESEARCH_PASS_PARETO_GAIN_EXPOSED_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "limitations": [
+    "All reference groups are development drafts; no independently adjudicated coverage or scientific accuracy. 5004 serialized configurations include 48 inactive-parameter duplicates.",
+    "Diagnostic counts are maxima over configurations, not jointly attainable or causal. Raw-to-safe loss combines S4 protected membership conflicts and competing candidates. No replacement or removal of existing hypotheses evaluated.",
+    "No ML, holdout access, product runtime/default changes."
+  ]
+}
