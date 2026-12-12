@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05Z-R1C-02",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "bf6c9e7edbf8fc9117ca4c8d2aa2fd1fff0bf65c",
+  "run_id": 48975971359,
+  "job_id": 150637391874,
+  "conclusion": "success",
+  "tests": 19,
+  "elapsed_seconds": 0.03,
+  "scope": "Synthetic tests only; no independent adjudication or real corpus performance",
+  "scientific_accuracy": "NOT_EVALUATED",
+  "recall": "NOT_EVALUATED",
+  "default_changed": false
+}
