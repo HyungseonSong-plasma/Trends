@@ -1,0 +1,32 @@
+{
+  "revision": "REV-04G-G03-NATIVE-01",
+  "baseline": "b8b33dec86402efc952df57c2397643c0afb5ae8",
+  "current_engine": "PyMuPDF 1.26.7",
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED",
+  "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "policy": "knowledgeGraph/development/general_processing_mupdf_policy_v3.json",
+  "scope": "Verify existing product raster occurrence records against direct MuPDF get_image_info(); separately characterize native resource and image payload outputs (audit only, not new product storage). No new extraction engine or algorithm.",
+  "native_apis": [
+    "Page.get_image_info()",
+    "Page.get_images(full=True)",
+    "Document.extract_image()",
+    "Document.xref_stream_raw()",
+    "Pixmap"
+  ],
+  "authored": "Reuse existing 5-page PDF fixture; 8 image occurrences across four rotations, shared xref 4, known 2x2 RGB samples, blank page has unused resource. Additional independently authored inline image, nested Form reuse, soft mask and unused resource fixture. Exact integer geometry and known sample bytes; distinguish inline/no xref from resource identity.",
+  "corpus": "Same pinned exposed G1 3 papers 69 pages. Verify stored raw occurrence field parity and exact same-platform repeat; native resource records and payload hashes reported separately, including missing payload, unused or unresolved resources. Do not treat resource count as occurrence count.",
+  "acceptance": [
+    "All pages and all existing product image occurrences match direct unfiltered MuPDF get_image_info() projection; compare bbox, transform, dimensions, order and count; source/storage unchanged.",
+    "Authored geometry, repeated occurrences, inline occurrence, nested Form and base/soft-mask samples independently checked; all authored failures block authored scope, never redefine as PASS.",
+    "Native resource and payload observation records include hashes, extraction metadata and explicit unavailable status. Replay exact on each OS. Native extracted image bytes are not claimed to equal original encoded stream bytes; original raw stream hash separately retained.",
+    "Three OS independent CI; compare stable counts, references, dimensions and payload pixel hashes on authored and corpus observations. Report native snapshot/hash differences explicitly; do not claim numeric geometry equivalence from hashes.",
+    "G01 and prior regression unchanged. G02 native evidence retained; no new corpus, no qpdf/pypdf installation, no product code change in audit revision."
+  ],
+  "limitations": [
+    "Product currently stores raster occurrence geometry/dimensions/transform only; no persistent extracted image payload, mask composition, complete visual clipping/visibility, independent real-paper original-image completeness.",
+    "get_image_info(xrefs=True) resolves by engine digest and xref=0 may be inline or unresolved, not proof of original object identity; resource listing may contain unused resources.",
+    "Resource extraction of original encoded streams, decoded pixel semantics, inline payload and masks are separate evidence; no broad 100% original fidelity claim."
+  ],
+  "migration_acceptance": "Reproduce authored sample bytes, exact resource and occurrence identity, transforms, inline and nested forms, masks, visibility and original stream preservation; compare native engine and independent authored oracle. See general_processing_owned_engine_transition_v1.json."
+}
