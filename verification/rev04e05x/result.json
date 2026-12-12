@@ -1,0 +1,351 @@
+{
+  "approval": "NOT_EVALUATED",
+  "baseline": {
+    "fn": 14,
+    "fp": 8,
+    "tp": 19
+  },
+  "by_size": {
+    "1": 11,
+    "2": 600,
+    "3": 2196,
+    "4": 4152
+  },
+  "candidate_cache_seconds": 0.6195370899999944,
+  "default_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "individual_replayed": [
+    582,
+    656,
+    906,
+    1053,
+    1734,
+    1736,
+    1738,
+    1774,
+    1880,
+    1958,
+    2058,
+    2594,
+    2744,
+    2822,
+    2870,
+    2884,
+    2890,
+    3110,
+    3446,
+    3568,
+    3676,
+    3712,
+    3904,
+    3913,
+    3916,
+    3928,
+    4552,
+    4561,
+    4609,
+    4612,
+    4669,
+    4957
+  ],
+  "parse_count": 7,
+  "plan_sha256": "7ce7b9ac0c5ee683c4ca6f5e2b456070d3765e98759dbab55da6f55f8ca63e79",
+  "preparation_seconds": 21.046257503000106,
+  "prepared_pages": 21,
+  "revision": "REV-04E-05X",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 4.6686447780000435,
+  "shortlist": [
+    {
+      "exposed_check": {
+        "config": {
+          "conflict": "vote_dominance",
+          "id": 1080,
+          "members": [
+            582,
+            2884,
+            3712
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "paper_counts": {
+          "P003": {
+            "fn": 1,
+            "fp": 0,
+            "tp": 1
+          },
+          "P006": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 1
+          }
+        },
+        "recovered": [],
+        "split": "exposed_check"
+      },
+      "train": {
+        "config": {
+          "conflict": "vote_dominance",
+          "id": 1080,
+          "members": [
+            582,
+            2884,
+            3712
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 8,
+          "fp": 11,
+          "precision": 0.6666666666666666,
+          "recall": 0.7333333333333333,
+          "tp": 22
+        },
+        "paper_counts": {
+          "P001": {
+            "fn": 4,
+            "fp": 6,
+            "tp": 4
+          },
+          "P002": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 0
+          },
+          "P004": {
+            "fn": 2,
+            "fp": 2,
+            "tp": 2
+          },
+          "P005": {
+            "fn": 0,
+            "fp": 1,
+            "tp": 1
+          },
+          "P007": {
+            "fn": 2,
+            "fp": 2,
+            "tp": 15
+          }
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P001-p8-02",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "split": "train"
+      }
+    },
+    {
+      "exposed_check": {
+        "config": {
+          "conflict": "containment_dominance",
+          "id": 37,
+          "members": [
+            582,
+            2594
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "paper_counts": {
+          "P003": {
+            "fn": 1,
+            "fp": 0,
+            "tp": 1
+          },
+          "P006": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 1
+          }
+        },
+        "recovered": [],
+        "split": "exposed_check"
+      },
+      "train": {
+        "config": {
+          "conflict": "containment_dominance",
+          "id": 37,
+          "members": [
+            582,
+            2594
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 9,
+          "fp": 10,
+          "precision": 0.6774193548387096,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "paper_counts": {
+          "P001": {
+            "fn": 4,
+            "fp": 6,
+            "tp": 4
+          },
+          "P002": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 0
+          },
+          "P004": {
+            "fn": 3,
+            "fp": 2,
+            "tp": 1
+          },
+          "P005": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 1
+          },
+          "P007": {
+            "fn": 2,
+            "fp": 2,
+            "tp": 15
+          }
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P001-p8-02",
+          "P004-p8-02"
+        ],
+        "split": "train"
+      }
+    },
+    {
+      "exposed_check": {
+        "config": {
+          "conflict": "abstain",
+          "id": 6,
+          "members": [
+            3712
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "paper_counts": {
+          "P003": {
+            "fn": 1,
+            "fp": 0,
+            "tp": 1
+          },
+          "P006": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 1
+          }
+        },
+        "recovered": [],
+        "split": "exposed_check"
+      },
+      "train": {
+        "config": {
+          "conflict": "abstain",
+          "id": 6,
+          "members": [
+            3712
+          ],
+          "support": "exact",
+          "votes": 1
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 10,
+          "fp": 8,
+          "precision": 0.7142857142857143,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "paper_counts": {
+          "P001": {
+            "fn": 5,
+            "fp": 5,
+            "tp": 3
+          },
+          "P002": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 0
+          },
+          "P004": {
+            "fn": 3,
+            "fp": 1,
+            "tp": 1
+          },
+          "P005": {
+            "fn": 0,
+            "fp": 0,
+            "tp": 1
+          },
+          "P007": {
+            "fn": 2,
+            "fp": 2,
+            "tp": 15
+          }
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "split": "train"
+      }
+    }
+  ],
+  "trial_count": 6959,
+  "workers": 2,
+  "verified_commit": "0a9122aa8ed7692363237faf00654b1465455ad6",
+  "run_id": 48951989204,
+  "artifacts": [
+    {
+      "id": 16607084238,
+      "name": "ensemble-search-evidence",
+      "digest": "sha256:1bd543593338c0ac27811e485db0139b415c39c9219d9dca01d4e3b5e76f2930"
+    }
+  ],
+  "synthetic_tests": {
+    "prior": 25,
+    "ensemble": 6
+  },
+  "status": "ENSEMBLE_EXECUTION_PASS_EXPOSED_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "limitations": [
+    "Selected settings maximize train TP/minimize FP, not global optimality outside frozen pool. The highest recall ensemble requires three extra false positives. No extra zero-FP gains over U.",
+    "No source synthesis or S4 replacement; only previously safe additive candidates eligible. Distinct family votes are not independent evidence. All seven PDFs exposed, check split only three reference equations. Localization, not semantic or scientific validity."
+  ]
+}
