@@ -28,7 +28,12 @@ GRAPHICS={b"cm":6,b"w":1,b"J":1,b"j":1,b"M":1,b"i":1,b"m":2,b"l":2,
           b"c":6,b"v":4,b"y":4,b"h":0,b"re":4,b"S":0,b"s":0,b"f":0,b"F":0,
           b"f*":0,b"B":0,b"B*":0,b"b":0,b"b*":0,b"n":0,b"W":0,b"W*":0,
           b"G":1,b"g":1,b"RG":3,b"rg":3,b"K":4,b"k":4}
-OPS={**ARITY,**GRAPHICS,b"q":0,b"Q":0,b"Do":1,b"d":2,b"ri":1}
+# General graphics state and color operators are permitted in text objects.
+TEXT_GRAPHICS={b"w",b"J",b"j",b"M",b"i",b"d",b"ri",b"gs",
+               b"G",b"g",b"RG",b"rg",b"K",b"k",b"CS",b"cs",b"SC",b"sc",b"SCN",b"scn"}
+VARIABLE_COLOR={b"SC",b"sc",b"SCN",b"scn"}
+OPS={**ARITY,**GRAPHICS,b"q":0,b"Q":0,b"Do":1,b"d":2,b"ri":1,
+     b"gs":1,b"CS":1,b"cs":1,**dict.fromkeys(VARIABLE_COLOR,None)}
 
 
 def operations(data):
@@ -65,8 +70,9 @@ def operations(data):
                 array=None
             continue
         else:
-            require(array is None and tok in OPS,"UNSUPPORTED_NORMALIZED_OPERATOR")
-            require(len(args)==OPS[tok],"OPERAND_ARITY")
+            require(array is None and tok in OPS,"UNSUPPORTED_NORMALIZED_OPERATOR:"+tok.decode("ascii"))
+            require((1<=len(args)<=32) if OPS[tok] is None else len(args)==OPS[tok],
+                    "OPERAND_ARITY:"+tok.decode("ascii"))
             result.append((tok,tuple(args)))
             args=[]
             continue
@@ -154,8 +160,8 @@ def _extract(data,page_number):
                     elif op==b"ET":
                         require(state.active,"UNBALANCED_ET")
                         state.active=False
-                    elif op in (b"q",b"Q",b"Do",b"ri",b"d") or op in GRAPHICS:
-                        require(not state.active,"GRAPHICS_IN_TEXT")
+                    elif op in (b"q",b"Q",b"Do") or op in GRAPHICS or op in TEXT_GRAPHICS:
+                        require(not state.active or op in TEXT_GRAPHICS,"GRAPHICS_IN_TEXT:"+op.decode("ascii"))
                         if op==b"q":
                             require(len(stack)<MAX_VISITS,"GRAPHICS_STACK_LIMIT")
                             stack.append(replace(state))
@@ -184,6 +190,38 @@ def _extract(data,page_number):
                                 require(not cs.active and not cstack,"UNBALANCED_FORM_STATE")
                             else:
                                 raise Unsupported("UNSUPPORTED_XOBJECT")
+                        elif op==b"gs":
+                            require(kinds==["name"],"EXTGSTATE_OPERAND")
+                            name=args[0][1][1:].decode("ascii")
+                            gs=m.pdf_dict_gets(m.pdf_dict_gets(res,"ExtGState"),name)
+                            require(m.pdf_is_dict(gs),"UNKNOWN_EXTGSTATE")
+                            mask=m.pdf_dict_gets(gs,"SMask")
+                            require(m.pdf_is_null(mask) or (m.pdf_is_name(mask) and
+                                    m.pdf_to_name(mask)=="None"),"UNSUPPORTED_SOFT_MASK")
+                            f=m.pdf_dict_gets(gs,"Font")
+                            if not m.pdf_is_null(f):
+                                require(m.pdf_is_array(f) and m.pdf_array_len(f)==2,
+                                        "EXTGSTATE_FONT_OPERANDS")
+                                font=m.pdf_array_get(f,0)
+                                size=m.pdf_array_get(f,1)
+                                require(m.pdf_is_dict(font) and m.pdf_is_number(size),"EXTGSTATE_FONT_OPERANDS")
+                                state.font=("@ExtGState/"+name,ref_id(font))
+                        elif op in (b"CS",b"cs"):
+                            require(kinds==["name"],"COLORSPACE_OPERAND")
+                            name=args[0][1][1:].decode("ascii")
+                            require(name!="Pattern","UNSUPPORTED_PATTERN_COLORSPACE")
+                            if name not in ("DeviceGray","DeviceRGB","DeviceCMYK"):
+                                color=m.pdf_dict_gets(m.pdf_dict_gets(res,"ColorSpace"),name)
+                                require(not m.pdf_is_null(color),"UNKNOWN_COLORSPACE")
+                                if m.pdf_is_array(color):
+                                    require(m.pdf_array_len(color)>0 and
+                                            m.pdf_to_name(m.pdf_array_get(color,0))!="Pattern",
+                                            "UNSUPPORTED_PATTERN_COLORSPACE")
+                                else:
+                                    require(m.pdf_is_name(color) and m.pdf_to_name(color) in
+                                            ("DeviceGray","DeviceRGB","DeviceCMYK"),"UNSUPPORTED_COLORSPACE")
+                        elif op in VARIABLE_COLOR:
+                            require(all(k=="number" for k in kinds),"UNSUPPORTED_PATTERN_OR_COLOR_OPERANDS")
                         elif op==b"d":
                             require(kinds==["array","number"] and all(v[0]=="number" for v in args[0][1]),"DASH_OPERANDS")
                         elif op==b"ri":
