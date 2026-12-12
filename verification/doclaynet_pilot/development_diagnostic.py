@@ -118,7 +118,7 @@ def prepare(path, ident, frame):
                       tuple(compact),(),())
 
 
-def run(root):
+def run(root, *, observer=None):
     plan=expansion.load(PLAN)
     expansion.need(plan["approval"]=="290ccd29085323ba947da3df5b43183328b52731","Approval drift")
     config=plan["controls"]["D4"]
@@ -179,6 +179,8 @@ def run(root):
                         for k,qs in (("D3",candidates),("D4",retained))}
                 for k in ("matched","covered","candidates"):
                     expansion.need(scores["D4"][k]<=scores["D3"][k],"Subset invariant")
+                if observer is not None:
+                    observer(page, tuple(refs), tuple(candidates), tuple(fs), dict(config), scores)
                 for k,v in scores.items():
                     totals[k].update(v)
                     if not refs:
