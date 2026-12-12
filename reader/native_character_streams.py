@@ -6,6 +6,7 @@ import re
 import sys
 import subprocess
 import tempfile
+from reader.native_worker_limits import supported_platform,install_limits,write_record
 from dataclasses import dataclass,replace
 
 import pymupdf
@@ -240,7 +241,7 @@ def capture_stream_operands(data,page_number):
         raise ValueError("Invalid input")
     if not 0<len(data)<=MAX_SOURCE_BYTES or not data.startswith(b"%PDF-"):
         return rejected(data,page_number,"SOURCE_LIMIT")
-    if sys.platform!="linux" or pymupdf.VersionBind!="1.26.7":
+    if not supported_platform() or pymupdf.VersionBind!="1.26.7":
         return rejected(data,page_number,"UNSUPPORTED_PLATFORM_OR_ENGINE")
     try:
         with tempfile.TemporaryFile() as output:
@@ -274,16 +275,12 @@ def verify(record,data,page_number):
 
 
 def _worker():
-    import resource
-    resource.setrlimit(resource.RLIMIT_AS,(1024*1024*1024,1024*1024*1024))
-    resource.setrlimit(resource.RLIMIT_CPU,(10,10))
-    resource.setrlimit(resource.RLIMIT_FSIZE,(MAX_OUTPUT,MAX_OUTPUT))
-    resource.setrlimit(resource.RLIMIT_CORE,(0,0))
+    install_limits(1024*1024*1024,10,MAX_OUTPUT)
     data=sys.stdin.buffer.read(MAX_SOURCE_BYTES+1)
     page=int(sys.argv[1])
     if len(data)>MAX_SOURCE_BYTES:
         raise ValueError("Source limit")
-    sys.stdout.write(canonical(_extract(data,page)))
+    write_record(canonical(_extract(data,page)),MAX_OUTPUT)
 
 
 if __name__=="__main__":
