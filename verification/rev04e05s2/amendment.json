@@ -1,0 +1,21 @@
+{
+  "revision": "REV-04E-05S2A",
+  "original_plan_commit": "5ee04ebac6ee73e51da542c14ed178a1f6d9b8ae",
+  "first_run": 48919275201,
+  "scope": "Synthetic-only corrective amendment; corpus outcome not used",
+  "changes": [
+    {
+      "case": "S207",
+      "before": "NO_EXTENSION",
+      "after": "NO_MATH_SEED",
+      "reason": "Gutter excludes both body lines before seed selection; both dispositions abstain. Original fixture retained."
+    },
+    {
+      "case": "S211",
+      "before": "Inner body edges allowed proximity alone",
+      "after": "Require positive vertical overlap for horizontal inner edges; vertical links require compact destination and horizontal overlap, gap and intervening-line tests, including inner-to-inner. Preserve exact S211 oracle.",
+      "reason": "Observed unrelated diagonal line included; fail closed on diagonal proximity."
+    }
+  ],
+  "unchanged": "All original cases other than disposition of S207; all corpus, Q/R and default preservation requirements."
+}
