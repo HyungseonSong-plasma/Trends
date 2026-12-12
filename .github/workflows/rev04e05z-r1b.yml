@@ -1,0 +1,63 @@
+name: REV-04E-05Z-R1B native primitives
+on:
+  push:
+    branches: [rev04e05z-r1b-primitives, main]
+    paths:
+      - 'verification/native_primitives/**'
+      - 'verification/rev04e05z_r1b/evaluation_plan.json'
+      - '.github/workflows/rev04e05z-r1b.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/native_primitives/**'
+      - 'verification/rev04e05z_r1b/evaluation_plan.json'
+      - '.github/workflows/rev04e05z-r1b.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product and check frozen plan
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+          git diff --exit-code 55d70ce04ec6def066db0edfafae3f9cb0cce889 HEAD -- document verification/failure_audit verification/rev04e05z_r1 verification/rev04e05z_r1b/evaluation_plan.json reader verification/generalization_check verification/rev04e05z_g1 verification/rev04e05z_r1/audit_plan.json verification/recall_screening verification/rev04e05z_d4 verification/rev04e05z_g1/evaluation_plan.json verification/rev04e05z_g1/manifest.json verification/rev04e05z_g1/reference_draft.json verification/recall_first verification/rev04e05z_d3 verification/rev04e05z_d4/evaluation_plan.json verification/detector_research verification/rev04e05z_d2 verification/rev04e05z_d3/evaluation_plan.json verification/development_extension verification/rev04e05z_d1 verification/rev04e05z_d2/evaluation_plan.json verification/adaptive_search verification/rev04e05y verification/rev04e05z_d1/manifest.json verification/rev04e05z_d1/reference_draft.json verification/rev04e05z_d1/evaluation_plan.json verification/ensemble_search verification/rev04e05x verification/algorithm_search verification/rev04e05w verification/rev04e05y/evaluation_plan.json verification/rev04e04 verification/rev04e04b verification/rev04c/corpus_subset.json
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+      - name: Acquire pinned corpus
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('local_corpus');root.mkdir()
+          for ident,name,version,role,pages,size,sha in json.load(open('verification/rev04e05z_g1/manifest.json'))['papers']:
+              assert role=='generalization_check'
+              p=root/name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','90','https://arxiv.org/pdf/'+version,'-o',str(p)],check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==sha,ident
+          PY
+      - name: Verify native primitive inventory and run partition
+        run: python -B -m verification.native_primitives.runner local_corpus --output "$RUNNER_TEMP/native-primitives.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-primitives-evidence
+          path: ${{ runner.temp }}/native-primitives.json
+          if-no-files-found: error

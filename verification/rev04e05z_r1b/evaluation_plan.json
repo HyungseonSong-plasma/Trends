@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05Z-R1B",
+  "baseline": "e7ca2678a52c64f24a161470c7159c17dd73e454",
+  "scope": "Experimental native PDF primitive inventory; no inference, tuning, semantic classification or runtime changes. G1 exposed sources only; P008/P009 untouched.",
+  "sources": "R1 research plan R01/R02/R04 and R1A failure evidence",
+  "protocol": [
+    "Use exact G1 PDF bytes and pinned PyMuPDF 1.26.7. Inventory every rawdict character independently of line validity and direction; preserve raw Unicode, source ref, geometry, origin, span font/size/flags/color/ascender/descender, line direction/wmode, optional synthetic flag without guessing missing fields. Keep invalid/outside/rotated evidence explicitly flagged, never silently drop. Distinguish rawdict character records from physical PDF glyph IDs.",
+    "Separately capture get_drawings() vector path records with exact item kinds and coordinates, path order, optional seqno, stroke/fill/style and width. Preserve zero-area line paths; do not interpret fraction bars. Pin source PDF, page geometry, rawdict and canonical vector snapshot hashes. Validate exact raw glyph and path roundtrip and deterministic repeat; no article text persisted in CI summary.",
+    "Create source-run hypotheses as partition of valid nonblank horizontal characters within each native span; split at whitespace, font/span boundary, baseline discontinuity or large horizontal gap. Use fixed dimensionless gap >1.5 median positive glyph height and baseline jump >0.25 span size; these are engineering seed rules, not published optimized values. Preserve spaces/excluded glyphs separately, exact run bbox and origin; no cross-line grouping until R1C.",
+    "Compute page-local descriptive font/size frequencies, median within-span nonnegative glyph gap normalized by font size and median distinct baseline separations; report dominant font/size as statistical observation, not body-font classification. Report raw and usable primitive counts, invalid/outside/direction reasons, run partition and per-page hashes. Compare all 208 reference-conditioned glyphs in six R1A misses to inventory, check the observed P015 vector path survives. Never use reference boxes to construct runs.",
+    "Synthetic fixtures for font transitions, whitespace, baseline offsets, gap, nonhorizontal and invalid geometry, exact native char membership, vector line/curve/rectangle/quad paths and zero-area paths; test actual generated PDF roundtrip and deterministic serialization. All old tests and prospective CI before merge."
+  ],
+  "limitations": "No claim of true physical glyph identity, correct Unicode mapping, full PDF graphics coverage, body-font semantic classification, or improved recall. R1C handles relation inference. Independent review waived for development integration only."
+}
