@@ -10,6 +10,7 @@ import json
 import sys
 import subprocess
 import tempfile
+from reader.native_worker_limits import supported_platform,install_limits,write_record
 import pymupdf
 from reader.character_observation import canonical
 from reader.pdf_reader import PDFReader
@@ -190,7 +191,7 @@ def capture_operands(data,page_number):
         raise ValueError("Invalid input")
     if not 0<len(data)<=MAX_BYTES or not data.startswith(b"%PDF-"):
         return _rejected(data,page_number,"SOURCE_LIMIT")
-    if sys.platform!="linux":
+    if not supported_platform():
         return _rejected(data,page_number,"UNSUPPORTED_PLATFORM")
     if pymupdf.VersionBind!="1.26.7":
         return _rejected(data,page_number,"UNSUPPORTED_ENGINE_VERSION")
@@ -227,18 +228,13 @@ def verify(record,data,page_number):
 
 
 def _worker():
-    # Linux-only hard limits apply before reading or decoding PDF bytes.
-    import resource
-    resource.setrlimit(resource.RLIMIT_AS,(768*1024*1024,768*1024*1024))
-    resource.setrlimit(resource.RLIMIT_CPU,(5,5))
-    resource.setrlimit(resource.RLIMIT_FSIZE,(MAX_OUTPUT,MAX_OUTPUT))
-    resource.setrlimit(resource.RLIMIT_CORE,(0,0))
+    install_limits(768*1024*1024,5,MAX_OUTPUT)
     data=sys.stdin.buffer.read(MAX_BYTES+1)
     page=int(sys.argv[1])
     if len(data)>MAX_BYTES:
         raise ValueError("Source limit")
     record=_extract(data,page)
-    sys.stdout.write(canonical(record))
+    write_record(canonical(record),MAX_OUTPUT)
 
 
 if __name__=="__main__":
