@@ -1,0 +1,10 @@
+{
+  "revision": "REV-04G-G02-02",
+  "baseline": "9f2640b5f008c09a58b480abbdda55dd282a20dd",
+  "scope": "Add lossless engine-observation evidence, not another text extractor. Preserve rawdict, strict rawdict and texttrace in separate channels with source hash and page identity. Do not deduplicate overprinted trace records or concatenate channel strings.",
+  "cause": "G02-01 rawdict collapses two same-position X occurrences; strict and trace expose unresolved U+FFFD where legacy rawdict returns A. Prior failed baseline is retained, not overwritten.",
+  "contract": "For same immutable PDF bytes, capture exact engine-native channel snapshots using existing reader/inventory encode and strict/trace observer. Store ordered native references (span index,char index) and full encoded raw span records, including glyph IDs, seqno/type and origin. U+FFFD flagged as replacement-or-literal, not proven unmapped; other codepoints not certified mappings. No interpretation or cross-channel matching. Verify by exact recomputation, source mismatch and tamper rejected.",
+  "tests": "Replay six known authored cases; count trace Unicode multiset independently, retain exact raw and strict snapshots, test two overprinted records, crop external, unknown name and literal U+FFFD, synthetic fill+stroke rendering mode 2 diagnostic (multiple paint observations may not mean multiple source codes), canonical serialization and tamper. G01 and product regression unchanged.",
+  "acceptance": "Preservation of all engine observations and known trace fixture occurrences only. Original source-code enumeration and channel reconciliation NOT_EVALUATED. Do not close G02 on these tests; future source-code correspondence needed.",
+  "limits": "No production integration, original PDF text-show source code recovery, universal glyph count, general Unicode correctness, hidden/clip coverage or independent review claim."
+}
