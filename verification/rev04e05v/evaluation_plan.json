@@ -1,0 +1,259 @@
+{
+  "revision": "REV-04E-05V",
+  "baseline": "a4a0cb3a77c9450819d2da168b17a524841fe9c5",
+  "scope": "Conditional exhaustive search with agglomerative hierarchy and recursive whitespace partition; development-only",
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "workers": 2,
+  "registry": {
+    "label": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "bottom_up": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "hybrid": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "dbscan": {
+      "engine": "density",
+      "parameters": {
+        "epsilon": [
+          0.5,
+          1,
+          2,
+          4
+        ],
+        "min_samples": [
+          1,
+          2,
+          3
+        ],
+        "metric": [
+          "gap_l1",
+          "gap_l2",
+          "center_l2"
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    },
+    "hierarchical": {
+      "engine": "agglomerative",
+      "parameters": {
+        "linkage": [
+          "single",
+          "complete",
+          "average"
+        ],
+        "metric": [
+          "gap_l1",
+          "gap_l2",
+          "center_l2"
+        ],
+        "threshold": [
+          0.5,
+          1,
+          2,
+          4
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    },
+    "xy_cut": {
+      "engine": "recursive_cut",
+      "parameters": {
+        "x_gap": [
+          1,
+          2,
+          4
+        ],
+        "y_gap": [
+          0.5,
+          1,
+          2
+        ],
+        "axis_policy": [
+          "largest",
+          "x_first",
+          "y_first"
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "expected_counts": {
+    "label": 1152,
+    "bottom_up": 1152,
+    "hybrid": 1152,
+    "dbscan": 432,
+    "hierarchical": 432,
+    "xy_cut": 324
+  },
+  "selection": {
+    "objectives": [
+      "discovery TP maximize, FP minimize",
+      "additive TP maximize, FP minimize, zero lost reference IDs"
+    ],
+    "cost": "pair evaluations reported separately, not a proxy for total CPU across algorithms",
+    "shortlist": "one representative per distinct (TP,FP) Pareto vector per family and objective, then exposed check; ties lower pair count then canonical ID; also replay all six frozen T representatives; check never used for selection"
+  },
+  "fixed": [
+    "U generator behavior, source cache and evaluation unchanged. Agglomerative hierarchy: pair dissimilarity normalized by maximum pair line height; single/complete/size-weighted average linkage, deterministic canonical tie break, same column, cut at threshold inclusive; reject groups above 24 lines.",
+    "XY-Cut variant: per-column eligible body lines; recursive whitespace projection split at qualifying largest gap on each axis, normalized by median line height of current group; axis priority or largest ratio to threshold; deterministic ties. This is line-level whitespace partition, not image segmentation.",
+    "Both methods attach at most one detached label using same bounded label matching as DBSCAN, require marker, reject omitted overlapping lines, blocked context, duplicate glyphs, gutter and competing output groups. No references in generation.",
+    "All 4644 configurations evaluated on same train split; shortlist per family and separate objective as U; retain and replay all 22 U representatives and six T reps. No auto-adoption."
+  ],
+  "acceptance": [
+    "Exact registry counts, no inactive params, stable old IDs and U/T replay. Test all linkage variants, threshold/tie behavior, XY axis and no-cut behavior, same-column, blocked context, duplicate glyphs, competing labels, deterministic outputs.",
+    "Measure actual wall time; work counter reports initial pair checks for hierarchy and projection interval checks for XY; not comparable CPU cost. All seven source pins, S4 baseline unchanged. Full prospective DevPolicy, S4, T, U, V checks before merge.",
+    "Owner independent-review waiver; holdout and scientific acceptance NOT_EVALUATED."
+  ],
+  "holdout": "NOT_EVALUATED"
+}
