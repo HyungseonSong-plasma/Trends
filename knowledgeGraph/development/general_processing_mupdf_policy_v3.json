@@ -1,0 +1,129 @@
+{
+  "revision": "REV-04G-GENERAL-03",
+  "supersedes": [
+    "knowledgeGraph/development/general_processing_contract_v1.json (implementation approach for G02–G12 only)",
+    "knowledgeGraph/development/general_character_handoff_v1.json (remaining scope wording)",
+    "knowledgeGraph/development/general_processing_mupdf_policy_v2.json"
+  ],
+  "decision": "User explicitly directs G01 only for direct development; G02 through G12 use existing MuPDF capabilities and verify their supported outputs. Do not develop replacement PDF parsing, Unicode/CMap, graphics interpretation, or alternate extraction algorithms in this phase. MuPDF is explicitly INTERIM; the approved long-term direction is an RBE-owned engine.",
+  "baseline": "41da8f96d680d1b169a3a4ebcd62a231bfef669b",
+  "engine": "PyMuPDF 1.26.7",
+  "scope": [
+    {
+      "id": "G01",
+      "mode": "DIRECT_DEVELOPMENT",
+      "status": "SCOPED_DEVELOPMENT_FREEZE",
+      "note": "Existing page enumeration and identity/storage gate retained; no reopen without regression or approved scope change.",
+      "engine_transition": "REUSE_FROZEN_DIRECT_DEVELOPMENT"
+    },
+    {
+      "id": "G02",
+      "mode": "MUPDF_NATIVE",
+      "status": "NATIVE_VERIFICATION_PENDING",
+      "apis": [
+        "get_text('rawdict')",
+        "get_texttrace()"
+      ],
+      "note": "Do not use opt-in custom normalized transport/mapping/correspondence as required baseline; leave them preserved as deferred experiments.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G03",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_image_info()",
+        "get_images()",
+        "extract_image()"
+      ],
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G04",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_drawings()"
+      ],
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G05",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "page.rect",
+        "page.cropbox",
+        "page.rotation_matrix",
+        "page.derotation_matrix",
+        "page.transformation_matrix"
+      ],
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G06",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_page_fonts()",
+        "extract_font()",
+        "xref_get_key()",
+        "xref_stream()"
+      ],
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G07",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing source SHA/page IDs and MuPDF record ordinals; not a new extraction algorithm.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G08",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "Point",
+        "Rect",
+        "Quad",
+        "Matrix"
+      ],
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G09",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing canonical serialization/storage; MuPDF does not provide the RBE persistence contract.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G10",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing source/storage integrity checks and compare MuPDF outputs.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G11",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Pinned engine, same source, replay and existing platform validation.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    },
+    {
+      "id": "G12",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Preserve native errors, unsupported and unknown; no new PDF repair algorithm.",
+      "engine_transition": "REPLACEMENT_REQUIRED_DEFERRED"
+    }
+  ],
+  "acceptance": "Measure native observation fidelity, completeness relative to the declared native API, deterministic replay and independent authored fixtures where possible. Do not equate native snapshot fidelity with original PDF semantic or lexical completeness. Preserve prior failed rawdict duplicate observation, unknown encoding and crop channel distinctions. No overall 100% claim or silent exclusions. Existing product baseline unchanged.",
+  "allowed_work": "Minimal integration, existing storage/identity/serialization and validation harnesses as required; no new custom extraction algorithms. Any expansion beyond native engine supported outputs or alternate engine adoption needs separate user decision.",
+  "deferred": {
+    "custom_parser": "Preserve opt-in implementation and evidence, no further expansion or required integration.",
+    "qpdf": "Later qualification, no production dependency.",
+    "full_source_character_fidelity": "BLOCKED; final R2 11/69 conditional support, 51/69 transport, 69/69 native raw count parity and replay. See verification/general_processing/g02_final_attempt03_ci_evidence.json.",
+    "owned_engine_transition": "Required future development phase, separate approval before start; no automatic adoption of qpdf or removal of MuPDF."
+  },
+  "next": "Rebaseline G02 native observation only, then G03–G12 reuse and verify native outputs; avoid repeated custom parser work.",
+  "main_merge": false,
+  "product_code_changed": false,
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED_ENGINE",
+  "target_engine_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "transition_plan": "knowledgeGraph/development/general_processing_owned_engine_transition_v1.json",
+  "completion_record_rule": "For each G02–G12 completion report, include current_engine, verification_scope, native_api, known_limitations, actual_ci_evidence, target_engine=RBE_OWNED, transition_status=REPLACEMENT_REQUIRED_DEFERRED, and migration acceptance requirements. A native pass is not a target engine pass."
+}
