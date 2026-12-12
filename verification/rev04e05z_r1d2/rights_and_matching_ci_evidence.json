@@ -1,0 +1,757 @@
+{
+  "revision": "REV-04E-05Z-R1D2",
+  "rights_preflight": {
+    "run_id": 48968097824,
+    "job_id": 150612406618,
+    "artifact_id": 16614645972,
+    "summary": {
+      "benchmark_eligibility": "NOT_EVALUATED",
+      "corpus_inventory": {
+        "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+        "candidate_paths": [
+          "code_quality/baseline/manifest.json",
+          "tests/test_equation_corpus_diagnostic.py",
+          "verification/corpus_pilot.py",
+          "verification/equation_corpus_diagnostic.py",
+          "verification/expanded_corpus.py",
+          "verification/rev03_03c/corpus_manifest.json",
+          "verification/rev04c/corpus_subset.json",
+          "verification/rev04d/corpus_summary.json",
+          "verification/rev04e05z_d1/manifest.json",
+          "verification/rev04e05z_g1/manifest.json",
+          "verification/test_corpus_pilot.py",
+          "verification/test_expanded_corpus.py"
+        ],
+        "complete_corpus_overlap": "UNKNOWN",
+        "scope": "File names only; no holdout content read"
+      },
+      "detector_evaluation": "NOT_EVALUATED",
+      "holdout_access": false,
+      "license_counts": {
+        "ARXIV_DISTRIBUTION_ONLY": 28,
+        "EXPLICIT_CC_METADATA": 2
+      },
+      "retrieved_at": "2026-12-12T11:23:00.359393+00:00",
+      "revision": "REV-04E-05Z-R1D2-RIGHTS-PREFLIGHT",
+      "rights_review": "PENDING",
+      "status_counts": {
+        "READ": 30
+      }
+    },
+    "records": [
+      {
+        "arxiv_id": "1001.0467",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "9570cf0550954a476650a4bc736f8ac1eedd28403448c680a17e6267c214256c",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.0467&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 04 Jan 2010 10:08:18 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Fri, 30 Jul 2010 01:13:51 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.0583",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "f647f6074132a67d39d92c014e182a113466dabcaf99e25b1c59a56deea101a6",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.0583&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 04 Jan 2010 21:11:05 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.0935",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "93c2db368ed1ab524b9211be9635bf408393c4684666abda56193c49defdce91",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.0935&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 06 Jan 2010 16:35:01 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.0993",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "639507cead66973cd30275ee7dc5f19439117b35b7943e6bc0847f1de25dfe21",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.0993&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 06 Jan 2010 21:53:11 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Mon, 18 Jan 2010 14:07:30 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.1121",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "6fbde90eae927eedb1875a055651e6f7adc4db3fa48b48866887b8aa4e65912c",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.1121&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Thu, 07 Jan 2010 17:44:40 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.1176",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "6351e557b4b411af40a85d899908695e5445436227fbc18f435243989e1023ac",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.1176&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Fri, 08 Jan 2010 16:12:39 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.1513",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "04e274951f451d5db8438a2109ac0cd4823cef74aa1351db5b1a2cd5cdb689e1",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.1513&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Sun, 10 Jan 2010 13:18:51 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Wed, 03 Mar 2010 10:08:39 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.1956",
+        "license_metadata_status": "EXPLICIT_CC_METADATA",
+        "license_uris": [
+          "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+        ],
+        "metadata_sha256": "dc817fcdf57f0f7c417d733a3d6c10ec51543656a764b51f69cbf70b90ff9b05",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.1956&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Tue, 12 Jan 2010 17:37:47 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Wed, 13 Jan 2010 05:39:45 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.3553",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "3d291027714f071f56c9f56150407744b8ecfc6a7ab7609c4bfc210b1446ead5",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.3553&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 20 Jan 2010 11:15:57 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Fri, 25 Jun 2010 08:18:40 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.3618",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "8698c458069117ae671c05355529f5f027375c12e4564b8c215eed4f0c28b824",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.3618&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 20 Jan 2010 01:23:37 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.4522",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "11c8251916740aeef7fd1d6b97c16fcf0c016e26a30b184ccaefdb4abcdd7193",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.4522&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 25 Jan 2010 21:49:58 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.5157",
+        "license_metadata_status": "EXPLICIT_CC_METADATA",
+        "license_uris": [
+          "http://creativecommons.org/licenses/by/3.0/"
+        ],
+        "metadata_sha256": "497d74a5387094e66d1ee8ff0ecada13a25d10773dece97d96f675ee46fbd8e2",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.5157&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Thu, 28 Jan 2010 11:40:53 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Thu, 11 Mar 2010 08:34:39 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1001.5287",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "91bd1fe7bc4e1f64b19ac5c58846ae080df6c27c419ef42097fc79c70789e3d2",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1001.5287&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Thu, 28 Jan 2010 22:54:12 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Mon, 28 Mar 2016 01:07:20 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0011",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "e25356a255b1516cd142fae24706c4938aa98b23ad433e7d022c35711695814c",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0011&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 01 Feb 2010 16:40:03 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0055",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "e3ee948179c9803cec5cbb4de37a5590347fde28c3a68fe57adda667d9872d07",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0055&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Sun, 31 Jan 2010 12:18:58 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0202",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "a915af8cec9a10fa38698a3afc2b59d7a1a904b7cb326777d3ddb9c8b195885e",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0202&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 01 Feb 2010 08:46:36 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Sun, 14 Nov 2010 07:24:24 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0204",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "594c04a0bb729c7b50199c8e70b8cd51f0b1770450c682c502e91977a0c090cc",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0204&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 01 Feb 2010 09:12:31 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0301",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "0528e4f8e0e1ece6d3f7ac9aac0c55c5e17c96fde4831129603871dc0d0e3709",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0301&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Mon, 01 Feb 2010 18:33:26 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0399",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "5af9809110ebe1ee3476330a3478885e5493c35271936ff832c2c1c05fd25f3b",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0399&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Tue, 02 Feb 2010 06:10:33 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0657",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "c50f5f241f04ee7b281806ce4513ae9e19118fbf69866c1c0787e53157245bbf",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0657&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 03 Feb 2010 07:07:18 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Mon, 22 Feb 2010 16:24:15 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0819",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "0a6fdc7ac8d7502a65f5c9b1a6bcb3951336bd002936c55939e830e73e1e2988",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0819&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 03 Feb 2010 19:02:59 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Wed, 07 Apr 2010 16:41:14 GMT"
+            ],
+            "version": "v2"
+          },
+          {
+            "dates": [
+              "Thu, 08 Apr 2010 17:11:34 GMT"
+            ],
+            "version": "v3"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.0861",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "a7d6a3eddfe24237801232eee8644ba02dcae3cb19448e376acabd08d0673c22",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.0861&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Wed, 03 Feb 2010 21:42:04 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.1227",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "9066df197fb48833078e47d7bd85473191046ed7e8d918c7251158c737244e72",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.1227&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Fri, 05 Feb 2010 13:53:56 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.1789",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "c1fbb01045a808f756b5577742da33648e589a83607a7ac987ffacac106cc825",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.1789&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Tue, 09 Feb 2010 08:52:05 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Thu, 11 Nov 2010 06:39:05 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.2315",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "2672378a7464be91e2dce5f943ef49e8f81ae8d8049a6d94be92904f4f2b3580",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.2315&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Thu, 11 Feb 2010 11:05:18 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.2533",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "f543abbd543e3190a83d1652289897f1a387ff78532e640f1ad45b21e9376653",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.2533&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Fri, 12 Feb 2010 12:07:17 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.3119",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "175953822e18b4ba1edacbeecd493e4a9b4e9546b80c695ad115c8f144464378",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.3119&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Tue, 16 Feb 2010 16:53:30 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Mon, 26 Apr 2010 14:25:52 GMT"
+            ],
+            "version": "v2"
+          },
+          {
+            "dates": [
+              "Sat, 26 Jun 2010 18:06:44 GMT"
+            ],
+            "version": "v3"
+          },
+          {
+            "dates": [
+              "Fri, 05 Nov 2010 06:20:36 GMT"
+            ],
+            "version": "v4"
+          },
+          {
+            "dates": [
+              "Mon, 29 Nov 2010 10:26:16 GMT"
+            ],
+            "version": "v5"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.3571",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "d7b7d3d9a61922c8c99bf497675cd2a9e5026f6c17a319475a7d5a538c2c4d03",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.3571&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Thu, 18 Feb 2010 16:45:41 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.3723",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "e036041c1090d0a5a90dc92d3dc1b004924d0b3443481a2fc7c1912a6b0e493f",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.3723&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Fri, 19 Feb 2010 14:55:06 GMT"
+            ],
+            "version": "v1"
+          },
+          {
+            "dates": [
+              "Wed, 16 Jun 2010 16:22:02 GMT"
+            ],
+            "version": "v2"
+          }
+        ]
+      },
+      {
+        "arxiv_id": "1002.3756",
+        "license_metadata_status": "ARXIV_DISTRIBUTION_ONLY",
+        "license_uris": [
+          "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        ],
+        "metadata_sha256": "b5549da992fe6855152efb7e0d500573961d61d9bc7af43bc3d3a1f43e344780",
+        "metadata_url": "https://oaipmh.arxiv.org/oai?verb=GetRecord&identifier=oai%3AarXiv.org%3A1002.3756&metadataPrefix=arXivRaw",
+        "rights_decision": "PENDING",
+        "source_pdf_version": "UNKNOWN",
+        "status": "READ",
+        "versions": [
+          {
+            "dates": [
+              "Fri, 19 Feb 2010 15:00:51 GMT"
+            ],
+            "version": "v1"
+          }
+        ]
+      }
+    ]
+  },
+  "synthetic_matching": {
+    "run_id": 48968373706,
+    "job_id": 150613280170,
+    "head": "b7029bc4de09c1d3d36f04ea8a22b2d37b3c4b57",
+    "conclusion": "success",
+    "test_count": 9,
+    "small_assignment_oracle_cases": 200
+  },
+  "benchmark_eligibility": "NOT_EVALUATED",
+  "detector_evaluation": "NOT_EVALUATED",
+  "holdout_access": false
+}
