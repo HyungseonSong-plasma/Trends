@@ -36,5 +36,10 @@ jobs:
           python -m pip install "$RUNNER_TEMP/build"
       - name: Independent authored PDF ground truth and native inventory replay
         run: python -B -m unittest verification.test_general_completeness verification.native_primitives.test_inventory -v
+      - name: Restore exact historical regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
       - name: Product regression
         run: python -B -m unittest discover -s tests -v
