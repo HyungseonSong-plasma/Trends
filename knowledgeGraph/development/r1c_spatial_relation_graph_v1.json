@@ -1,0 +1,24 @@
+{
+  "revision": "REV-04E-05Z-R1C-01",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "decision": "Owner approved recall-first and spatial structure direction; candidate count secondary. Separate branch from R1D2 to preserve its evidence and ongoing CI.",
+  "purpose": "Source-bound spatial hypotheses before classification and AST reconstruction. No mathematical semantic claims.",
+  "input": "R1B verified native primitive inventory; PDF page-local points, unrotated horizontal frame. All raw source records remain in inventory.",
+  "nodes": {
+    "symbol_run": "One node per R1B run, exact glyph refs, span ref, bbox, baseline, font size",
+    "stroke": "One node per explicitly stroked, nonzero, horizontal straight-line drawing item, source path/item ref, endpoints and width. All other paths remain in inventory; not classified as math."
+  },
+  "edges": {
+    "RIGHT_NEAR": "Directed run pair, left-to-right, baseline difference <=0.25 max font size, horizontal signed gap within [-0.25,1.5] max size.",
+    "SUPERSCRIPT_HYPOTHESIS": "Directed base to smaller run (size <=0.8 base), right-side gap [-0.25,1.0] base size, baseline shift upward [0.2,1.0] base size.",
+    "SUBSCRIPT_HYPOTHESIS": "Same size/right-gap conditions and baseline shift downward [0.2,1.0] base size.",
+    "ABOVE_STROKE": "Directed run to stroke, positive horizontal overlap covering >=0.5 run width, run bottom within 1.0 run size above stroke center, run center strictly above.",
+    "BELOW_STROKE": "Same horizontal condition, run top within 1.0 run size below stroke center, center strictly below."
+  },
+  "policies": [
+    "All competing edges retained; no exclusive assignment, no cycle elimination, no final relation classification. No cross-page edges. Distinguish geometric right neighbor from semantic operator, exponent, fraction, and label.",
+    "Store exact input snapshot hashes, deterministic node/edge order and evidence values. Explicitly preserve isolated runs and unsupported raw inventory, reject invalid or missing source linkage. Graph derived from verified inventory, no reference geometry in generation.",
+    "Initial synthetic-only CI: horizontal neighbors, scripts, alternate parents, stroked bars, negative nonhorizontal/nonstroked paths, isolated glyphs, source tamper and reproducibility. Existing inventory tests replay; no actual detector or AST evaluation."
+  ],
+  "limitations": "Numerical geometry thresholds are fixed exploratory engineering seeds, not physical/scientific truth. R1C-01 is only initial relation primitives; label/text-in-math, fraction assembly, radicals, bracket and matrix hypotheses, source-scale performance and real-page validation deferred. No ML, holdout, product/default change."
+}
