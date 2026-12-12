@@ -1,0 +1,99 @@
+name: REV-04E-05S3 source ownership diagnostics
+on:
+  push:
+    branches: [rev04e05s3-source-conflicts]
+    paths-ignore:
+      - 'verification/rev04e05s3/result.json'
+      - 'verification/rev04e05s3/review.md'
+      - 'knowledgeGraph/development/development_roadmap_v1_51.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  product:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product only from tracked copy
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+      - name: Frozen regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - run: python -B -m unittest discover -s tests -v
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned product dependencies
+        run: python -m pip install .
+      - name: Acquire and verify frozen development and regression corpus
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path('local_corpus')
+          root.mkdir(exist_ok=True)
+          for ident, name, role, pages, size, sha in json.loads(pathlib.Path('verification/rev04c/corpus_subset.json').read_text())['papers']:
+              assert role in ('regression', 'development')
+              path = root / name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(path)],check=True)
+              if path.stat().st_size != size or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                  raise SystemExit('Frozen PDF identity mismatch: '+ident)
+              print(ident, 'SHA-256 and size match', flush=True)
+          PY
+      - name: Frozen extraction comparison
+        run: |
+          python -B -m verification.scientific_object_probe local_corpus --output rev04e05s3-corpus.json
+          python - <<'PY'
+          import json
+          from collections import Counter
+          rows = json.load(open('rev04e05s3-corpus.json'))
+          summary=[{'id':r['id'],'pages':r['pages'],'frozen_comparison':r['frozen_comparison'],'equations':r['equation_hypotheses'],'tables':r['table_hypotheses'],'figures':r['figure_hypotheses'],'overlaps':r['overlap_counts'],'result_sha256':r['result_sha256']} for r in rows]
+          assert summary==json.load(open('verification/rev04d/corpus_summary.json'))['rows'], 'Aggregate hash drift'
+          print(json.dumps({'corpus_summary':summary,'aggregate_comparison':'PASS'},sort_keys=True))
+          PY
+      - name: Validate frozen annotation and evaluate localization
+        run: |
+          git diff --exit-code f577e5ff2f357c93d46e14b1541c27787ed8bb9e HEAD -- verification/rev04e04b/annotation_plan.json verification/rev04e04b/reference_draft.json verification/rev04e04b/pilot_review.json
+          git diff --exit-code 686aa980c5fcb001de4c9d7537b42e836729d690 HEAD -- verification/rev04e04/annotation_plan.json verification/rev04e04/reference_draft.json
+          python -B -m verification.reference_expansion local_corpus --output /tmp/rev04e05s3-localization.json
+      - name: Compare opt-in native detector against frozen synthetic oracle
+        run: |
+          git diff --exit-code b1e1bb6701677af55d8eb577ff07194cd6e136a7 HEAD -- verification/rev04e05a/fixture_plan.json
+          git diff --exit-code 02154c4fe2b2c9afaa916983caf53f99116083e4 HEAD -- verification/rev04e05b/stage_acceptance.json
+          git diff --exit-code bf83f6a340378c495bba10952a0eb127e723878d HEAD -- verification/rev04e05c/stage_acceptance.json verification/rev04e05c/grouping_cases.json
+          git diff --exit-code c96d1313acb3847d0dbd9059747bfe1a137ee63b HEAD -- verification/rev04e05d/stage_acceptance.json verification/rev04e05d/context_cases.json
+          python -B -m verification.equation_context_probe --output /tmp/rev04e05s3-synthetic.json
+      - name: Replay S2 and compare source ownership counterfactual
+        run: |
+          git diff --exit-code 8604ea161901e124ef0b83bc2b2276e2ad4e5f80 HEAD -- verification/rev04e05q verification/rev04e05r verification/rev04e05s
+          git diff --exit-code 5ee04ebac6ee73e51da542c14ed178a1f6d9b8ae HEAD -- verification/rev04e05s2/evaluation_plan.json verification/rev04e05s2/fixtures.json
+          git diff --exit-code 85836f3923361d586e0afa1a2f22abce500d032c HEAD -- verification/rev04e05s2/amendment.json verification/rev04e05s2/fixtures_corrected.json
+          git diff --exit-code 690b2e7e8e466ceb8fa0547fa69c0803dc530222 HEAD -- document verification/rev04e05s2
+          git diff --exit-code a7e29698ebe295e08754cf669e8d5fce1ef83a48 HEAD -- verification/rev04e05s3/evaluation_plan.json verification/rev04e05s3/fixtures.json
+          python -B -m verification.equation_source_conflicts local_corpus --output /tmp/rev04e05s3-diagnostic.json
+      - name: Save text-free comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04e05s3-corpus-report
+          path: |
+            rev04e05s3-corpus.json
+            /tmp/rev04e05s3-localization.json
+            /tmp/rev04e05s3-synthetic.json
+            /tmp/rev04e05s3-diagnostic.json

@@ -14,7 +14,7 @@ Q=ROOT/'rev04e05q'/'result.json'
 R=ROOT/'rev04e05r'/'result.json'
 E=ROOT/'rev04e05e'/'result.json'
 
-def evaluate(root):
+def evaluate(root,*,observe=None):
     from reader.pdf_reader import PDFReader,horizontal_fragments
     from document.integrated_parser import IntegratedParser
     from document.evidence import canonical,digest
@@ -38,6 +38,7 @@ def evaluate(root):
         need(r.baseline==inspect_unicode_labels(*args) and r==inspect_multiline_components(*args),'Baseline or determinism drift')
         snap=e.verify(doc,raw,conf,_snapshot=True)
         by_page={p.number:(p,rec,s) for p,rec,s in zip(raw,snap.pages,snap.manifest['page_sha256'],strict=True)}
+        if observe is not None:observe(ident,raw,r)
         extras=[];local=[]
         for i,d in enumerate(r.decisions):
             p,rec,s=by_page[d.page];x0,y0,x1,y1=p.geometry.cropbox;w=x1-x0;h=y1-y0
