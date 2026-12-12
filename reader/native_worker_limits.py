@@ -7,6 +7,7 @@ import sys
 
 SUPPORTED_PLATFORMS=("linux","darwin","win32")
 _JOB_HANDLE=None
+_DARWIN_RSS_BUDGET=None
 
 
 def supported_platform():
@@ -21,6 +22,69 @@ def _posix(memory,cpu,output):
         resource.setrlimit(kind,(value,value))
         if resource.getrlimit(kind)!=(value,value):
             raise RuntimeError("Worker resource limit not installed")
+
+
+def _darwin_virtual_bytes():
+    """Current task virtual size from the public Darwin libproc interface."""
+    import ctypes as c
+    import os
+
+    class TaskInfo(c.Structure):
+        _fields_=[("virtual_size",c.c_uint64),("resident_size",c.c_uint64),
+                  ("total_user",c.c_uint64),("total_system",c.c_uint64),
+                  ("threads_user",c.c_uint64),("threads_system",c.c_uint64),
+                  ("policy",c.c_int32),("faults",c.c_int32),("pageins",c.c_int32),
+                  ("cow_faults",c.c_int32),("messages_sent",c.c_int32),
+                  ("messages_received",c.c_int32),("syscalls_mach",c.c_int32),
+                  ("syscalls_unix",c.c_int32),("csw",c.c_int32),
+                  ("threadnum",c.c_int32),("numrunning",c.c_int32),("priority",c.c_int32)]
+
+    lib=c.CDLL("/usr/lib/libproc.dylib",use_errno=True)
+    proc=lib.proc_pidinfo
+    proc.argtypes=[c.c_int,c.c_int,c.c_uint64,c.c_void_p,c.c_int]
+    proc.restype=c.c_int
+    info=TaskInfo()
+    # PROC_PIDTASKINFO is 4. Require the full public ABI structure.
+    size=proc(os.getpid(),4,0,c.byref(info),c.sizeof(info))
+    if size!=c.sizeof(info) or not 0<info.resident_size<=info.virtual_size:
+        raise RuntimeError(f"Darwin virtual size measurement failed: bytes={size}, errno={c.get_errno()}")
+    return int(info.virtual_size)
+
+
+def _darwin(memory,cpu,output):
+    """Kernel-enforced additional VM budget after macOS worker startup.
+
+    Darwin rejects an absolute address-space cap below current usage.
+    Do not raise inherited limits or fall back to an unbounded worker.
+    """
+    import resource
+    global _DARWIN_RSS_BUDGET
+    # Install the non-memory protections before querying the VM baseline.
+    def tighten(kind,value,label):
+        old=resource.getrlimit(kind)
+        effective=min([value]+[n for n in old if n!=resource.RLIM_INFINITY])
+        if effective<0:
+            raise RuntimeError(f"Invalid inherited Darwin {label} limit: {old}")
+        try:
+            resource.setrlimit(kind,(effective,effective))
+        except (OSError,ValueError) as exc:
+            raise RuntimeError(f"Darwin {label} limit failed: inherited={old}, requested={value}, effective={effective}") from exc
+        if resource.getrlimit(kind)!=(effective,effective):
+            raise RuntimeError(f"Darwin {label} limit readback mismatch")
+        return effective
+
+    tighten(resource.RLIMIT_CPU,cpu,"CPU")
+    tighten(resource.RLIMIT_FSIZE,output,"FSIZE")
+    tighten(resource.RLIMIT_CORE,0,"CORE")
+    baseline=_darwin_virtual_bytes()
+    target=baseline+memory
+    print(f"Darwin VM baseline={baseline}, growth_budget={memory}, requested_AS={target}",
+          file=sys.stderr,flush=True)
+    effective=tighten(resource.RLIMIT_AS,target,"AS")
+    if effective<=baseline:
+        raise RuntimeError(f"Darwin inherited address-space limit leaves no VM growth budget: {effective} <= {baseline}")
+    _DARWIN_RSS_BUDGET=memory
+    print(f"Darwin AS effective={effective}",file=sys.stderr,flush=True)
 
 
 def _windows(memory,cpu):
@@ -91,8 +155,10 @@ def _windows(memory,cpu):
 def install_limits(memory,cpu,output):
     if any(type(v) is not int or v<=0 for v in (memory,cpu,output)):
         raise ValueError("Invalid worker limits")
-    if sys.platform in ("linux","darwin"):
+    if sys.platform=="linux":
         _posix(memory,cpu,output)
+    elif sys.platform=="darwin":
+        _darwin(memory,cpu,output)
     elif sys.platform=="win32":
         _windows(memory,cpu)
     else:
@@ -104,5 +170,12 @@ def write_record(record_json,max_output):
     data=record_json.encode("utf-8",errors="strict")
     if len(data)>max_output:
         raise ValueError("Worker output limit")
+    if _DARWIN_RSS_BUDGET is not None:
+        import resource
+        # ru_maxrss is bytes on Darwin. Check peak after serialization,
+        # but do not present this postcondition as an allocation-time RSS cap.
+        peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        if not 0<peak<=_DARWIN_RSS_BUDGET:
+            raise MemoryError(f"Darwin peak RSS exceeds output acceptance budget: {peak}")
     sys.stdout.buffer.write(data)
     sys.stdout.buffer.flush()
