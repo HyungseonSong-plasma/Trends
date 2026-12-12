@@ -1,6 +1,6 @@
 """Read-only product declared Unicode evidence over normalized stream operands.
 
-Fixed-width only; declared Unicode is not a verified physical glyph identity.
+Fixed-width and explicit bounded mixed-width CMaps; declared Unicode is not a verified physical glyph identity.
 The worker uses the existing bounded native stream transport; no pypdf import.
 """
 import base64
@@ -27,19 +27,99 @@ BLOCK=re.compile(rb"([0-9]+)\s+begin(bfchar|bfrange)\s+(.*?)\s+end\2\s*",re.S)
 LIMIT=4096
 
 
-def parse_cmap(data,width):
-    require(width in (1,2),"UNSUPPORTED_CODE_WIDTH")
+# An explicit encoding CMap, not arbitrary PostScript. The ROS dictionary
+# is deliberately restricted to literal names and a nonnegative supplement.
+ENC_HEADER=re.compile(rb"/CIDInit /ProcSet findresource begin\s+12 dict begin\s+begincmap\s+/CIDSystemInfo << /Registry \([A-Za-z0-9_-]+\) /Ordering \([A-Za-z0-9_-]+\) /Supplement [0-9]{1,6} >> def\s+/CMapName /[A-Za-z0-9_-]+ def\s+/CMapType 1 def\s+")
+SPACE=re.compile(rb"([0-9]{1,3})\s+begincodespacerange\s+(.*?)\s+endcodespacerange\s*",re.S)
+CID_BLOCK=re.compile(rb"([0-9]{1,4})\s+begin(cidchar|cidrange)\s+(.*?)\s+end\2\s*",re.S)
+
+
+def _hex_code(value):
+    require(len(value) in (2,4,6,8),"INVALID_SOURCE_WIDTH")
+    return bytes.fromhex(value.decode("ascii"))
+
+
+def _rectangle(lo,hi):
+    # Accept contiguous rectangular byte ranges only: after first differing
+    # byte, all remaining lower/upper bytes must be 00/FF.
+    require(len(lo)==len(hi) and lo<=hi,"INVALID_CODESPACE")
+    diff=next((i for i,(a,b) in enumerate(zip(lo,hi)) if a!=b),len(lo))
+    require(all(x==0 for x in lo[diff+1:]) and all(x==255 for x in hi[diff+1:]),
+            "NONRECTANGULAR_CODESPACE")
+
+
+def _spaces(data,pos):
+    block=SPACE.match(data,pos)
+    require(block is not None,"UNSUPPORTED_CODESPACE")
+    n=int(block[1])
+    pairs=re.findall(HEX+rb"\s+"+HEX,block[2])
+    require(0<n<=64 and len(pairs)==n and
+            re.fullmatch(rb"(?:\s*"+HEX+rb"\s+"+HEX+rb"\s*)+",block[2]) is not None,
+            "INVALID_CODESPACE_COUNT")
+    ranges=sorted((_hex_code(a),_hex_code(b)) for a,b in pairs)
+    for a,b in ranges:
+        _rectangle(a,b)
+    for i,(a,b) in enumerate(ranges):
+        for c,d in ranges[i+1:]:
+            n=min(len(a),len(c))
+            require(b[:n]<c[:n] or d[:n]<a[:n],"AMBIGUOUS_CODESPACE")
+    return tuple(ranges),block.end()
+
+
+def _inside(code,spaces):
+    return any(len(code)==len(a) and a<=code<=b for a,b in spaces)
+
+
+def _encoding(data):
+    require(isinstance(data,bytes) and len(data)<=262144,"CMAP_SIZE")
+    head=ENC_HEADER.match(data)
+    require(head is not None,"UNSUPPORTED_ENCODING_HEADER")
+    spaces,pos=_spaces(data,head.end())
+    table={}
+    while not TAIL.fullmatch(data[pos:]):
+        block=CID_BLOCK.match(data,pos)
+        require(block is not None,"UNSUPPORTED_ENCODING_BLOCK")
+        count=int(block[1])
+        lines=[line.strip() for line in block[3].splitlines() if line.strip()]
+        require(0<count<=LIMIT and len(lines)==count,"ENCODING_BLOCK_COUNT")
+        for line in lines:
+            if block[2]==b"cidchar":
+                match=re.fullmatch(HEX+rb"\s+([0-9]{1,5})",line)
+                require(match is not None,"INVALID_CIDCHAR")
+                lo=hi=_hex_code(match[1])
+                cid=int(match[2])
+            else:
+                match=re.fullmatch(HEX+rb"\s+"+HEX+rb"\s+([0-9]{1,5})",line)
+                require(match is not None,"INVALID_CIDRANGE")
+                lo,hi=_hex_code(match[1]),_hex_code(match[2])
+                cid=int(match[3])
+            require(len(lo)==len(hi) and lo<=hi,"INVALID_CIDRANGE")
+            first,last=int.from_bytes(lo,"big"),int.from_bytes(hi,"big")
+            require(last-first+1<=LIMIT-len(table) and cid+last-first<=65535,"CID_RANGE_LIMIT")
+            for i,code in enumerate(range(first,last+1)):
+                raw=code.to_bytes(len(lo),"big")
+                require(_inside(raw,spaces) and raw not in table,"INVALID_OR_DUPLICATE_ENCODING_CODE")
+                table[raw]=cid+i
+        pos=block.end()
+    require(bool(table),"EMPTY_ENCODING")
+    return spaces,table
+
+
+def parse_cmap(data,width,*,expected_spaces=None):
+    require(width in (1,2) or (width is None and expected_spaces is not None),"UNSUPPORTED_CODE_WIDTH")
     require(isinstance(data,bytes) and len(data)<=262144,"CMAP_SIZE")
     head=HEADER.match(data)
     require(head is not None,"UNSUPPORTED_CMAP_HEADER")
-    domain=b"FF"*width
-    space=re.match(rb"1\s+begincodespacerange\s+<"+b"00"*width+rb">\s+<"+domain+rb">\s+endcodespacerange\s*",data[head.end():],re.I)
-    require(space is not None,"UNSUPPORTED_CODESPACE")
-    pos=head.end()+space.end()
+    spaces,pos=_spaces(data,head.end())
+    if expected_spaces is None:
+        require(spaces==((b"\x00"*width,b"\xff"*width),),"UNSUPPORTED_CODESPACE")
+    else:
+        require(spaces==expected_spaces,"CODESPACE_DISAGREEMENT")
     result={}
     def src(value):
-        require(len(value)==2*width,"INVALID_SOURCE_WIDTH")
-        return bytes.fromhex(value.decode("ascii"))
+        code=_hex_code(value)
+        require(_inside(code,spaces),"SOURCE_OUTSIDE_CODESPACE")
+        return code
     def dst(value):
         require(len(value)%4==0 and 0<len(value)<=128,"INVALID_UTF16")
         try:
@@ -66,7 +146,9 @@ def parse_cmap(data,width):
             else:
                 m=re.fullmatch(HEX+rb"\s+"+HEX+rb"\s+(.+)",line)
                 require(m is not None,"INVALID_BFRANGE")
-                a,b=int.from_bytes(src(m[1]),"big"),int.from_bytes(src(m[2]),"big")
+                lo,hi=src(m[1]),src(m[2])
+                require(len(lo)==len(hi),"INVALID_RANGE_WIDTH")
+                a,b=int.from_bytes(lo,"big"),int.from_bytes(hi,"big")
                 require(a<=b and b-a+1<=LIMIT-len(result),"INVALID_CMAP_RANGE")
                 n=b-a+1
                 scalar=re.fullmatch(HEX,m[3])
@@ -82,7 +164,9 @@ def parse_cmap(data,width):
                     values=re.findall(HEX,array[1])
                     require(re.fullmatch(rb"(?:<[0-9A-Fa-f]+>\s*)+",array[1]) is not None and len(values)==n,"CMAP_RANGE_LENGTH")
                 for i,value in enumerate(values):
-                    put((a+i).to_bytes(width,"big"),dst(value))
+                    code=(a+i).to_bytes(len(lo),"big")
+                    require(_inside(code,spaces),"SOURCE_OUTSIDE_CODESPACE")
+                    put(code,dst(value))
         pos=block.end()
     require(bool(result),"EMPTY_CMAP")
     return result
@@ -109,13 +193,28 @@ def _font_mapping(doc,ref):
     require(type(xref) is int and 0<xref<doc.xref_length(),"FONT_REFERENCE_RANGE")
     require(_name(doc,xref,"Type")=="/Font","NOT_FONT_OBJECT")
     subtype=_name(doc,xref,"Subtype")
-    encoding=_name(doc,xref,"Encoding")
+    encoding_kind,encoding=doc.xref_get_key(xref,"Encoding")
+    enc_evidence=None
+    enc_table=None
+    spaces=None
+    enc_bytes=0
     if subtype in ("/Type1","/TrueType"):
         width=1
-        require(encoding=="/WinAnsiEncoding","UNSUPPORTED_SIMPLE_ENCODING")
+        require(encoding_kind=="name" and encoding=="/WinAnsiEncoding","UNSUPPORTED_SIMPLE_ENCODING")
     elif subtype=="/Type0":
         width=2
-        require(encoding in ("/Identity-H","/Identity-V"),"UNSUPPORTED_COMPOSITE_ENCODING")
+        if encoding_kind=="xref":
+            enc_ref=_xref(encoding,doc)
+            require(doc.xref_is_stream(enc_ref),"UNSUPPORTED_ENCODING_REFERENCE")
+            enc_data=doc.xref_stream(enc_ref)
+            spaces,enc_table=_encoding(enc_data)
+            width=None
+            enc_bytes=len(enc_data)
+            enc_evidence={"xref":enc_ref,"generation":0,"sha256":hashlib.sha256(enc_data).hexdigest(),
+                          "decoded_b64":base64.b64encode(enc_data).decode("ascii"),
+                          "codespaces":[[lo.hex().upper(),hi.hex().upper()] for lo,hi in spaces]}
+        else:
+            require(encoding_kind=="name" and encoding in ("/Identity-H","/Identity-V"),"UNSUPPORTED_COMPOSITE_ENCODING")
         kind,value=doc.xref_get_key(xref,"DescendantFonts")
         require(kind=="array","UNSUPPORTED_DESCENDANT")
         match=re.fullmatch(r"\[\s*([1-9][0-9]*\s+0\s+R)\s*\]",value)
@@ -130,10 +229,13 @@ def _font_mapping(doc,ref):
         cmap_ref=_xref(value,doc)
         require(doc.xref_is_stream(cmap_ref),"UNSUPPORTED_CMAP_REFERENCE")
         data=doc.xref_stream(cmap_ref)
-        table=parse_cmap(data,width)
+        table=parse_cmap(data,width,expected_spaces=spaces)
         evidence={"xref":cmap_ref,"generation":0,"sha256":hashlib.sha256(data).hexdigest(),
                   "decoded_b64":base64.b64encode(data).decode("ascii")}
-        return width,table,"EXPLICIT_TOUNICODE",evidence,len(data)
+        if enc_table is not None:
+            require(set(table)<=set(enc_table),"TOUNICODE_CODE_NOT_IN_ENCODING")
+            evidence["encoding"]=enc_evidence
+        return width,table,"EXPLICIT_TOUNICODE",evidence,len(data)+enc_bytes,enc_table,spaces
     require(width==1,"MISSING_COMPOSITE_CMAP")
     table={}
     for i in list(range(32,127))+list(range(128,160))+list(range(161,256)):
@@ -143,7 +245,7 @@ def _font_mapping(doc,ref):
             table[bytes([i])]=bytes([i]).decode("cp1252",errors="strict")
         except UnicodeDecodeError:
             pass
-    return width,table,"WINANSI_SUBSET",None,0
+    return width,table,"WINANSI_SUBSET",None,0,None,None
 
 
 def _rejected(data,page,reason,transport=None):
@@ -168,17 +270,17 @@ def _extract(data,page):
                 if key not in fonts:
                     require(len(fonts)<MAX_FONT_COUNT,"FONT_LIMIT")
                     try:
-                        width,table,method,cmap,nbytes=_font_mapping(doc,row["font"])
+                        width,table,method,cmap,nbytes,enc_table,spaces=_font_mapping(doc,row["font"])
                         total_cmap+=nbytes
                         require(total_cmap<=MAX_CMAP_TOTAL,"TOTAL_CMAP_LIMIT")
                         fonts[key]=({"font":list(key),"status":"SUPPORTED","reason":None,
-                                     "code_width":width,"mapping_method":method,"cmap":cmap},table)
+                                     "code_width":width,"mapping_method":method,"cmap":cmap},table,enc_table,spaces)
                     except Unsupported as exc:
                         if str(exc)=="TOTAL_CMAP_LIMIT":
                             raise
                         fonts[key]=({"font":list(key),"status":"UNSUPPORTED","reason":str(exc),
-                                     "code_width":None,"mapping_method":None,"cmap":None},None)
-                evidence,table=fonts[key]
+                                     "code_width":None,"mapping_method":None,"cmap":None},None,None,None)
+                evidence,table,enc_table,spaces=fonts[key]
                 raw=bytes.fromhex(row["string_hex"])
                 require(len(raw)==row["byte_count"],"TRANSPORT_BYTE_COUNT")
                 record={"transport_row":i,"font":list(key),"string_hex":row["string_hex"],
@@ -186,18 +288,38 @@ def _extract(data,page):
                         "codes":[]}
                 if table is not None:
                     width=evidence["code_width"]
-                    if len(raw)%width:
-                        record["reason"]="INCOMPLETE_SOURCE_CODE"
+                    parts=[]
+                    try:
+                        if width is not None:
+                            require(len(raw)%width==0,"INCOMPLETE_SOURCE_CODE")
+                            parts=[(offset,raw[offset:offset+width]) for offset in range(0,len(raw),width)]
+                        else:
+                            offset=0
+                            while offset<len(raw):
+                                candidates=[raw[offset:offset+n] for n in (1,2,3,4)
+                                    if offset+n<=len(raw) and _inside(raw[offset:offset+n],spaces)]
+                                require(len(candidates)==1,"INCOMPLETE_OR_INVALID_SOURCE_CODE")
+                                code=candidates[0]
+                                require(code in enc_table,"SOURCE_CODE_NOT_IN_ENCODING")
+                                parts.append((offset,code))
+                                offset+=len(code)
+                                require(len(parts)<=MAX_CODE_RECORDS-total_codes,"CODE_RECORD_LIMIT")
+                    except Unsupported as exc:
+                        if str(exc)=="CODE_RECORD_LIMIT":
+                            raise
+                        record["reason"]=str(exc)
                     else:
-                        total_codes+=len(raw)//width
+                        total_codes+=len(parts)
                         require(total_codes<=MAX_CODE_RECORDS,"CODE_RECORD_LIMIT")
-                        for offset in range(0,len(raw),width):
-                            code=raw[offset:offset+width]
+                        for offset,code in parts:
                             value=table.get(code)
-                            record["codes"].append({"byte_offset":offset,
+                            item={"byte_offset":offset,
                                 "source_code_hex":code.hex().upper(),
                                 "status":"MAPPED" if value is not None else "UNKNOWN",
-                                "unicode_codepoints":None if value is None else list(map(ord,value))})
+                                "unicode_codepoints":None if value is None else list(map(ord,value))}
+                            if enc_table is not None:
+                                item["cid"]=enc_table[code]
+                            record["codes"].append(item)
                         record["status"]=("UNKNOWN" if any(c["status"]=="UNKNOWN" for c in record["codes"])
                                           else "MAPPED" if record["codes"] else "NOT_APPLICABLE")
                         record["reason"]=None
