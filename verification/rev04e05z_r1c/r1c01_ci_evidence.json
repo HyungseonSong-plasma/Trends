@@ -1,0 +1,15 @@
+{
+  "revision": "REV-04E-05Z-R1C-01",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "df1ebd39eb4e4f5cbbd862d1ddb133a81053b434",
+  "run_id": 48975679808,
+  "job_id": 150636472080,
+  "conclusion": "success",
+  "tests": 13,
+  "elapsed_seconds": 0.029,
+  "scope": "Synthetic tests and generated PDF only",
+  "scientific_accuracy": "NOT_EVALUATED",
+  "recall": "NOT_EVALUATED",
+  "independent_review": "NOT_EVALUATED",
+  "default_changed": false
+}
