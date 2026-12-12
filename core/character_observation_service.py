@@ -4,6 +4,7 @@ from reader.character_observation import capture, MAX_SOURCE_BYTES
 from reader.pdf_reader import PDFReader
 from reader.native_character_transport import capture_operands
 from reader.native_character_streams import capture_stream_operands
+from reader.native_character_mapping import capture_mapping
 
 
 class CharacterObservationService:
@@ -22,6 +23,10 @@ class CharacterObservationService:
     def read_source_operands_extended(self,run_id,page_number):
         """Version 2 array and Form operand evidence, opt-in and read-only."""
         return capture_stream_operands(self._read_source(run_id,page_number),page_number)
+
+    def read_declared_mapping(self,run_id,page_number):
+        """Read declared Unicode mappings with source operand evidence; no glyph linkage."""
+        return capture_mapping(self._read_source(run_id,page_number),page_number)
 
     def _read_source(self,run_id,page_number):
         if type(page_number) is not int or page_number<1:
