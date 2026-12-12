@@ -1,0 +1,297 @@
+{
+  "revision": "REV-04E-05W",
+  "baseline": "65362466dc739ee86ffdc641f89c556827763288",
+  "scope": "Development-only source-bound mathematical relation hypotheses, not an AST parser or verified expression reconstruction",
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "workers": 2,
+  "registry": {
+    "label": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "bottom_up": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "hybrid": {
+      "engine": "graph",
+      "parameters": {
+        "horizontal_gap": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "vertical_overlap": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "radius": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ]
+      }
+    },
+    "dbscan": {
+      "engine": "density",
+      "parameters": {
+        "epsilon": [
+          0.5,
+          1,
+          2,
+          4
+        ],
+        "min_samples": [
+          1,
+          2,
+          3
+        ],
+        "metric": [
+          "gap_l1",
+          "gap_l2",
+          "center_l2"
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    },
+    "hierarchical": {
+      "engine": "agglomerative",
+      "parameters": {
+        "linkage": [
+          "single",
+          "complete",
+          "average"
+        ],
+        "metric": [
+          "gap_l1",
+          "gap_l2",
+          "center_l2"
+        ],
+        "threshold": [
+          0.5,
+          1,
+          2,
+          4
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    },
+    "xy_cut": {
+      "engine": "recursive_cut",
+      "parameters": {
+        "x_gap": [
+          1,
+          2,
+          4
+        ],
+        "y_gap": [
+          0.5,
+          1,
+          2
+        ],
+        "axis_policy": [
+          "largest",
+          "x_first",
+          "y_first"
+        ],
+        "word_limit": [
+          0,
+          1,
+          2
+        ],
+        "seed_marker": [
+          "strict",
+          "extended"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    },
+    "math_structure": {
+      "engine": "typed_relations",
+      "parameters": {
+        "relation_profile": [
+          "baseline",
+          "fraction_script",
+          "full"
+        ],
+        "horizontal_gap": [
+          1,
+          3,
+          6
+        ],
+        "vertical_gap": [
+          0.5,
+          1.5,
+          3
+        ],
+        "script_ratio": [
+          0.65,
+          0.85
+        ],
+        "word_limit": [
+          1,
+          2
+        ],
+        "seed_policy": [
+          "relation",
+          "label_or_relation"
+        ],
+        "label_tolerance": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "expected_counts": {
+    "label": 1152,
+    "bottom_up": 1152,
+    "hybrid": 1152,
+    "dbscan": 432,
+    "hierarchical": 432,
+    "xy_cut": 324,
+    "math_structure": 360
+  },
+  "selection": {
+    "objectives": [
+      "discovery TP maximize, FP minimize",
+      "additive TP maximize, FP minimize, zero lost reference IDs"
+    ],
+    "cost": "pair evaluations reported separately, not a proxy for total CPU across algorithms",
+    "shortlist": "Per-family Pareto TP/FP representative, then exposed check; preserve all V/U/T representative configurations; check never used for selection"
+  },
+  "fixed": [
+    "Prior generators and reference matching unchanged. Add optional per-line source glyph features in memory: native glyph ref, bbox, origin, coarse Unicode role; no PDF text persisted. Keep detached label, gutter, raw semantic exclusions, all existing protected object memberships.",
+    "Typed relation hypotheses: same-baseline operator bridges, explicit horizontal-bar fraction numerator/denominator triples, size/offset script relations, complementary bracket enclosure. No inferred fraction without native bar glyph, no invented tokens, no AST or scientific meaning claim. Relation profile activates fixed rule groups; parameter script_ratio active in fraction_script/full only (baseline profile uses canonical 0.65).",
+    "Emit connected groups with marker or explicit structural relation, or uniquely attached detached label plus at least one math-like symbol; reject >24 lines, competing labels, blocked/intervening lines, duplicate glyphs, overlapping group conflicts. Existing S4 additions only, no replacements. No reference data in generation.",
+    "Conditional registry retains stable V IDs; enumerate only active configurations (baseline profile script_ratio canonical). Select train discovery and zero-loss additive fronts separately; replay all 30 V representatives plus U/T. Report structure evidence counts, runtime and source pins. No winner promotion."
+  ],
+  "acceptance": [
+    "Frozen source and baseline unchanged. All prior representative outcomes exact. Native glyph feature tests, positive/negative fraction/script/bracket/operator relations, ambiguous label and source protections, conditional parameter enumeration, deterministic candidates.",
+    "Evaluate all finite combinations with one source preparation; explicit structural relation evidence in selected-candidate traces; no raw text, no semantic fidelity claim.",
+    "Owner waiver independent review; all prospective applicable automated checks before merge; no true holdout or G5 acceptance."
+  ],
+  "holdout": "NOT_EVALUATED",
+  "v_representatives": 30
+}

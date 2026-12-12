@@ -15,6 +15,7 @@ class Line:
     strict:bool
     extended:bool
     blocked:bool
+    features:tuple=() # immutable native glyph features, W only
 
 @dataclass(frozen=True)
 class SourcePage:
