@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "id": "S301",
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        0,
+        1,
+        2
+      ],
+      "expected": "STRICT_SUBSET"
+    },
+    {
+      "id": "S302",
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        0,
+        1
+      ],
+      "expected": "EQUAL_MEMBERSHIP"
+    },
+    {
+      "id": "S303",
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        1,
+        2
+      ],
+      "expected": "PARTIAL_OVERLAP"
+    },
+    {
+      "id": "S304",
+      "old": [
+        0
+      ],
+      "new": [
+        1,
+        2
+      ],
+      "expected": "GEOMETRY_ONLY"
+    },
+    {
+      "id": "S305",
+      "old": [
+        0,
+        1,
+        2
+      ],
+      "new": [
+        0,
+        1
+      ],
+      "expected": "NEW_IS_SUBSET"
+    },
+    {
+      "id": "S306",
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        0,
+        1,
+        2
+      ],
+      "mutated": 1,
+      "expected": "GLYPH_MISMATCH"
+    },
+    {
+      "id": "S307",
+      "old": [
+        0,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        2
+      ],
+      "expected": "DUPLICATE_GLYPHS"
+    },
+    {
+      "id": "S308",
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        0,
+        1,
+        2
+      ],
+      "page": 2,
+      "expected": "SOURCE_MISMATCH"
+    }
+  ],
+  "preference_cases": [
+    [
+      "unique_strict",
+      "PREFERRED_REVIEW"
+    ],
+    [
+      "multiple_targets",
+      "NONUNIQUE_TARGET"
+    ],
+    [
+      "inactive_partial",
+      "UNSAFE_SOURCE_RELATION"
+    ],
+    [
+      "table",
+      "TABLE_CONTEXT"
+    ],
+    [
+      "label",
+      "LABEL_MISMATCH"
+    ],
+    [
+      "incomplete",
+      "TARGET_STATUS"
+    ],
+    [
+      "competing",
+      "COMPETING_SEED"
+    ],
+    [
+      "no_new_body",
+      "NO_ADDED_BODY"
+    ]
+  ]
+}
