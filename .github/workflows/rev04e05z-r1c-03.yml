@@ -1,0 +1,39 @@
+name: REV-04E-05Z-R1C-03 equation label hypotheses
+on:
+  push:
+    branches: [rev04e05z-r1c-spatial-graph]
+    paths:
+      - 'verification/native_primitives/equation_labels.py'
+      - 'verification/native_primitives/test_equation_labels.py'
+      - 'knowledgeGraph/development/r1c_equation_label_hypotheses_v1.json'
+      - '.github/workflows/rev04e05z-r1c-03.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/native_primitives/equation_labels.py'
+      - 'verification/native_primitives/test_equation_labels.py'
+      - 'knowledgeGraph/development/r1c_equation_label_hypotheses_v1.json'
+      - '.github/workflows/rev04e05z-r1c-03.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect earlier contracts and frozen label plan
+        run: |
+          git diff --exit-code 71037de4f35947ec3ce281d001dc200656c61d6f HEAD -- document reader verification/native_primitives/inventory.py verification/native_primitives/test_inventory.py verification/native_primitives/spatial_graph.py verification/native_primitives/test_spatial_graph.py verification/native_primitives/structure_hypotheses.py verification/native_primitives/test_structure_hypotheses.py verification/rev04e05z_r1b verification/rev04e05z_r1c knowledgeGraph/development/r1c_spatial_relation_graph_v1.json knowledgeGraph/development/r1c_structure_hypotheses_v1.json knowledgeGraph/development/r1c_equation_label_hypotheses_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pymupdf==1.26.7
+      - name: Native primitive, spatial, composite and label tests
+        run: python -B -m unittest verification.native_primitives.test_inventory verification.native_primitives.test_spatial_graph verification.native_primitives.test_structure_hypotheses verification.native_primitives.test_equation_labels -v
