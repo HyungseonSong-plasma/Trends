@@ -1,0 +1,39 @@
+name: REV-04E-05Z-R1C-02 structure hypotheses
+on:
+  push:
+    branches: [rev04e05z-r1c-spatial-graph]
+    paths:
+      - 'verification/native_primitives/structure_hypotheses.py'
+      - 'verification/native_primitives/test_structure_hypotheses.py'
+      - 'knowledgeGraph/development/r1c_structure_hypotheses_v1.json'
+      - '.github/workflows/rev04e05z-r1c-02.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/native_primitives/structure_hypotheses.py'
+      - 'verification/native_primitives/test_structure_hypotheses.py'
+      - 'knowledgeGraph/development/r1c_structure_hypotheses_v1.json'
+      - '.github/workflows/rev04e05z-r1c-02.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect frozen source and spatial relation contract
+        run: |
+          git diff --exit-code d612a4d97868d6e816677ea2af44c51480e3e6ea HEAD -- document reader verification/native_primitives/inventory.py verification/native_primitives/test_inventory.py verification/native_primitives/spatial_graph.py verification/native_primitives/test_spatial_graph.py verification/rev04e05z_r1b verification/rev04e05z_r1c/r1c01_ci_evidence.json knowledgeGraph/development/r1c_spatial_relation_graph_v1.json knowledgeGraph/development/r1c_structure_hypotheses_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pymupdf==1.26.7
+      - name: Native primitive, spatial and composite structure tests
+        run: python -B -m unittest verification.native_primitives.test_inventory verification.native_primitives.test_spatial_graph verification.native_primitives.test_structure_hypotheses -v

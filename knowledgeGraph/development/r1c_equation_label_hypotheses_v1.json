@@ -1,0 +1,15 @@
+{
+  "revision": "REV-04E-05Z-R1C-03",
+  "baseline": "7f015befe9285a60443c4edc328bee89f65f7221",
+  "scope": "Synthetic-only source-bound equation-label hypotheses and prose context observations. No detector integration or candidate exclusion.",
+  "label_candidates": "Enumerate contiguous one-to-eight Symbol Runs within each native line in inventory order. Adjacent runs require R1C-01 RIGHT_NEAR edge; joined exact native characters must match ASCII parenthesized integer, dotted/hyphenated numeric components, optional leading appendix letter plus dot, optional single alphabetic suffix. Retain lexical candidate regardless of page position or attachment evidence. No normalization or raw-source deletion.",
+  "attachment": "For each label, separately record possible BODY_ANCHOR relation to any leftward run containing one of =≤≥≠≈≡+±∓×÷∑∫∂√∏→↔, or any R1C-02 structure bbox with disjoint primitive refs. Require gap >=1.5 max(label font size, anchor run font sizes), absolute baseline difference <=0.5 max size for runs, or label baseline within structure bbox expanded by 0.5 max size for composite anchors. Label must be rightmost in its native line for attachment; not for lexical candidacy. No page-margin criterion or nearest-only selection. Body anchors are not complete expression regions.",
+  "context": "Record native line neighboring node IDs, count ASCII alphabetic runs of length >=3 outside label on same line, and rightmost-native-line flag. Word-like count is descriptive only, not a prose classifier. Retain inline references and parenthesized numeric operands as lexical alternatives. No assignment, exclusion, or semantic label truth.",
+  "provenance": "Bind verified R1B inventory, R1C-01 graph and R1C-02 structure hashes. Store exact label glyph refs and node IDs, supporting adjacency edges, bbox and original joined characters. Canonically sorted attachments and exact reconstruction. Preserve prior graph/structures unmodified.",
+  "validation": "Synthetic same-line and detached labels, multi-span split label, appendix/suffix, negative lexical patterns, inline reference and numeric operand, ambiguous anchors, no labels, deterministic reconstitution and tamper rejection. All prior tests replay.",
+  "limitations": [
+    "No multiline labels or non-ASCII label conventions in this initial grammar. Native line order is not semantic reading order.",
+    "No true prose separation, AST, final equation numbering or extraction fidelity claim. Font-relative thresholds are prospective engineering choices.",
+    "No real-document annotation, holdout, ML, Main or runtime changes."
+  ]
+}

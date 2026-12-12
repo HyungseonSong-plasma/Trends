@@ -1,0 +1,34 @@
+name: REV-04E-05Z-R1C-01 spatial graph
+on:
+  push:
+    branches: [rev04e05z-r1c-spatial-graph]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/native_primitives/spatial_graph.py'
+      - 'verification/native_primitives/test_spatial_graph.py'
+      - 'knowledgeGraph/development/r1c_spatial_relation_graph_v1.json'
+      - '.github/workflows/rev04e05z-r1c.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen source contract and product
+        run: |
+          git diff --exit-code ca60a9267ac4f6ad781650fb520693914e967f39 HEAD -- document reader verification/native_primitives/inventory.py verification/native_primitives/test_inventory.py verification/rev04e05z_r1b knowledgeGraph/development/r1c_spatial_relation_graph_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pymupdf==1.26.7
+      - name: Native inventory and synthetic spatial graph controls
+        run: python -B -m unittest verification.native_primitives.test_inventory verification.native_primitives.test_spatial_graph -v

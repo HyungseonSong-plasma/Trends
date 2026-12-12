@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04E-05Z-R1C-02",
+  "baseline": "40e9795c5d855d2b442cdc2fb20b3a2fa0799d24",
+  "scope": "Synthetic-only composition of R1C-01 graph, no new PDF sources or reference-conditioned inference.",
+  "hypotheses": {
+    "SCRIPT": "One base run and one upper or lower run from the corresponding spatial edge.",
+    "DUAL_SCRIPT": "One base run and distinct upper/lower runs; retain single-script alternatives.",
+    "FRACTION": "One stroke with one run above and one run below from corresponding edges. Require distinct source members; geometry only, not confirmed fraction. All pairs retained."
+  },
+  "provenance": "Graph digest; explicit role-to-node map, exact supporting edge identifiers, sorted typed primitive references; no copying or replacing native source data.",
+  "ambiguity": "Index all hypotheses by shared primitive node. Sharing means possible overlap, not incompatibility: nested structures may legitimately share members. Do not select, merge, delete, or claim AST semantics. Keep isolated graph nodes.",
+  "tests": "Synthetic single/dual scripts, ambiguous parents, fraction alternatives, one-sided/vertical/non-stroked negative cases, source reuse and tamper checks, deterministic reconstruction. R1B/R1C-01 tests retained.",
+  "limitations": [
+    "Only single-run numerator and denominator; multiline, nested grouping, glyph bars, filled rectangular bars, radicals, brackets, matrices and labels deferred.",
+    "No source-scale performance or mathematical fidelity claim. All geometry thresholds inherited from R1C-01.",
+    "No actual detector integration, ML, holdout, product default or main changes."
+  ]
+}
