@@ -1,4 +1,7 @@
-name: CQ-REV-05D quality controller
+name: CQ-REV-05D historical quality controller
+# Historical checkpoint only; current PR checks use pinned DevPolicy.
+# The historical controller fixes 357 product cases and enforces adoption G5.
+# Keep original checkpoint workflow history; do not run on current integration PRs.
 on:
   push:
     branches: [cq-rev05d-quality-controller]
@@ -6,9 +9,6 @@ on:
       - 'knowledgeGraph/quality/cq_rev05d/*.md'
       - 'knowledgeGraph/quality/cq_rev05d/result.json'
       - 'knowledgeGraph/development/development_roadmap_v1_22.json'
-  pull_request:
-    branches: [main]
-  workflow_dispatch:
 permissions:
   contents: read
 jobs:

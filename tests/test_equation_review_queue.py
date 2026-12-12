@@ -38,3 +38,12 @@ class ReviewQueueTests(unittest.TestCase):
             q=inspect_equation_review_queue(*args);self.assertEqual(m.call_count,1)
         self.assertEqual(q,inspect_equation_review_queue(*args))
         self.assertEqual(q.original,q.baseline.baseline.baseline.preferred)
+
+    def test_s3_summary_replay_contract(self):
+        from verification.equation_review_queue_probe import validate_s3_replay,S3
+        old=load(S3)
+        self.assertNotIn('rows',old)
+        prior={**old,'rows':[{}]*21}
+        validate_s3_replay(prior,old)
+        prior['lost']=['unexpected']
+        with self.assertRaises(ValueError):validate_s3_replay(prior,old)

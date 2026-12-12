@@ -22,7 +22,7 @@ def serializable_trace(row):
     return {**row,'targets':[asdict(k) for k in row['targets']],
         'owners':[{**o,'key':asdict(o['key'])} for o in row['owners']]}
 
-def evaluate(root):
+def evaluate(root,*,observe_queue=None):
     qf=load(Q)['diagnostic'];s2=load(S2);_,pages=inputs()
     frozen={(r['paper'],r['page']):r['after'] for r in qf['rows']}
     traces=[];rows=[]
@@ -62,6 +62,7 @@ def evaluate(root):
                     'state':'UNNUMBERED_OUT_OF_SCOPE' if ref['label'] is None else 'S2_LABEL_DECISIONS',
                     'alternatives':alternatives})
             rows.append({'paper':ident,'page':n,'before':b,'counterfactual':a,'misses':misses})
+        if observe_queue is not None:observe_queue(ident,raw,report)
         need(before==digest(canonical(asdict(report))),'Report mutated')
     prior=replay(root,observe=observe)
     need(prior['dispositions']==s2['decisions'] and
