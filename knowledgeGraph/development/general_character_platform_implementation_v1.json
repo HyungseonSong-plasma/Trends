@@ -1,0 +1,7 @@
+{
+  "revision": "REV-04G-G02-06E4",
+  "baseline": "f3f8c25eea3ff045e8f5e2eefc356c3807f83517",
+  "scope": "Shared platform guard for four existing operand/mapping/correspondence worker APIs. No change to extraction or matching algorithms. Linux and macOS POSIX setrlimit; Windows Job Object per-process committed-memory and user CPU time, kill-on-close. All workers retain parent wall timeout and binary UTF-8 output cap. Setup failure rejects before decoding; no unguarded fallback.",
+  "acceptance": "Independent Linux Windows macOS installed API tests with real CPU/memory enforcement probes, timeout and failure controls; shared authored fixture projections compare exact canonical source/mapping/link records across runners. Native observation snapshots retained and differences reported, not silently treated as identical. Existing 75 tests replay on Linux; old explicit win32 rejection test changes to unsupported freebsd rejection due to approved scope extension; original evidence preserved. No skips counted toward platform gate.",
+  "limitations": "Windows committed-memory and POSIX address-space limits are distinct, not identical resource semantics. macOS RLIMIT_AS enforcement must be confirmed by actual probe; any failure blocks platform acceptance. Job assignment can fail under restrictive host jobs; fail closed. This is not a security sandbox. Existing G01 and Main unchanged."
+}
