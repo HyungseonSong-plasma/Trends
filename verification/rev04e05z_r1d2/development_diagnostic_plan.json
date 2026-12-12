@@ -1,0 +1,32 @@
+{
+  "revision": "REV-04E-05Z-R1D2-DIAGNOSTIC",
+  "approval": "290ccd29085323ba947da3df5b43183328b52731",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "source": "Pinned training shard 24; replay expansion summary and exact 960 eligible row indices before generation",
+  "scope": {
+    "pages": 960,
+    "formula_pages": 398,
+    "no_formula_annotation_pages": 562,
+    "source_formula_regions": 1284
+  },
+  "controls": {
+    "D3": "Unchanged recall_screening.screen.generate, all line windows 1..24",
+    "D4": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    }
+  },
+  "protocol": [
+    "Run expansion again, exact summary replay; compare source artifact JSON digest where available (deterministic JSON).",
+    "Use original PDF bytes on ephemeral runner, same verified parser, native line features, page context and source-only generation as G1; no reference-conditioned candidate generation.",
+    "Use page-native PDF points for original source box and candidate box, same coordinate frame. Matching uses IoU >= 0.5 and maximum cardinality then maximum total IoU; compact eligible edge graph only. Region coverage uses exact rectangle union (no clipping or rounding).",
+    "Report micro candidate recall, independent per-reference hit rate, per-page normalized area union coverage aggregated by sum, candidate count, reduction, zero-annotation-page candidate counts, and per-page processing failure counts. No classification precision; no logical equation or expression truth.",
+    "Any page failure is retained as not evaluated; never count as negative or silently omit from declared scope. Full result requires 960 pages and 1284 regions; no parameter changes."
+  ],
+  "privacy": "Aggregate metrics and provenance only. No raw PDFs, text, images, reference or predicted coordinates exported. No holdout/test or tuning. Formal benchmark BLOCKED."
+}
