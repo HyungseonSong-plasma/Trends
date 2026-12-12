@@ -14,8 +14,9 @@ from verification.equation_residual_trace import page_context
 from verification.reference_review import inputs,normalize
 from verification.reference_localization import ROOT,load,pin,need,match
 from .search import Line,SourcePage
+from .math_structure import features
 
-def prepare(root):
+def prepare(root,*,include_structure=False):
     manifest,pages=inputs()
     old=load(ROOT/'rev04e05e/result.json')['diagnostic']
     expected={p['id']:p['source_sha256'] for p in old['papers']}
@@ -55,7 +56,7 @@ def prepare(root):
                 compact.append(Line(l.ref,l.bbox,frozenset(g.ref for g in l.glyphs),
                     val[1].replace('∗','*') if val else None,bool(label),
                     sum(x.casefold() not in _FUNCTIONS for x in _WORD.findall(text)),
-                    any(c in text for c in '=∑∫≤≥≠≈'),any(c in text for c in '=∑∫≤≥≠≈→↔√∂±×÷'),l.ref in blocked))
+                    any(c in text for c in '=∑∫≤≥≠≈'),any(c in text for c in '=∑∫≤≥≠≈→↔√∂±×÷'),l.ref in blocked,features(l.glyphs) if include_structure else ()))
             base=[]
             for k in ordered:
                 o=review_object(review,k)
