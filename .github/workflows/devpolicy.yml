@@ -9,6 +9,6 @@ permissions:
   contents: read
 jobs:
   verify:
-    uses: HyungseonSong-plasma/devpolicy/.github/workflows/project-verification.yml@7fef32fb8072b2774105596a104907be2b5f6512
+    uses: HyungseonSong-plasma/devpolicy/.github/workflows/project-verification.yml@69316cfb2718f4cb95451a4f71d9e9f965dcf270
     with:
-      devpolicy_commit: 7fef32fb8072b2774105596a104907be2b5f6512
+      devpolicy_commit: 69316cfb2718f4cb95451a4f71d9e9f965dcf270

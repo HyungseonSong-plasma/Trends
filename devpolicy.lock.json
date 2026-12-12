@@ -1,10 +1,10 @@
 {
-  "commit": "7fef32fb8072b2774105596a104907be2b5f6512",
+  "commit": "69316cfb2718f4cb95451a4f71d9e9f965dcf270",
   "mode": "CANDIDATE",
-  "package_sha256": "11fed9b2b603fa25a6e0c28b66ffb8c861cadf0e60ebaec730832c50dc7a95a4",
+  "package_sha256": "5f5ccb4d3d47757af83390ba0bb2209ca9b4fd1703b5451d1c1885e1db17ec1a",
   "product_tests": 193,
   "profile": "trends",
   "repository": "HyungseonSong-plasma/devpolicy",
   "schema_version": "1.0",
-  "version": "0.3.0"
+  "version": "0.4.0"
 }
