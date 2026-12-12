@@ -1,0 +1,133 @@
+{
+  "revision": "REV-04E-05Z-R1D2-SCIENCE",
+  "baseline": "33b3b6e70338247da013efaf177ada34bd5bef4e",
+  "discovery": {
+    "run_id": 48965223756,
+    "job_id": 150603362587,
+    "artifact_id": 16613251413,
+    "report": {
+      "benchmark_eligibility": "NOT_EVALUATED",
+      "candidate_indices": [
+        24
+      ],
+      "dataset": "docling-project/DocLayNet-v1.2",
+      "detector_evaluation": "NOT_EVALUATED",
+      "full_bytes_verified": false,
+      "holdout_access": false,
+      "listing_status": "READ",
+      "probe_order": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        71
+      ],
+      "reports": [
+        {
+          "categories": {
+            "financial_reports": 964
+          },
+          "formula_pages_by_category": {
+            "financial_reports": 1
+          },
+          "full_bytes_verified": false,
+          "index": 12,
+          "metadata_status": "READ",
+          "path": "data/train-00012-of-00072.parquet",
+          "scientific_document_names": 0,
+          "scientific_formula_document_names": 0,
+          "scientific_missing_source_name": 0,
+          "upstream_bytes": 565902409,
+          "upstream_sha256": "69ed838c15f8006909d46781eea89a0cc03bd4711b956f930f3657d8346da4dc"
+        },
+        {
+          "categories": {
+            "scientific_articles": 964
+          },
+          "formula_pages_by_category": {
+            "scientific_articles": 398
+          },
+          "full_bytes_verified": false,
+          "index": 24,
+          "metadata_status": "READ",
+          "path": "data/train-00024-of-00072.parquet",
+          "scientific_document_names": 246,
+          "scientific_formula_document_names": 162,
+          "scientific_missing_source_name": 0,
+          "upstream_bytes": 367918557,
+          "upstream_sha256": "5983b6f81f81e98a309c0dd1e9af05058dac657aa9d6585f48057df92814c61e"
+        },
+        {
+          "categories": {
+            "government_tenders": 964
+          },
+          "formula_pages_by_category": {
+            "government_tenders": 7
+          },
+          "full_bytes_verified": false,
+          "index": 36,
+          "metadata_status": "READ",
+          "path": "data/train-00036-of-00072.parquet",
+          "scientific_document_names": 0,
+          "scientific_formula_document_names": 0,
+          "scientific_missing_source_name": 0,
+          "upstream_bytes": 454378313,
+          "upstream_sha256": "d927abc6bfb1165036bf4a8fa06bb95f8796e8fddabb55eeaf17dbf7dfb21da5"
+        },
+        {
+          "categories": {
+            "manuals": 963
+          },
+          "formula_pages_by_category": {},
+          "full_bytes_verified": false,
+          "index": 48,
+          "metadata_status": "READ",
+          "path": "data/train-00048-of-00072.parquet",
+          "scientific_document_names": 0,
+          "scientific_formula_document_names": 0,
+          "scientific_missing_source_name": 0,
+          "upstream_bytes": 390191412,
+          "upstream_sha256": "2d1b0aea98391b0a09101b6f6eb5af4aca033cbf0c6975721027092112e239f5"
+        },
+        {
+          "error": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2/resolve/6dace8e750c2f2dcd734dcf5936cc6ee1f890128/data/train-00060-of-00072.parquet",
+          "error_type": "FileNotFoundError",
+          "index": 60,
+          "metadata_status": "BLOCKED",
+          "path": "data/train-00060-of-00072.parquet"
+        },
+        {
+          "error": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2/resolve/6dace8e750c2f2dcd734dcf5936cc6ee1f890128/data/train-00071-of-00072.parquet",
+          "error_type": "FileNotFoundError",
+          "index": 71,
+          "metadata_status": "BLOCKED",
+          "path": "data/train-00071-of-00072.parquet"
+        }
+      ],
+      "revision": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+      "scope": "OFFICIAL_TRAIN_METADATA_ONLY",
+      "selected_for_acquisition": null
+    }
+  },
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "commit": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+    "path": "data/train-00024-of-00072.parquet",
+    "sha256": "5983b6f81f81e98a309c0dd1e9af05058dac657aa9d6585f48057df92814c61e",
+    "bytes": 367918557,
+    "class_id": 3,
+    "license": "CDLA-Permissive-1.0 per dataset card; underlying PDF rights pending review"
+  },
+  "selection": {
+    "category": "scientific_articles",
+    "document_key": "original_filename",
+    "positive_documents": 20,
+    "no_formula_annotation_documents": 10,
+    "max_pages_per_document": 1,
+    "order": "ascending row index within positive pass then no-Formula-annotation pass; reject repeated page hashes and document names",
+    "eligibility": "coordinate feasibility only; source overlap and rights and independent annotation inspection pending"
+  },
+  "scope": "Train shard only. No detector, holdout, training, tuning, or raw redistribution.",
+  "acceptance": "Verify exact bytes, reproduce discovery counts, run native PDF and box convention/raster checks on up to 30 distinct source names; report failure reasons and keep eligibility pending."
+}
