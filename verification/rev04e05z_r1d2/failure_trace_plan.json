@@ -1,0 +1,25 @@
+{
+  "revision": "REV-04E-05Z-R1D2-FAILURE-TRACE",
+  "baseline": "946f400cb0bec136dcd2300976e9966b4fbeb92b",
+  "baseline_evidence": "fabc090e110d1af7355b5b28bccda12ef41f3afa",
+  "scope": "Same approved 960 training pages, no new sources, no optimization. Exact baseline replay required before publishing aggregate trace.",
+  "expected": {
+    "references": 1284,
+    "D3_candidates": 809374,
+    "D4_candidates": 122901,
+    "D3_independent_hits": 1270,
+    "D4_independent_hits": 1208,
+    "D3_no_hit": 14,
+    "D4_additional_no_hit": 62
+  },
+  "diagnostic_rules": {
+    "D3": "For each reference with no D3 IoU>=0.5 candidate: best IoU band, number of native eligible lines with positive intersection, native glyph-center presence, enclosing union of in-reference glyphs (reference-conditioned geometry diagnostic only), full/column line-order spans of touched lines, overlapping source lines beyond 24; report nonexclusive observations, not causal labels.",
+    "D4": "For each reference with at least one D3 hit but no D4 hit: gate rejection masks for all qualifying D3 candidates; count gates rejected by every candidate, count references for which a candidate fails exactly one gate, and minimum rejected gates. This is static failure attribution, not threshold search or detector changes."
+  },
+  "export": "Aggregate counts and provenance only; no source text, images, coordinates, page-level labels or candidate geometry.",
+  "status": "PROSPECTIVE",
+  "formal_benchmark": "BLOCKED",
+  "holdout_access": false,
+  "rule_tuning": false,
+  "default_changed": false
+}
