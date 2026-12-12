@@ -157,7 +157,7 @@ def parse_cmap(data,width,*,expected_spaces=None,simple_subset=False):
                 break
             match=pattern.match(body,pos2)
             require(match is not None,"INVALID_CMAP_ENTRY")
-            lines.append(match.group())
+            lines.append(re.sub(rb"\s+",b" ",match.group()))
             require(len(lines)<=count,"CMAP_BLOCK_COUNT_MISMATCH")
             pos2=match.end()
         require(len(lines)==count,"CMAP_BLOCK_COUNT_MISMATCH")
