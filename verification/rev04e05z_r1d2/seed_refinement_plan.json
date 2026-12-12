@@ -1,0 +1,26 @@
+{
+  "revision": "REV-04E-05Z-R1D2-SCREENING-EXPERIMENT-02",
+  "prior_evidence": "add3c046bf422f50dc6d9d3ac55dd2400e7b1763",
+  "scope": "Same exposed 960 pages / 1284 source Formula regions; no new source, no independent generalization.",
+  "controls": {
+    "D4": "Frozen #869",
+    "TYPED_SEED": "Exact prior experiment predicate and counts; all original D4 retained in every arm."
+  },
+  "arms": {
+    "D4": "Baseline",
+    "TYPED_SEED": "Unfiltered prior additions",
+    "SEED_DENSITY_8": "Typed additions with at least one relation/operator per eight nonspace glyphs across candidate",
+    "SEED_DENSITY_16": "One per sixteen",
+    "SEED_LINE_SUPPORT_HALF": "At least half of owned lines satisfy original typed seed",
+    "SEED_LINE_SUPPORT_QUARTER": "At least one quarter satisfy original typed seed",
+    "SEED_WINDOW_8": "At most eight owned lines",
+    "SEED_WINDOW_12": "At most twelve owned lines",
+    "SEED_DENSITY16_SUPPORT_QUARTER": "Both gates",
+    "SEED_DENSITY16_WINDOW12": "Both gates"
+  },
+  "acceptance": "Report all arms, no automatic promotion. Preserve D4 recall and exact source identity. Prefer same 1235 matches with fewer candidates; report Pareto frontier of matched count versus candidates; zero annotation candidates separate. Count equality does not imply identical matched IDs, so preserve independent hit set relative to typed seed as a separate criterion.",
+  "limitations": [
+    "Engineering thresholds chosen prospectively for this experiment, not validated physical or semantic rules.",
+    "No raw coordinates/text/images, no ML, no holdout, no product change. Reuse of exposed development data explicitly acknowledged."
+  ]
+}
