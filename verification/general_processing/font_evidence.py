@@ -3,6 +3,7 @@ import base64
 import hashlib
 from dataclasses import asdict, dataclass
 from pathlib import Path
+import pymupdf
 
 
 @dataclass(frozen=True)
@@ -61,8 +62,11 @@ def observe(doc,page_number):
     return tuple(result)
 
 
-def snapshot(path,doc,page_number):
-    """Read-only observation; dictionary description is not original lexical bytes."""
-    return {"source_sha256":hashlib.sha256(Path(path).read_bytes()).hexdigest(),
-            "page":page_number+1,"engine":"PyMuPDF",
-            "fonts":[asdict(f) for f in observe(doc,page_number)]}
+def snapshot(path,page_number):
+    """Hash and open the same immutable byte buffer, not a separately passed document."""
+    data=Path(path).read_bytes()
+    with pymupdf.open(stream=data,filetype="pdf") as doc:
+        return {"source_sha256":hashlib.sha256(data).hexdigest(),
+                "page":page_number+1,"engine":"PyMuPDF",
+                "engine_version":pymupdf.VersionBind,
+                "fonts":[asdict(f) for f in observe(doc,page_number)]}
