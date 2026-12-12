@@ -79,7 +79,7 @@ def evaluate(root):
     metrics={k:summarize({v:sum(r[k][v] for r in rows) for v in ('tp','fp','fn')}) for k in ('before','after')}
     b={m['reference_id'] for r in rows for m in r['before']['matches']};a={m['reference_id'] for r in rows for m in r['after']['matches']}
     return {'revision':'REV-04E-05S2','approval':'NOT_EVALUATED','scope':'EXPOSED_DRAFT_REVIEW_ONLY',
-        'plan_sha256':pin(PLAN),'q_sha256':pin(Q),'r_sha256':pin(R),'papers':papers,'decisions':decisions,'rows':rows,
+        'plan_sha256':pin(PLAN),'amendment_sha256':pin(PLAN.parent/'amendment.json'),'fixture_sha256':pin(PLAN.parent/'fixtures_corrected.json'),'q_sha256':pin(Q),'r_sha256':pin(R),'papers':papers,'decisions':decisions,'rows':rows,
         'dispositions':dict(Counter(d['disposition'] for d in decisions)),'metrics':metrics,'recovered':sorted(a-b),'lost':sorted(b-a),'default_changed':False}
 
 def main():

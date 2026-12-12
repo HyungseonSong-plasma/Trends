@@ -44,8 +44,8 @@ def component_neighborhood(label,labels,lines,blocked,gutter,label_pattern=_PATT
         more=[]
         for l in eligible:
             if l.ref in selected:continue
-            if any((inner(l) and inner(q) and _gap(l.bbox,q.bbox,0)<=4*h and _gap(l.bbox,q.bbox,1)<=.75*h)
-                or (not inner(l) and compact(l) and _vertical_link(l,q,lines,h)) for q in selected.values()):
+            if any((inner(l) and inner(q) and _gap(l.bbox,q.bbox,0)<=4*h and min(l.bbox[3],q.bbox[3])>max(l.bbox[1],q.bbox[1]))
+                or (compact(l) and _vertical_link(l,q,lines,h)) for q in selected.values()):
                 more.append(l)
         if not more:break
         selected.update((l.ref,l) for l in more)

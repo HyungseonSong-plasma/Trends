@@ -9,7 +9,7 @@ from pathlib import Path
 
 class ComponentTests(unittest.TestCase):
     def test_frozen_components(self):
-        path=Path(__file__).resolve().parents[1]/'verification/rev04e05s2/fixtures.json'
+        path=Path(__file__).resolve().parents[1]/'verification/rev04e05s2/fixtures_corrected.json'
         for case in load(path)['cases']:
             with self.subTest(id=case['id']):
                 lines=tuple(_Line((i,0),(),x['text'],tuple(x['bbox'])) for i,x in enumerate(case['lines']))

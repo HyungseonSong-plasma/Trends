@@ -84,6 +84,7 @@ jobs:
         run: |
           git diff --exit-code 8604ea161901e124ef0b83bc2b2276e2ad4e5f80 HEAD -- verification/rev04e05q verification/rev04e05r verification/rev04e05s
           git diff --exit-code 5ee04ebac6ee73e51da542c14ed178a1f6d9b8ae HEAD -- verification/rev04e05s2/evaluation_plan.json verification/rev04e05s2/fixtures.json
+          git diff --exit-code 85836f3923361d586e0afa1a2f22abce500d032c HEAD -- verification/rev04e05s2/amendment.json verification/rev04e05s2/fixtures_corrected.json
           python -B -m verification.equation_multiline_components_probe local_corpus --output /tmp/rev04e05s2-diagnostic.json
       - name: Save text-free comparison report
         uses: actions/upload-artifact@v4
