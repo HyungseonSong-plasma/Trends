@@ -1,0 +1,110 @@
+{
+  "revision": "REV-04G-GENERAL-02",
+  "supersedes": [
+    "knowledgeGraph/development/general_processing_contract_v1.json (implementation approach for G02–G12 only)",
+    "knowledgeGraph/development/general_character_handoff_v1.json (remaining scope wording)"
+  ],
+  "decision": "User explicitly directs G01 only for direct development; G02 through G12 use existing MuPDF capabilities and verify their supported outputs. Do not develop replacement PDF parsing, Unicode/CMap, graphics interpretation, or alternate extraction algorithms in this phase.",
+  "baseline": "481290298e5cd5bf2b2463e685db25ebf30f7a6e",
+  "engine": "PyMuPDF 1.26.7",
+  "scope": [
+    {
+      "id": "G01",
+      "mode": "DIRECT_DEVELOPMENT",
+      "status": "SCOPED_DEVELOPMENT_FREEZE",
+      "note": "Existing page enumeration and identity/storage gate retained; no reopen without regression or approved scope change."
+    },
+    {
+      "id": "G02",
+      "mode": "MUPDF_NATIVE",
+      "status": "NATIVE_VERIFICATION_PENDING",
+      "apis": [
+        "get_text('rawdict')",
+        "get_texttrace()"
+      ],
+      "note": "Do not use opt-in custom normalized transport/mapping/correspondence as required baseline; leave them preserved as deferred experiments."
+    },
+    {
+      "id": "G03",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_image_info()",
+        "get_images()",
+        "extract_image()"
+      ]
+    },
+    {
+      "id": "G04",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_drawings()"
+      ]
+    },
+    {
+      "id": "G05",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "page.rect",
+        "page.cropbox",
+        "page.rotation_matrix",
+        "page.derotation_matrix",
+        "page.transformation_matrix"
+      ]
+    },
+    {
+      "id": "G06",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "get_page_fonts()",
+        "extract_font()",
+        "xref_get_key()",
+        "xref_stream()"
+      ]
+    },
+    {
+      "id": "G07",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing source SHA/page IDs and MuPDF record ordinals; not a new extraction algorithm."
+    },
+    {
+      "id": "G08",
+      "mode": "MUPDF_NATIVE",
+      "apis": [
+        "Point",
+        "Rect",
+        "Quad",
+        "Matrix"
+      ]
+    },
+    {
+      "id": "G09",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing canonical serialization/storage; MuPDF does not provide the RBE persistence contract."
+    },
+    {
+      "id": "G10",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Use existing source/storage integrity checks and compare MuPDF outputs."
+    },
+    {
+      "id": "G11",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Pinned engine, same source, replay and existing platform validation."
+    },
+    {
+      "id": "G12",
+      "mode": "MUPDF_OUTPUT_INTEGRATION",
+      "note": "Preserve native errors, unsupported and unknown; no new PDF repair algorithm."
+    }
+  ],
+  "acceptance": "Measure native observation fidelity, completeness relative to the declared native API, deterministic replay and independent authored fixtures where possible. Do not equate native snapshot fidelity with original PDF semantic or lexical completeness. Preserve prior failed rawdict duplicate observation, unknown encoding and crop channel distinctions. No overall 100% claim or silent exclusions. Existing product baseline unchanged.",
+  "allowed_work": "Minimal integration, existing storage/identity/serialization and validation harnesses as required; no new custom extraction algorithms. Any expansion beyond native engine supported outputs or alternate engine adoption needs separate user decision.",
+  "deferred": {
+    "custom_parser": "Preserve opt-in implementation and evidence, no further expansion or required integration.",
+    "qpdf": "Later qualification, no production dependency.",
+    "full_source_character_fidelity": "BLOCKED; final R2 11/69 conditional support, 51/69 transport, 69/69 native raw count parity and replay. See verification/general_processing/g02_final_attempt03_ci_evidence.json."
+  },
+  "next": "Rebaseline G02 native observation only, then G03–G12 reuse and verify native outputs; avoid repeated custom parser work.",
+  "main_merge": false,
+  "product_code_changed": false
+}
