@@ -1,0 +1,17 @@
+{
+  "revision": "REV-04E-05S1",
+  "scope": "Source-bound multiline reconstruction diagnostics, no detector tuning or promotion",
+  "baseline_commit": "2f7dbd08f1d7f7218c85df40649f974b86eb40f6",
+  "preferred": "REV-04E-05Q",
+  "alias_evidence": "REV-04E-05R",
+  "acceptance": [
+    "Preserve Q preferred queue and R alias decisions; exact source snapshot hashes and frozen legacy corpus unchanged.",
+    "Trace every Q missed reference (15) including four alias labels and one unnumbered equation; distinguish absent native line, label ambiguity, context, horizontal and vertical windows, label-separator boundaries, graph reachability and union blockers.",
+    "Use original geometry and lexical rules; independently replay actual neighborhood disposition; no reference geometry enters product detector.",
+    "Record source line references and geometry/feature flags, no article body text; no changes to default or review queue.",
+    "Freeze acceptance and synthetic test expectations before implementation; do not claim new scientific accuracy."
+  ],
+  "next": "Use source trace to choose bounded component reconstruction controls in S2; no geometry changes before this evidence.",
+  "review": "NOT_EVALUATED",
+  "new_papers": false
+}
