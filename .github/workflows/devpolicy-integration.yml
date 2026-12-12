@@ -1,0 +1,48 @@
+name: DevPolicy candidate integration
+on:
+  pull_request:
+  push:
+    branches: [main, devpolicy-rev02-integration]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: trends
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: HyungseonSong-plasma/devpolicy
+          ref: 167a635ad3640a0a3fd86378638cf1b0f8a5f2cd
+          path: devpolicy
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify pinned DevPolicy standalone baseline
+        working-directory: devpolicy
+        run: python -B -m unittest discover -s tests_devpolicy -v
+      - name: Install product only
+        working-directory: trends
+        run: python -m pip install .
+      - name: Acquire frozen regression fixture
+        working-directory: trends
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Run pinned policy and product checks
+        working-directory: trends
+        run: python -B development_policy/run.py --devpolicy ../devpolicy --output "${RUNNER_TEMP}/devpolicy-evidence" --trusted
+      - name: Preserve evidence (not PDFs)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: devpolicy-integration-evidence
+          path: ${{ runner.temp }}/devpolicy-evidence/
+          if-no-files-found: warn
