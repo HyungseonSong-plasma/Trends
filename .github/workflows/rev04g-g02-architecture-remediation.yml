@@ -222,7 +222,8 @@ jobs:
           python -m pip install .
           python -I -c 'import importlib.util; assert importlib.util.find_spec("pikepdf") is None; assert importlib.util.find_spec("pypdf") is None'
       - name: Install evaluation-only typed parser
-        run: python -m pip install --only-binary=:all: pikepdf==10.18.4
+        run: |
+          python -m pip install --only-binary=:all: pikepdf==10.18.4
       - name: Acquire exact exposed G1 source bytes
         run: |
           python - <<'PY'
