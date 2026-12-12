@@ -1,0 +1,54 @@
+{
+  "revision": "REV-04G-G02-HANDOFF",
+  "decision": "User requested finishing current G02 work here, using existing MuPDF for remaining general processing, and deferring parser replacement until later.",
+  "baseline": "9d1fa9b2bffe939096e1391473940fc528971fdb",
+  "status": "DEVELOPMENT_HANDOFF_WITH_OPEN_GAPS",
+  "g02_general_acceptance": "BLOCKED",
+  "g02_freeze": false,
+  "product_engine": "PyMuPDF 1.26.7 unchanged",
+  "product_dependency_change": false,
+  "main_merge": false,
+  "qpdf": {
+    "status": "DEFERRED",
+    "candidate_result": "69/69 typed syntax observations; authored binary operand/inline image controls PASS on Linux only",
+    "run_id": 49040781319,
+    "job_id": 150846407942,
+    "not_evaluated": [
+      "Independent original lexical completeness",
+      "Font/Unicode accuracy",
+      "Physical glyph identity",
+      "Security approval",
+      "Cross-platform qualification of candidate"
+    ]
+  },
+  "current_revision_ci": {
+    "run_id": 49040781319,
+    "status_at_decision": "IN_PROGRESS",
+    "note": "Do not infer final product acceptance from candidate success or prior tests. Record final product results independently when available."
+  },
+  "known_previous_product_gap": {
+    "run_id": 49039767180,
+    "transport_supported_pages": 51,
+    "total_pages": 69,
+    "full_supported_pages": 0,
+    "raw_count_match": 238257,
+    "limitations": [
+      "Unsupported simple-font encoding/subtypes",
+      "Unsupported normalized token, inline image and text-object state",
+      "No independent original lexical or Unicode truth"
+    ]
+  },
+  "next_scope": {
+    "id": "G03",
+    "name": "Image Extraction",
+    "approach": "Use existing MuPDF APIs for image occurrences, resource/payload evidence, masks and geometry; distinguish engine observation from independently verified source fidelity. Reuse previously pinned corpus and authored fixtures; no new dataset or engine dependency without separate decision."
+  },
+  "remaining_general_scope": "G03–G12 continue on MuPDF; preserve explicit unsupported/unknown states. Do not mark G02 or overall general processing 100% complete until outstanding acceptance conditions are independently resolved.",
+  "reopen": "Later parser replacement project; qualify candidate security, licensing, three-OS controls, independent authored correctness, corpus, provenance and product regressions. No automatic switch.",
+  "evidence": [
+    "verification/general_processing/g02_final_attempt01_ci_evidence.json",
+    "verification/general_processing/g02_final_attempt02_ci_evidence.json",
+    "verification/general_processing/g02_typed_parser_candidate_ci_evidence.json",
+    "verification/general_processing/g02_platform_ci_evidence.json"
+  ]
+}
