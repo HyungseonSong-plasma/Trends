@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-05Z-D1",
+  "annotation_status": "DRAFT_VISUAL",
+  "review_status": "NOT_EVALUATED",
+  "coordinate_frame": "visible page top-left integer thousandths, 1-based page",
+  "scope": "Displayed equation groups including printed labels; subnumbered rows separate, shared number group together; inline math, figures, tables excluded. All 12 selected pages visually inspected; draft completeness not independently adjudicated.",
+  "pages": [
+    {
+      "id": "P010",
+      "page": 3,
+      "sha256": "a8751e5e95fefda0c0a0ad834fdaef8802693481faf8e42d10ba6c117b19ff72",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P010-p3-01",
+          "kind": "equation",
+          "label": "4a",
+          "bbox": [
+            362,
+            141,
+            882,
+            172
+          ]
+        },
+        {
+          "object_id": "P010-p3-02",
+          "kind": "equation",
+          "label": "4b",
+          "bbox": [
+            358,
+            173,
+            882,
+            202
+          ]
+        },
+        {
+          "object_id": "P010-p3-03",
+          "kind": "equation",
+          "label": "4c",
+          "bbox": [
+            362,
+            205,
+            882,
+            230
+          ]
+        },
+        {
+          "object_id": "P010-p3-04",
+          "kind": "equation",
+          "label": "5",
+          "bbox": [
+            386,
+            364,
+            882,
+            402
+          ]
+        },
+        {
+          "object_id": "P010-p3-05",
+          "kind": "equation",
+          "label": "6",
+          "bbox": [
+            456,
+            452,
+            882,
+            473
+          ]
+        },
+        {
+          "object_id": "P010-p3-06",
+          "kind": "equation",
+          "label": "7",
+          "bbox": [
+            456,
+            524,
+            882,
+            545
+          ]
+        },
+        {
+          "object_id": "P010-p3-07",
+          "kind": "equation",
+          "label": "8a",
+          "bbox": [
+            368,
+            611,
+            882,
+            643
+          ]
+        },
+        {
+          "object_id": "P010-p3-08",
+          "kind": "equation",
+          "label": "8b",
+          "bbox": [
+            386,
+            645,
+            882,
+            678
+          ]
+        },
+        {
+          "object_id": "P010-p3-09",
+          "kind": "equation",
+          "label": "9",
+          "bbox": [
+            340,
+            761,
+            882,
+            803
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "page": 4,
+      "sha256": "a8751e5e95fefda0c0a0ad834fdaef8802693481faf8e42d10ba6c117b19ff72",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P010-p4-01",
+          "kind": "equation",
+          "label": "10a",
+          "bbox": [
+            324,
+            141,
+            882,
+            172
+          ]
+        },
+        {
+          "object_id": "P010-p4-02",
+          "kind": "equation",
+          "label": "10b",
+          "bbox": [
+            322,
+            173,
+            882,
+            202
+          ]
+        },
+        {
+          "object_id": "P010-p4-03",
+          "kind": "equation",
+          "label": "10c",
+          "bbox": [
+            320,
+            205,
+            882,
+            227
+          ]
+        },
+        {
+          "object_id": "P010-p4-04",
+          "kind": "equation",
+          "label": "11",
+          "bbox": [
+            456,
+            294,
+            882,
+            318
+          ]
+        },
+        {
+          "object_id": "P010-p4-05",
+          "kind": "equation",
+          "label": "12",
+          "bbox": [
+            456,
+            355,
+            882,
+            379
+          ]
+        },
+        {
+          "object_id": "P010-p4-06",
+          "kind": "equation",
+          "label": "13",
+          "bbox": [
+            355,
+            428,
+            882,
+            472
+          ]
+        },
+        {
+          "object_id": "P010-p4-07",
+          "kind": "equation",
+          "label": "14",
+          "bbox": [
+            353,
+            564,
+            882,
+            611
+          ]
+        },
+        {
+          "object_id": "P010-p4-08",
+          "kind": "equation",
+          "label": "15",
+          "bbox": [
+            421,
+            881,
+            882,
+            915
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "page": 6,
+      "sha256": "a8751e5e95fefda0c0a0ad834fdaef8802693481faf8e42d10ba6c117b19ff72",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": []
+    },
+    {
+      "id": "P010",
+      "page": 8,
+      "sha256": "a8751e5e95fefda0c0a0ad834fdaef8802693481faf8e42d10ba6c117b19ff72",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": []
+    },
+    {
+      "id": "P011",
+      "page": 9,
+      "sha256": "3ad991d4e9bc9d6ec84c4d09fabc6d5e47d7108aa8c60fddc49b7b496a5c2388",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P011-p9-01",
+          "kind": "equation",
+          "label": "5",
+          "bbox": [
+            232,
+            136,
+            846,
+            321
+          ]
+        },
+        {
+          "object_id": "P011-p9-02",
+          "kind": "equation",
+          "label": "6",
+          "bbox": [
+            213,
+            450,
+            846,
+            554
+          ]
+        },
+        {
+          "object_id": "P011-p9-03",
+          "kind": "equation",
+          "label": "7",
+          "bbox": [
+            382,
+            744,
+            846,
+            787
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "page": 15,
+      "sha256": "3ad991d4e9bc9d6ec84c4d09fabc6d5e47d7108aa8c60fddc49b7b496a5c2388",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P011-p15-01",
+          "kind": "equation",
+          "label": "25",
+          "bbox": [
+            268,
+            439,
+            847,
+            480
+          ]
+        },
+        {
+          "object_id": "P011-p15-02",
+          "kind": "equation",
+          "label": "26",
+          "bbox": [
+            230,
+            526,
+            847,
+            621
+          ]
+        },
+        {
+          "object_id": "P011-p15-03",
+          "kind": "equation",
+          "label": "27a",
+          "bbox": [
+            232,
+            810,
+            847,
+            862
+          ]
+        },
+        {
+          "object_id": "P011-p15-04",
+          "kind": "equation",
+          "label": "27b",
+          "bbox": [
+            232,
+            864,
+            847,
+            918
+          ]
+        },
+        {
+          "object_id": "P011-p15-05",
+          "kind": "equation",
+          "label": "27c",
+          "bbox": [
+            232,
+            919,
+            847,
+            957
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "page": 22,
+      "sha256": "3ad991d4e9bc9d6ec84c4d09fabc6d5e47d7108aa8c60fddc49b7b496a5c2388",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P011-p22-01",
+          "kind": "equation",
+          "label": "32",
+          "bbox": [
+            274,
+            219,
+            847,
+            277
+          ]
+        },
+        {
+          "object_id": "P011-p22-02",
+          "kind": "equation",
+          "label": "33a",
+          "bbox": [
+            226,
+            844,
+            847,
+            892
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "page": 28,
+      "sha256": "3ad991d4e9bc9d6ec84c4d09fabc6d5e47d7108aa8c60fddc49b7b496a5c2388",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": []
+    },
+    {
+      "id": "P012",
+      "page": 5,
+      "sha256": "dd5ba270694313fe65277630b17e42d4b27cf44c0c2146e0d8353f96502a5847",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P012-p5-01",
+          "kind": "equation",
+          "label": "7",
+          "bbox": [
+            107,
+            170,
+            487,
+            256
+          ]
+        },
+        {
+          "object_id": "P012-p5-02",
+          "kind": "equation",
+          "label": "8",
+          "bbox": [
+            619,
+            378,
+            897,
+            428
+          ]
+        },
+        {
+          "object_id": "P012-p5-03",
+          "kind": "equation",
+          "label": "9",
+          "bbox": [
+            243,
+            580,
+            897,
+            665
+          ]
+        },
+        {
+          "object_id": "P012-p5-04",
+          "kind": "equation",
+          "label": "10",
+          "bbox": [
+            610,
+            727,
+            897,
+            746
+          ]
+        },
+        {
+          "object_id": "P012-p5-05",
+          "kind": "equation",
+          "label": "11",
+          "bbox": [
+            647,
+            791,
+            897,
+            831
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "page": 8,
+      "sha256": "dd5ba270694313fe65277630b17e42d4b27cf44c0c2146e0d8353f96502a5847",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": [
+        {
+          "object_id": "P012-p8-01",
+          "kind": "equation",
+          "label": "27",
+          "bbox": [
+            125,
+            159,
+            487,
+            196
+          ]
+        },
+        {
+          "object_id": "P012-p8-02",
+          "kind": "equation",
+          "label": "28",
+          "bbox": [
+            169,
+            422,
+            487,
+            462
+          ]
+        },
+        {
+          "object_id": "P012-p8-03",
+          "kind": "equation",
+          "label": "29",
+          "bbox": [
+            199,
+            533,
+            487,
+            558
+          ]
+        },
+        {
+          "object_id": "P012-p8-04",
+          "kind": "equation",
+          "label": "30",
+          "bbox": [
+            160,
+            668,
+            487,
+            707
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "page": 11,
+      "sha256": "dd5ba270694313fe65277630b17e42d4b27cf44c0c2146e0d8353f96502a5847",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": []
+    },
+    {
+      "id": "P012",
+      "page": 14,
+      "sha256": "dd5ba270694313fe65277630b17e42d4b27cf44c0c2146e0d8353f96502a5847",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE_DRAFT",
+        "table": "NOT_EVALUATED",
+        "figure": "NOT_EVALUATED"
+      },
+      "objects": []
+    }
+  ]
+}

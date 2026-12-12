@@ -1,0 +1,457 @@
+{
+  "annotation_sha256": "c9ee47a1176af6787e145c2606ac31860d9dae45af59e63a36420216106d9f9d",
+  "controls": [
+    {
+      "config": {
+        "id": 20,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed6",
+          "no": 6,
+          "test": "always",
+          "yes": 6
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [
+        "P004-p8-03"
+      ],
+      "metrics": {
+        "fn": 28,
+        "fp": 15,
+        "precision": 0.7321428571428571,
+        "recall": 0.5942028985507246,
+        "tp": 41
+      },
+      "new": {
+        "fn": 17,
+        "fp": 7,
+        "precision": 0.7307692307692307,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 11,
+        "fp": 8,
+        "precision": 0.7333333333333333,
+        "recall": 0.6666666666666666,
+        "tp": 22
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P004-p8-02",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "6": 33
+      },
+      "split": "development"
+    },
+    {
+      "config": {
+        "id": 128,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed37",
+          "no": 37,
+          "test": "always",
+          "yes": 37
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [
+        "P004-p8-03"
+      ],
+      "metrics": {
+        "fn": 29,
+        "fp": 20,
+        "precision": 0.6666666666666666,
+        "recall": 0.5797101449275363,
+        "tp": 40
+      },
+      "new": {
+        "fn": 19,
+        "fp": 10,
+        "precision": 0.6296296296296297,
+        "recall": 0.4722222222222222,
+        "tp": 17
+      },
+      "old": {
+        "fn": 10,
+        "fp": 10,
+        "precision": 0.696969696969697,
+        "recall": 0.696969696969697,
+        "tp": 23
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p8-02",
+        "P004-p8-02"
+      ],
+      "route_counts": {
+        "37": 33
+      },
+      "split": "development"
+    },
+    {
+      "config": {
+        "id": 236,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed1080",
+          "no": 1080,
+          "test": "always",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 26,
+        "fp": 17,
+        "precision": 0.7166666666666667,
+        "recall": 0.6231884057971014,
+        "tp": 43
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 9,
+        "fp": 11,
+        "precision": 0.6857142857142857,
+        "recall": 0.7272727272727273,
+        "tp": 24
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p8-02",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "1080": 33
+      },
+      "split": "development"
+    },
+    {
+      "config": {
+        "id": 560,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "labels2_broad",
+          "no": 6,
+          "test": "labels2",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 26,
+        "fp": 16,
+        "precision": 0.7288135593220338,
+        "recall": 0.6231884057971014,
+        "tp": 43
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 9,
+        "fp": 10,
+        "precision": 0.7058823529411765,
+        "recall": 0.7272727272727273,
+        "tp": 24
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p8-02",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "6": 20,
+        "1080": 13
+      },
+      "split": "development"
+    },
+    {
+      "config": {
+        "id": 263,
+        "label_support": "label",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed1080",
+          "no": 1080,
+          "test": "always",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 27,
+        "fp": 14,
+        "precision": 0.75,
+        "recall": 0.6086956521739131,
+        "tp": 42
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 10,
+        "fp": 8,
+        "precision": 0.7419354838709677,
+        "recall": 0.696969696969697,
+        "tp": 23
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "1080": 33
+      },
+      "split": "development"
+    }
+  ],
+  "default_changed": false,
+  "eligible_count": 48,
+  "holdout": "NOT_EVALUATED",
+  "individual_replayed": [
+    582,
+    656,
+    906,
+    1053,
+    1734,
+    1736,
+    1738,
+    1774,
+    1880,
+    1958,
+    2058,
+    2594,
+    2744,
+    2822,
+    2870,
+    2884,
+    2890,
+    3110,
+    3446,
+    3568,
+    3676,
+    3712,
+    3904,
+    3913,
+    3916,
+    3928,
+    4552,
+    4561,
+    4609,
+    4612,
+    4669,
+    4957
+  ],
+  "machine_learning": "DEFERRED",
+  "manifest_sha256": "c25b6742494f921935daba8dc0df39fcd97214b1c936b6c2d5b023352a6f9bba",
+  "new_baseline": {
+    "fn": 19,
+    "fp": 6,
+    "precision": 0.7391304347826086,
+    "recall": 0.4722222222222222,
+    "tp": 17
+  },
+  "new_pages": 12,
+  "new_references": 36,
+  "old_baseline": {
+    "fn": 14,
+    "fp": 8,
+    "precision": 0.7037037037037037,
+    "recall": 0.5757575757575758,
+    "tp": 19
+  },
+  "old_pages": 21,
+  "old_references": 33,
+  "plan_sha256": "e2fd79ec336bf0bde466c28c309d32ea5bbe4f30aa0a20ee8b7e53f6e54d76ca",
+  "preparation_seconds": 34.82390267,
+  "revision": "REV-04E-05Z-D1",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 2.2009723649999984,
+  "shortlist": [
+    {
+      "config": {
+        "id": 560,
+        "label_support": "all",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "labels2_broad",
+          "no": 6,
+          "test": "labels2",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 26,
+        "fp": 16,
+        "precision": 0.7288135593220338,
+        "recall": 0.6231884057971014,
+        "tp": 43
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 9,
+        "fp": 10,
+        "precision": 0.7058823529411765,
+        "recall": 0.7272727272727273,
+        "tp": 24
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p8-02",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "6": 20,
+        "1080": 13
+      },
+      "split": "development"
+    },
+    {
+      "config": {
+        "id": 263,
+        "label_support": "label",
+        "max_body_lines": 24,
+        "max_mean_words": null,
+        "min_strict_fraction": 0,
+        "route": {
+          "id": "fixed1080",
+          "no": 1080,
+          "test": "always",
+          "yes": 1080
+        }
+      },
+      "lost": [],
+      "lost_prior_y263": [],
+      "metrics": {
+        "fn": 27,
+        "fp": 14,
+        "precision": 0.75,
+        "recall": 0.6086956521739131,
+        "tp": 42
+      },
+      "new": {
+        "fn": 17,
+        "fp": 6,
+        "precision": 0.76,
+        "recall": 0.5277777777777778,
+        "tp": 19
+      },
+      "old": {
+        "fn": 10,
+        "fp": 8,
+        "precision": 0.7419354838709677,
+        "recall": 0.696969696969697,
+        "tp": 23
+      },
+      "recovered": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P010-p3-09",
+        "P012-p8-02"
+      ],
+      "route_counts": {
+        "1080": 33
+      },
+      "split": "development"
+    }
+  ],
+  "trial_count": 972,
+  "unique_behaviors": 58,
+  "x_replayed": [
+    6,
+    37,
+    1080
+  ],
+  "y_replayed": [
+    560,
+    263
+  ],
+  "verified_commit": "cf0709f0dc1b2057b592aaba68695c5b8bd66349",
+  "run_id": 48954696751,
+  "artifacts": [
+    {
+      "id": 16608970256,
+      "name": "development-extension-evidence",
+      "digest": "sha256:d08539c2c7f239f680f173b7e1d27b3da771021a4f75e2a864a0bece73d80cad"
+    }
+  ],
+  "synthetic_tests": 40,
+  "status": "EXPANDED_DEVELOPMENT_SEARCH_PASS_NO_NEW_PARETO_GAIN",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "prior_failed_run": {
+    "id": 48954611144,
+    "reason": "Frozen Y JSON routing keys compared as Python integers against JSON strings; corrected serialization comparison only."
+  },
+  "limitations": [
+    "Draft bounding boxes manually estimated from rendered contact sheets, displayed equation scope only, not independently adjudicated. Five selected zero-equation pages; no full paper coverage.",
+    "Only 972 existing Y routes/gates reoptimized, no new candidate generation. Neither prior Pareto representative dominated. New paper data are development-only, not holdout; P008/P009 untouched.",
+    "No source PDFs redistributed, no ML or product default changes."
+  ]
+}

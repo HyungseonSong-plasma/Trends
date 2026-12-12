@@ -1,0 +1,32 @@
+{
+  "papers": [
+    [
+      "P010",
+      "2304.05968.pdf",
+      "2304.05968v1",
+      "development",
+      12,
+      2043658,
+      "a8751e5e95fefda0c0a0ad834fdaef8802693481faf8e42d10ba6c117b19ff72"
+    ],
+    [
+      "P011",
+      "2607.27234.pdf",
+      "2607.27234v1",
+      "development",
+      43,
+      2216409,
+      "3ad991d4e9bc9d6ec84c4d09fabc6d5e47d7108aa8c60fddc49b7b496a5c2388"
+    ],
+    [
+      "P012",
+      "1612.07268.pdf",
+      "1612.07268v1",
+      "development",
+      22,
+      403352,
+      "dd5ba270694313fe65277630b17e42d4b27cf44c0c2146e0d8353f96502a5847"
+    ]
+  ],
+  "role": "development_only"
+}

@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05Z-D1",
+  "baseline": "09798c4f5794d3697a6be2307ff812cb01294e53",
+  "scope": "Development extension, NOT holdout; rules only",
+  "selection": "zero-based floor((page_count-1)*q) +1 for q=0.20,0.35,0.50,0.65, including zero-equation pages",
+  "references": 36,
+  "pages": 12,
+  "matching": {
+    "iou_threshold": 0.5,
+    "policy": "same frozen max-cardinality matcher as Y"
+  },
+  "evaluation": "Keep old 33 reference equations frozen; compare S4, X6/37/1080 and Y263/560 on new data and combined 10 papers. Re-run all 972 Y rules on combined development; no holdout access; report old/new metrics separately and preserve prior matched reference IDs on old pages. Select train Pareto representatives without scalar score. Also compare old S4 protected ownership and candidate fidelity. No ML, no product default adoption.",
+  "limitations": "New annotations manually drafted from rendered pages, not independent adjudication; no full-paper coverage, no semantic correctness claims. Source PDF files not redistributed. If public version differs from uploaded hash, fail closed."
+}
