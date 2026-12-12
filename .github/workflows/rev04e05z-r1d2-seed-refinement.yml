@@ -1,0 +1,65 @@
+name: REV-04E-05Z-R1D2 typed seed refinement
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/seed_refinement.py'
+      - '.github/workflows/rev04e05z-r1d2-seed-refinement.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect frozen detector, prior evidence and refinement plan
+        run: |
+          git diff --exit-code e59b528bb2692749cdd724dc72bbc26cc890f06c HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py verification/doclaynet_pilot/development_diagnostic.py verification/doclaynet_pilot/failure_trace.py verification/doclaynet_pilot/screening_experiment.py
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Synthetic boundary and subset controls
+        run: |
+          python -B -m unittest verification.doclaynet_pilot.test_region_matching -v
+          python - <<'PY'
+          from verification.doclaynet_pilot.seed_refinement import filters, ARMS
+          assert filters(2,16,2,4)==set(ARMS[1:])
+          f=filters(1,16,1,4)
+          assert 'SEED_DENSITY_8' not in f and 'SEED_DENSITY_16' in f
+          assert 'SEED_LINE_SUPPORT_HALF' not in f and 'SEED_LINE_SUPPORT_QUARTER' in f
+          f=filters(1,17,1,12)
+          assert 'SEED_DENSITY_16' not in f and 'SEED_WINDOW_12' in f and 'SEED_WINDOW_8' not in f
+          assert 'SEED_DENSITY16_WINDOW12' not in f
+          for n in range(1,25):
+              for s in range(1,n+1):
+                  f=filters(1,16,s,n)
+                  assert 'TYPED_SEED' in f
+                  assert ('SEED_DENSITY16_SUPPORT_QUARTER' in f)==('SEED_LINE_SUPPORT_QUARTER' in f)
+                  assert ('SEED_DENSITY16_WINDOW12' in f)==('SEED_WINDOW_12' in f)
+          for args in [(0,1,1,1),(1,0,1,1),(1,1,0,1),(1,1,2,1)]:
+              try:
+                  filters(*args)
+              except ValueError:
+                  pass
+              else:
+                  raise AssertionError('Invalid statistics accepted')
+          PY
+      - name: Replay D4 and typed seed and evaluate fixed refinements
+        run: |
+          umask 077
+          python -B -m verification.doclaynet_pilot.seed_refinement "$RUNNER_TEMP/refinement-data" --output "$RUNNER_TEMP/seed-refinement.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-seed-refinement
+          path: ${{ runner.temp }}/seed-refinement.json
+          if-no-files-found: error
+      - name: Remove ephemeral source
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/refinement-data"
