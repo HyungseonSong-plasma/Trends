@@ -1,0 +1,53 @@
+{
+  "revision": "REV-04E-05Z-G1",
+  "role": "generalization_check",
+  "status": "SOURCE_PINNED_REFERENCE_PENDING",
+  "papers": [
+    [
+      "P013",
+      "2102.03319.pdf",
+      "2102.03319v1",
+      "generalization_check",
+      18,
+      3896995,
+      "1d99a5f238721c824c54722c6540c0723568682f9850742dc12f85b856f13bef"
+    ],
+    [
+      "P014",
+      "2110.14494v2.pdf",
+      "2110.14494v2",
+      "generalization_check",
+      18,
+      7290014,
+      "7d50e738124d12ae3fc699b6c105287c3bd3c4ad87ca740277aa31efecacb7d7"
+    ],
+    [
+      "P015",
+      "1904.13092.pdf",
+      "1904.13092v1",
+      "generalization_check",
+      33,
+      3243579,
+      "ae4f6d48aa40cee9cfead3ce5c6cbc3d9d397f7b36c5c4cc09bc81a497f34e4d"
+    ]
+  ],
+  "coordinate_frames": {
+    "P013": [
+      612,
+      792,
+      0
+    ],
+    "P014": [
+      612,
+      792,
+      0
+    ],
+    "P015": [
+      595.2760009765625,
+      841.8900146484375,
+      0
+    ]
+  },
+  "source": "User-uploaded PDF bytes; no redistribution; verify downloaded public version against exact SHA-256 before inference.",
+  "exposure": "No Trends inference or reference-driven tuning for these papers in recorded G1 workflow. Full-page reference draft and separate freeze required before inference."
+}
