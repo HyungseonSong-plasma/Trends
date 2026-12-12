@@ -1,18 +1,16 @@
 """Provisional table cell evidence; no numerical interpretation or OCR."""
 from collections import Counter, defaultdict
 from dataclasses import dataclass, replace
-from math import isfinite
-import json
 import re
 
 from core.contracts import Page
 from document.contracts import StructuredDocument
-from document.evidence import Evidence, digest, verify_page
+from document.evidence import Evidence, _VerifiedEvidence
+from document.native_geometry import (BBox, GlyphRef, valid_bbox as _valid,
+                                      center_inside as _inside, contains_bbox, native_lines)
 
 TABLE_VERSION = '0.1.0'
-BBox = tuple[float, float, float, float]
 FragmentRef = tuple[int, int, int]
-GlyphRef = tuple[int, int, int, int]
 _UNIT = re.compile(r'\s*[+-]?\d+(?:\.\d+)?\s*([A-Za-zµμΩ]+(?:/[A-Za-zµμΩ]+)?)\s*')
 
 
@@ -52,15 +50,6 @@ class TableSource:
     version: str = TABLE_VERSION
 
 
-def _valid(box):
-    return len(box) == 4 and all(map(isfinite, box)) and box[0] < box[2] and box[1] < box[3]
-
-
-def _inside(box, glyph_box):
-    x, y = (glyph_box[0]+glyph_box[2])/2, (glyph_box[1]+glyph_box[3])/2
-    return box[0] <= x <= box[2] and box[1] <= y <= box[3]
-
-
 def _overlaps(a, b):
     return min(a[2], b[2]) > max(a[0], b[0]) and min(a[3], b[3]) > max(a[1], b[1])
 
@@ -68,16 +57,12 @@ def _overlaps(a, b):
 def _native(detail):
     lines = defaultdict(list)
     invalid = []
-    for bi, block in enumerate(detail['blocks']):
-        for li, line in enumerate(block.get('lines', ())):
-            for si, span in enumerate(line['spans']):
-                for ci, glyph in enumerate(span['chars']):
-                    ref = (bi, li, si, ci)
-                    box = tuple(glyph['bbox'])
-                    if not _valid(box) or not isinstance(glyph['c'], str):
-                        invalid.append(ref)
-                        continue
-                    lines[bi, li].append((ref, glyph['c'], box))
+    for line_id, glyphs in native_lines(detail):
+        for ref, glyph, box in glyphs:
+            if not _valid(box) or not isinstance(glyph['c'], str):
+                invalid.append(ref)
+                continue
+            lines[line_id].append((ref, glyph['c'], box))
     return lines, tuple(invalid)
 
 
@@ -111,10 +96,12 @@ def _cells(grid, fragments, lines):
 def extract_tables(document: StructuredDocument, raw_pages: tuple[Page, ...],
                    configuration: dict, evidence: Evidence) -> tuple[TableSource, ...]:
     """Verify the stored evidence, preserve provisional cells and unsupported raster regions."""
-    evidence.verify(document, raw_pages, configuration)
+    return _extract_verified(document, raw_pages, evidence.verify(document, raw_pages, configuration, _snapshot=True))
+
+
+def _extract_verified(document, raw_pages, snapshot: _VerifiedEvidence):
     out = []
-    for raw, serialized in zip(raw_pages, evidence.pages, strict=True):
-        record = verify_page(serialized, raw)
+    for raw, record, sha in zip(raw_pages, snapshot.pages, snapshot.manifest['page_sha256'], strict=True):
         regions = [(i,r) for i,r in enumerate(record['semantic']['regions']) if r['kind']=='table']
         if not regions:
             continue
@@ -135,7 +122,7 @@ def extract_tables(document: StructuredDocument, raw_pages: tuple[Page, ...],
             else:
                 representation = 'HYBRID_CANDIDATE' if raster else 'TEXT'
                 shape, cells, reason = _cells(grid, fragments, lines)
-                if tuple(grid['bbox']) != box or any(not (box[0] <= c.bbox[0] < c.bbox[2] <= box[2] and box[1] <= c.bbox[1] < c.bbox[3] <= box[3]) for c in cells):
+                if tuple(grid['bbox']) != box or any(not contains_bbox(box, c.bbox) for c in cells):
                     raise ValueError('Table grid outside region')
                 assigned = Counter(g for c in cells for g in c.glyph_refs)
                 missing = tuple(g for line in lines.values() for g,t,b in line if t.strip() and _inside(box,b) and g not in assigned)
@@ -151,7 +138,7 @@ def extract_tables(document: StructuredDocument, raw_pages: tuple[Page, ...],
                     status = 'PROVISIONAL'
                 ids = tuple(sorted(set(ids+raster)))
             out.append(TableSource(document.raw_run_id,document.structure_run_id,raw.number,i,
-                                   record['raw_sha256'],record['detail_sha256'],digest(serialized),box,ids,
+                                   record['raw_sha256'],record['detail_sha256'],sha,box,ids,
                                    tuple(region['caption_options']),representation,shape,cells,missing,status,reason))
     # Overlapping semantic hypotheses cannot independently claim the same source glyph.
     counts = Counter((t.page,g) for t in out for c in t.cells for g in c.glyph_refs)

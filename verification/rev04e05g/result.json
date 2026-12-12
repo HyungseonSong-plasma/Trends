@@ -1,0 +1,4952 @@
+{
+  "revision": "REV-04E-05G",
+  "baseline_commit": "7cd82ae7fe5f9817e39c5ddd5784824339020c0c",
+  "verified_commit": "d328033933eaa645c2b73e0227fcdd26cb5b9bcd",
+  "frozen_plan_commit": "a1932ba6d4bce96b915a25c86207cf73e1199983",
+  "status": "REGION_INSPECTION_PASS_SCOPED",
+  "run_id": 48804707168,
+  "controller": {
+    "bundle_sha256": "88ab81f819493277a01893052f20b004e9a4b9fca9385a3840e9e702bf4a98f4",
+    "checkout_sha": "d328033933eaa645c2b73e0227fcdd26cb5b9bcd",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 297
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "baseline_sha256": "8889024ec3aa091a67cbd98b3da591e501e504c20860085a44f68104a110bc10",
+    "papers": [
+      {
+        "counts": [
+          {
+            "count": 82,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 9,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 5,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 94,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 406,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 17,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P001",
+        "inspection_wall_seconds": 0.8180798369999991,
+        "overlap_edges": 2,
+        "pages": 16,
+        "source_sha256": "f2625161f0684cb5a0761573d5b34d4c64cf3c4c624d723dbd81dad3f4454aba"
+      },
+      {
+        "counts": [
+          {
+            "count": 39,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 21,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 4,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 43,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 18,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 487,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 3,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 33,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P002",
+        "inspection_wall_seconds": 1.1494070359999995,
+        "overlap_edges": 34,
+        "pages": 22,
+        "source_sha256": "77c82771b4c10cda714540d3d326fe216039bdc22108435a44a0788d0ddde126"
+      },
+      {
+        "counts": [
+          {
+            "count": 132,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 17,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 2,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 97,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 2,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 767,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 1,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 49,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P003",
+        "inspection_wall_seconds": 0.627418231,
+        "overlap_edges": 48,
+        "pages": 31,
+        "source_sha256": "46595b8e97b5ec8e663163300483d7769537bad134aca49dd1cff84fcf7908b6"
+      },
+      {
+        "counts": [
+          {
+            "count": 54,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 12,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 9,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 116,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 10,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 155,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 6,
+            "kind": "figure",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 1,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 12,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P004",
+        "inspection_wall_seconds": 0.8648231760000016,
+        "overlap_edges": 0,
+        "pages": 31,
+        "source_sha256": "3a2fd58a744df26618263b6e817eb1fb873fa182df5a867e1246122fc87066c9"
+      },
+      {
+        "counts": [
+          {
+            "count": 45,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 16,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 189,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 22,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 348,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 10,
+            "kind": "figure",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 3,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 3,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P005",
+        "inspection_wall_seconds": 0.5932526599999903,
+        "overlap_edges": 0,
+        "pages": 17,
+        "source_sha256": "72a7f6ac349535c60cbed23985cf49ac50deb5fa31a7c4706311aadc818e88c5"
+      },
+      {
+        "counts": [
+          {
+            "count": 109,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 9,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 3,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 137,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 24,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 974,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 9,
+            "kind": "figure",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 1,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P006",
+        "inspection_wall_seconds": 1.0211141650000002,
+        "overlap_edges": 0,
+        "pages": 45,
+        "source_sha256": "377d629686f957bdc4f73d4d6d5b9f6634a1ad3c0171a4292aed28cf48f12c58"
+      },
+      {
+        "counts": [
+          {
+            "count": 37,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE"
+          },
+          {
+            "count": 15,
+            "kind": "caption",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 13,
+            "kind": "equation",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 31,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 4,
+            "kind": "section",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 81,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK"
+          },
+          {
+            "count": 7,
+            "kind": "figure",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 3,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION"
+          },
+          {
+            "count": 5,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION"
+          }
+        ],
+        "id": "P007",
+        "inspection_wall_seconds": 0.3787478239999871,
+        "overlap_edges": 0,
+        "pages": 8,
+        "source_sha256": "222182c64b3bda5861ee72c4c1e592863d688dbbf948683470d55aeeb8bf01b4"
+      }
+    ],
+    "plan_sha256": "aed31d100cecf3934adc8093cd38f33724828c6275e418391506a2564978c1e6",
+    "reaction_trace": [
+      {
+        "bbox": [
+          264.1621508629494,
+          173.3065903788865,
+          399.5617635888991,
+          183.942467275292
+        ],
+        "candidate_id": "P002-prototype-1",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1621508629494,
+          204.30142951734138,
+          418.4399773092831,
+          215.64522174873738
+        ],
+        "candidate_id": "P002-prototype-2",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1622007282731,
+          215.1700800115412,
+          464.1926584680096,
+          226.5138722429372
+        ],
+        "candidate_id": "P002-prototype-3",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1622505935968,
+          226.03880757033224,
+          402.7407029095818,
+          237.38259980172822
+        ],
+        "candidate_id": "P002-prototype-4",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1622505935968,
+          236.90614796648123,
+          448.4933092703227,
+          248.2499401978772
+        ],
+        "candidate_id": "P002-prototype-5",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1736697527318,
+          247.77479846068104,
+          403.44168469796773,
+          259.118590692077
+        ],
+        "candidate_id": "P002-prototype-6",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1736697527318,
+          258.64344895488085,
+          449.1942661260468,
+          269.98724118627683
+        ],
+        "candidate_id": "P002-prototype-7",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1737694833793,
+          324.0960246384746,
+          389.35682508680554,
+          334.8134358723958
+        ],
+        "candidate_id": "P002-prototype-8",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1737694833793,
+          377.2474732061829,
+          425.788181279999,
+          388.6727997750947
+        ],
+        "candidate_id": "P002-prototype-9",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          264.1737694833793,
+          388.25626565952496,
+          410.0888320823121,
+          399.68035919497714
+        ],
+        "candidate_id": "P002-prototype-10",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 0
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 1
+          },
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          295.8695405448963,
+          409.6938624526515,
+          367.1933841082006,
+          422.94538863981614
+        ],
+        "candidate_id": "P002-prototype-11",
+        "regions": [
+          {
+            "candidate_coverage": 1,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      },
+      {
+        "bbox": [
+          295.8694408142489,
+          420.9868305861348,
+          412.945890738294,
+          434.239589806759
+        ],
+        "candidate_id": "P002-prototype-12",
+        "regions": [
+          {
+            "candidate_coverage": 0.8025376592942361,
+            "geometry_kind": "text_grid",
+            "kind": "unknown",
+            "reason": "no_caption_evidence",
+            "region_index": 3
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "raw_region",
+              "index": 6,
+              "iou": 0.0514434131326091,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.0514434131326091
+            },
+            "kind": "figure",
+            "reference_id": "P001-p4-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 50,
+              "iou": 0.6146981720888601,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.6146981720888601
+            },
+            "kind": "equation",
+            "reference_id": "P001-p4-02",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9341300290411166,
+              "geometry_kind": "text",
+              "index": 55,
+              "iou": 0.30759997912729603,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.3144198539266092
+            },
+            "kind": "equation",
+            "reference_id": "P001-p4-03",
+            "typed_best": null
+          }
+        ],
+        "filename": "2612.01003v1.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 4,
+        "paper": "P001",
+        "references": [
+          {
+            "bbox": [
+              104,
+              64,
+              891,
+              446
+            ],
+            "kind": "figure",
+            "label": "2",
+            "object_id": "P001-p4-01"
+          },
+          {
+            "bbox": [
+              132,
+              667,
+              448,
+              700
+            ],
+            "kind": "equation",
+            "label": null,
+            "object_id": "P001-p4-02"
+          },
+          {
+            "bbox": [
+              577,
+              688,
+              920,
+              746
+            ],
+            "kind": "equation",
+            "label": "2",
+            "object_id": "P001-p4-03"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 11,
+              "iou": 0.21906178472129442,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.21906178472129442
+            },
+            "kind": "equation",
+            "reference_id": "P001-p8-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 17,
+              "iou": 0.23244649738876058,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.23244649738876055
+            },
+            "kind": "equation",
+            "reference_id": "P001-p8-02",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 22,
+              "iou": 0.7695381925941325,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.7695381925941325
+            },
+            "kind": "equation",
+            "reference_id": "P001-p8-03",
+            "typed_best": null
+          }
+        ],
+        "filename": "2612.01003v1.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 8,
+        "paper": "P001",
+        "references": [
+          {
+            "bbox": [
+              88,
+              566,
+              490,
+              641
+            ],
+            "kind": "equation",
+            "label": "13*",
+            "object_id": "P001-p8-01"
+          },
+          {
+            "bbox": [
+              530,
+              90,
+              920,
+              173
+            ],
+            "kind": "equation",
+            "label": "14*",
+            "object_id": "P001-p8-02"
+          },
+          {
+            "bbox": [
+              570,
+              543,
+              920,
+              565
+            ],
+            "kind": "equation",
+            "label": "15*",
+            "object_id": "P001-p8-03"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.35571774993410843,
+              "geometry_kind": "text_grid",
+              "index": 0,
+              "iou": 0.17715393788086523,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.26085205925144356
+            },
+            "kind": "figure",
+            "reference_id": "P001-p12-01",
+            "typed_best": null
+          },
+          {
+            "all_best": null,
+            "kind": "figure",
+            "reference_id": "P001-p12-02",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.8931944644605256,
+              "geometry_kind": "text",
+              "index": 37,
+              "iou": 0.2575017617504641,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.2656824688215776
+            },
+            "kind": "equation",
+            "reference_id": "P001-p12-03",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9419835571397529,
+              "geometry_kind": "text",
+              "index": 45,
+              "iou": 0.19477728583083015,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.19714225677346606
+            },
+            "kind": "equation",
+            "reference_id": "P001-p12-04",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 48,
+              "iou": 0.36077265555674837,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.36077265555674837
+            },
+            "kind": "equation",
+            "reference_id": "P001-p12-05",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 48,
+              "iou": 0.36077265555674837,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.36077265555674837
+            }
+          }
+        ],
+        "filename": "2612.01003v1.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 12,
+        "paper": "P001",
+        "references": [
+          {
+            "bbox": [
+              90,
+              70,
+              477,
+              322
+            ],
+            "kind": "figure",
+            "label": "6",
+            "object_id": "P001-p12-01"
+          },
+          {
+            "bbox": [
+              108,
+              465,
+              469,
+              630
+            ],
+            "kind": "figure",
+            "label": "7",
+            "object_id": "P001-p12-02"
+          },
+          {
+            "bbox": [
+              543,
+              90,
+              920,
+              160
+            ],
+            "kind": "equation",
+            "label": "19",
+            "object_id": "P001-p12-03"
+          },
+          {
+            "bbox": [
+              529,
+              422,
+              920,
+              459
+            ],
+            "kind": "equation",
+            "label": "20*",
+            "object_id": "P001-p12-04"
+          },
+          {
+            "bbox": [
+              600,
+              691,
+              920,
+              731
+            ],
+            "kind": "equation",
+            "label": "21",
+            "object_id": "P001-p12-05"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 1,
+              "iou": 0.751932955483523,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.751932955483523
+            },
+            "kind": "table",
+            "reference_id": "P002-p6-01",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 2,
+              "iou": 0.3850991371509579,
+              "kind": "table",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.3850991371509579
+            }
+          }
+        ],
+        "filename": "2305.03674.pdf",
+        "observations": [
+          {
+            "bbox": [
+              82.35294366973677,
+              38.71075793950244,
+              917.6476173151552,
+              51.28979923749211
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 0,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              0
+            ],
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              82.35298106872958,
+              64.13653884271179,
+              917.5985498366013,
+              98.10007461393722
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 1,
+            "kind": "caption",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              1
+            ],
+            "reason": "explicit_caption_anchor"
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              115.788363447093,
+              771.2215348785999,
+              127.84036000569661
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 2,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              2
+            ],
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              134.079229952109,
+              805.3692088407629,
+              434.239589806759
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 3,
+            "kind": "unknown",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              3
+            ],
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              101.3445137372983,
+              458.78905479354086,
+              917.7466498480903,
+              822.6734508167614
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 4,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              4
+            ],
+            "reason": "prose_like_block"
+          },
+          {
+            "bbox": [
+              82.35263201146344,
+              851.0590370255287,
+              917.7295959073733,
+              940.1747578322286
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text",
+            "geometry_status": "VALID",
+            "index": 5,
+            "kind": "paragraph",
+            "layer": "RAW_BLOCK",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [
+              5
+            ],
+            "reason": "prose_like_block"
+          },
+          {
+            "bbox": [
+              82.35294366973677,
+              38.71075793950244,
+              917.7466498480903,
+              822.6734508167614
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text_group",
+            "geometry_status": "VALID",
+            "index": 0,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE",
+            "parent_region_ordinal": 0,
+            "raw_ordinals": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "reason": "physical_geometry_only"
+          },
+          {
+            "bbox": [
+              82.35263201146344,
+              851.0590370255287,
+              917.7295959073733,
+              940.1747578322286
+            ],
+            "caption_options": [],
+            "fragment_rows": [],
+            "geometry_kind": "text_group",
+            "geometry_status": "VALID",
+            "index": 1,
+            "kind": "unknown",
+            "layer": "PHYSICAL_CANDIDATE",
+            "parent_region_ordinal": 1,
+            "raw_ordinals": [
+              5
+            ],
+            "reason": "physical_geometry_only"
+          },
+          {
+            "bbox": [
+              264.1621009976256,
+              144.02820124770656,
+              529.213200986775,
+              399.68035919497714
+            ],
+            "caption_options": [],
+            "fragment_rows": [
+              [
+                [
+                  3,
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  7,
+                  0
+                ],
+                [
+                  3,
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  12,
+                  0
+                ],
+                [
+                  3,
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  17,
+                  0
+                ],
+                [
+                  3,
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  22,
+                  0
+                ],
+                [
+                  3,
+                  23,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  28,
+                  0
+                ],
+                [
+                  3,
+                  29,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  33,
+                  0
+                ],
+                [
+                  3,
+                  34,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  38,
+                  0
+                ],
+                [
+                  3,
+                  39,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  43,
+                  0
+                ],
+                [
+                  3,
+                  44,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  48,
+                  0
+                ],
+                [
+                  3,
+                  49,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  53,
+                  0
+                ],
+                [
+                  3,
+                  54,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  58,
+                  0
+                ],
+                [
+                  3,
+                  59,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  64,
+                  0
+                ],
+                [
+                  3,
+                  66,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  70,
+                  0
+                ],
+                [
+                  3,
+                  72,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  76,
+                  0
+                ],
+                [
+                  3,
+                  77,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  81,
+                  0
+                ],
+                [
+                  3,
+                  82,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  87,
+                  0
+                ],
+                [
+                  3,
+                  88,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  92,
+                  0
+                ],
+                [
+                  3,
+                  93,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  98,
+                  0
+                ],
+                [
+                  3,
+                  99,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  103,
+                  0
+                ],
+                [
+                  3,
+                  104,
+                  0
+                ]
+              ]
+            ],
+            "geometry_kind": "text_grid",
+            "geometry_status": "VALID",
+            "index": 0,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [],
+            "reason": "no_caption_evidence"
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              144.02820124770656,
+              787.0045082241882,
+              399.68035919497714
+            ],
+            "caption_options": [],
+            "fragment_rows": [
+              [
+                [
+                  3,
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0
+                ],
+                [
+                  3,
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  5,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  6,
+                  0
+                ],
+                [
+                  3,
+                  7,
+                  0
+                ],
+                [
+                  3,
+                  8,
+                  0
+                ],
+                [
+                  3,
+                  9,
+                  0
+                ],
+                [
+                  3,
+                  10,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  11,
+                  0
+                ],
+                [
+                  3,
+                  12,
+                  0
+                ],
+                [
+                  3,
+                  13,
+                  0
+                ],
+                [
+                  3,
+                  14,
+                  0
+                ],
+                [
+                  3,
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  16,
+                  0
+                ],
+                [
+                  3,
+                  17,
+                  0
+                ],
+                [
+                  3,
+                  18,
+                  0
+                ],
+                [
+                  3,
+                  19,
+                  0
+                ],
+                [
+                  3,
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  21,
+                  0
+                ],
+                [
+                  3,
+                  22,
+                  0
+                ],
+                [
+                  3,
+                  23,
+                  0
+                ],
+                [
+                  3,
+                  24,
+                  0
+                ],
+                [
+                  3,
+                  25,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  27,
+                  0
+                ],
+                [
+                  3,
+                  28,
+                  0
+                ],
+                [
+                  3,
+                  29,
+                  0
+                ],
+                [
+                  3,
+                  30,
+                  0
+                ],
+                [
+                  3,
+                  31,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  32,
+                  0
+                ],
+                [
+                  3,
+                  33,
+                  0
+                ],
+                [
+                  3,
+                  34,
+                  0
+                ],
+                [
+                  3,
+                  35,
+                  0
+                ],
+                [
+                  3,
+                  36,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  37,
+                  0
+                ],
+                [
+                  3,
+                  38,
+                  0
+                ],
+                [
+                  3,
+                  39,
+                  0
+                ],
+                [
+                  3,
+                  40,
+                  0
+                ],
+                [
+                  3,
+                  41,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  42,
+                  0
+                ],
+                [
+                  3,
+                  43,
+                  0
+                ],
+                [
+                  3,
+                  44,
+                  0
+                ],
+                [
+                  3,
+                  45,
+                  0
+                ],
+                [
+                  3,
+                  46,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  47,
+                  0
+                ],
+                [
+                  3,
+                  48,
+                  0
+                ],
+                [
+                  3,
+                  49,
+                  0
+                ],
+                [
+                  3,
+                  50,
+                  0
+                ],
+                [
+                  3,
+                  51,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  52,
+                  0
+                ],
+                [
+                  3,
+                  53,
+                  0
+                ],
+                [
+                  3,
+                  54,
+                  0
+                ],
+                [
+                  3,
+                  55,
+                  0
+                ],
+                [
+                  3,
+                  56,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  57,
+                  0
+                ],
+                [
+                  3,
+                  58,
+                  0
+                ],
+                [
+                  3,
+                  59,
+                  0
+                ],
+                [
+                  3,
+                  60,
+                  0
+                ],
+                [
+                  3,
+                  61,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  63,
+                  0
+                ],
+                [
+                  3,
+                  64,
+                  0
+                ],
+                [
+                  3,
+                  66,
+                  0
+                ],
+                [
+                  3,
+                  67,
+                  0
+                ],
+                [
+                  3,
+                  68,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  69,
+                  0
+                ],
+                [
+                  3,
+                  70,
+                  0
+                ],
+                [
+                  3,
+                  72,
+                  0
+                ],
+                [
+                  3,
+                  73,
+                  0
+                ],
+                [
+                  3,
+                  74,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  75,
+                  0
+                ],
+                [
+                  3,
+                  76,
+                  0
+                ],
+                [
+                  3,
+                  77,
+                  0
+                ],
+                [
+                  3,
+                  78,
+                  0
+                ],
+                [
+                  3,
+                  79,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  80,
+                  0
+                ],
+                [
+                  3,
+                  81,
+                  0
+                ],
+                [
+                  3,
+                  82,
+                  0
+                ],
+                [
+                  3,
+                  83,
+                  0
+                ],
+                [
+                  3,
+                  84,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  86,
+                  0
+                ],
+                [
+                  3,
+                  87,
+                  0
+                ],
+                [
+                  3,
+                  88,
+                  0
+                ],
+                [
+                  3,
+                  89,
+                  0
+                ],
+                [
+                  3,
+                  90,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  91,
+                  0
+                ],
+                [
+                  3,
+                  92,
+                  0
+                ],
+                [
+                  3,
+                  93,
+                  0
+                ],
+                [
+                  3,
+                  94,
+                  0
+                ],
+                [
+                  3,
+                  95,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  97,
+                  0
+                ],
+                [
+                  3,
+                  98,
+                  0
+                ],
+                [
+                  3,
+                  99,
+                  0
+                ],
+                [
+                  3,
+                  100,
+                  0
+                ],
+                [
+                  3,
+                  101,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  102,
+                  0
+                ],
+                [
+                  3,
+                  103,
+                  0
+                ],
+                [
+                  3,
+                  104,
+                  0
+                ],
+                [
+                  3,
+                  105,
+                  0
+                ],
+                [
+                  3,
+                  106,
+                  0
+                ]
+              ]
+            ],
+            "geometry_kind": "text_grid",
+            "geometry_status": "VALID",
+            "index": 1,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [],
+            "reason": "no_caption_evidence"
+          },
+          {
+            "bbox": [
+              483.7310392093035,
+              115.788363447093,
+              728.7406173406863,
+              432.33062281753075
+            ],
+            "caption_options": [
+              1
+            ],
+            "fragment_rows": [
+              [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  2,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  3,
+                  0
+                ],
+                [
+                  3,
+                  4,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  8,
+                  0
+                ],
+                [
+                  3,
+                  9,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  13,
+                  0
+                ],
+                [
+                  3,
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  18,
+                  0
+                ],
+                [
+                  3,
+                  19,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  23,
+                  0
+                ],
+                [
+                  3,
+                  24,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  29,
+                  0
+                ],
+                [
+                  3,
+                  30,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  34,
+                  0
+                ],
+                [
+                  3,
+                  35,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  39,
+                  0
+                ],
+                [
+                  3,
+                  40,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  44,
+                  0
+                ],
+                [
+                  3,
+                  45,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  49,
+                  0
+                ],
+                [
+                  3,
+                  50,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  54,
+                  0
+                ],
+                [
+                  3,
+                  55,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  59,
+                  0
+                ],
+                [
+                  3,
+                  60,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  66,
+                  0
+                ],
+                [
+                  3,
+                  67,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  72,
+                  0
+                ],
+                [
+                  3,
+                  73,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  77,
+                  0
+                ],
+                [
+                  3,
+                  78,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  82,
+                  0
+                ],
+                [
+                  3,
+                  83,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  88,
+                  0
+                ],
+                [
+                  3,
+                  89,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  93,
+                  0
+                ],
+                [
+                  3,
+                  94,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  99,
+                  0
+                ],
+                [
+                  3,
+                  100,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  104,
+                  0
+                ],
+                [
+                  3,
+                  105,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  111,
+                  0
+                ],
+                [
+                  3,
+                  112,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  117,
+                  0
+                ],
+                [
+                  3,
+                  118,
+                  0
+                ]
+              ]
+            ],
+            "geometry_kind": "text_grid",
+            "geometry_status": "VALID",
+            "index": 2,
+            "kind": "table",
+            "layer": "SEMANTIC_REGION",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [],
+            "reason": "unique_caption_adjacency"
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              144.02820124770656,
+              464.1926584680096,
+              431.62266895024464
+            ],
+            "caption_options": [],
+            "fragment_rows": [
+              [
+                [
+                  3,
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  2,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  6,
+                  0
+                ],
+                [
+                  3,
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  11,
+                  0
+                ],
+                [
+                  3,
+                  12,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  16,
+                  0
+                ],
+                [
+                  3,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  21,
+                  0
+                ],
+                [
+                  3,
+                  22,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  27,
+                  0
+                ],
+                [
+                  3,
+                  28,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  32,
+                  0
+                ],
+                [
+                  3,
+                  33,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  37,
+                  0
+                ],
+                [
+                  3,
+                  38,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  42,
+                  0
+                ],
+                [
+                  3,
+                  43,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  47,
+                  0
+                ],
+                [
+                  3,
+                  48,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  52,
+                  0
+                ],
+                [
+                  3,
+                  53,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  57,
+                  0
+                ],
+                [
+                  3,
+                  58,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  63,
+                  0
+                ],
+                [
+                  3,
+                  64,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  69,
+                  0
+                ],
+                [
+                  3,
+                  70,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  75,
+                  0
+                ],
+                [
+                  3,
+                  76,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  80,
+                  0
+                ],
+                [
+                  3,
+                  81,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  86,
+                  0
+                ],
+                [
+                  3,
+                  87,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  91,
+                  0
+                ],
+                [
+                  3,
+                  92,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  97,
+                  0
+                ],
+                [
+                  3,
+                  98,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  102,
+                  0
+                ],
+                [
+                  3,
+                  103,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  108,
+                  0
+                ],
+                [
+                  3,
+                  109,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  114,
+                  0
+                ],
+                [
+                  3,
+                  115,
+                  0
+                ]
+              ]
+            ],
+            "geometry_kind": "text_grid",
+            "geometry_status": "VALID",
+            "index": 3,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [],
+            "reason": "no_caption_evidence"
+          },
+          {
+            "bbox": [
+              680.9046128216912,
+              144.02820124770656,
+              805.3692088407629,
+              431.62266895024464
+            ],
+            "caption_options": [],
+            "fragment_rows": [
+              [
+                [
+                  3,
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  5,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  9,
+                  0
+                ],
+                [
+                  3,
+                  10,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  14,
+                  0
+                ],
+                [
+                  3,
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  19,
+                  0
+                ],
+                [
+                  3,
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  24,
+                  0
+                ],
+                [
+                  3,
+                  25,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  30,
+                  0
+                ],
+                [
+                  3,
+                  31,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  35,
+                  0
+                ],
+                [
+                  3,
+                  36,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  40,
+                  0
+                ],
+                [
+                  3,
+                  41,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  45,
+                  0
+                ],
+                [
+                  3,
+                  46,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  50,
+                  0
+                ],
+                [
+                  3,
+                  51,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  55,
+                  0
+                ],
+                [
+                  3,
+                  56,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  60,
+                  0
+                ],
+                [
+                  3,
+                  61,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  67,
+                  0
+                ],
+                [
+                  3,
+                  68,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  73,
+                  0
+                ],
+                [
+                  3,
+                  74,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  78,
+                  0
+                ],
+                [
+                  3,
+                  79,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  83,
+                  0
+                ],
+                [
+                  3,
+                  84,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  89,
+                  0
+                ],
+                [
+                  3,
+                  90,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  94,
+                  0
+                ],
+                [
+                  3,
+                  95,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  100,
+                  0
+                ],
+                [
+                  3,
+                  101,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  105,
+                  0
+                ],
+                [
+                  3,
+                  106,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  112,
+                  0
+                ],
+                [
+                  3,
+                  113,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  118,
+                  0
+                ],
+                [
+                  3,
+                  119,
+                  0
+                ]
+              ]
+            ],
+            "geometry_kind": "text_grid",
+            "geometry_status": "VALID",
+            "index": 4,
+            "kind": "unknown",
+            "layer": "SEMANTIC_REGION",
+            "parent_region_ordinal": null,
+            "raw_ordinals": [],
+            "reason": "no_caption_evidence"
+          }
+        ],
+        "overlaps": [
+          {
+            "area": 32843.9723319232,
+            "left_index": 0,
+            "right_index": 1
+          },
+          {
+            "area": 5635.950437770225,
+            "left_index": 0,
+            "right_index": 2
+          },
+          {
+            "area": 24786.911261131987,
+            "left_index": 0,
+            "right_index": 3
+          },
+          {
+            "area": 30360.514653712977,
+            "left_index": 1,
+            "right_index": 2
+          },
+          {
+            "area": 33398.88575047813,
+            "left_index": 1,
+            "right_index": 3
+          },
+          {
+            "area": 13147.434699053178,
+            "left_index": 1,
+            "right_index": 4
+          },
+          {
+            "area": 6668.252392882481,
+            "left_index": 2,
+            "right_index": 4
+          }
+        ],
+        "page": 6,
+        "paper": "P002",
+        "references": [
+          {
+            "bbox": [
+              193,
+              110,
+              807,
+              438
+            ],
+            "kind": "table",
+            "label": "1",
+            "object_id": "P002-p6-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": null,
+            "kind": "figure",
+            "reference_id": "P002-p11-01",
+            "typed_best": null
+          },
+          {
+            "all_best": null,
+            "kind": "figure",
+            "reference_id": "P002-p11-02",
+            "typed_best": null
+          }
+        ],
+        "filename": "2305.03674.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 11,
+        "paper": "P002",
+        "references": [
+          {
+            "bbox": [
+              103,
+              362,
+              868,
+              575
+            ],
+            "kind": "figure",
+            "label": "5",
+            "object_id": "P002-p11-01"
+          },
+          {
+            "bbox": [
+              328,
+              665,
+              650,
+              857
+            ],
+            "kind": "figure",
+            "label": "6",
+            "object_id": "P002-p11-02"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": null,
+            "kind": "figure",
+            "reference_id": "P002-p17-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 0,
+              "iou": 0.08249668117289827,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.08249668117289827
+            },
+            "kind": "figure",
+            "reference_id": "P002-p17-02",
+            "typed_best": null
+          }
+        ],
+        "filename": "2305.03674.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 17,
+        "paper": "P002",
+        "references": [
+          {
+            "bbox": [
+              299,
+              74,
+              664,
+              291
+            ],
+            "kind": "figure",
+            "label": "15",
+            "object_id": "P002-p17-01"
+          },
+          {
+            "bbox": [
+              134,
+              362,
+              835,
+              615
+            ],
+            "kind": "figure",
+            "label": "16",
+            "object_id": "P002-p17-02"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.7133040966488476,
+              "geometry_kind": "text",
+              "index": 2,
+              "iou": 0.602664189587856,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.7953094321799814
+            },
+            "kind": "equation",
+            "reference_id": "P003-p8-01",
+            "typed_best": {
+              "candidate_coverage": 0.7133040966488476,
+              "geometry_kind": "text",
+              "index": 2,
+              "iou": 0.602664189587856,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.7953094321799814
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.6745667894233219,
+              "geometry_kind": "text",
+              "index": 6,
+              "iou": 0.5879440028205045,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.8207422231152751
+            },
+            "kind": "equation",
+            "reference_id": "P003-p8-02",
+            "typed_best": null
+          }
+        ],
+        "filename": "1211.5246v2.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 8,
+        "paper": "P003",
+        "references": [
+          {
+            "bbox": [
+              358,
+              155,
+              880,
+              178
+            ],
+            "kind": "equation",
+            "label": "4",
+            "object_id": "P003-p8-01"
+          },
+          {
+            "bbox": [
+              448,
+              291,
+              880,
+              312
+            ],
+            "kind": "equation",
+            "label": "5",
+            "object_id": "P003-p8-02"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [],
+        "filename": "1211.5246v2.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 16,
+        "paper": "P003",
+        "references": []
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": null,
+            "kind": "figure",
+            "reference_id": "P003-p24-01",
+            "typed_best": null
+          }
+        ],
+        "filename": "1211.5246v2.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 24,
+        "paper": "P003",
+        "references": [
+          {
+            "bbox": [
+              114,
+              103,
+              844,
+              501
+            ],
+            "kind": "figure",
+            "label": "5",
+            "object_id": "P003-p24-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 10,
+              "iou": 0.26832982128034943,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.26832982128034943
+            },
+            "kind": "equation",
+            "reference_id": "P004-p8-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 13,
+              "iou": 0.4984804316107589,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.4984804316107589
+            },
+            "kind": "equation",
+            "reference_id": "P004-p8-02",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 16,
+              "iou": 0.2886354677948416,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.2886354677948416
+            },
+            "kind": "equation",
+            "reference_id": "P004-p8-03",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 27,
+              "iou": 0.21758043447951797,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.21758043447951797
+            },
+            "kind": "equation",
+            "reference_id": "P004-p8-04",
+            "typed_best": null
+          }
+        ],
+        "filename": "2210.16608.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 8,
+        "paper": "P004",
+        "references": [
+          {
+            "bbox": [
+              234,
+              224,
+              846,
+              267
+            ],
+            "kind": "equation",
+            "label": "7",
+            "object_id": "P004-p8-01"
+          },
+          {
+            "bbox": [
+              234,
+              373,
+              847,
+              416
+            ],
+            "kind": "equation",
+            "label": "8",
+            "object_id": "P004-p8-02"
+          },
+          {
+            "bbox": [
+              233,
+              726,
+              847,
+              767
+            ],
+            "kind": "equation",
+            "label": "9",
+            "object_id": "P004-p8-03"
+          },
+          {
+            "bbox": [
+              233,
+              768,
+              847,
+              811
+            ],
+            "kind": "equation",
+            "label": "10",
+            "object_id": "P004-p8-04"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9812561784431985,
+              "geometry_kind": "raw_region",
+              "index": 1,
+              "iou": 0.4382605694450444,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.44196048298034163
+            },
+            "kind": "figure",
+            "reference_id": "P004-p16-01",
+            "typed_best": null
+          }
+        ],
+        "filename": "2210.16608.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 16,
+        "paper": "P004",
+        "references": [
+          {
+            "bbox": [
+              136,
+              435,
+              831,
+              640
+            ],
+            "kind": "figure",
+            "label": "4",
+            "object_id": "P004-p16-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [],
+        "filename": "2210.16608.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 24,
+        "paper": "P004",
+        "references": []
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9799163733411848,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9760998807082454,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9960257815572479
+            },
+            "kind": "figure",
+            "reference_id": "P005-p5-01",
+            "typed_best": {
+              "candidate_coverage": 0.9799163733411848,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9760998807082454,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9960257815572479
+            }
+          }
+        ],
+        "filename": "1604.08753.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 5,
+        "paper": "P005",
+        "references": [
+          {
+            "bbox": [
+              102,
+              350,
+              693,
+              655
+            ],
+            "kind": "figure",
+            "label": "3",
+            "object_id": "P005-p5-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9553402236047669,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9553402236047669,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            },
+            "kind": "figure",
+            "reference_id": "P005-p9-01",
+            "typed_best": {
+              "candidate_coverage": 0.9553402236047669,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9553402236047669,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9407280489831783,
+              "geometry_kind": "text",
+              "index": 22,
+              "iou": 0.8666637071178269,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.916721677979165
+            },
+            "kind": "equation",
+            "reference_id": "P005-p9-02",
+            "typed_best": null
+          }
+        ],
+        "filename": "1604.08753.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 9,
+        "paper": "P005",
+        "references": [
+          {
+            "bbox": [
+              101,
+              329,
+              888,
+              547
+            ],
+            "kind": "figure",
+            "label": "10",
+            "object_id": "P005-p9-01"
+          },
+          {
+            "bbox": [
+              424,
+              741,
+              565,
+              753
+            ],
+            "kind": "equation",
+            "label": null,
+            "object_id": "P005-p9-02"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [],
+        "filename": "1604.08753.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 13,
+        "paper": "P005",
+        "references": []
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.985598030681962,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9846434361965141,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9990173177294208
+            },
+            "kind": "figure",
+            "reference_id": "P006-p12-01",
+            "typed_best": {
+              "candidate_coverage": 0.985598030681962,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9846434361965141,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9990173177294208
+            }
+          }
+        ],
+        "filename": "2401.06057.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 12,
+        "paper": "P006",
+        "references": [
+          {
+            "bbox": [
+              121,
+              302,
+              880,
+              723
+            ],
+            "kind": "figure",
+            "label": "2",
+            "object_id": "P006-p12-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9494357383797131,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9486361630301875,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9991130303328718
+            },
+            "kind": "figure",
+            "reference_id": "P006-p23-01",
+            "typed_best": {
+              "candidate_coverage": 0.9494357383797131,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.9486361630301875,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9991130303328718
+            }
+          }
+        ],
+        "filename": "2401.06057.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 23,
+        "paper": "P006",
+        "references": [
+          {
+            "bbox": [
+              119,
+              92,
+              889,
+              564
+            ],
+            "kind": "figure",
+            "label": "5",
+            "object_id": "P006-p23-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "PARTIAL",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9286449478788563,
+              "geometry_kind": "text",
+              "index": 12,
+              "iou": 0.8678964958798414,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.9299096340519234
+            },
+            "kind": "equation",
+            "reference_id": "P006-p34-01",
+            "typed_best": {
+              "candidate_coverage": 0.9286449478788563,
+              "geometry_kind": "text",
+              "index": 12,
+              "iou": 0.8678964958798414,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.9299096340519234
+            }
+          }
+        ],
+        "filename": "2401.06057.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 34,
+        "paper": "P006",
+        "references": [
+          {
+            "bbox": [
+              258,
+              486,
+              886,
+              509
+            ],
+            "kind": "equation",
+            "label": "20",
+            "object_id": "P006-p34-01"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.9974367221402246,
+              "geometry_kind": "text",
+              "index": 3,
+              "iou": 0.9248330633077212,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.927036347115705
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 8,
+              "iou": 0.5231471561935377,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5231471561935377
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-02",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 8,
+              "iou": 0.5231471561935377,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5231471561935377
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9724971230366671,
+              "geometry_kind": "text",
+              "index": 10,
+              "iou": 0.5803288307304822,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5900121647670479
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-03",
+            "typed_best": {
+              "candidate_coverage": 0.9724971230366671,
+              "geometry_kind": "text",
+              "index": 10,
+              "iou": 0.5803288307304822,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5900121647670479
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 11,
+              "iou": 0.7392470117154082,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.7392470117154082
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-04",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 11,
+              "iou": 0.7392470117154082,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.7392470117154082
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 12,
+              "iou": 0.6685744830637511,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.6685744830637511
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-05",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 12,
+              "iou": 0.6685744830637511,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.6685744830637511
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 14,
+              "iou": 0.6991533092114509,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.6991533092114509
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-06",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 14,
+              "iou": 0.6991533092114509,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.6991533092114509
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 16,
+              "iou": 0.5095497970953657,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5095497970953659
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-07",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 16,
+              "iou": 0.5095497970953657,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5095497970953659
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 18,
+              "iou": 0.5372950390204735,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5372950390204734
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-08",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 18,
+              "iou": 0.5372950390204735,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5372950390204734
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 25,
+              "iou": 0.36829818680040244,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.36829818680040244
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-09",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 28,
+              "iou": 0.4116007936081356,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.4116007936081356
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-10",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9749869831701998,
+              "geometry_kind": "text",
+              "index": 30,
+              "iou": 0.9382384391688785,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.9613790671901472
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-11",
+            "typed_best": {
+              "candidate_coverage": 0.9749869831701998,
+              "geometry_kind": "text",
+              "index": 30,
+              "iou": 0.9382384391688785,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.9613790671901472
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.9972341816937795,
+              "geometry_kind": "text",
+              "index": 31,
+              "iou": 0.4705277607196544,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.47114260355925436
+            },
+            "kind": "equation",
+            "reference_id": "P007-p2-12",
+            "typed_best": null
+          }
+        ],
+        "filename": "2101.09299.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 2,
+        "paper": "P007",
+        "references": [
+          {
+            "bbox": [
+              133,
+              742,
+              492,
+              788
+            ],
+            "kind": "equation",
+            "label": "1",
+            "object_id": "P007-p2-01"
+          },
+          {
+            "bbox": [
+              194,
+              918,
+              492,
+              953
+            ],
+            "kind": "equation",
+            "label": "2a",
+            "object_id": "P007-p2-02"
+          },
+          {
+            "bbox": [
+              596,
+              63,
+              924,
+              95
+            ],
+            "kind": "equation",
+            "label": "2b",
+            "object_id": "P007-p2-03"
+          },
+          {
+            "bbox": [
+              657,
+              105,
+              924,
+              122
+            ],
+            "kind": "equation",
+            "label": "2c",
+            "object_id": "P007-p2-04"
+          },
+          {
+            "bbox": [
+              642,
+              134,
+              924,
+              153
+            ],
+            "kind": "equation",
+            "label": "2d",
+            "object_id": "P007-p2-05"
+          },
+          {
+            "bbox": [
+              600,
+              220,
+              924,
+              239
+            ],
+            "kind": "equation",
+            "label": "3a",
+            "object_id": "P007-p2-06"
+          },
+          {
+            "bbox": [
+              600,
+              249,
+              924,
+              283
+            ],
+            "kind": "equation",
+            "label": "3b",
+            "object_id": "P007-p2-07"
+          },
+          {
+            "bbox": [
+              524,
+              294,
+              924,
+              328
+            ],
+            "kind": "equation",
+            "label": "3c",
+            "object_id": "P007-p2-08"
+          },
+          {
+            "bbox": [
+              612,
+              603,
+              924,
+              650
+            ],
+            "kind": "equation",
+            "label": "4a",
+            "object_id": "P007-p2-09"
+          },
+          {
+            "bbox": [
+              593,
+              662,
+              924,
+              705
+            ],
+            "kind": "equation",
+            "label": "4b",
+            "object_id": "P007-p2-10"
+          },
+          {
+            "bbox": [
+              508,
+              878,
+              924,
+              897
+            ],
+            "kind": "equation",
+            "label": "5",
+            "object_id": "P007-p2-11"
+          },
+          {
+            "bbox": [
+              520,
+              900,
+              951,
+              948
+            ],
+            "kind": "equation",
+            "label": "6",
+            "object_id": "P007-p2-12"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.771218059738704,
+              "geometry_kind": "raw_region",
+              "index": 1,
+              "iou": 0.7712180597387039,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            },
+            "kind": "figure",
+            "reference_id": "P007-p4-01",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.759134073296516,
+              "geometry_kind": "raw_region",
+              "index": 2,
+              "iou": 0.7591340732965162,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            },
+            "kind": "figure",
+            "reference_id": "P007-p4-02",
+            "typed_best": {
+              "candidate_coverage": 0.759134073296516,
+              "geometry_kind": "raw_region",
+              "index": 2,
+              "iou": 0.7591340732965162,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.767545531172378,
+              "geometry_kind": "raw_region",
+              "index": 3,
+              "iou": 0.767545531172378,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            },
+            "kind": "figure",
+            "reference_id": "P007-p4-03",
+            "typed_best": {
+              "candidate_coverage": 0.767545531172378,
+              "geometry_kind": "raw_region",
+              "index": 3,
+              "iou": 0.767545531172378,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.822019026504414,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.8175167059004169,
+              "kind": "unknown",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9933448483671312
+            },
+            "kind": "figure",
+            "reference_id": "P007-p4-04",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 4,
+              "iou": 0.898428182786296,
+              "kind": "table",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.898428182786296
+            },
+            "kind": "table",
+            "reference_id": "P007-p4-05",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 4,
+              "iou": 0.898428182786296,
+              "kind": "table",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.898428182786296
+            }
+          }
+        ],
+        "filename": "2101.09299.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 4,
+        "paper": "P007",
+        "references": [
+          {
+            "bbox": [
+              90,
+              104,
+              455,
+              314
+            ],
+            "kind": "figure",
+            "label": "1",
+            "object_id": "P007-p4-01"
+          },
+          {
+            "bbox": [
+              94,
+              396,
+              455,
+              605
+            ],
+            "kind": "figure",
+            "label": "2",
+            "object_id": "P007-p4-02"
+          },
+          {
+            "bbox": [
+              90,
+              687,
+              455,
+              896
+            ],
+            "kind": "figure",
+            "label": "3",
+            "object_id": "P007-p4-03"
+          },
+          {
+            "bbox": [
+              523,
+              91,
+              878,
+              272
+            ],
+            "kind": "figure",
+            "label": "4",
+            "object_id": "P007-p4-04"
+          },
+          {
+            "bbox": [
+              578,
+              650,
+              846,
+              812
+            ],
+            "kind": "table",
+            "label": "I",
+            "object_id": "P007-p4-05"
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "equation": "COMPLETE",
+          "figure": "COMPLETE",
+          "table": "COMPLETE"
+        },
+        "evaluations": [
+          {
+            "all_best": {
+              "candidate_coverage": 0.8701786289151962,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.8642439964661737,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9921704763161071
+            },
+            "kind": "figure",
+            "reference_id": "P007-p6-01",
+            "typed_best": {
+              "candidate_coverage": 0.8701786289151962,
+              "geometry_kind": "raw_region",
+              "index": 0,
+              "iou": 0.8642439964661737,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.9921704763161071
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 0.8219885916583677,
+              "geometry_kind": "raw_region",
+              "index": 1,
+              "iou": 0.8219885916583677,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            },
+            "kind": "figure",
+            "reference_id": "P007-p6-02",
+            "typed_best": {
+              "candidate_coverage": 0.8219885916583677,
+              "geometry_kind": "raw_region",
+              "index": 1,
+              "iou": 0.8219885916583677,
+              "kind": "figure",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 1
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 2,
+              "iou": 0.8439325739933086,
+              "kind": "table",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.8439325739933087
+            },
+            "kind": "table",
+            "reference_id": "P007-p6-03",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text_grid",
+              "index": 2,
+              "iou": 0.8439325739933086,
+              "kind": "table",
+              "layer": "SEMANTIC_REGION",
+              "reference_coverage": 0.8439325739933087
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 10,
+              "iou": 0.18280367863130526,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.18280367863130526
+            },
+            "kind": "equation",
+            "reference_id": "P007-p6-04",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 14,
+              "iou": 0.71443280288094,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.71443280288094
+            },
+            "kind": "equation",
+            "reference_id": "P007-p6-05",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 14,
+              "iou": 0.71443280288094,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.71443280288094
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 16,
+              "iou": 0.8636423974889389,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.8636423974889388
+            },
+            "kind": "equation",
+            "reference_id": "P007-p6-06",
+            "typed_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 16,
+              "iou": 0.8636423974889389,
+              "kind": "equation",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.8636423974889388
+            }
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 20,
+              "iou": 0.5781191294730217,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.5781191294730217
+            },
+            "kind": "equation",
+            "reference_id": "P007-p6-07",
+            "typed_best": null
+          },
+          {
+            "all_best": {
+              "candidate_coverage": 1,
+              "geometry_kind": "text",
+              "index": 27,
+              "iou": 0.14805772424521488,
+              "kind": "unknown",
+              "layer": "RAW_BLOCK",
+              "reference_coverage": 0.14805772424521488
+            },
+            "kind": "equation",
+            "reference_id": "P007-p6-08",
+            "typed_best": null
+          }
+        ],
+        "filename": "2101.09299.pdf",
+        "observations": [],
+        "overlaps": [],
+        "page": 6,
+        "paper": "P007",
+        "references": [
+          {
+            "bbox": [
+              77,
+              83,
+              461,
+              310
+            ],
+            "kind": "figure",
+            "label": "9",
+            "object_id": "P007-p6-01"
+          },
+          {
+            "bbox": [
+              92,
+              383,
+              460,
+              605
+            ],
+            "kind": "figure",
+            "label": "10",
+            "object_id": "P007-p6-02"
+          },
+          {
+            "bbox": [
+              582,
+              103,
+              844,
+              223
+            ],
+            "kind": "table",
+            "label": "II",
+            "object_id": "P007-p6-03"
+          },
+          {
+            "bbox": [
+              505,
+              399,
+              941,
+              450
+            ],
+            "kind": "equation",
+            "label": "12",
+            "object_id": "P007-p6-04"
+          },
+          {
+            "bbox": [
+              609,
+              485,
+              923,
+              508
+            ],
+            "kind": "equation",
+            "label": "13",
+            "object_id": "P007-p6-05"
+          },
+          {
+            "bbox": [
+              646,
+              540,
+              923,
+              581
+            ],
+            "kind": "equation",
+            "label": "14",
+            "object_id": "P007-p6-06"
+          },
+          {
+            "bbox": [
+              614,
+              612,
+              923,
+              653
+            ],
+            "kind": "equation",
+            "label": "15",
+            "object_id": "P007-p6-07"
+          },
+          {
+            "bbox": [
+              609,
+              700,
+              923,
+              741
+            ],
+            "kind": "equation",
+            "label": "16",
+            "object_id": "P007-p6-08"
+          }
+        ]
+      }
+    ],
+    "scope": "EXPLORATORY_REGION_COVERAGE_NOT_DETECTION_ACCURACY",
+    "summaries": {
+      "equation": {
+        "all_geometry_hits": 18,
+        "any_intersection": 33,
+        "references": 33,
+        "typed_geometry_hits": 12
+      },
+      "figure": {
+        "all_geometry_hits": 10,
+        "any_intersection": 14,
+        "references": 19,
+        "typed_geometry_hits": 8
+      },
+      "table": {
+        "all_geometry_hits": 3,
+        "any_intersection": 3,
+        "references": 3,
+        "typed_geometry_hits": 2
+      }
+    }
+  },
+  "diagnostic_record_note": "CI compact stdout retains all reference evaluations and P002 p6 overlays; full 21-page observations in corpus artifact 16534401127",
+  "counts": {
+    "PHYSICAL_CANDIDATE:unknown": 498,
+    "RAW_BLOCK:caption": 99,
+    "RAW_BLOCK:equation": 36,
+    "RAW_BLOCK:paragraph": 707,
+    "RAW_BLOCK:unknown": 3218,
+    "SEMANTIC_REGION:unknown": 120,
+    "RAW_BLOCK:section": 80,
+    "SEMANTIC_REGION:table": 11,
+    "SEMANTIC_REGION:figure": 32
+  },
+  "inspection_wall_seconds_sum": 5.452842928999978,
+  "gate": {
+    "context_sha256": "956e53beecfeb1ec310ecbf4483939f80f158adb8bcf1869228f15d5ce496bc0",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T14:40:00.6887599Z SHA256 digest of uploaded artifact zip is 39bca33fe81dcc21cc7033ccd3c73ae0b498ea8bb63f1a01f17b7bedfb821f45",
+      "2026-12-11T14:40:01.0616087Z Artifact rev04e05g-evidence.zip successfully finalized. Artifact ID 16534061563",
+      "2026-12-11T14:40:01.0617474Z Artifact rev04e05g-evidence has been successfully uploaded! Final size is 100300 bytes. Artifact ID is 16534061563"
+    ],
+    "corpus": [
+      "2026-12-11T14:40:37.2411844Z SHA256 digest of uploaded artifact zip is ddd4a32ea52560b77ca3cf858ab4d7f5bfb6105d6db3ef06aac376197043dcc5",
+      "2026-12-11T14:40:37.6228213Z Artifact rev04e05g-corpus-report.zip successfully finalized. Artifact ID 16534401127",
+      "2026-12-11T14:40:37.6228860Z Artifact rev04e05g-corpus-report has been successfully uploaded! Final size is 49575 bytes. Artifact ID is 16534401127"
+    ]
+  },
+  "new_tests": 6,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05H region classification and grid/caption association design; source-reviewed fixtures and preserve competing alternatives before promotion"
+}

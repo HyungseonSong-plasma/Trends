@@ -1,0 +1,6943 @@
+{
+  "revision": "REV-04E-05N",
+  "baseline_commit": "3334c5fa05b9d04109ad478a73e4dd5709d580a5",
+  "verified_commit": "29804268e222be2596dba33ec505f1eca53cb750",
+  "frozen_plan_commit": "f1c4745922be0a2254e539ec951289f8b678a1b9",
+  "status": "COMPONENT_REVIEW_SCOPED_PASS_NO_NEW_REFERENCE_RECOVERY",
+  "run_id": 48900576097,
+  "controller": {
+    "bundle_sha256": "74b2a40d06aee169fe0ded75af94afc46059c213e37beb77f283de387bb623a5",
+    "checkout_sha": "29804268e222be2596dba33ec505f1eca53cb750",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 341
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "metrics": {
+      "component_if_replaced": {
+        "fn": 27,
+        "fp": 10,
+        "precision": 0.375,
+        "recall": 0.18181818181818182,
+        "tp": 6
+      },
+      "context_before": {
+        "fn": 31,
+        "fp": 14,
+        "precision": 0.125,
+        "recall": 0.06060606060606061,
+        "tp": 2
+      },
+      "queue_after": {
+        "fn": 20,
+        "fp": 11,
+        "precision": 0.5416666666666666,
+        "recall": 0.3939393939393939,
+        "tp": 13
+      }
+    },
+    "missed_trace": [
+      {
+        "glyph_centers": 44,
+        "label": null,
+        "literal_label_line": false,
+        "math_marker_lines": 2,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 7,
+            "glyph_count": 7,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              47,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              48,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 7,
+            "glyph_count": 7,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              49,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 6,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              50,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 23,
+            "glyph_count": 23,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              50,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 18,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 4,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              134.4771291695389,
+              668.8647800021702,
+              197.54458408729704,
+              691.8402777777778
+            ],
+            "kind": "unknown",
+            "ordinal": 47,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              179.14216035331776,
+              686.0037138967803,
+              197.9955536088133,
+              699.644608931108
+            ],
+            "kind": "unknown",
+            "ordinal": 48,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              206.13235274171518,
+              667.135527639678,
+              263.3374532063802,
+              683.3301890980114
+            ],
+            "kind": "unknown",
+            "ordinal": 49,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              209.05719083898208,
+              672.180484039615,
+              442.4552169500613,
+              699.644608931108
+            ],
+            "kind": "unknown",
+            "ordinal": 50,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          132,
+          667,
+          448,
+          700
+        ],
+        "reference_id": "P001-p4-02"
+      },
+      {
+        "glyph_centers": 64,
+        "label": "2",
+        "literal_label_line": true,
+        "math_marker_lines": 3,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              53,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 14,
+            "glyph_count": 14,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              53,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 12,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              53,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 15,
+            "glyph_count": 15,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              53,
+              3
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 13,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              54,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              54,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              55,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 19,
+            "glyph_count": 19,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              55,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 16,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "2",
+            "line_ref": [
+              55,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 4,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              578.8430606617648,
+              693.2813085690893,
+              857.6118618834253,
+              711.2141618824968
+            ],
+            "kind": "unknown",
+            "ordinal": 53,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              583.7448718501072,
+              710.152597138376,
+              644.2133086958742,
+              738.791109335543
+            ],
+            "kind": "unknown",
+            "ordinal": 54,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              632.0552950591044,
+              724.1613985312106,
+              918.4778749553207,
+              747.5399441189236
+            ],
+            "kind": "unknown",
+            "ordinal": 55,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          577,
+          688,
+          920,
+          746
+        ],
+        "reference_id": "P001-p4-03"
+      },
+      {
+        "glyph_centers": 108,
+        "label": "13*",
+        "literal_label_line": false,
+        "math_marker_lines": 5,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 11,
+            "glyph_count": 11,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              7,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              7,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 10,
+            "glyph_count": 10,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              8,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 21,
+            "glyph_count": 21,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              8,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 18,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 13,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              2
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 15,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              5
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 7,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              6
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              113.27118967093674,
+              568.7526356090199,
+              214.72315071455014,
+              585.5432375512942
+            ],
+            "kind": "unknown",
+            "ordinal": 7,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              214.7238488290824,
+              561.2396471428149,
+              486.82612998812806,
+              585.5435458096591
+            ],
+            "kind": "unknown",
+            "ordinal": 8,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              90.10783675449346,
+              583.966380417949,
+              180.67508273654514,
+              610.8314437095565
+            ],
+            "kind": "unknown",
+            "ordinal": 9,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              160.46076506571052,
+              598.2524602100102,
+              303.21163601345484,
+              621.4678985903962
+            ],
+            "kind": "unknown",
+            "ordinal": 10,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              102.64540030286203,
+              623.7117882930871,
+              488.69677774267257,
+              640.8201660772767
+            ],
+            "kind": "unknown",
+            "ordinal": 11,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          88,
+          566,
+          490,
+          641
+        ],
+        "reference_id": "P001-p8-01"
+      },
+      {
+        "glyph_centers": 104,
+        "label": "14*",
+        "literal_label_line": false,
+        "math_marker_lines": 6,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 8,
+            "glyph_count": 8,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              16,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 6,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 10,
+            "glyph_count": 10,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              5
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 10,
+            "glyph_count": 10,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              6
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 7,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 19,
+            "glyph_count": 19,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 16,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              2
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 17,
+            "glyph_count": 17,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 14,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              535.0979075712316,
+              88.61223856608073,
+              605.1691092696844,
+              111.58775560783617
+            ],
+            "kind": "unknown",
+            "ordinal": 16,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              594.4182950686785,
+              94.87855314004301,
+              901.3619017756843,
+              119.39215419268368
+            ],
+            "kind": "unknown",
+            "ordinal": 17,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              550.5228977577359,
+              122.6323734630238,
+              825.5099128274356,
+              137.26205536813447
+            ],
+            "kind": "unknown",
+            "ordinal": 18,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              544.1438263537837,
+              141.2125597096453,
+              733.2054586971508,
+              165.14595108802874
+            ],
+            "kind": "unknown",
+            "ordinal": 19,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              650.9166543000664,
+              148.55227807555536,
+              918.4566323274101,
+              173.77471923828125
+            ],
+            "kind": "unknown",
+            "ordinal": 20,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          530,
+          90,
+          920,
+          173
+        ],
+        "reference_id": "P001-p8-02"
+      },
+      {
+        "glyph_centers": 38,
+        "label": "15*",
+        "literal_label_line": false,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 29,
+            "glyph_count": 29,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              2
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 25,
+            "nonfunction_word_count": 3
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              572.1340802759906,
+              545.265814270636,
+              918.4566323274101,
+              562.3754250882852
+            ],
+            "kind": "unknown",
+            "ordinal": 22,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          570,
+          543,
+          920,
+          565
+        ],
+        "reference_id": "P001-p8-03"
+      },
+      {
+        "glyph_centers": 67,
+        "label": "19",
+        "literal_label_line": true,
+        "math_marker_lines": 3,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              32,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              32,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 10,
+            "glyph_count": 10,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              32,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              32,
+              3
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              32,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              33,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              33,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 13,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              34,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              35,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 7,
+            "glyph_count": 7,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              36,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              36,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 8,
+            "glyph_count": 8,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              37,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "19",
+            "line_ref": [
+              37,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              548.6208847145629,
+              92.12738576561513,
+              745.7650377859477,
+              121.84536095821497
+            ],
+            "kind": "unknown",
+            "ordinal": 32,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              745.7581563712724,
+              100.47453100031072,
+              887.8576739940768,
+              123.85303805572818
+            ],
+            "kind": "unknown",
+            "ordinal": 33,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              559.8562402662888,
+              136.9544713184087,
+              595.9622750874438,
+              151.41989968039772
+            ],
+            "kind": "unknown",
+            "ordinal": 34,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              602.4346445121017,
+              126.48782826433278,
+              610.1182426502502,
+              139.06686956232244
+            ],
+            "kind": "unknown",
+            "ordinal": 35,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              606.5294353011387,
+              127.57563350176571,
+              660.8331717696844,
+              157.19438803316368
+            ],
+            "kind": "unknown",
+            "ordinal": 36,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              614.2157261667688,
+              136.9544713184087,
+              918.4552360983456,
+              162.75571572660195
+            ],
+            "kind": "unknown",
+            "ordinal": 37,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          543,
+          90,
+          920,
+          160
+        ],
+        "reference_id": "P001-p12-03"
+      },
+      {
+        "glyph_centers": 56,
+        "label": "20*",
+        "literal_label_line": false,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 12,
+            "glyph_count": 12,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              40,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              40,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              41,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 12,
+            "glyph_count": 12,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              42,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 10,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              43,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 13,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              44,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 0,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              45,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              45,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              45,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              537.1569465188419,
+              427.4861884839607,
+              650.4971871968188,
+              450.64421374388417
+            ],
+            "kind": "unknown",
+            "ordinal": 40,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              650.4903057821435,
+              450.588958431976,
+              662.8995907852074,
+              459.39428156072444
+            ],
+            "kind": "unknown",
+            "ordinal": 41,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              688.5981341592627,
+              425.9395406703756,
+              768.3160819259344,
+              441.3096880671954
+            ],
+            "kind": "unknown",
+            "ordinal": 42,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              669.606227500766,
+              441.1728984177715,
+              788.130118176828,
+              457.387018685389
+            ],
+            "kind": "unknown",
+            "ordinal": 43,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              790.0801515267565,
+              427.48657380691685,
+              802.2892272550296,
+              440.06559583875867
+            ],
+            "kind": "unknown",
+            "ordinal": 44,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              802.2892771203534,
+              434.448743107343,
+              918.4567320580576,
+              460.5121034564394
+            ],
+            "kind": "unknown",
+            "ordinal": 45,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          529,
+          422,
+          920,
+          459
+        ],
+        "reference_id": "P001-p12-04"
+      },
+      {
+        "glyph_centers": 56,
+        "label": "21",
+        "literal_label_line": true,
+        "math_marker_lines": 2,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 21,
+            "glyph_count": 21,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              47,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 18,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 31,
+            "glyph_count": 31,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              48,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 27,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "21",
+            "line_ref": [
+              48,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 12,
+        "paper": "P001",
+        "raw_blocks": [
+          {
+            "bbox": [
+              609.3090281767004,
+              692.966422649345,
+              777.979931800194,
+              709.7910871409407
+            ],
+            "kind": "unknown",
+            "ordinal": 47,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              602.8188069661459,
+              714.7914231425584,
+              918.4702954261131,
+              729.4211339468908
+            ],
+            "kind": "equation",
+            "ordinal": 48,
+            "reason": "numbered_math_like_block"
+          }
+        ],
+        "reference_bbox": [
+          600,
+          691,
+          920,
+          731
+        ],
+        "reference_id": "P001-p12-05"
+      },
+      {
+        "glyph_centers": 13,
+        "label": "5",
+        "literal_label_line": true,
+        "math_marker_lines": 0,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 10,
+            "glyph_count": 10,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              6,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "5",
+            "line_ref": [
+              6,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P003",
+        "raw_blocks": [
+          {
+            "bbox": [
+              451.96049509484783,
+              294.58783852933635,
+              879.5796313316994,
+              320.40019950481377
+            ],
+            "kind": "unknown",
+            "ordinal": 6,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          448,
+          291,
+          880,
+          312
+        ],
+        "reference_id": "P003-p8-02"
+      },
+      {
+        "glyph_centers": 55,
+        "label": "7",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              3,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              4,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              4,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              5,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              5,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              5,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              6,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 0,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              6,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              7,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 0,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 7,
+            "glyph_count": 7,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              7,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 6,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              8,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 11,
+            "glyph_count": 11,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "7",
+            "line_ref": [
+              10,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_blocks": [
+          {
+            "bbox": [
+              236.8088267207925,
+              228.75955369737414,
+              302.48846415600747,
+              245.01916133996212
+            ],
+            "kind": "unknown",
+            "ordinal": 3,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              259.49019388435715,
+              228.75963076196535,
+              341.69288086735344,
+              264.42026851153133
+            ],
+            "kind": "unknown",
+            "ordinal": 4,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              332.3268017737694,
+              228.75963076196535,
+              365.36055920170804,
+              264.42026851153133
+            ],
+            "kind": "unknown",
+            "ordinal": 5,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              371.1111031326593,
+              227.84263919098208,
+              392.61313045726104,
+              254.06671774507774
+            ],
+            "kind": "unknown",
+            "ordinal": 6,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              396.4052137985728,
+              227.84263919098208,
+              480.0182168000664,
+              255.23137564610954
+            ],
+            "kind": "unknown",
+            "ordinal": 7,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              454.83333612579145,
+              249.32531876997515,
+              474.6023938546773,
+              264.42026851153133
+            ],
+            "kind": "unknown",
+            "ordinal": 8,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              482.78758728426266,
+              227.84263919098208,
+              585.7159483666513,
+              255.23137564610954
+            ],
+            "kind": "unknown",
+            "ordinal": 9,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              586.5310469484018,
+              227.84263919098208,
+              844.3511763429331,
+              255.23137564610954
+            ],
+            "kind": "unknown",
+            "ordinal": 10,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          234,
+          224,
+          846,
+          267
+        ],
+        "reference_id": "P004-p8-01"
+      },
+      {
+        "glyph_centers": 26,
+        "label": "8",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 13,
+            "glyph_count": 13,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              3
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 11,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              13,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              13,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "8",
+            "line_ref": [
+              13,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_blocks": [
+          {
+            "bbox": [
+              236.80885165345435,
+              376.08414466934977,
+              406.98848051183364,
+              411.7447438866201
+            ],
+            "kind": "unknown",
+            "ordinal": 12,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              393.3006486082389,
+              386.29501034515073,
+              844.3511763429331,
+              415.4257726187658
+            ],
+            "kind": "unknown",
+            "ordinal": 13,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          234,
+          373,
+          847,
+          416
+        ],
+        "reference_id": "P004-p8-02"
+      },
+      {
+        "glyph_centers": 51,
+        "label": "9",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 8,
+            "glyph_count": 8,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              15,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 7,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              16,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              16,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 12,
+            "nonfunction_word_count": 2
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              17,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 0,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              21,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              21,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "9",
+            "line_ref": [
+              21,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_blocks": [
+          {
+            "bbox": [
+              236.80862725949754,
+              728.7571454288984,
+              303.7709254844516,
+              743.8520951704545
+            ],
+            "kind": "unknown",
+            "ordinal": 15,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              260.1323595233992,
+              728.7570683643071,
+              463.8824462890625,
+              764.4189391473327
+            ],
+            "kind": "unknown",
+            "ordinal": 16,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              454.5163422628166,
+              728.7570683643071,
+              487.55012462341705,
+              764.4189391473327
+            ],
+            "kind": "unknown",
+            "ordinal": 17,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              493.30069348703023,
+              727.8413098267835,
+              565.6603146222682,
+              755.2288325145992
+            ],
+            "kind": "unknown",
+            "ordinal": 18,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              541.3676243202359,
+              749.3239894057765,
+              561.1366820491218,
+              764.4189391473327
+            ],
+            "kind": "unknown",
+            "ordinal": 19,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              568.6241598690258,
+              727.8413098267835,
+              628.5930459016289,
+              754.0641553474195
+            ],
+            "kind": "unknown",
+            "ordinal": 20,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              614.9052139980341,
+              738.9692056058633,
+              844.3511763429331,
+              768.100006411774
+            ],
+            "kind": "unknown",
+            "ordinal": 21,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          233,
+          726,
+          847,
+          767
+        ],
+        "reference_id": "P004-p8-03"
+      },
+      {
+        "glyph_centers": 49,
+        "label": "10",
+        "literal_label_line": true,
+        "math_marker_lines": 2,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 7,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              23,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              23,
+              1
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              23,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              24,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              24,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              25,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 18,
+            "glyph_count": 18,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              26,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 15,
+            "nonfunction_word_count": 2
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              27,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              27,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "10",
+            "line_ref": [
+              27,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 8,
+        "paper": "P004",
+        "raw_blocks": [
+          {
+            "bbox": [
+              614.9052139980341,
+              738.9692056058633,
+              844.3511763429331,
+              768.100006411774
+            ],
+            "kind": "unknown",
+            "ordinal": 21,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              234.85460468367035,
+              781.4675533410275,
+              339.90518407883985,
+              798.1310757723721
+            ],
+            "kind": "unknown",
+            "ordinal": 22,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              326.2173521752451,
+              781.4675533410275,
+              424.14706361060047,
+              812.1669268367266
+            ],
+            "kind": "unknown",
+            "ordinal": 23,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              410.4608523300271,
+              783.0361260308159,
+              442.65393026513993,
+              812.1669268367266
+            ],
+            "kind": "unknown",
+            "ordinal": 24,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              446.7255336786407,
+              769.2185989534012,
+              483.95348841847937,
+              788.8762348830098
+            ],
+            "kind": "unknown",
+            "ordinal": 25,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              468.65690144058925,
+              783.0361260308159,
+              623.6669004353043,
+              808.9631976503315
+            ],
+            "kind": "section",
+            "ordinal": 26,
+            "reason": "numbered_heading_candidate"
+          },
+          {
+            "bbox": [
+              625.2925099890216,
+              771.9082302517361,
+              844.3594539866727,
+              798.1310757723721
+            ],
+            "kind": "unknown",
+            "ordinal": 27,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          233,
+          768,
+          847,
+          811
+        ],
+        "reference_id": "P004-p8-04"
+      },
+      {
+        "glyph_centers": 79,
+        "label": "1",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 31,
+            "glyph_count": 31,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              3,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 23,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "1",
+            "line_ref": [
+              3,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              3,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 44,
+            "glyph_count": 44,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              3,
+              3
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 32,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              138.18954018985525,
+              744.5136176215278,
+              490.2325798483456,
+              788.1117541380603
+            ],
+            "kind": "unknown",
+            "ordinal": 3,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          133,
+          742,
+          492,
+          788
+        ],
+        "reference_id": "P007-p2-01"
+      },
+      {
+        "glyph_centers": 32,
+        "label": "4a",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 13,
+            "glyph_count": 13,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              23,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 10,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              24,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              24,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              25,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 11,
+            "glyph_count": 11,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              25,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 10,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "4a",
+            "line_ref": [
+              25,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              614.7499333799275,
+              620.7270381426571,
+              703.3667470894608,
+              634.3679717092803
+            ],
+            "kind": "unknown",
+            "ordinal": 23,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              706.8903804604524,
+              606.589153559521,
+              730.4132000293607,
+              630.4000315040049
+            ],
+            "kind": "unknown",
+            "ordinal": 24,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              715.2923384523081,
+              620.564007999921,
+              919.9929829516442,
+              646.9475331932607
+            ],
+            "kind": "unknown",
+            "ordinal": 25,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          612,
+          603,
+          924,
+          650
+        ],
+        "reference_id": "P007-p2-09"
+      },
+      {
+        "glyph_centers": 37,
+        "label": "4b",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 13,
+            "glyph_count": 13,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              26,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 10,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              27,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              27,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              28,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              28,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 15,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "4b",
+            "line_ref": [
+              28,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              596.1484223409416,
+              678.1966854827573,
+              686.0250834546058,
+              691.8376575816761
+            ],
+            "kind": "unknown",
+            "ordinal": 26,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              689.5487168255975,
+              664.0588779642125,
+              713.0715363945058,
+              687.8697559086963
+            ],
+            "kind": "unknown",
+            "ordinal": 27,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              697.9490292617699,
+              678.0336168077257,
+              919.9927834903492,
+              704.4172190656566
+            ],
+            "kind": "unknown",
+            "ordinal": 28,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          593,
+          662,
+          924,
+          705
+        ],
+        "reference_id": "P007-p2-10"
+      },
+      {
+        "glyph_centers": 60,
+        "label": "6",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 22,
+            "glyph_count": 22,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              31,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 17,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              31,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 33,
+            "glyph_count": 33,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              31,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 28,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              31,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": true,
+            "label_suffix": "6",
+            "line_ref": [
+              32,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              523.9421869415083,
+              900.7312504932133,
+              952.1844402637357,
+              923.554853959517
+            ],
+            "kind": "unknown",
+            "ordinal": 31,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              901.0121463950163,
+              932.2314792209202,
+              919.9932821435866,
+              944.810501252762
+            ],
+            "kind": "unknown",
+            "ordinal": 32,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          520,
+          900,
+          951,
+          948
+        ],
+        "reference_id": "P007-p2-12"
+      },
+      {
+        "glyph_centers": 66,
+        "label": "12",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 16,
+            "glyph_count": 16,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              7,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 12,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              8,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              8,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": "0",
+            "line_ref": [
+              8,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              3
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 2,
+            "glyph_count": 2,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              9,
+              4
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 2,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 9,
+            "glyph_count": 9,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              10,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 8,
+            "glyph_count": 8,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              11,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              12,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "12",
+            "line_ref": [
+              13,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              509.7679686702155,
+              416.8130893899937,
+              615.8448761584712,
+              430.4552945223722
+            ],
+            "kind": "unknown",
+            "ordinal": 7,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              616.6535919787837,
+              408.1217062593711,
+              699.8091554330065,
+              439.08402414032906
+            ],
+            "kind": "unknown",
+            "ordinal": 8,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              701.7581416111367,
+              404.6322215687145,
+              818.2419421626072,
+              429.3920343572443
+            ],
+            "kind": "unknown",
+            "ordinal": 9,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              785.2189307119332,
+              406.6878424750434,
+              910.6912051930148,
+              439.08402414032906
+            ],
+            "kind": "unknown",
+            "ordinal": 10,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              861.5833357268689,
+              425.4418190079506,
+              922.0678790722018,
+              439.08402414032906
+            ],
+            "kind": "unknown",
+            "ordinal": 11,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              924.0198073044322,
+              408.1216291947798,
+              940.7544104881536,
+              429.3920343572443
+            ],
+            "kind": "unknown",
+            "ordinal": 12,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              509.76811826618666,
+              437.63312908134077,
+              919.9932821435866,
+              481.17362128363715
+            ],
+            "kind": "unknown",
+            "ordinal": 13,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          505,
+          399,
+          941,
+          450
+        ],
+        "reference_id": "P007-p6-04"
+      },
+      {
+        "glyph_centers": 37,
+        "label": "15",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              18,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              19,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 8,
+            "glyph_count": 8,
+            "label_only": false,
+            "label_suffix": "0",
+            "line_ref": [
+              20,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 8,
+            "nonfunction_word_count": 1
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 18,
+            "glyph_count": 18,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              20,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 16,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "15",
+            "line_ref": [
+              20,
+              2
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              509.76791880489174,
+              585.8736134538747,
+              919.9883953418607,
+              614.6092270359849
+            ],
+            "kind": "unknown",
+            "ordinal": 17,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              619.0783930759804,
+              628.2043842354207,
+              664.4655115464154,
+              642.6710263647215
+            ],
+            "kind": "unknown",
+            "ordinal": 18,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              668.9836090686274,
+              614.6177812056108,
+              685.2623434627758,
+              627.1968032374526
+            ],
+            "kind": "unknown",
+            "ordinal": 19,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              687.2156679240707,
+              619.009807856396,
+              919.9930826822916,
+              650.4741630168876
+            ],
+            "kind": "unknown",
+            "ordinal": 20,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          614,
+          612,
+          923,
+          653
+        ],
+        "reference_id": "P007-p6-07"
+      },
+      {
+        "glyph_centers": 42,
+        "label": "16",
+        "literal_label_line": true,
+        "math_marker_lines": 1,
+        "native_lines": [
+          {
+            "compact_math": true,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 12,
+            "glyph_count": 12,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              22,
+              0
+            ],
+            "math_marker": true,
+            "nonblank_centers_in_draft": 9,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 7,
+            "glyph_count": 7,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              23,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 6,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 5,
+            "glyph_count": 5,
+            "label_only": false,
+            "label_suffix": "0",
+            "line_ref": [
+              24,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              25,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 1,
+            "glyph_count": 1,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              25,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 1,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 3,
+            "glyph_count": 3,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              26,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 3,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 6,
+            "glyph_count": 6,
+            "label_only": false,
+            "label_suffix": null,
+            "line_ref": [
+              27,
+              0
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 5,
+            "nonfunction_word_count": 0
+          },
+          {
+            "compact_math": false,
+            "eligible_native_line": true,
+            "glyph_centers_in_draft": 4,
+            "glyph_count": 4,
+            "label_only": true,
+            "label_suffix": "16",
+            "line_ref": [
+              27,
+              1
+            ],
+            "math_marker": false,
+            "nonblank_centers_in_draft": 4,
+            "nonfunction_word_count": 0
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "raw_blocks": [
+          {
+            "bbox": [
+              509.767868939568,
+              659.9247479679609,
+              919.9975705614277,
+              702.6932070953677
+            ],
+            "kind": "unknown",
+            "ordinal": 21,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              615.818497402216,
+              714.2801766443735,
+              694.2531610626021,
+              727.9223817767519
+            ],
+            "kind": "unknown",
+            "ordinal": 22,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              695.0602313272315,
+              696.5440692323627,
+              744.0674725700827,
+              719.4122930969855
+            ],
+            "kind": "unknown",
+            "ordinal": 23,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              705.6045532226562,
+              722.9090218592172,
+              745.1996647454555,
+              736.5499168935448
+            ],
+            "kind": "unknown",
+            "ordinal": 24,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              747.1486509235856,
+              702.099424419981,
+              783.7884441699857,
+              726.8591986762153
+            ],
+            "kind": "unknown",
+            "ordinal": 25,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              785.7352362738716,
+              704.5516967773438,
+              805.8435278001175,
+              713.3791374437736
+            ],
+            "kind": "unknown",
+            "ordinal": 26,
+            "reason": "insufficient_text_evidence"
+          },
+          {
+            "bbox": [
+              785.9836653167126,
+              712.9266912286931,
+              919.9931824129392,
+              727.1502716372712
+            ],
+            "kind": "unknown",
+            "ordinal": 27,
+            "reason": "insufficient_text_evidence"
+          }
+        ],
+        "reference_bbox": [
+          609,
+          700,
+          923,
+          741
+        ],
+        "reference_id": "P007-p6-08"
+      }
+    ],
+    "papers": [
+      {
+        "decisions": {
+          "LABEL_MISMATCH": 1,
+          "NO_UNIQUE_LEGACY_ANCHOR": 22,
+          "UNVERIFIED_ANCHOR_MEMBERSHIP": 2
+        },
+        "id": "P001",
+        "pages": 16
+      },
+      {
+        "decisions": {
+          "NO_UNIQUE_LEGACY_ANCHOR": 19,
+          "TABLE_CONTEXT": 12
+        },
+        "id": "P002",
+        "pages": 22
+      },
+      {
+        "decisions": {},
+        "id": "P003",
+        "pages": 31
+      },
+      {
+        "decisions": {
+          "NOT_STRICT_SOURCE_SUBSET": 3,
+          "NO_UNIQUE_LEGACY_ANCHOR": 3
+        },
+        "id": "P004",
+        "pages": 31
+      },
+      {
+        "decisions": {
+          "NO_UNIQUE_LEGACY_ANCHOR": 1
+        },
+        "id": "P005",
+        "pages": 17
+      },
+      {
+        "decisions": {
+          "COMPONENT_REVIEW": 1,
+          "LABEL_MISMATCH": 2,
+          "NO_UNIQUE_LEGACY_ANCHOR": 4
+        },
+        "id": "P006",
+        "pages": 45
+      },
+      {
+        "decisions": {
+          "COMPONENT_REVIEW": 4,
+          "LABEL_MISMATCH": 2,
+          "NOT_STRICT_SOURCE_SUBSET": 1,
+          "NO_UNIQUE_LEGACY_ANCHOR": 7
+        },
+        "id": "P007",
+        "pages": 8
+      }
+    ],
+    "plan_sha256": "4208d3e05274f08196b5ce192bc8bd35298a7e97444bc3b4141faa15f0548505",
+    "product_changed": false,
+    "proposals": [
+      {
+        "after_bbox": [
+          523.5294017916411,
+          734.9999938348327,
+          887.2549019607843,
+          755.7879361239346
+        ],
+        "after_glyphs": 28,
+        "before_bbox": [
+          523.5294017916411,
+          734.9999938348327,
+          887.2549019607843,
+          755.7879361239346
+        ],
+        "before_glyphs": 26,
+        "candidate_id": "P006-prototype-2",
+        "components": [
+          {
+            "added_refs": [],
+            "bbox": [
+              523.5294017916411,
+              734.9999938348327,
+              707.9917558657578,
+              755.7879361239346
+            ],
+            "glyph_refs": [
+              [
+                26,
+                0,
+                0,
+                0
+              ],
+              [
+                26,
+                0,
+                1,
+                0
+              ],
+              [
+                26,
+                0,
+                1,
+                1
+              ],
+              [
+                26,
+                0,
+                2,
+                0
+              ],
+              [
+                26,
+                0,
+                3,
+                0
+              ],
+              [
+                26,
+                0,
+                4,
+                0
+              ],
+              [
+                26,
+                0,
+                4,
+                1
+              ],
+              [
+                26,
+                0,
+                4,
+                2
+              ],
+              [
+                26,
+                0,
+                4,
+                3
+              ],
+              [
+                26,
+                0,
+                4,
+                4
+              ],
+              [
+                26,
+                0,
+                4,
+                5
+              ],
+              [
+                26,
+                0,
+                4,
+                6
+              ],
+              [
+                26,
+                0,
+                4,
+                7
+              ],
+              [
+                26,
+                0,
+                4,
+                8
+              ],
+              [
+                26,
+                0,
+                4,
+                9
+              ],
+              [
+                26,
+                0,
+                4,
+                10
+              ],
+              [
+                26,
+                0,
+                4,
+                11
+              ],
+              [
+                26,
+                0,
+                4,
+                12
+              ],
+              [
+                26,
+                0,
+                4,
+                13
+              ],
+              [
+                26,
+                0,
+                5,
+                0
+              ],
+              [
+                26,
+                0,
+                5,
+                1
+              ]
+            ],
+            "line_ref": [
+              26,
+              0
+            ],
+            "role": "EXISTING_BODY"
+          },
+          {
+            "added_refs": [
+              [
+                26,
+                1,
+                0,
+                0
+              ]
+            ],
+            "bbox": [
+              732.038809583078,
+              735.8939430930398,
+              736.9407703673918,
+              752.66666605015
+            ],
+            "glyph_refs": [
+              [
+                26,
+                1,
+                0,
+                0
+              ]
+            ],
+            "line_ref": [
+              26,
+              1
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [
+              [
+                26,
+                2,
+                0,
+                0
+              ]
+            ],
+            "bbox": [
+              790.8623389948427,
+              735.8939430930398,
+              795.7642997791564,
+              752.66666605015
+            ],
+            "glyph_refs": [
+              [
+                26,
+                2,
+                0,
+                0
+              ]
+            ],
+            "line_ref": [
+              26,
+              2
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              849.6858684066075,
+              735.8939430930398,
+              887.2549019607843,
+              752.66666605015
+            ],
+            "glyph_refs": [
+              [
+                26,
+                3,
+                0,
+                0
+              ],
+              [
+                26,
+                3,
+                0,
+                1
+              ],
+              [
+                26,
+                3,
+                0,
+                2
+              ],
+              [
+                26,
+                3,
+                0,
+                3
+              ],
+              [
+                26,
+                3,
+                0,
+                4
+              ]
+            ],
+            "line_ref": [
+              26,
+              3
+            ],
+            "role": "LABEL_LITERAL"
+          }
+        ],
+        "label": "15",
+        "legacy_id": "P006-equation-2",
+        "page": 15,
+        "paper": "P006",
+        "record_sha256": "8ce9e8c52287154b9a5dcb22acbc1f7ae024e18d7930be85960c8f71e0fee2e2",
+        "relations": [
+          {
+            "first": [
+              26,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              1
+            ]
+          },
+          {
+            "first": [
+              26,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              2
+            ]
+          },
+          {
+            "first": [
+              26,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              3
+            ]
+          },
+          {
+            "first": [
+              26,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              2
+            ]
+          },
+          {
+            "first": [
+              26,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              3
+            ]
+          },
+          {
+            "first": [
+              26,
+              2
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              26,
+              3
+            ]
+          }
+        ],
+        "same_label_reference_comparison": []
+      },
+      {
+        "after_bbox": [
+          622.0212450214461,
+          74.21692934903231,
+          919.9929829516442,
+          95.58775930693655
+        ],
+        "after_glyphs": 27,
+        "before_bbox": [
+          664.9035784154156,
+          74.21692934903231,
+          919.9929829516442,
+          87.25010265003552
+        ],
+        "before_glyphs": 25,
+        "candidate_id": "P007-prototype-0",
+        "components": [
+          {
+            "added_refs": [
+              [
+                10,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                0,
+                0,
+                1
+              ]
+            ],
+            "bbox": [
+              622.0212450214461,
+              83.00871800894689,
+              637.4534656798918,
+              95.58775930693655
+            ],
+            "glyph_refs": [
+              [
+                10,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                0,
+                0,
+                1
+              ]
+            ],
+            "line_ref": [
+              10,
+              0
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              664.9035784154156,
+              74.21692934903231,
+              830.6771072686887,
+              86.95899115668402
+            ],
+            "glyph_refs": [
+              [
+                10,
+                1,
+                0,
+                0
+              ],
+              [
+                10,
+                1,
+                1,
+                0
+              ],
+              [
+                10,
+                1,
+                1,
+                1
+              ],
+              [
+                10,
+                1,
+                1,
+                2
+              ],
+              [
+                10,
+                1,
+                2,
+                0
+              ],
+              [
+                10,
+                1,
+                2,
+                1
+              ],
+              [
+                10,
+                1,
+                3,
+                0
+              ],
+              [
+                10,
+                1,
+                4,
+                0
+              ],
+              [
+                10,
+                1,
+                4,
+                1
+              ],
+              [
+                10,
+                1,
+                5,
+                0
+              ],
+              [
+                10,
+                1,
+                5,
+                1
+              ],
+              [
+                10,
+                1,
+                6,
+                0
+              ],
+              [
+                10,
+                1,
+                7,
+                0
+              ],
+              [
+                10,
+                1,
+                7,
+                1
+              ],
+              [
+                10,
+                1,
+                8,
+                0
+              ],
+              [
+                10,
+                1,
+                9,
+                0
+              ],
+              [
+                10,
+                1,
+                10,
+                0
+              ],
+              [
+                10,
+                1,
+                10,
+                1
+              ],
+              [
+                10,
+                1,
+                11,
+                0
+              ],
+              [
+                10,
+                1,
+                11,
+                1
+              ],
+              [
+                10,
+                1,
+                12,
+                0
+              ]
+            ],
+            "line_ref": [
+              10,
+              1
+            ],
+            "role": "EXISTING_BODY"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              892.8724301406761,
+              74.67106135204585,
+              919.9929829516442,
+              87.25010265003552
+            ],
+            "glyph_refs": [
+              [
+                10,
+                2,
+                0,
+                0
+              ],
+              [
+                10,
+                2,
+                0,
+                1
+              ],
+              [
+                10,
+                2,
+                0,
+                2
+              ],
+              [
+                10,
+                2,
+                0,
+                3
+              ]
+            ],
+            "line_ref": [
+              10,
+              2
+            ],
+            "role": "LABEL_LITERAL"
+          }
+        ],
+        "label": "2b",
+        "legacy_id": "P007-equation-1",
+        "page": 2,
+        "paper": "P007",
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "relations": [
+          {
+            "first": [
+              10,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.833984375,
+            "second": [
+              10,
+              1
+            ]
+          },
+          {
+            "first": [
+              10,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.833984375,
+            "second": [
+              10,
+              2
+            ]
+          },
+          {
+            "first": [
+              10,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              10,
+              2
+            ]
+          }
+        ],
+        "same_label_reference_comparison": [
+          {
+            "after_iou": 0.5803288307304822,
+            "before_iou": 0.31675156407873284,
+            "reference_id": "P007-p2-03"
+          }
+        ]
+      },
+      {
+        "after_bbox": [
+          655.3169699276195,
+          260.18298755992544,
+          919.9930826822916,
+          281.3907970081676
+        ],
+        "after_glyphs": 22,
+        "before_bbox": [
+          690.0980332318475,
+          260.18298755992544,
+          919.9930826822916,
+          273.8239789249921
+        ],
+        "before_glyphs": 21,
+        "candidate_id": "P007-prototype-2",
+        "components": [
+          {
+            "added_refs": [
+              [
+                16,
+                0,
+                0,
+                0
+              ]
+            ],
+            "bbox": [
+              655.3169699276195,
+              268.811755710178,
+              665.133058635238,
+              281.3907970081676
+            ],
+            "glyph_refs": [
+              [
+                16,
+                0,
+                0,
+                0
+              ]
+            ],
+            "line_ref": [
+              16,
+              0
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              690.0980332318475,
+              260.18298755992544,
+              824.5647156160642,
+              273.8239789249921
+            ],
+            "glyph_refs": [
+              [
+                16,
+                1,
+                0,
+                0
+              ],
+              [
+                16,
+                1,
+                1,
+                0
+              ],
+              [
+                16,
+                1,
+                1,
+                1
+              ],
+              [
+                16,
+                1,
+                2,
+                0
+              ],
+              [
+                16,
+                1,
+                3,
+                0
+              ],
+              [
+                16,
+                1,
+                4,
+                0
+              ],
+              [
+                16,
+                1,
+                5,
+                0
+              ],
+              [
+                16,
+                1,
+                5,
+                1
+              ],
+              [
+                16,
+                1,
+                5,
+                2
+              ],
+              [
+                16,
+                1,
+                6,
+                0
+              ],
+              [
+                16,
+                1,
+                7,
+                0
+              ],
+              [
+                16,
+                1,
+                7,
+                1
+              ],
+              [
+                16,
+                1,
+                7,
+                2
+              ],
+              [
+                16,
+                1,
+                8,
+                0
+              ],
+              [
+                16,
+                1,
+                8,
+                1
+              ],
+              [
+                16,
+                1,
+                9,
+                0
+              ],
+              [
+                16,
+                1,
+                10,
+                0
+              ]
+            ],
+            "line_ref": [
+              16,
+              1
+            ],
+            "role": "EXISTING_BODY"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              892.8725298713235,
+              260.4740990532769,
+              919.9930826822916,
+              273.05314035126656
+            ],
+            "glyph_refs": [
+              [
+                16,
+                2,
+                0,
+                0
+              ],
+              [
+                16,
+                2,
+                0,
+                1
+              ],
+              [
+                16,
+                2,
+                0,
+                2
+              ],
+              [
+                16,
+                2,
+                0,
+                3
+              ]
+            ],
+            "line_ref": [
+              16,
+              2
+            ],
+            "role": "LABEL_LITERAL"
+          }
+        ],
+        "label": "3b",
+        "legacy_id": "P007-equation-5",
+        "page": 2,
+        "paper": "P007",
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "relations": [
+          {
+            "first": [
+              16,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.833984375,
+            "second": [
+              16,
+              1
+            ]
+          },
+          {
+            "first": [
+              16,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.833984375,
+            "second": [
+              16,
+              2
+            ]
+          },
+          {
+            "first": [
+              16,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              16,
+              2
+            ]
+          }
+        ],
+        "same_label_reference_comparison": [
+          {
+            "after_iou": 0.5095497970953657,
+            "before_iou": 0.2846765054852109,
+            "reference_id": "P007-p2-07"
+          }
+        ]
+      },
+      {
+        "after_bbox": [
+          578.0490052466299,
+          304.710561578924,
+          919.9931824129392,
+          326.0801681364425
+        ],
+        "after_glyphs": 43,
+        "before_bbox": [
+          611.924813463797,
+          304.710561578924,
+          919.9931824129392,
+          318.51458308672665
+        ],
+        "before_glyphs": 42,
+        "candidate_id": "P007-prototype-3",
+        "components": [
+          {
+            "added_refs": [
+              [
+                18,
+                0,
+                0,
+                0
+              ]
+            ],
+            "bbox": [
+              578.0490052466299,
+              313.5011268384529,
+              587.8650939542483,
+              326.0801681364425
+            ],
+            "glyph_refs": [
+              [
+                18,
+                0,
+                0,
+                0
+              ]
+            ],
+            "line_ref": [
+              18,
+              0
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              611.924813463797,
+              304.710561578924,
+              875.6235160079657,
+              318.51458308672665
+            ],
+            "glyph_refs": [
+              [
+                18,
+                1,
+                0,
+                0
+              ],
+              [
+                18,
+                1,
+                1,
+                0
+              ],
+              [
+                18,
+                1,
+                2,
+                0
+              ],
+              [
+                18,
+                1,
+                2,
+                1
+              ],
+              [
+                18,
+                1,
+                3,
+                0
+              ],
+              [
+                18,
+                1,
+                4,
+                0
+              ],
+              [
+                18,
+                1,
+                4,
+                1
+              ],
+              [
+                18,
+                1,
+                5,
+                0
+              ],
+              [
+                18,
+                1,
+                5,
+                1
+              ],
+              [
+                18,
+                1,
+                6,
+                0
+              ],
+              [
+                18,
+                1,
+                7,
+                0
+              ],
+              [
+                18,
+                1,
+                7,
+                1
+              ],
+              [
+                18,
+                1,
+                8,
+                0
+              ],
+              [
+                18,
+                1,
+                8,
+                1
+              ],
+              [
+                18,
+                1,
+                9,
+                0
+              ],
+              [
+                18,
+                1,
+                10,
+                0
+              ],
+              [
+                18,
+                1,
+                11,
+                0
+              ],
+              [
+                18,
+                1,
+                11,
+                1
+              ],
+              [
+                18,
+                1,
+                11,
+                2
+              ],
+              [
+                18,
+                1,
+                12,
+                0
+              ],
+              [
+                18,
+                1,
+                12,
+                1
+              ],
+              [
+                18,
+                1,
+                12,
+                2
+              ],
+              [
+                18,
+                1,
+                13,
+                0
+              ],
+              [
+                18,
+                1,
+                13,
+                1
+              ],
+              [
+                18,
+                1,
+                14,
+                0
+              ],
+              [
+                18,
+                1,
+                15,
+                0
+              ],
+              [
+                18,
+                1,
+                16,
+                0
+              ],
+              [
+                18,
+                1,
+                17,
+                0
+              ],
+              [
+                18,
+                1,
+                17,
+                1
+              ],
+              [
+                18,
+                1,
+                17,
+                2
+              ],
+              [
+                18,
+                1,
+                18,
+                0
+              ],
+              [
+                18,
+                1,
+                19,
+                0
+              ],
+              [
+                18,
+                1,
+                19,
+                1
+              ],
+              [
+                18,
+                1,
+                19,
+                2
+              ],
+              [
+                18,
+                1,
+                20,
+                0
+              ],
+              [
+                18,
+                1,
+                20,
+                1
+              ],
+              [
+                18,
+                1,
+                21,
+                0
+              ],
+              [
+                18,
+                1,
+                22,
+                0
+              ]
+            ],
+            "line_ref": [
+              18,
+              1
+            ],
+            "role": "EXISTING_BODY"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              893.7842674504698,
+              305.16470321501146,
+              919.9931824129392,
+              317.7437445130011
+            ],
+            "glyph_refs": [
+              [
+                18,
+                2,
+                0,
+                0
+              ],
+              [
+                18,
+                2,
+                0,
+                1
+              ],
+              [
+                18,
+                2,
+                0,
+                2
+              ],
+              [
+                18,
+                2,
+                0,
+                3
+              ]
+            ],
+            "line_ref": [
+              18,
+              2
+            ],
+            "role": "LABEL_LITERAL"
+          }
+        ],
+        "label": "3c",
+        "legacy_id": "P007-equation-6",
+        "page": 2,
+        "paper": "P007",
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "relations": [
+          {
+            "first": [
+              18,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.8330078125,
+            "second": [
+              18,
+              1
+            ]
+          },
+          {
+            "first": [
+              18,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.8330078125,
+            "second": [
+              18,
+              2
+            ]
+          },
+          {
+            "first": [
+              18,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              18,
+              2
+            ]
+          }
+        ],
+        "same_label_reference_comparison": [
+          {
+            "after_iou": 0.5372950390204735,
+            "before_iou": 0.3126898816799734,
+            "reference_id": "P007-p2-08"
+          }
+        ]
+      },
+      {
+        "after_bbox": [
+          234.91339590035233,
+          930.6966608220881,
+          490.2332779628779,
+          952.0675967438052
+        ],
+        "after_glyphs": 18,
+        "before_bbox": [
+          277.27451199799583,
+          930.6966608220881,
+          490.2332779628779,
+          943.7298244900173
+        ],
+        "before_glyphs": 16,
+        "candidate_id": "P007-prototype-7",
+        "components": [
+          {
+            "added_refs": [
+              [
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ]
+            ],
+            "bbox": [
+              234.91339590035233,
+              939.4885747119633,
+              250.34566642412173,
+              952.0675967438052
+            ],
+            "glyph_refs": [
+              [
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ]
+            ],
+            "line_ref": [
+              8,
+              0
+            ],
+            "role": "ADDED_UNRESOLVED"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              277.27451199799583,
+              930.6966608220881,
+              377.6396209118413,
+              943.4387515289615
+            ],
+            "glyph_refs": [
+              [
+                8,
+                1,
+                0,
+                0
+              ],
+              [
+                8,
+                1,
+                1,
+                0
+              ],
+              [
+                8,
+                1,
+                1,
+                1
+              ],
+              [
+                8,
+                1,
+                1,
+                2
+              ],
+              [
+                8,
+                1,
+                2,
+                0
+              ],
+              [
+                8,
+                1,
+                2,
+                1
+              ],
+              [
+                8,
+                1,
+                3,
+                0
+              ],
+              [
+                8,
+                1,
+                4,
+                0
+              ],
+              [
+                8,
+                1,
+                4,
+                1
+              ],
+              [
+                8,
+                1,
+                5,
+                0
+              ],
+              [
+                8,
+                1,
+                5,
+                1
+              ],
+              [
+                8,
+                1,
+                6,
+                0
+              ]
+            ],
+            "line_ref": [
+              8,
+              1
+            ],
+            "role": "EXISTING_BODY"
+          },
+          {
+            "added_refs": [],
+            "bbox": [
+              464.0245125963797,
+              931.1508024581755,
+              490.2332779628779,
+              943.7298244900173
+            ],
+            "glyph_refs": [
+              [
+                8,
+                2,
+                0,
+                0
+              ],
+              [
+                8,
+                2,
+                0,
+                1
+              ],
+              [
+                8,
+                2,
+                0,
+                2
+              ],
+              [
+                8,
+                2,
+                0,
+                3
+              ]
+            ],
+            "line_ref": [
+              8,
+              2
+            ],
+            "role": "LABEL_LITERAL"
+          }
+        ],
+        "label": "2a",
+        "legacy_id": "P007-equation-0",
+        "page": 2,
+        "paper": "P007",
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "relations": [
+          {
+            "first": [
+              8,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.83404541015625,
+            "second": [
+              8,
+              1
+            ]
+          },
+          {
+            "first": [
+              8,
+              0
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": -6.83404541015625,
+            "second": [
+              8,
+              2
+            ]
+          },
+          {
+            "first": [
+              8,
+              1
+            ],
+            "horizontal_overlap": 0,
+            "origin_y_delta": 0,
+            "second": [
+              8,
+              2
+            ]
+          }
+        ],
+        "same_label_reference_comparison": [
+          {
+            "after_iou": 0.5231471561935377,
+            "before_iou": 0.26610991863284195,
+            "reference_id": "P007-p2-02"
+          }
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "component_if_replaced": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "context_before": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "page": 4,
+        "paper": "P001",
+        "queue_after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "context_before": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "page": 8,
+        "paper": "P001",
+        "queue_after": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "context_before": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "page": 12,
+        "paper": "P001",
+        "queue_after": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 6,
+        "paper": "P002",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 11,
+        "paper": "P002",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 17,
+        "paper": "P002",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-01",
+            "P003-p8-02"
+          ]
+        },
+        "context_before": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-01",
+            "P003-p8-02"
+          ]
+        },
+        "page": 8,
+        "paper": "P003",
+        "queue_after": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P003",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P003",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "context_before": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "page": 8,
+        "paper": "P004",
+        "queue_after": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P004",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P004",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 5,
+        "paper": "P005",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 9,
+        "paper": "P005",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 13,
+        "paper": "P005",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 12,
+        "paper": "P006",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 23,
+        "paper": "P006",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P006-p34-01"
+          ]
+        },
+        "context_before": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P006-p34-01"
+          ]
+        },
+        "page": 34,
+        "paper": "P006",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 7,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-prototype-0",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-prototype-1",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-prototype-2",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-prototype-3",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-prototype-7",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            }
+          ],
+          "tp": 5,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-04",
+            "P007-p2-05",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-11",
+            "P007-p2-12"
+          ]
+        },
+        "context_before": {
+          "fn": 11,
+          "fp": 7,
+          "matches": [
+            {
+              "candidate_id": "P007-prototype-1",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [
+            "P007-prototype-0",
+            "P007-prototype-2",
+            "P007-prototype-3",
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6",
+            "P007-prototype-7"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-02",
+            "P007-p2-03",
+            "P007-p2-04",
+            "P007-p2-05",
+            "P007-p2-07",
+            "P007-p2-08",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-11",
+            "P007-p2-12"
+          ]
+        },
+        "page": 2,
+        "paper": "P007",
+        "queue_after": {
+          "fn": 4,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            }
+          ],
+          "tp": 8,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-12"
+          ]
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "context_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 4,
+        "paper": "P007",
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "component_if_replaced": {
+          "fn": 5,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-05",
+            "P007-p6-06",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "context_before": {
+          "fn": 5,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-05",
+            "P007-p6-06",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "page": 6,
+        "paper": "P007",
+        "queue_after": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            }
+          ],
+          "tp": 2,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        }
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "summary": {
+    "proposals": 5,
+    "added_glyphs": 8,
+    "missed_with_glyph_centers": 20,
+    "missed_with_math_marker_line": 19,
+    "missed_with_literal_label_line": 15,
+    "missed_with_unknown_block": 20,
+    "missed_with_equation_block": 1,
+    "missed_with_multiple_native_lines": 20
+  },
+  "gate": {
+    "context_sha256": "e79369fb970e4522b9c094e71d3a6ed4fce7546a218e97fe4fb0fb1545414063",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T23:46:34.9985077Z SHA256 digest of uploaded artifact zip is 27d995c7f51183bb494aaa31974ab1141b716574b91586b35dc282c160a0d863",
+      "2026-12-11T23:46:35.2981180Z Artifact rev04e05n-evidence.zip successfully finalized. Artifact ID 16584895271",
+      "2026-12-11T23:46:35.2983022Z Artifact rev04e05n-evidence has been successfully uploaded! Final size is 105092 bytes. Artifact ID is 16584895271"
+    ],
+    "corpus": [
+      "2026-12-11T23:47:19.3700915Z SHA256 digest of uploaded artifact zip is 9ca065adc7360b3f4843dc44a21d2f024eccef3a424084d2d64175526646196a",
+      "2026-12-11T23:47:19.7252140Z Artifact rev04e05n-corpus-report.zip successfully finalized. Artifact ID 16583866015",
+      "2026-12-11T23:47:19.7253961Z Artifact rev04e05n-corpus-report has been successfully uploaded! Final size is 21597 bytes. Artifact ID is 16583866015"
+    ]
+  },
+  "new_tests": 7,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05O source-bound label-centered multi-block seed proposals and ambiguity controls; focus on previously missed references, preserve original hypotheses"
+}

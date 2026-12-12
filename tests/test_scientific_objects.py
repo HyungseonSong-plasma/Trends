@@ -101,7 +101,7 @@ class ScientificObjectTests(unittest.TestCase):
 
     def test_no_partial_result_when_extractor_fails(self):
         args = mixed_fixture()
-        with patch('document.scientific_objects.extract_tables',side_effect=ValueError('broken table evidence')):
+        with patch('document.scientific_objects._extract_tables',side_effect=ValueError('broken table evidence')):
             with self.assertRaisesRegex(ValueError,'broken table evidence'):
                 extract_scientific_objects(*args)
 

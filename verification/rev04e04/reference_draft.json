@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-04",
+  "annotation_status": "DRAFT_VISUAL",
+  "review_status": "NOT_EVALUATED",
+  "method": "Poppler pdftoppm 25.06.0; 1237x1600 PNG, visually estimated normalized integer coordinates; original hashes verified locally; no current product extraction consulted during labeling",
+  "prior_exposure": "Existing regression/development corpus and historical outputs previously seen; not blind or externally independent",
+  "pages": [
+    {
+      "id": "P001",
+      "page": 8,
+      "sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P001-p8-01",
+          "kind": "equation",
+          "label": "13*",
+          "bbox": [
+            88,
+            566,
+            490,
+            641
+          ]
+        },
+        {
+          "object_id": "P001-p8-02",
+          "kind": "equation",
+          "label": "14*",
+          "bbox": [
+            530,
+            90,
+            920,
+            173
+          ]
+        },
+        {
+          "object_id": "P001-p8-03",
+          "kind": "equation",
+          "label": "15*",
+          "bbox": [
+            570,
+            543,
+            920,
+            565
+          ]
+        }
+      ],
+      "notes": "Complete draft visual inventory of selected page"
+    },
+    {
+      "id": "P002",
+      "page": 11,
+      "sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P002-p11-01",
+          "kind": "figure",
+          "label": "5",
+          "bbox": [
+            103,
+            362,
+            868,
+            575
+          ]
+        },
+        {
+          "object_id": "P002-p11-02",
+          "kind": "figure",
+          "label": "6",
+          "bbox": [
+            328,
+            665,
+            650,
+            857
+          ]
+        }
+      ],
+      "notes": "Complete draft visual inventory of selected page"
+    },
+    {
+      "id": "P003",
+      "page": 16,
+      "sha256": "0425f5ecc014026574e7cf4805337a166b143de30cf9f1c002b9734b7a7b7672",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [],
+      "notes": "Bibliography-only negative control"
+    },
+    {
+      "id": "P004",
+      "page": 16,
+      "sha256": "be68789a22b9ff05b77d94d0d9a20d7ac2bf8caf9b523f614ae7524e468c9899",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P004-p16-01",
+          "kind": "figure",
+          "label": "4",
+          "bbox": [
+            136,
+            435,
+            831,
+            640
+          ]
+        }
+      ],
+      "notes": "Complete draft visual inventory of selected page"
+    },
+    {
+      "id": "P005",
+      "page": 9,
+      "sha256": "752b8270fcc4aaeb5cb28e06dbde4101732e17b9f24174f0fdcb0097010044ab",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P005-p9-01",
+          "kind": "figure",
+          "label": "10",
+          "bbox": [
+            101,
+            329,
+            888,
+            547
+          ]
+        },
+        {
+          "object_id": "P005-p9-02",
+          "kind": "equation",
+          "label": null,
+          "bbox": [
+            424,
+            741,
+            565,
+            753
+          ]
+        }
+      ],
+      "notes": "One unnumbered displayed equation; two panels share one figure"
+    },
+    {
+      "id": "P006",
+      "page": 23,
+      "sha256": "6e16687676a333596e6f46ca0c02633ed598c7e1bcc4edad6ec382d75863287b",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P006-p23-01",
+          "kind": "figure",
+          "label": "5",
+          "bbox": [
+            119,
+            92,
+            889,
+            564
+          ]
+        }
+      ],
+      "notes": "Complete draft visual inventory of selected page"
+    },
+    {
+      "id": "P007",
+      "page": 4,
+      "sha256": "1df3b04a7f81a28add675c8ef5a40198623b7926936cb6d870421b4c17d3c0f3",
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "coverage": {
+        "equation": "COMPLETE",
+        "table": "COMPLETE",
+        "figure": "COMPLETE"
+      },
+      "objects": [
+        {
+          "object_id": "P007-p4-01",
+          "kind": "figure",
+          "label": "1",
+          "bbox": [
+            90,
+            104,
+            455,
+            314
+          ]
+        },
+        {
+          "object_id": "P007-p4-02",
+          "kind": "figure",
+          "label": "2",
+          "bbox": [
+            94,
+            396,
+            455,
+            605
+          ]
+        },
+        {
+          "object_id": "P007-p4-03",
+          "kind": "figure",
+          "label": "3",
+          "bbox": [
+            90,
+            687,
+            455,
+            896
+          ]
+        },
+        {
+          "object_id": "P007-p4-04",
+          "kind": "figure",
+          "label": "4",
+          "bbox": [
+            523,
+            91,
+            878,
+            272
+          ]
+        },
+        {
+          "object_id": "P007-p4-05",
+          "kind": "table",
+          "label": "I",
+          "bbox": [
+            578,
+            650,
+            846,
+            812
+          ]
+        }
+      ],
+      "notes": "Four separately captioned figures and one table body"
+    }
+  ]
+}

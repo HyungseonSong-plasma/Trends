@@ -1,0 +1,65 @@
+{
+  "revision": "REV-04E-05S2",
+  "baseline_commit": "8604ea161901e124ef0b83bc2b2276e2ad4e5f80",
+  "frozen_plan_commit": "5ee04ebac6ee73e51da542c14ed178a1f6d9b8ae",
+  "frozen_amendment_commit": "85836f3923361d586e0afa1a2f22abce500d032c",
+  "verified_commit": "bb3918b8ecc14d82297721a2258c837a1a92c14c",
+  "run_id": 48919456508,
+  "status": "SCOPED_EXPERIMENT_PASS_NO_ADDITIVE_GAIN",
+  "product_tests": 365,
+  "synthetic_controls": {
+    "new": 12,
+    "frozen": 42
+  },
+  "legacy_corpus": {
+    "papers": 7,
+    "pages": 170,
+    "exact_aggregate": true
+  },
+  "decisions": {
+    "CONTEXT_BLOCKED": 2,
+    "EXISTING_CONFLICT": 3,
+    "INTERVENING_OR_EXCLUDED_LINE": 12,
+    "NO_EXTENSION": 42,
+    "NO_MATH_SEED": 51
+  },
+  "new_disjoint": 0,
+  "metrics": {
+    "before": {
+      "tp": 18,
+      "fp": 9,
+      "fn": 15
+    },
+    "after": {
+      "tp": 18,
+      "fp": 9,
+      "fn": 15
+    }
+  },
+  "conflicting_missed_alternative": {
+    "reference_id": "P007-p2-01",
+    "candidate_id": "P007-component-0",
+    "iou": 0.9248330633077212,
+    "disposition": "EXISTING_CONFLICT"
+  },
+  "first_run": {
+    "id": 48919275201,
+    "status": "FAIL",
+    "reason": "S207 expected disposition misclassified gutter exclusion; S211 diagonal overconnection; corrected by frozen amendment, original evidence preserved."
+  },
+  "artifacts": [
+    {
+      "id": 16592562396,
+      "name": "rev04e05s2-corpus-report",
+      "digest": "sha256:f79981042dbecac2e2c8c0dedd7b0fb16c5ff7be1d15ae7f22a4992ebb0ff234"
+    }
+  ],
+  "reader": "NOT_EVALUATED_THIS_REVISION",
+  "inspectors": "NOT_EVALUATED_THIS_REVISION",
+  "gate": "NOT_EVALUATED_THIS_REVISION; prior G5 BLOCKED",
+  "independent_review": "NOT_EVALUATED",
+  "default_changed": false,
+  "new_papers": false,
+  "preferred_queue": "Q",
+  "next": "S3 conflict/strict-source membership diagnostic; trace remaining misses"
+}

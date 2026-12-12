@@ -1,0 +1,1050 @@
+{
+  "revision": "REV-04E-05A",
+  "baseline_commit": "fa73037b7fccabe3723bc2faaf4b42db1e967cf7",
+  "verified_commit": "7be74f3eff847f6396dfebe41eefd3bad48ae3c3",
+  "frozen_fixture_commit": "b1e1bb6701677af55d8eb577ff07194cd6e136a7",
+  "status": "DESIGN_AND_BASELINE_PASS_SCOPED",
+  "run_id": 48796805484,
+  "controller": {
+    "bundle_sha256": "993fb6dafee48f34803b0c4ad0f0aeeb013be746b9a79e633ce1fb7d55f38360",
+    "checkout_sha": "7be74f3eff847f6396dfebe41eefd3bad48ae3c3",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 254
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "localization_metrics": {
+    "equation": {
+      "complete_page_scopes": 21,
+      "fn": 21,
+      "fp": 1,
+      "precision": 0.9230769230769231,
+      "recall": 0.36363636363636365,
+      "tp": 12
+    },
+    "figure": {
+      "complete_page_scopes": 20,
+      "fn": 11,
+      "fp": 0,
+      "precision": 1,
+      "recall": 0.42105263157894735,
+      "tp": 8
+    },
+    "table": {
+      "complete_page_scopes": 21,
+      "fn": 1,
+      "fp": 1,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "tp": 2
+    }
+  },
+  "synthetic": {
+    "acceptance": "NOT_EVALUATED",
+    "cases": 20,
+    "counts": {
+      "FALSE_NEGATIVE": 5,
+      "FALSE_POSITIVE": 2,
+      "MATCH": 11,
+      "MEMBERSHIP_LABEL_OR_STATUS_MISMATCH": 1,
+      "UNSAFE_UNIQUE_CLAIM": 1
+    },
+    "external_review": "NOT_EVALUATED",
+    "plan_sha256": "3572f1fe4d1625a1101aabae64c995b89decfab5c160f19502e434ba7463b077",
+    "product_changed": false,
+    "rows": [
+      {
+        "classification": "MATCH",
+        "expected": [
+          {
+            "label": "1",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "numbered",
+        "id": "EQ001",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "1",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "MATCH",
+        "expected": [
+          {
+            "label": "2a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "numbered",
+        "id": "EQ002",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "2a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "FALSE_NEGATIVE",
+        "expected": [
+          {
+            "label": "3*",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "starred",
+        "id": "EQ003",
+        "observed": []
+      },
+      {
+        "classification": "MATCH",
+        "expected": [
+          {
+            "label": "4",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "split_label",
+        "id": "EQ004",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "4",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0,
+              1
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "MATCH",
+        "expected": [
+          {
+            "label": "5",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "family": "split_label",
+        "id": "EQ005",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "5",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "raw_ordinals": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "FALSE_NEGATIVE",
+        "expected": [
+          {
+            "label": "6",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "multiblock",
+        "id": "EQ006",
+        "observed": []
+      },
+      {
+        "classification": "FALSE_NEGATIVE",
+        "expected": [
+          {
+            "label": null,
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "unnumbered",
+        "id": "EQ007",
+        "observed": []
+      },
+      {
+        "classification": "FALSE_NEGATIVE",
+        "expected": [
+          {
+            "label": "8",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "marker_variants",
+        "id": "EQ008",
+        "observed": []
+      },
+      {
+        "classification": "FALSE_NEGATIVE",
+        "expected": [
+          {
+            "label": "9",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "family": "mixed_block",
+        "id": "EQ009",
+        "observed": []
+      },
+      {
+        "classification": "MEMBERSHIP_LABEL_OR_STATUS_MISMATCH",
+        "expected": [
+          {
+            "label": "10a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "label": "10b",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "family": "two_equations",
+        "id": "EQ010",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              240,
+              80
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10b",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "raw_ordinals": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "MATCH",
+        "expected": [
+          {
+            "label": "11",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "label": "12",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        ],
+        "family": "two_columns",
+        "id": "EQ011",
+        "observed": [
+          {
+            "bbox": [
+              55,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "11",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0,
+              1
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              355,
+              40,
+              540,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "12",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              2,
+              3
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_prose",
+        "id": "EQ012",
+        "observed": []
+      },
+      {
+        "classification": "FALSE_POSITIVE",
+        "expected": [],
+        "family": "negative_inline",
+        "id": "EQ013",
+        "observed": [
+          {
+            "bbox": [
+              30,
+              40,
+              250,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "13",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_label",
+        "id": "EQ014",
+        "observed": []
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_reference",
+        "id": "EQ015",
+        "observed": []
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_heading",
+        "id": "EQ016",
+        "observed": []
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_caption",
+        "id": "EQ017",
+        "observed": []
+      },
+      {
+        "classification": "MATCH",
+        "expected": [],
+        "family": "negative_table_context",
+        "id": "EQ018",
+        "observed": []
+      },
+      {
+        "classification": "FALSE_POSITIVE",
+        "expected": [],
+        "family": "negative_cross_column",
+        "id": "EQ019",
+        "observed": [
+          {
+            "bbox": [
+              30,
+              40,
+              540,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "19",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0,
+              1
+            ],
+            "status": "PROVISIONAL"
+          }
+        ]
+      },
+      {
+        "classification": "UNSAFE_UNIQUE_CLAIM",
+        "expected": [],
+        "family": "ambiguity",
+        "id": "EQ020",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              38,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "20a",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "raw_ordinals": [
+              0,
+              1
+            ],
+            "status": "INCOMPLETE"
+          }
+        ]
+      }
+    ],
+    "scope": "synthetic legacy behavior vs frozen future design oracle; not acceptance"
+  },
+  "gate": {
+    "context_sha256": "aa2aa585a11712e9a86b50b854e4f6507a6c8ba4f72300ab629f5bdbef065799",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T13:55:23.7579038Z SHA256 digest of uploaded artifact zip is f6c38a94d4dac679b1d57f5439236fcfda81c2c86deac631b08f32e63911f7e2",
+      "2026-12-11T13:55:24.1306608Z Artifact rev04e05a-evidence.zip successfully finalized. Artifact ID 16528840319",
+      "2026-12-11T13:55:24.1308158Z Artifact rev04e05a-evidence has been successfully uploaded! Final size is 95557 bytes. Artifact ID is 16528840319"
+    ],
+    "corpus": [
+      "2026-12-11T13:55:28.3470122Z SHA256 digest of uploaded artifact zip is 3ad83fb74b17c0bcd6a90b7ea38e62f2839974394e10a4b0d8450ff2532aa70f",
+      "2026-12-11T13:55:28.7139767Z Artifact rev04e05a-corpus-report.zip successfully finalized. Artifact ID 16527528182",
+      "2026-12-11T13:55:28.7140237Z Artifact rev04e05a-corpus-report has been successfully uploaded! Final size is 6513 bytes. Artifact ID is 16527528182"
+    ]
+  },
+  "new_tests": 9,
+  "new_papers": 0,
+  "product_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05B synthetic-only opt-in detector prototype, subject to review; real reference tuning blocked pending adjudication"
+}

@@ -1,0 +1,57 @@
+{
+  "revision": "REV-04E-05K",
+  "scope": "Review-only metadata structure on exposed corpus; no independent approval",
+  "rule": "Use only J UNRESOLVED_IN_ENVELOPE fragments; preserve J body and ledger. Header: one unique aligned band above body, all fragments in same native block, each starts near a distinct column start (half median anchor height), first starts at column 0, >=2 headings, within five anchor heights from body; assign half-open column ranges from successive starts, final to body column count; mark inferred spans, not proven merged cells. Unit candidate: literal final parenthesized substring on header, retain exact glyph refs; no unit normalization. Group: single residual line immediately before next first-column native line in same block, within two anchor heights vertically, starts near first column (within two heights), crosses second column start, italic native spans, no other residual on same band, outside row-anchor vertical bands; group range to next accepted heading or last body row, only if starts at row 0 and no unresolved in-envelope fragments remain between body rows; otherwise no membership claim. Reject typed conflicts or duplicate glyph use. No text semantics, no reference input.",
+  "expected_visual": {
+    "paper": "P002",
+    "page": 6,
+    "header_spans": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "unit_candidates": 2,
+    "group_ranges": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        16,
+        18
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        22
+      ]
+    ],
+    "note": "same-author visual observation from source before implementation, not independent"
+  },
+  "tests": "Header merged span, missing first header, conflicting band, unit suffix, group partial/no first group, unique ownership and actual corpus replay. No tuning after execution.",
+  "limits": "Hypotheses only; no normalized unit, scientific validation, general header inference or promotion. No new papers or main merge."
+}

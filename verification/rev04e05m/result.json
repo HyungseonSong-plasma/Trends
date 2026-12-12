@@ -1,0 +1,3080 @@
+{
+  "revision": "REV-04E-05M",
+  "baseline_commit": "548fc2df7ed488b18efb408a53b660cfe19efb60",
+  "verified_commit": "fe030dd3be587202406dd2d9de24a0ab9907e5ae",
+  "frozen_plan_commit": "cbe5f34d8cfeb308502635e3ac9f276c1c0ea7c3",
+  "status": "TABLE_CONTEXT_REVIEW_REDIRECTION_PASS_SCOPED",
+  "run_id": 48895280737,
+  "controller": {
+    "bundle_sha256": "9a624c204b51322d98d63cfe1a28fbc3aebc0850ac8260dcda03e6706274fe5a",
+    "checkout_sha": "fe030dd3be587202406dd2d9de24a0ab9907e5ae",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 334
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "decisions": [
+      {
+        "candidate_id": "P001-prototype-0",
+        "candidate_index": 0,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 5,
+        "page": 4,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-1",
+        "candidate_index": 1,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 18,
+        "page": 4,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-2",
+        "candidate_index": 2,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 12,
+        "page": 4,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-3",
+        "candidate_index": 3,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 7,
+        "page": 5,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-4",
+        "candidate_index": 4,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 7,
+        "page": 5,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-5",
+        "candidate_index": 5,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 11,
+        "page": 5,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-6",
+        "candidate_index": 6,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 11,
+        "page": 5,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-7",
+        "candidate_index": 7,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 7,
+        "page": 6,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-8",
+        "candidate_index": 8,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 3,
+        "page": 6,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-9",
+        "candidate_index": 9,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 5,
+        "page": 7,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-10",
+        "candidate_index": 10,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 16,
+        "page": 7,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-11",
+        "candidate_index": 11,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 13,
+        "page": 7,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-12",
+        "candidate_index": 12,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 16,
+        "page": 7,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-13",
+        "candidate_index": 13,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 4,
+        "page": 8,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-14",
+        "candidate_index": 14,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 18,
+        "page": 8,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-15",
+        "candidate_index": 15,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 6,
+        "page": 9,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-16",
+        "candidate_index": 16,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 22,
+        "page": 10,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-17",
+        "candidate_index": 17,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 3,
+        "page": 10,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-18",
+        "candidate_index": 18,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 14,
+        "page": 10,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-19",
+        "candidate_index": 19,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          2
+        ],
+        "links": [],
+        "nonblank_glyphs": 4,
+        "page": 10,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-20",
+        "candidate_index": 20,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          2
+        ],
+        "links": [],
+        "nonblank_glyphs": 22,
+        "page": 10,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-21",
+        "candidate_index": 21,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 5,
+        "page": 13,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-22",
+        "candidate_index": 22,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 14,
+        "page": 13,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-23",
+        "candidate_index": 23,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          4
+        ],
+        "links": [],
+        "nonblank_glyphs": 30,
+        "page": 13,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P001-prototype-24",
+        "candidate_index": 24,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 6,
+        "page": 14,
+        "paper": "P001"
+      },
+      {
+        "candidate_id": "P002-prototype-0",
+        "candidate_index": 0,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 27,
+        "page": 5,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-1",
+        "candidate_index": 1,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                17,
+                0
+              ]
+            ],
+            "row": 3,
+            "shared_nonblank": 15,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 15,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-2",
+        "candidate_index": 2,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                28,
+                0
+              ]
+            ],
+            "row": 5,
+            "shared_nonblank": 18,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 18,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-3",
+        "candidate_index": 3,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                33,
+                0
+              ]
+            ],
+            "row": 6,
+            "shared_nonblank": 23,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 23,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-4",
+        "candidate_index": 4,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                38,
+                0
+              ]
+            ],
+            "row": 7,
+            "shared_nonblank": 16,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 16,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-5",
+        "candidate_index": 5,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                43,
+                0
+              ]
+            ],
+            "row": 8,
+            "shared_nonblank": 21,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 21,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-6",
+        "candidate_index": 6,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                48,
+                0
+              ]
+            ],
+            "row": 9,
+            "shared_nonblank": 16,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 16,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-7",
+        "candidate_index": 7,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                53,
+                0
+              ]
+            ],
+            "row": 10,
+            "shared_nonblank": 21,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 21,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-8",
+        "candidate_index": 8,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                81,
+                0
+              ]
+            ],
+            "row": 15,
+            "shared_nonblank": 13,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 13,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-9",
+        "candidate_index": 9,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                98,
+                0
+              ]
+            ],
+            "row": 18,
+            "shared_nonblank": 18,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 18,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-10",
+        "candidate_index": 10,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                103,
+                0
+              ]
+            ],
+            "row": 19,
+            "shared_nonblank": 16,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 16,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-11",
+        "candidate_index": 11,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                110,
+                0
+              ]
+            ],
+            "row": 20,
+            "shared_nonblank": 8,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 8,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-12",
+        "candidate_index": 12,
+        "disposition": "TABLE_CELL_REVIEW",
+        "legacy_conflicts": [],
+        "links": [
+          {
+            "column": 1,
+            "fragment_refs": [
+              [
+                3,
+                116,
+                0
+              ]
+            ],
+            "row": 21,
+            "shared_nonblank": 13,
+            "table_sha256": "f8b8abd1b65cd831274901d9255a95bf4f1e0e2ff19b11c525fae145dae6423e"
+          }
+        ],
+        "nonblank_glyphs": 13,
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-13",
+        "candidate_index": 13,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 25,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-14",
+        "candidate_index": 14,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-15",
+        "candidate_index": 15,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 25,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-16",
+        "candidate_index": 16,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 25,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-17",
+        "candidate_index": 17,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 18,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-18",
+        "candidate_index": 18,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 20,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-19",
+        "candidate_index": 19,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-20",
+        "candidate_index": 20,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-21",
+        "candidate_index": 21,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-22",
+        "candidate_index": 22,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 16,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-23",
+        "candidate_index": 23,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 16,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-24",
+        "candidate_index": 24,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-25",
+        "candidate_index": 25,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 12,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-26",
+        "candidate_index": 26,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 18,
+        "page": 7,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-27",
+        "candidate_index": 27,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 26,
+        "page": 8,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-28",
+        "candidate_index": 28,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 26,
+        "page": 8,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-29",
+        "candidate_index": 29,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 8,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P002-prototype-30",
+        "candidate_index": 30,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 23,
+        "page": 9,
+        "paper": "P002"
+      },
+      {
+        "candidate_id": "P004-prototype-0",
+        "candidate_index": 0,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 2,
+        "page": 8,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P004-prototype-1",
+        "candidate_index": 1,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 4,
+        "page": 10,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P004-prototype-2",
+        "candidate_index": 2,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 2,
+        "page": 11,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P004-prototype-3",
+        "candidate_index": 3,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          5
+        ],
+        "links": [],
+        "nonblank_glyphs": 49,
+        "page": 21,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P004-prototype-4",
+        "candidate_index": 4,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          6
+        ],
+        "links": [],
+        "nonblank_glyphs": 46,
+        "page": 21,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P004-prototype-5",
+        "candidate_index": 5,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          8
+        ],
+        "links": [],
+        "nonblank_glyphs": 47,
+        "page": 21,
+        "paper": "P004"
+      },
+      {
+        "candidate_id": "P005-prototype-0",
+        "candidate_index": 0,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 21,
+        "page": 9,
+        "paper": "P005"
+      },
+      {
+        "candidate_id": "P006-prototype-0",
+        "candidate_index": 0,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          0
+        ],
+        "links": [],
+        "nonblank_glyphs": 28,
+        "page": 4,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-1",
+        "candidate_index": 1,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          0
+        ],
+        "links": [],
+        "nonblank_glyphs": 6,
+        "page": 4,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-2",
+        "candidate_index": 2,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          2
+        ],
+        "links": [],
+        "nonblank_glyphs": 18,
+        "page": 15,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-3",
+        "candidate_index": 3,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 5,
+        "page": 39,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-4",
+        "candidate_index": 4,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 5,
+        "page": 39,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-5",
+        "candidate_index": 5,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 4,
+        "page": 39,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P006-prototype-6",
+        "candidate_index": 6,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 12,
+        "page": 42,
+        "paper": "P006"
+      },
+      {
+        "candidate_id": "P007-prototype-0",
+        "candidate_index": 0,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          1
+        ],
+        "links": [],
+        "nonblank_glyphs": 20,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-1",
+        "candidate_index": 1,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          4
+        ],
+        "links": [],
+        "nonblank_glyphs": 26,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-2",
+        "candidate_index": 2,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          5
+        ],
+        "links": [],
+        "nonblank_glyphs": 17,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-3",
+        "candidate_index": 3,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          6
+        ],
+        "links": [],
+        "nonblank_glyphs": 31,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-4",
+        "candidate_index": 4,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 32,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-5",
+        "candidate_index": 5,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 12,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-6",
+        "candidate_index": 6,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 12,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-7",
+        "candidate_index": 7,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          0
+        ],
+        "links": [],
+        "nonblank_glyphs": 13,
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-8",
+        "candidate_index": 8,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 6,
+        "page": 3,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-9",
+        "candidate_index": 9,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 14,
+        "page": 3,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-10",
+        "candidate_index": 10,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 14,
+        "page": 3,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-11",
+        "candidate_index": 11,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          8
+        ],
+        "links": [],
+        "nonblank_glyphs": 13,
+        "page": 3,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-12",
+        "candidate_index": 12,
+        "disposition": "LEGACY_PROTECTED",
+        "legacy_conflicts": [
+          9
+        ],
+        "links": [],
+        "nonblank_glyphs": 15,
+        "page": 3,
+        "paper": "P007"
+      },
+      {
+        "candidate_id": "P007-prototype-13",
+        "candidate_index": 13,
+        "disposition": "NO_TABLE_EVIDENCE",
+        "legacy_conflicts": [],
+        "links": [],
+        "nonblank_glyphs": 9,
+        "page": 6,
+        "paper": "P007"
+      }
+    ],
+    "metrics": {
+      "context_retained": {
+        "fn": 31,
+        "fp": 14,
+        "precision": 0.125,
+        "recall": 0.06060606060606061,
+        "tp": 2
+      },
+      "legacy": {
+        "fn": 21,
+        "fp": 1,
+        "precision": 0.9230769230769231,
+        "recall": 0.36363636363636365,
+        "tp": 12
+      },
+      "prototype": {
+        "fn": 31,
+        "fp": 26,
+        "precision": 0.07142857142857142,
+        "recall": 0.06060606060606061,
+        "tp": 2
+      },
+      "queue_after": {
+        "fn": 20,
+        "fp": 11,
+        "precision": 0.5416666666666666,
+        "recall": 0.3939393939393939,
+        "tp": 13
+      },
+      "queue_before": {
+        "fn": 20,
+        "fp": 23,
+        "precision": 0.3611111111111111,
+        "recall": 0.3939393939393939,
+        "tp": 13
+      }
+    },
+    "other_redirected": [],
+    "papers": [
+      {
+        "dispositions": {
+          "LEGACY_PROTECTED": 3,
+          "NO_TABLE_EVIDENCE": 22
+        },
+        "id": "P001",
+        "legacy": 5,
+        "pages": 16,
+        "prototype": 25
+      },
+      {
+        "dispositions": {
+          "NO_TABLE_EVIDENCE": 19,
+          "TABLE_CELL_REVIEW": 12
+        },
+        "id": "P002",
+        "legacy": 5,
+        "pages": 22,
+        "prototype": 31
+      },
+      {
+        "dispositions": {},
+        "id": "P003",
+        "legacy": 2,
+        "pages": 31,
+        "prototype": 0
+      },
+      {
+        "dispositions": {
+          "LEGACY_PROTECTED": 3,
+          "NO_TABLE_EVIDENCE": 3
+        },
+        "id": "P004",
+        "legacy": 9,
+        "pages": 31,
+        "prototype": 6
+      },
+      {
+        "dispositions": {
+          "NO_TABLE_EVIDENCE": 1
+        },
+        "id": "P005",
+        "legacy": 0,
+        "pages": 17,
+        "prototype": 1
+      },
+      {
+        "dispositions": {
+          "LEGACY_PROTECTED": 3,
+          "NO_TABLE_EVIDENCE": 4
+        },
+        "id": "P006",
+        "legacy": 4,
+        "pages": 45,
+        "prototype": 7
+      },
+      {
+        "dispositions": {
+          "LEGACY_PROTECTED": 7,
+          "NO_TABLE_EVIDENCE": 7
+        },
+        "id": "P007",
+        "legacy": 13,
+        "pages": 8,
+        "prototype": 14
+      }
+    ],
+    "plan_sha256": "70619d1735131866b7361b76b8bab90908332cd9984a0c242f72fca2dd716a79",
+    "product_changed": false,
+    "prototype_delta": {
+      "lost": [],
+      "recovered": []
+    },
+    "queue_delta": {
+      "lost": [],
+      "recovered": []
+    },
+    "rows": [
+      {
+        "context_retained": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "legacy": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "page": 4,
+        "paper": "P001",
+        "prototype": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "queue_after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "queue_before": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "legacy": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "page": 8,
+        "paper": "P001",
+        "prototype": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "queue_after": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "queue_before": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "legacy": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "page": 12,
+        "paper": "P001",
+        "prototype": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "queue_after": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "queue_before": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 6,
+        "paper": "P002",
+        "prototype": {
+          "fn": 0,
+          "fp": 12,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P002-prototype-1",
+            "P002-prototype-2",
+            "P002-prototype-3",
+            "P002-prototype-4",
+            "P002-prototype-5",
+            "P002-prototype-6",
+            "P002-prototype-7",
+            "P002-prototype-8",
+            "P002-prototype-9",
+            "P002-prototype-10",
+            "P002-prototype-11",
+            "P002-prototype-12"
+          ],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 12,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P002-prototype-1",
+            "P002-prototype-2",
+            "P002-prototype-3",
+            "P002-prototype-4",
+            "P002-prototype-5",
+            "P002-prototype-6",
+            "P002-prototype-7",
+            "P002-prototype-8",
+            "P002-prototype-9",
+            "P002-prototype-10",
+            "P002-prototype-11",
+            "P002-prototype-12"
+          ],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 11,
+        "paper": "P002",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 17,
+        "paper": "P002",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-01",
+            "P003-p8-02"
+          ]
+        },
+        "legacy": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "page": 8,
+        "paper": "P003",
+        "prototype": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-01",
+            "P003-p8-02"
+          ]
+        },
+        "queue_after": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "queue_before": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P003",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P003",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "legacy": {
+          "fn": 4,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "page": 8,
+        "paper": "P004",
+        "prototype": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "queue_after": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "queue_before": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P004",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P004",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 5,
+        "paper": "P005",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P005-p9-02"
+          ]
+        },
+        "page": 9,
+        "paper": "P005",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 13,
+        "paper": "P005",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 12,
+        "paper": "P006",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 23,
+        "paper": "P006",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P006-p34-01"
+          ]
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 34,
+        "paper": "P006",
+        "prototype": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P006-p34-01"
+          ]
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 11,
+          "fp": 7,
+          "matches": [
+            {
+              "candidate_id": "P007-prototype-1",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [
+            "P007-prototype-0",
+            "P007-prototype-2",
+            "P007-prototype-3",
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6",
+            "P007-prototype-7"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-02",
+            "P007-p2-03",
+            "P007-p2-04",
+            "P007-p2-05",
+            "P007-p2-07",
+            "P007-p2-08",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-11",
+            "P007-p2-12"
+          ]
+        },
+        "legacy": {
+          "fn": 4,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            }
+          ],
+          "tp": 8,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-12"
+          ]
+        },
+        "page": 2,
+        "paper": "P007",
+        "prototype": {
+          "fn": 11,
+          "fp": 7,
+          "matches": [
+            {
+              "candidate_id": "P007-prototype-1",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [
+            "P007-prototype-0",
+            "P007-prototype-2",
+            "P007-prototype-3",
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6",
+            "P007-prototype-7"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-02",
+            "P007-p2-03",
+            "P007-p2-04",
+            "P007-p2-05",
+            "P007-p2-07",
+            "P007-p2-08",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-11",
+            "P007-p2-12"
+          ]
+        },
+        "queue_after": {
+          "fn": 4,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            }
+          ],
+          "tp": 8,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-12"
+          ]
+        },
+        "queue_before": {
+          "fn": 4,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            }
+          ],
+          "tp": 8,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-12"
+          ]
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "legacy": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 4,
+        "paper": "P007",
+        "prototype": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "queue_before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        }
+      },
+      {
+        "context_retained": {
+          "fn": 5,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-05",
+            "P007-p6-06",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "legacy": {
+          "fn": 3,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            }
+          ],
+          "tp": 2,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "page": 6,
+        "paper": "P007",
+        "prototype": {
+          "fn": 5,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-05",
+            "P007-p6-06",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "queue_after": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            }
+          ],
+          "tp": 2,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "queue_before": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            }
+          ],
+          "tp": 2,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        }
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY",
+    "target_ids": [
+      "P002-prototype-1",
+      "P002-prototype-10",
+      "P002-prototype-11",
+      "P002-prototype-12",
+      "P002-prototype-2",
+      "P002-prototype-3",
+      "P002-prototype-4",
+      "P002-prototype-5",
+      "P002-prototype-6",
+      "P002-prototype-7",
+      "P002-prototype-8",
+      "P002-prototype-9"
+    ],
+    "target_redirected": [
+      "P002-prototype-1",
+      "P002-prototype-10",
+      "P002-prototype-11",
+      "P002-prototype-12",
+      "P002-prototype-2",
+      "P002-prototype-3",
+      "P002-prototype-4",
+      "P002-prototype-5",
+      "P002-prototype-6",
+      "P002-prototype-7",
+      "P002-prototype-8",
+      "P002-prototype-9"
+    ],
+    "target_remaining": []
+  },
+  "dispositions": {
+    "NO_TABLE_EVIDENCE": 56,
+    "LEGACY_PROTECTED": 16,
+    "TABLE_CELL_REVIEW": 12
+  },
+  "gate": {
+    "context_sha256": "beffd40d2fab55ed52d19eb991ec00244db6f9e44a7b5cb592248d413f7e714c",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T23:09:01.5388533Z SHA256 digest of uploaded artifact zip is 81a6ae13804c813245b138141c85b21ce28387beafe5bdbc2ffc3587cae13882",
+      "2026-12-11T23:09:01.8963198Z Artifact rev04e05m-evidence.zip successfully finalized. Artifact ID 16580231284",
+      "2026-12-11T23:09:01.8964767Z Artifact rev04e05m-evidence has been successfully uploaded! Final size is 104392 bytes. Artifact ID is 16580231284"
+    ],
+    "corpus": [
+      "2026-12-11T23:09:44.1907726Z SHA256 digest of uploaded artifact zip is 38b735aa19c857997b23b622cd2501dd656f0ea24566e94827e168231e1f78d6",
+      "2026-12-11T23:09:44.6044167Z Artifact rev04e05m-corpus-report.zip successfully finalized. Artifact ID 16578099685",
+      "2026-12-11T23:09:44.6045056Z Artifact rev04e05m-corpus-report has been successfully uploaded! Final size is 13769 bytes. Artifact ID is 16578099685"
+    ]
+  },
+  "new_tests": 7,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05N native equation component reconstruction design and source-bound diagnostic of remaining incomplete equations; keep legacy baseline and reference review pending"
+}

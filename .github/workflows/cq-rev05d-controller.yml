@@ -1,0 +1,63 @@
+name: CQ-REV-05D historical quality controller
+# Historical checkpoint only; current PR checks use pinned DevPolicy.
+# The historical controller fixes 357 product cases and enforces adoption G5.
+# Keep original checkpoint workflow history; do not run on current integration PRs.
+on:
+  push:
+    branches: [cq-rev05d-quality-controller]
+    paths-ignore:
+      - 'knowledgeGraph/quality/cq_rev05d/*.md'
+      - 'knowledgeGraph/quality/cq_rev05d/result.json'
+      - 'knowledgeGraph/development/development_roadmap_v1_22.json'
+permissions:
+  contents: read
+jobs:
+  controller-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      bundle-sha256: ${{ steps.controller.outputs.bundle_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install from separate tracked-source copy
+        run: |
+          mkdir -p "$RUNNER_TEMP/cq05d-build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/cq05d-build"
+          python -m pip install "$RUNNER_TEMP/cq05d-build" -r requirements-verification.txt
+      - name: Frozen trusted regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Execute controller
+        id: controller
+        run: |
+          python -B code_quality/quality_controller.py . --output /tmp/cq05d-evidence
+          echo "bundle_sha256=$(sha256sum /tmp/cq05d-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cq05d-evidence
+          path: /tmp/cq05d-evidence
+          if-no-files-found: error
+  revision-acceptance:
+    needs: controller-verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: cq05d-evidence
+          path: /tmp/cq05d-evidence
+      - name: Enforce cumulative G5 gate
+        env:
+          BUNDLE_SHA256: ${{ needs.controller-verification.outputs.bundle-sha256 }}
+        run: python -B code_quality/quality_gate.py /tmp/cq05d-evidence --gate G5 --checkout . --bundle-sha256 "$BUNDLE_SHA256"

@@ -1,0 +1,128 @@
+name: REV-04E-05O label centered seeds
+on:
+  push:
+    branches: [rev04e05o-label-centered-seeds]
+    paths-ignore:
+      - 'verification/rev04e05o/*.md'
+      - 'verification/rev04e05o/result.json'
+      - 'knowledgeGraph/development/development_roadmap_v1_44.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controller-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      bundle-sha256: ${{ steps.controller.outputs.bundle_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install from separate tracked-source copy
+        run: |
+          mkdir -p "$RUNNER_TEMP/rev04e05o-build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/rev04e05o-build"
+          python -m pip install "$RUNNER_TEMP/rev04e05o-build" -r requirements-verification.txt
+      - name: Frozen trusted regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Execute controller
+        id: controller
+        run: |
+          python -B code_quality/quality_controller.py . --output /tmp/rev04e05o-evidence
+          echo "bundle_sha256=$(sha256sum /tmp/rev04e05o-evidence/bundle.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - name: Report failed test diagnostics
+        if: failure()
+        run: |
+          if [ -f /tmp/rev04e05o-evidence/product_tests.stderr.log ]; then cat /tmp/rev04e05o-evidence/product_tests.stderr.log; fi
+          if [ -f /tmp/rev04e05o-evidence/product_tests.stdout.log ]; then cat /tmp/rev04e05o-evidence/product_tests.stdout.log; fi
+      - name: Preserve execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04e05o-evidence
+          path: /tmp/rev04e05o-evidence
+          if-no-files-found: error
+  revision-acceptance:
+    needs: controller-verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: rev04e05o-evidence
+          path: /tmp/rev04e05o-evidence
+      - name: Enforce cumulative G5 gate
+        env:
+          BUNDLE_SHA256: ${{ needs.controller-verification.outputs.bundle-sha256 }}
+        run: python -B code_quality/quality_gate.py /tmp/rev04e05o-evidence --gate G5 --checkout . --bundle-sha256 "$BUNDLE_SHA256"
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned product dependencies
+        run: python -m pip install .
+      - name: Acquire and verify frozen development and regression corpus
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          root = pathlib.Path('local_corpus')
+          root.mkdir(exist_ok=True)
+          for ident, name, role, pages, size, sha in json.loads(pathlib.Path('verification/rev04c/corpus_subset.json').read_text())['papers']:
+              assert role in ('regression', 'development')
+              path = root / name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(path)],check=True)
+              if path.stat().st_size != size or hashlib.sha256(path.read_bytes()).hexdigest() != sha:
+                  raise SystemExit('Frozen PDF identity mismatch: '+ident)
+              print(ident, 'SHA-256 and size match', flush=True)
+          PY
+      - name: Frozen extraction comparison
+        run: |
+          python -B -m verification.scientific_object_probe local_corpus --output rev04e05o-corpus.json
+          python - <<'PY'
+          import json
+          from collections import Counter
+          rows = json.load(open('rev04e05o-corpus.json'))
+          summary=[{'id':r['id'],'pages':r['pages'],'frozen_comparison':r['frozen_comparison'],'equations':r['equation_hypotheses'],'tables':r['table_hypotheses'],'figures':r['figure_hypotheses'],'overlaps':r['overlap_counts'],'result_sha256':r['result_sha256']} for r in rows]
+          assert summary==json.load(open('verification/rev04d/corpus_summary.json'))['rows'], 'Aggregate hash drift'
+          print(json.dumps({'corpus_summary':summary,'aggregate_comparison':'PASS'},sort_keys=True))
+          PY
+      - name: Validate frozen annotation and evaluate localization
+        run: |
+          git diff --exit-code f577e5ff2f357c93d46e14b1541c27787ed8bb9e HEAD -- verification/rev04e04b/annotation_plan.json verification/rev04e04b/reference_draft.json verification/rev04e04b/pilot_review.json
+          git diff --exit-code 686aa980c5fcb001de4c9d7537b42e836729d690 HEAD -- verification/rev04e04/annotation_plan.json verification/rev04e04/reference_draft.json
+          python -B -m verification.reference_expansion local_corpus --output /tmp/rev04e05o-localization.json
+      - name: Compare opt-in native detector against frozen synthetic oracle
+        run: |
+          git diff --exit-code b1e1bb6701677af55d8eb577ff07194cd6e136a7 HEAD -- verification/rev04e05a/fixture_plan.json
+          git diff --exit-code 02154c4fe2b2c9afaa916983caf53f99116083e4 HEAD -- verification/rev04e05b/stage_acceptance.json
+          git diff --exit-code bf83f6a340378c495bba10952a0eb127e723878d HEAD -- verification/rev04e05c/stage_acceptance.json verification/rev04e05c/grouping_cases.json
+          git diff --exit-code c96d1313acb3847d0dbd9059747bfe1a137ee63b HEAD -- verification/rev04e05d/stage_acceptance.json verification/rev04e05d/context_cases.json
+          python -B -m verification.equation_context_probe --output /tmp/rev04e05o-synthetic.json
+      - name: Evaluate detached-label neighborhoods
+        run: |
+          git diff --exit-code bd1403a058ad9adbbf54321f5ad21b97c77b5fb2 HEAD -- verification/rev04e05o/evaluation_plan.json
+          python -B -m verification.equation_label_seeds_probe local_corpus --output /tmp/rev04e05o-diagnostic.json
+      - name: Save text-free comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: rev04e05o-corpus-report
+          path: |
+            rev04e05o-corpus.json
+            /tmp/rev04e05o-localization.json
+            /tmp/rev04e05o-synthetic.json
+            /tmp/rev04e05o-diagnostic.json

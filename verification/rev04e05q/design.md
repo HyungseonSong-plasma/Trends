@@ -1,0 +1,2 @@
+# REV-04E-05Q source-containment reconciliation
+Prefer only a strict, exact glyph superset with added nonblank body evidence, compatible literal label, unique existing queue conflict, no competing ownership or table context. Preserve O report and legacy independently; expose a separate review-only preferred queue. Freeze rule and literal synthetic fixture before implementation. Evaluate simultaneous preferences on frozen exposed corpus. No reference-driven runtime decisions or promotion.

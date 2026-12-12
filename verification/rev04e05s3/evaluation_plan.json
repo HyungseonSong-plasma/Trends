@@ -1,0 +1,17 @@
+{
+  "revision": "REV-04E-05S3",
+  "baseline_commit": "690b2e7e8e466ceb8fa0547fa69c0803dc530222",
+  "scope": "Read-only source ownership trace and counterfactual preference; no actual queue or extraction change",
+  "rules": [
+    "Enumerate all same-source conflicting legacy, prototype and ordinary seed hypotheses, including inactive Q objects; distinguish shared glyphs and geometric overlap.",
+    "Only a single Q preferred target can be replaced in the counterfactual. Every conflicting old source must be a nonempty strict subset of the new source with identical glyph text, bbox and origin; no loss or reassignment. Reject geometry-only overlap, competing labels, mismatched labels, ambiguous/incomplete or table-linked hypotheses, duplicate glyph refs and missing new body glyphs.",
+    "The candidate must retain a single literal detached label under existing ordinary/alias grammar. No threshold change or use of reference coordinates in ownership decisions. Competing replacement trials abstain.",
+    "Compare counterfactual Q localization with frozen Q on all 21 draft pages; never choose replacement using IoU. Record all rejected reasons, and link remaining 15 misses to S2 dispositions. No actual queue promotion."
+  ],
+  "acceptance": [
+    "Frozen synthetic ownership controls match exactly",
+    "S2 110 dispositions and candidate P007-component-0 IoU replay unchanged; 42 legacy synthetic cases and 7 aggregate hashes unchanged",
+    "Record all source conflicts, preferred targets and exact added/lost refs; no source glyph mutation or default change",
+    "No scientific or independent acceptance claim"
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "revision": "REV-04E-05C",
+  "baseline_commit": "cbf7e4d0f31a6213052d3fba8e4aeb0d12c17a72",
+  "verified_commit": "9b2e7ba7546e9d80472f7eb9324d6bdd0c77bca1",
+  "frozen_stage_commit": "bf83f6a340378c495bba10952a0eb127e723878d",
+  "status": "GROUPING_PASS_SCOPED",
+  "run_id": 48798925067,
+  "controller": {
+    "bundle_sha256": "23f9c9371859b310834ce085c70c0baf7d2d4bb5c50444d00e0614c9936d7812",
+    "checkout_sha": "9b2e7ba7546e9d80472f7eb9324d6bdd0c77bca1",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 272
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "localization_metrics": {
+    "equation": {
+      "complete_page_scopes": 21,
+      "fn": 21,
+      "fp": 1,
+      "precision": 0.9230769230769231,
+      "recall": 0.36363636363636365,
+      "tp": 12
+    },
+    "figure": {
+      "complete_page_scopes": 20,
+      "fn": 11,
+      "fp": 0,
+      "precision": 1,
+      "recall": 0.42105263157894735,
+      "tp": 8
+    },
+    "table": {
+      "complete_page_scopes": 21,
+      "fn": 1,
+      "fp": 1,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "tp": 2
+    }
+  },
+  "synthetic": {
+    "acceptance": "NOT_EVALUATED",
+    "counts": {
+      "FALSE_POSITIVE": 1,
+      "MATCH": 19
+    },
+    "default_changed": false,
+    "external_review": "NOT_EVALUATED",
+    "extra_counts": {
+      "MATCH": 10
+    },
+    "extra_sha256": "3463a29cacbb67e1d20f146b21579401e9afc659e9c42fa8a0dd932b69d78c7f",
+    "improved": [
+      "EQ004",
+      "EQ005",
+      "EQ006",
+      "EQ011"
+    ],
+    "plan_sha256": "3572f1fe4d1625a1101aabae64c995b89decfab5c160f19502e434ba7463b077",
+    "previous_result_sha256": "81ecfee1c597accf9d09d32a9a20deac849ecbf2cb34f31a9d5787c1f1d3783b",
+    "regressed": [],
+    "required_count": 29,
+    "required_matches": 29,
+    "rows": [
+      {
+        "family": "numbered",
+        "id": "EQ001",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "1",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "numbered",
+        "id": "EQ002",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "2a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "starred",
+        "id": "EQ003",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "3*",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "split_label",
+        "id": "EQ004",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "4",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "FALSE_NEGATIVE",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "split_label",
+        "id": "EQ005",
+        "observed": [
+          {
+            "bbox": [
+              75,
+              40,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "5",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "FALSE_NEGATIVE",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "multiblock",
+        "id": "EQ006",
+        "observed": [
+          {
+            "bbox": [
+              70,
+              40,
+              240,
+              65
+            ],
+            "exact_glyph_coverage": true,
+            "label": "6",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "FALSE_NEGATIVE",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "unnumbered",
+        "id": "EQ007",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              48,
+              200,
+              58
+            ],
+            "exact_glyph_coverage": true,
+            "label": null,
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "marker_variants",
+        "id": "EQ008",
+        "observed": [
+          {
+            "bbox": [
+              70,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "8",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "mixed_block",
+        "id": "EQ009",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              45,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "9",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "two_equations",
+        "id": "EQ010",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              65,
+              70,
+              240,
+              80
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10b",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "two_columns",
+        "id": "EQ011",
+        "observed": [
+          {
+            "bbox": [
+              55,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "11",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              355,
+              40,
+              540,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "12",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "FALSE_NEGATIVE",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_prose",
+        "id": "EQ012",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_inline",
+        "id": "EQ013",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_label",
+        "id": "EQ014",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_reference",
+        "id": "EQ015",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_heading",
+        "id": "EQ016",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_caption",
+        "id": "EQ017",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "negative_table_context",
+        "id": "EQ018",
+        "observed": [
+          {
+            "bbox": [
+              35,
+              45,
+              145,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "18",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              35,
+              60,
+              145,
+              70
+            ],
+            "exact_glyph_coverage": true,
+            "label": "19",
+            "lines": [
+              [
+                1,
+                1
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  1
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": "FALSE_POSITIVE",
+        "prototype": "FALSE_POSITIVE",
+        "required": false
+      },
+      {
+        "family": "negative_cross_column",
+        "id": "EQ019",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "ambiguity",
+        "id": "EQ020",
+        "observed": [],
+        "previous": "MATCH",
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "shifted_label",
+        "id": "GC001",
+        "observed": [
+          {
+            "bbox": [
+              410,
+              100,
+              580,
+              114
+            ],
+            "exact_glyph_coverage": true,
+            "label": "31B*",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "far_label",
+        "id": "GC002",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "shared_label",
+        "id": "GC003",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "competing_labels",
+        "id": "GC004",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "multiline",
+        "id": "GC005",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              148
+            ],
+            "exact_glyph_coverage": true,
+            "label": "35",
+            "lines": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  3,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  3
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "intervening_prose",
+        "id": "GC006",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "independent_numbered",
+        "id": "GC007",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              112
+            ],
+            "exact_glyph_coverage": true,
+            "label": "37a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              100,
+              118,
+              280,
+              130
+            ],
+            "exact_glyph_coverage": true,
+            "label": "37b",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY_WITH_LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "nonadjacent_body",
+        "id": "GC008",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "label_left",
+        "id": "GC009",
+        "observed": [],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      },
+      {
+        "family": "reordered_blocks",
+        "id": "GC010",
+        "observed": [
+          {
+            "bbox": [
+              100,
+              100,
+              280,
+              130
+            ],
+            "exact_glyph_coverage": true,
+            "label": "40",
+            "lines": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "parts": [
+              {
+                "line_ref": [
+                  2,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  2
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  1,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  1
+                ],
+                "role": "BODY"
+              },
+              {
+                "line_ref": [
+                  0,
+                  0
+                ],
+                "raw_ordinal_options": [
+                  0
+                ],
+                "role": "LABEL"
+              }
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "previous": null,
+        "prototype": "MATCH",
+        "required": true
+      }
+    ],
+    "scope": "synthetic-only grouped detector; no corpus prototype run",
+    "stage_sha256": "7d8c37a892958c1a861a19172f5bfaa7f7832b5073539b21de85d04fb8972534"
+  },
+  "gate": {
+    "context_sha256": "277347bf4b689efd640d66cb83b885022590e405b553c33bbd1f4860796bb105",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T14:07:30.9324503Z SHA256 digest of uploaded artifact zip is 2abaa0409f44d3e8047e63e7e266596df75c8948e5bddfb58425492cf5192502",
+      "2026-12-11T14:07:31.2968780Z Artifact rev04e05c-evidence.zip successfully finalized. Artifact ID 16527684828",
+      "2026-12-11T14:07:31.2970140Z Artifact rev04e05c-evidence has been successfully uploaded! Final size is 97299 bytes. Artifact ID is 16527684828"
+    ],
+    "corpus": [
+      "2026-12-11T14:07:37.3416636Z SHA256 digest of uploaded artifact zip is 840712c9b27739888c91f52cf66810113c2bca25782b364d7babc778667254fc",
+      "2026-12-11T14:07:37.7838227Z Artifact rev04e05c-corpus-report.zip successfully finalized. Artifact ID 16529596298",
+      "2026-12-11T14:07:37.7839048Z Artifact rev04e05c-corpus-report has been successfully uploaded! Final size is 7104 bytes. Artifact ID is 16529596298"
+    ]
+  },
+  "new_tests": 9,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "prototype_real_corpus_executed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05D context filtering and ambiguity reinforcement on synthetic fixtures"
+}

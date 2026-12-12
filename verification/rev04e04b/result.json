@@ -1,0 +1,2008 @@
+{
+  "revision": "REV-04E-04B",
+  "baseline_commit": "e70afdec819f3b1223abe6a7e779ab44300321ee",
+  "verified_commit": "15948971868a5097644623cffad75f2716253767",
+  "frozen_annotation_commit": "f577e5ff2f357c93d46e14b1541c27787ed8bb9e",
+  "status": "EXPANSION_PASS_SCOPED",
+  "annotation_coverage": {
+    "reviewed_pages": 21,
+    "eligible_pages": 170,
+    "unreviewed_pages": 149,
+    "reference_objects": 55,
+    "complete_draft_page_type_scopes": 62,
+    "partial_scopes": 1,
+    "external_review": "NOT_EVALUATED"
+  },
+  "run_id": 48794962395,
+  "controller": {
+    "bundle_sha256": "d32f8f9ac8ff7436b58f7ff814e333247361434c980188c3b6f95aee10f3282f",
+    "checkout_sha": "15948971868a5097644623cffad75f2716253767",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 237
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "localization": {
+    "acceptance": "NOT_EVALUATED",
+    "excluded_scopes": [
+      {
+        "coverage": "PARTIAL",
+        "kind": "figure",
+        "page": 34,
+        "paper": "P006"
+      }
+    ],
+    "expansion_metrics": {
+      "equation": {
+        "complete_page_scopes": 14,
+        "fn": 17,
+        "fp": 1,
+        "precision": 0.9230769230769231,
+        "recall": 0.41379310344827586,
+        "tp": 12
+      },
+      "figure": {
+        "complete_page_scopes": 13,
+        "fn": 6,
+        "fp": 0,
+        "precision": 1,
+        "recall": 0.4,
+        "tp": 4
+      },
+      "table": {
+        "complete_page_scopes": 14,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "tp": 1
+      }
+    },
+    "metrics": {
+      "equation": {
+        "complete_page_scopes": 21,
+        "fn": 21,
+        "fp": 1,
+        "precision": 0.9230769230769231,
+        "recall": 0.36363636363636365,
+        "tp": 12
+      },
+      "figure": {
+        "complete_page_scopes": 20,
+        "fn": 11,
+        "fp": 0,
+        "precision": 1,
+        "recall": 0.42105263157894735,
+        "tp": 8
+      },
+      "table": {
+        "complete_page_scopes": 21,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "tp": 2
+      }
+    },
+    "page_type_scopes": 63,
+    "pages": 21,
+    "pilot_metrics": {
+      "equation": {
+        "complete_page_scopes": 7,
+        "fn": 4,
+        "fp": 0,
+        "precision": null,
+        "recall": 0,
+        "tp": 0
+      },
+      "figure": {
+        "complete_page_scopes": 7,
+        "fn": 5,
+        "fp": 0,
+        "precision": 1,
+        "recall": 0.4444444444444444,
+        "tp": 4
+      },
+      "table": {
+        "complete_page_scopes": 7,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1,
+        "recall": 1,
+        "tp": 1
+      }
+    },
+    "pilot_reference_sha256": "fbeb09f8dd3f3a95eb7cc161f5abd49d2ca003885f39a5c24e4984325aa7a99d",
+    "plan_sha256": "bd43f5b2ace19cfce9b33f95b7db0c0cf5f6ee2fa7b9842783958b8dbe3e5a47",
+    "reference_objects": 55,
+    "reference_sha256": "a645e3762efba32a79a433784224b4f4cabd64f9e367c287aa4cf9a1c529c7bb",
+    "rows": [
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 2,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 4,
+        "paper": "P001",
+        "reference_count": 2,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P001-p4-02",
+          "P001-p4-03"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 4,
+        "paper": "P001",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 4,
+        "paper": "P001",
+        "reference_count": 1,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P001-p4-01"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 3,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 8,
+        "paper": "P001",
+        "reference_count": 3,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P001-p8-01",
+          "P001-p8-02",
+          "P001-p8-03"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 8,
+        "paper": "P001",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 8,
+        "paper": "P001",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              602.8188069661459,
+              714.7914231425584,
+              918.4702954261131,
+              729.4211339468908
+            ],
+            "object_id": "P001-equation-3",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 3,
+        "fp": 1,
+        "kind": "equation",
+        "matches": [],
+        "page": 12,
+        "paper": "P001",
+        "reference_count": 3,
+        "tp": 0,
+        "unmatched_candidates": [
+          "P001-equation-3"
+        ],
+        "unmatched_references": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P001-p12-05"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 12,
+        "paper": "P001",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 2,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 12,
+        "paper": "P001",
+        "reference_count": 2,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P001-p12-01",
+          "P001-p12-02"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 6,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              483.7310392093035,
+              115.788363447093,
+              728.7406173406863,
+              432.33062281753075
+            ],
+            "object_id": "P002-table-0",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 1,
+        "kind": "table",
+        "matches": [],
+        "page": 6,
+        "paper": "P002",
+        "reference_count": 1,
+        "tp": 0,
+        "unmatched_candidates": [
+          "P002-table-0"
+        ],
+        "unmatched_references": [
+          "P002-p6-01"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 6,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 11,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 11,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 2,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 11,
+        "paper": "P002",
+        "reference_count": 2,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P002-p11-01",
+          "P002-p11-02"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 17,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 17,
+        "paper": "P002",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 2,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 17,
+        "paper": "P002",
+        "reference_count": 2,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P002-p17-01",
+          "P002-p17-02"
+        ]
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              360.9802146363103,
+              159.5879371720131,
+              879.5796313316994,
+              185.40029814749053
+            ],
+            "object_id": "P003-equation-0",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [
+          {
+            "candidate_id": "P003-equation-0",
+            "iou": 0.602664,
+            "reference_id": "P003-p8-01"
+          }
+        ],
+        "page": 8,
+        "paper": "P003",
+        "reference_count": 2,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P003-p8-02"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 8,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 8,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 16,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 16,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 16,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 24,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 24,
+        "paper": "P003",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 24,
+        "paper": "P003",
+        "reference_count": 1,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P003-p24-01"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 4,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 8,
+        "paper": "P004",
+        "reference_count": 4,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P004-p8-01",
+          "P004-p8-02",
+          "P004-p8-03",
+          "P004-p8-04"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 8,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 8,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 16,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 16,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 16,
+        "paper": "P004",
+        "reference_count": 1,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P004-p16-01"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 24,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 24,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 24,
+        "paper": "P004",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 5,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 5,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              101.37255051556755,
+              347.1211905431266,
+              698.8235673094107,
+              653.7878633749606
+            ],
+            "object_id": "P005-figure-2",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P005-figure-2",
+            "iou": 0.9761,
+            "reference_id": "P005-p5-01"
+          }
+        ],
+        "page": 5,
+        "paper": "P005",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 1,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 9,
+        "paper": "P005",
+        "reference_count": 1,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P005-p9-02"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 9,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              92.54901861053666,
+              326.51515922161065,
+              896.6666826235703,
+              549.8484987201113
+            ],
+            "object_id": "P005-figure-7",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P005-figure-7",
+            "iou": 0.95534,
+            "reference_id": "P005-p9-01"
+          }
+        ],
+        "page": 9,
+        "paper": "P005",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 13,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 13,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 13,
+        "paper": "P005",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 12,
+        "paper": "P006",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 12,
+        "paper": "P006",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              117.6470588235294,
+              302.4137092359138,
+              882.3529411764706,
+              725.9617044468118
+            ],
+            "object_id": "P006-figure-1",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P006-figure-1",
+            "iou": 0.984643,
+            "reference_id": "P006-p12-01"
+          }
+        ],
+        "page": 12,
+        "paper": "P006",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 23,
+        "paper": "P006",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 23,
+        "paper": "P006",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              117.6470588235294,
+              90.9090909090909,
+              888.3170333563113,
+              587.1737316401318
+            ],
+            "object_id": "P006-figure-4",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P006-figure-4",
+            "iou": 0.948636,
+            "reference_id": "P006-p23-01"
+          }
+        ],
+        "page": 23,
+        "paper": "P006",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              261.45067401960785,
+              484.3939578894413,
+              887.2549019607843,
+              507.5060911852904
+            ],
+            "object_id": "P006-equation-3",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [
+          {
+            "candidate_id": "P006-equation-3",
+            "iou": 0.867896,
+            "reference_id": "P006-p34-01"
+          }
+        ],
+        "page": 34,
+        "paper": "P006",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 34,
+        "paper": "P006",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "PARTIAL",
+        "evaluation": "NOT_EVALUATED",
+        "kind": "figure",
+        "page": 34,
+        "paper": "P006",
+        "reference_count": 0
+      },
+      {
+        "candidate_count": 8,
+        "candidates": [
+          {
+            "bbox": [
+              234.91339590035233,
+              930.6966608220881,
+              490.2332779628779,
+              952.0675967438052
+            ],
+            "object_id": "P007-equation-0",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              622.0212450214461,
+              74.21692934903231,
+              919.9929829516442,
+              95.58775930693655
+            ],
+            "object_id": "P007-equation-1",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              662.5391143599367,
+              107.95180002848308,
+              919.9930826822916,
+              120.98497332948627
+            ],
+            "object_id": "P007-equation-2",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              645.1387093737235,
+              138.71821971854777,
+              919.9928832209968,
+              151.751393019551
+            ],
+            "object_id": "P007-equation-3",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              608.2007713567198,
+              223.25991620921124,
+              919.9930826822916,
+              237.06393771701389
+            ],
+            "object_id": "P007-equation-4",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              655.3169699276195,
+              260.18298755992544,
+              919.9930826822916,
+              281.3907970081676
+            ],
+            "object_id": "P007-equation-5",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              578.0490052466299,
+              304.710561578924,
+              919.9931824129392,
+              326.0801681364425
+            ],
+            "object_id": "P007-equation-6",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              509.7673702863307,
+              877.5247901377052,
+              919.993581335529,
+              896.5232926185685
+            ],
+            "object_id": "P007-equation-7",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 4,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [
+          {
+            "candidate_id": "P007-equation-0",
+            "iou": 0.523147,
+            "reference_id": "P007-p2-02"
+          },
+          {
+            "candidate_id": "P007-equation-1",
+            "iou": 0.580329,
+            "reference_id": "P007-p2-03"
+          },
+          {
+            "candidate_id": "P007-equation-2",
+            "iou": 0.739247,
+            "reference_id": "P007-p2-04"
+          },
+          {
+            "candidate_id": "P007-equation-3",
+            "iou": 0.668574,
+            "reference_id": "P007-p2-05"
+          },
+          {
+            "candidate_id": "P007-equation-4",
+            "iou": 0.699153,
+            "reference_id": "P007-p2-06"
+          },
+          {
+            "candidate_id": "P007-equation-5",
+            "iou": 0.50955,
+            "reference_id": "P007-p2-07"
+          },
+          {
+            "candidate_id": "P007-equation-6",
+            "iou": 0.537295,
+            "reference_id": "P007-p2-08"
+          },
+          {
+            "candidate_id": "P007-equation-7",
+            "iou": 0.938238,
+            "reference_id": "P007-p2-11"
+          }
+        ],
+        "page": 2,
+        "paper": "P007",
+        "reference_count": 12,
+        "tp": 8,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P007-p2-01",
+          "P007-p2-09",
+          "P007-p2-10",
+          "P007-p2-12"
+        ]
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [],
+        "page": 2,
+        "paper": "P007",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [],
+        "page": 2,
+        "paper": "P007",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 0,
+        "candidates": [],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [],
+        "page": 4,
+        "paper": "P007",
+        "reference_count": 0,
+        "tp": 0,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              589.482026941636,
+              651.2277776544744,
+              835.7202866498162,
+              809.6359715317235
+            ],
+            "object_id": "P007-table-0",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [
+          {
+            "candidate_id": "P007-table-0",
+            "iou": 0.898428,
+            "reference_id": "P007-p4-05"
+          }
+        ],
+        "page": 4,
+        "paper": "P007",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 2,
+        "candidates": [
+          {
+            "bbox": [
+              80.00653709461487,
+              368.21215080492425,
+              494.1241694431679,
+              608.2121723830098
+            ],
+            "object_id": "P007-figure-0",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              80.00653709461487,
+              660.0479742493293,
+              494.1241694431679,
+              900.0479958274148
+            ],
+            "object_id": "P007-figure-1",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 2,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P007-figure-0",
+            "iou": 0.759134,
+            "reference_id": "P007-p4-02"
+          },
+          {
+            "candidate_id": "P007-figure-1",
+            "iou": 0.767546,
+            "reference_id": "P007-p4-03"
+          }
+        ],
+        "page": 4,
+        "paper": "P007",
+        "reference_count": 4,
+        "tp": 2,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P007-p4-01",
+          "P007-p4-04"
+        ]
+      },
+      {
+        "candidate_count": 2,
+        "candidates": [
+          {
+            "bbox": [
+              618.4102476032731,
+              488.62958195233585,
+              919.9947781032986,
+              505.737998268821
+            ],
+            "object_id": "P007-equation-11",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              652.7812184851153,
+              541.4681482796717,
+              919.9930826822916,
+              578.1745525321575
+            ],
+            "object_id": "P007-equation-12",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 3,
+        "fp": 0,
+        "kind": "equation",
+        "matches": [
+          {
+            "candidate_id": "P007-equation-11",
+            "iou": 0.714433,
+            "reference_id": "P007-p6-05"
+          },
+          {
+            "candidate_id": "P007-equation-12",
+            "iou": 0.863642,
+            "reference_id": "P007-p6-06"
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "reference_count": 5,
+        "tp": 2,
+        "unmatched_candidates": [],
+        "unmatched_references": [
+          "P007-p6-04",
+          "P007-p6-07",
+          "P007-p6-08"
+        ]
+      },
+      {
+        "candidate_count": 1,
+        "candidates": [
+          {
+            "bbox": [
+              597.1536075367648,
+              106.13434724133424,
+              831.7925945606107,
+              219.2154701309975
+            ],
+            "object_id": "P007-table-1",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "table",
+        "matches": [
+          {
+            "candidate_id": "P007-table-1",
+            "iou": 0.843933,
+            "reference_id": "P007-p6-03"
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "reference_count": 1,
+        "tp": 1,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      },
+      {
+        "candidate_count": 2,
+        "candidates": [
+          {
+            "bbox": [
+              80.00653709461487,
+              70.7954830593533,
+              494.1241694431679,
+              310.795485371291
+            ],
+            "object_id": "P007-figure-5",
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              80.00653709461487,
+              368.9192184294113,
+              494.1241694431679,
+              608.9192400074968
+            ],
+            "object_id": "P007-figure-6",
+            "status": "PROVISIONAL"
+          }
+        ],
+        "coverage": "COMPLETE",
+        "evaluation": "DRAFT_DIAGNOSTIC",
+        "fn": 0,
+        "fp": 0,
+        "kind": "figure",
+        "matches": [
+          {
+            "candidate_id": "P007-figure-5",
+            "iou": 0.864244,
+            "reference_id": "P007-p6-01"
+          },
+          {
+            "candidate_id": "P007-figure-6",
+            "iou": 0.821989,
+            "reference_id": "P007-p6-02"
+          }
+        ],
+        "page": 6,
+        "paper": "P007",
+        "reference_count": 2,
+        "tp": 2,
+        "unmatched_candidates": [],
+        "unmatched_references": []
+      }
+    ],
+    "scientific_accuracy": "NOT_EVALUATED",
+    "scope": "single-reviewer source visual draft, not adjudicated accuracy",
+    "transcription_fidelity": "NOT_EVALUATED"
+  },
+  "gate": {
+    "context_sha256": "4ea32e6fa52ce45ea8389682a6897ac3caaae6de21503568a9e6e816f62f2474",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T13:44:29.9011948Z SHA256 digest of uploaded artifact zip is 6b5c0e88a320f1f85dad976a4c79c47543cd6e044d69d18a38dcf1bdd3c7fc57",
+      "2026-12-11T13:44:30.2549081Z Artifact rev04e04b-evidence.zip successfully finalized. Artifact ID 16527740609",
+      "2026-12-11T13:44:30.2550655Z Artifact rev04e04b-evidence has been successfully uploaded! Final size is 94060 bytes. Artifact ID is 16527740609"
+    ],
+    "corpus": [
+      "2026-12-11T13:44:45.0886638Z SHA256 digest of uploaded artifact zip is 2816b471576d207a0a5437ed41cda88e3ed7f816f8b882eaa85beea21529512d",
+      "2026-12-11T13:44:45.5688692Z Artifact rev04e04b-corpus-report.zip successfully finalized. Artifact ID 16526243856",
+      "2026-12-11T13:44:45.5690385Z Artifact rev04e04b-corpus-report has been successfully uploaded! Final size is 5337 bytes. Artifact ID is 16526243856"
+    ]
+  },
+  "new_tests": 8,
+  "new_papers": 0,
+  "product_extraction_changed": false,
+  "next": "REV-04E-04C (reference adjudication and review package; E05 design only pending review)"
+}

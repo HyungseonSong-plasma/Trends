@@ -4,6 +4,7 @@ import json
 from core.contracts import Page, PageGeometry, RawBlock
 from document.evidence import Evidence, canonical, digest
 from document.integrated_parser import IntegratedParser
+from evidence_fixture import consistent_fixture
 from document.figures import extract_figures
 
 
@@ -22,9 +23,8 @@ def fixture(caption='Fig. 1. Curves (a) and (b).', marker='(a)', caption_glyphs=
 def edit(args, change, manifest_change=None):
     doc,pages,conf,e=args
     m=json.loads(e.manifest);r=json.loads(e.pages[0]);change(r)
-    s=canonical(r);m['page_sha256']=[digest(s)]
     if manifest_change:manifest_change(m)
-    return doc,pages,conf,Evidence(canonical(m),(s,))
+    return consistent_fixture(doc,pages,conf,m,r)
 
 
 def region(r):return next(x for x in r['semantic']['regions'] if x['kind']=='figure')
@@ -95,7 +95,7 @@ class FigureTests(unittest.TestCase):
 
     def test_invalid_continuation(self):
         def change(m):m['continuations'].append({'kind':'caption','page':1,'blocks':[0,1],'reason':'test'})
-        with self.assertRaisesRegex(ValueError,'Invalid figure caption continuation'):
+        with self.assertRaisesRegex(ValueError,'continuation reference'):
             extract_figures(*edit(fixture(),lambda r:None,change))
 
     def test_caption_overlap_not_unique(self):

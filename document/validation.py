@@ -17,7 +17,13 @@ def validate_structure(document: StructuredDocument, pages: Iterable[Page]) -> t
     issues = []
     def issue(code, message, obj=None, severity='ERROR'):
         issues.append(ValidationIssue(code, severity, message, obj))
-    page_map = {p.number: p for p in pages}
+    page_map = {}
+    for p in pages:
+        if type(p.number) is not int or p.number < 1 or p.number in page_map:
+            issue('PAGE_IDENTITY','Duplicate or invalid raw page identity')
+        if any(type(b.ordinal) is not int or b.ordinal < 0 for b in p.blocks) or len({b.ordinal for b in p.blocks}) != len(p.blocks):
+            issue('RAW_IDENTITY','Duplicate or invalid raw block identity')
+        page_map[p.number] = p
     ordinals = {n: {b.ordinal for b in p.blocks} for n,p in page_map.items()}
     def identifier(x): return isinstance(x, str) and bool(x.strip())
     if not isinstance(document, StructuredDocument):

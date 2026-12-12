@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "bb4dd2c9f18083ec403d3afd7fcd9fba633bd913",
+  "fault_plan_sha256": "8d011ef357d0f73ead55e94405e48a7436ca8f3236c37d831108f69049936394",
+  "runner_sha256": "cf2015d54326a35e2d7c171a64d8801cf2276fa54a2ce040eb7e78ef614ab92e",
+  "scope": "Seven exact single-site inspector mutants; preselected known defects only, not statistically representative.",
+  "mutants": [
+    {
+      "id": "IM001",
+      "path": "code_quality/architecture_current.py",
+      "before": "reason = 'product imports development code'",
+      "after": "reason = None",
+      "expected_cases": [
+        "MV002"
+      ],
+      "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93"
+    },
+    {
+      "id": "IM002",
+      "path": "code_quality/independence.py",
+      "before": "dynamic_names.add(a.asname or a.name)",
+      "after": "pass",
+      "expected_cases": [
+        "MV012",
+        "MV013"
+      ],
+      "sha256": "30b223e91c0d40e14f55d040ce40fbff845ed45f19d219290d54e8e702dc0e67"
+    },
+    {
+      "id": "IM003",
+      "path": "code_quality/quality_specification.py",
+      "before": "    need(isinstance(policy['principles'], dict) and all(type(v) is bool for v in policy['principles'].values()), 'Principles require Boolean values')",
+      "after": "    pass  # intentionally disable strict Boolean check",
+      "expected_cases": [
+        "MV017"
+      ],
+      "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29"
+    },
+    {
+      "id": "IM004",
+      "path": "code_quality/quality_specification.py",
+      "before": "    need(all(r.get('applicability') in ('GENERIC', 'CURRENT_STATIC', 'HISTORICAL') for r in inspectors.values()), 'Invalid inspector applicability')",
+      "after": "    pass  # intentionally disable inventory-state check",
+      "expected_cases": [
+        "MV016"
+      ],
+      "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29"
+    },
+    {
+      "id": "IM005",
+      "path": "code_quality/execution.py",
+      "before": "\n            and len(set(ids)) == len(ids))",
+      "after": ")",
+      "expected_cases": [
+        "MV026"
+      ],
+      "sha256": "9bb995067f83926ea45e608f5128216703bdb989bd58754770ee6aac4b0d25f8"
+    },
+    {
+      "id": "IM006",
+      "path": "code_quality/quality_specification.py",
+      "before": "need(artifact(evidence_root, ref['path'])['sha256'] == ref['sha256'], 'Evidence hash mismatch')",
+      "after": "artifact(evidence_root, ref['path'])",
+      "expected_cases": [
+        "MV020"
+      ],
+      "sha256": "8355704dfcaa8cf72f2a856025e03dbb151ad9cafbbc8d8528c42a99b6e4fc29"
+    },
+    {
+      "id": "IM007",
+      "path": "code_quality/adequacy.py",
+      "before": "or baseline['case_ids'] != mutant['case_ids']",
+      "after": "or False",
+      "expected_cases": [
+        "MV030"
+      ],
+      "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c"
+    }
+  ]
+}

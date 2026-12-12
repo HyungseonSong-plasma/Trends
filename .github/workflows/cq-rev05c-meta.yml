@@ -1,0 +1,57 @@
+name: CQ-REV-05C meta verification
+on:
+  push:
+    branches: [cq-rev05c-meta-verification]
+    paths-ignore:
+      - 'knowledgeGraph/quality/cq_rev05c/*.md'
+      - 'knowledgeGraph/quality/cq_rev05c/result.json'
+      - 'knowledgeGraph/development/development_roadmap_v1_21.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspector-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install trusted test dependencies
+        run: python -m pip install . -r requirements-verification.txt
+      - name: Existing and new inspector self-tests
+        run: PYTHONPATH=code_quality python -B -m unittest discover -s code_quality/tests -v
+      - name: Current target inventory and architecture
+        run: python -B code_quality/inspector_audit.py . --output /tmp/cq05c-audit.json
+      - name: Validate actual quality specification
+        run: python -B code_quality/quality_specification.py .
+      - name: Execute frozen meta verification matrix
+        run: python -B code_quality/meta_verification.py . --output /tmp/cq05c-meta.json --require-match
+      - name: Run frozen inspector mutation campaign
+        run: python -B code_quality/inspector_mutation.py . --output /tmp/cq05c-mutations
+      - name: Upload audit record
+        uses: actions/upload-artifact@v4
+        with:
+          name: cq05c-audit
+          path: |
+            /tmp/cq05c-audit.json
+            /tmp/cq05c-meta.json
+            /tmp/cq05c-mutations
+          if-no-files-found: error
+  product-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install . -r requirements-verification.txt
+      - name: Frozen trusted regression source
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - run: python -B -m unittest discover -s tests -v
+      - run: python -B -m unittest -v verification.test_reader_candidate verification.test_render_candidate verification.test_graphics_candidate verification.test_text_candidate verification.test_text_grouping

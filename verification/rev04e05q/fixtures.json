@@ -1,0 +1,334 @@
+{
+  "frame": [
+    600,
+    800
+  ],
+  "glyph_geometry": {
+    "x_start": 10,
+    "x_step": 10,
+    "y": 20,
+    "width": 5,
+    "height": 10
+  },
+  "glyph_text": {
+    "0": "x",
+    "1": "=",
+    "2": "y",
+    "3": "(1)",
+    "4": "z"
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "PREFERRED_REVIEW"
+    },
+    {
+      "id": "Q02",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": null,
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "PREFERRED_REVIEW"
+    },
+    {
+      "id": "Q03",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "NO_ADDED_BODY"
+    },
+    {
+      "id": "Q04",
+      "old": [
+        0,
+        4
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "NOT_STRICT_CONTAINMENT"
+    },
+    {
+      "id": "Q05",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "2",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "LABEL_MISMATCH"
+    },
+    {
+      "id": "Q06",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 2,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "SOURCE_MISMATCH"
+    },
+    {
+      "id": "Q07",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "DUPLICATE_GLYPHS"
+    },
+    {
+      "id": "Q08",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 2,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "NONUNIQUE_CONFLICT"
+    },
+    {
+      "id": "Q09",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": true,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": false,
+      "expected": "COMPETING_SEED"
+    },
+    {
+      "id": "Q10",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": true,
+      "table": false,
+      "expected": "OTHER_QUEUE_CONFLICT"
+    },
+    {
+      "id": "Q11",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "PROVISIONAL",
+      "other": false,
+      "table": true,
+      "expected": "TABLE_CONTEXT"
+    },
+    {
+      "id": "Q12",
+      "old": [
+        0,
+        1
+      ],
+      "next": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldLabel": "1",
+      "newLabel": "1",
+      "labelRefs": [
+        3
+      ],
+      "oldPage": 1,
+      "newPage": 1,
+      "conflicts": 1,
+      "competing": false,
+      "oldStatus": "INCOMPLETE",
+      "other": false,
+      "table": false,
+      "expected": "TARGET_STATUS"
+    }
+  ]
+}

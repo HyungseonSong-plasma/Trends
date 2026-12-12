@@ -1,0 +1,5677 @@
+{
+  "revision": "REV-04E-05O",
+  "baseline_commit": "e84a63a887dbae452e1a28d0051bf6e03878a917",
+  "verified_commit": "1d5cc566a31b590a49e10fc0b16e8b771926d73a",
+  "frozen_plan_commit": "bd1403a058ad9adbbf54321f5ad21b97c77b5fb2",
+  "status": "NEW_REVIEW_SEEDS_SCOPED_PASS",
+  "run_id": 48901550990,
+  "controller": {
+    "bundle_sha256": "7387239f396cbb70bdf4c1c10edabc3f4d0283585cfd1c25b6a24c95044671bb",
+    "checkout_sha": "1d5cc566a31b590a49e10fc0b16e8b771926d73a",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 348
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "decisions": [
+      {
+        "bbox": [
+          562.7647848690258,
+          753.9456300061158,
+          918.4654086243872,
+          772.7810638119475
+        ],
+        "candidate_id": "P001-label-seed-0",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 38,
+        "label": "1",
+        "label_ref": [
+          22,
+          5
+        ],
+        "legacy_conflicts": [
+          0
+        ],
+        "line_refs": [
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            22,
+            5
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            22,
+            4
+          ]
+        ],
+        "page": 3,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "record_sha256": "69c5ecfb30e5c93f32e03abe43e2510060b8b4dafb9957a366556a53c0eb02eb",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-1",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "2",
+        "label_ref": [
+          55,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            54,
+            0
+          ],
+          [
+            54,
+            1
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            55,
+            1
+          ]
+        ],
+        "page": 4,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P001-label-seed-2",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "6",
+        "label_ref": [
+          11,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "page": 6,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          167.54904603646472,
+          606.122142136699,
+          488.6914421530331,
+          643.4476062504932
+        ],
+        "candidate_id": "P001-label-seed-3",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 44,
+        "label": "16",
+        "label_ref": [
+          41,
+          3
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            38,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            40,
+            1
+          ],
+          [
+            40,
+            2
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            41,
+            0
+          ],
+          [
+            41,
+            1
+          ],
+          [
+            41,
+            2
+          ],
+          [
+            41,
+            3
+          ]
+        ],
+        "native_blocks": 4,
+        "neighborhood": [
+          [
+            38,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            40,
+            1
+          ],
+          [
+            40,
+            2
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            41,
+            0
+          ],
+          [
+            41,
+            1
+          ],
+          [
+            41,
+            2
+          ]
+        ],
+        "page": 9,
+        "paper": "P001",
+        "prototype_conflicts": [
+          15
+        ],
+        "record_sha256": "30b78f542388d2fa51a03dacc47e31d160080ac1126f24ba9b830439029c0655",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-4",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "17",
+        "label_ref": [
+          9,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "page": 10,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-5",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "18",
+        "label_ref": [
+          14,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "page": 10,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-6",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "19",
+        "label_ref": [
+          37,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            34,
+            0
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            37,
+            0
+          ]
+        ],
+        "page": 12,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          602.8188069661459,
+          692.966422649345,
+          918.4702954261131,
+          729.4211339468908
+        ],
+        "candidate_id": "P001-label-seed-7",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 56,
+        "label": "21",
+        "label_ref": [
+          48,
+          1
+        ],
+        "legacy_conflicts": [
+          3
+        ],
+        "line_refs": [
+          [
+            47,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            48,
+            1
+          ]
+        ],
+        "native_blocks": 2,
+        "neighborhood": [
+          [
+            47,
+            0
+          ],
+          [
+            48,
+            0
+          ]
+        ],
+        "page": 12,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "record_sha256": "295c4f847fcfe1de732e7d0cce4b247f9724c75ed31764afa622423efdd51e4e",
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P001-label-seed-8",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "22",
+        "label_ref": [
+          14,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "page": 13,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-9",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "23",
+        "label_ref": [
+          19,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            19,
+            2
+          ]
+        ],
+        "page": 13,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-10",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "24",
+        "label_ref": [
+          35,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            34,
+            0
+          ]
+        ],
+        "page": 13,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-11",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "25",
+        "label_ref": [
+          40,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            39,
+            0
+          ]
+        ],
+        "page": 13,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          103.92484477922028,
+          532.9542063703441,
+          488.70595296223956,
+          571.0508173162287
+        ],
+        "candidate_id": "P001-label-seed-12",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 50,
+        "label": "27",
+        "label_ref": [
+          10,
+          7
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            7
+          ]
+        ],
+        "native_blocks": 3,
+        "neighborhood": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            6
+          ]
+        ],
+        "page": 14,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "record_sha256": "fdb388397b6d817b436d870f8581f8d69479daf1e575d4441228416394d27810",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P001-label-seed-13",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "29",
+        "label_ref": [
+          29,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ]
+        ],
+        "page": 14,
+        "paper": "P001",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-0",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "1",
+        "label_ref": [
+          7,
+          7
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            7,
+            6
+          ]
+        ],
+        "page": 3,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-1",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "2",
+        "label_ref": [
+          10,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 3,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-2",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "3",
+        "label_ref": [
+          3,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 4,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-3",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "4",
+        "label_ref": [
+          7,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            7,
+            1
+          ]
+        ],
+        "page": 4,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-4",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "5",
+        "label_ref": [
+          9,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 4,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-5",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "6",
+        "label_ref": [
+          12,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 4,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-6",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "7",
+        "label_ref": [
+          19,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 4,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-7",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "8",
+        "label_ref": [
+          7,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 9,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P002-label-seed-8",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "9",
+        "label_ref": [
+          10,
+          4
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            3
+          ]
+        ],
+        "page": 9,
+        "paper": "P002",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P003-label-seed-0",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "1",
+        "label_ref": [
+          8,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            8,
+            0
+          ]
+        ],
+        "page": 7,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P003-label-seed-1",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "2",
+        "label_ref": [
+          8,
+          4
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "page": 7,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P003-label-seed-2",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "3",
+        "label_ref": [
+          14,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "page": 7,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P003-label-seed-3",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "4",
+        "label_ref": [
+          2,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            2,
+            0
+          ]
+        ],
+        "page": 8,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P003-label-seed-4",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "5",
+        "label_ref": [
+          6,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            6,
+            0
+          ]
+        ],
+        "page": 8,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P003-label-seed-5",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "6",
+        "label_ref": [
+          18,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            1
+          ]
+        ],
+        "page": 9,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P003-label-seed-6",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "7",
+        "label_ref": [
+          1,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "page": 10,
+        "paper": "P003",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-0",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "1",
+        "label_ref": [
+          3,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "page": 6,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.85450495302288,
+          331.9912534771544,
+          844.3511763429331,
+          373.3323222458965
+        ],
+        "candidate_id": "P004-label-seed-1",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 61,
+        "label": "2",
+        "label_ref": [
+          10,
+          2
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "native_blocks": 7,
+        "neighborhood": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "page": 6,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "record_sha256": "a93aff890f4ba5bb821b5091707838725058929f268b628223066e179d621dd4",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-2",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "3",
+        "label_ref": [
+          11,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            11,
+            0
+          ]
+        ],
+        "page": 6,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.85450495302288,
+          399.881767504143,
+          844.3511763429331,
+          437.62526849303583
+        ],
+        "candidate_id": "P004-label-seed-3",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 50,
+        "label": "4",
+        "label_ref": [
+          15,
+          2
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "native_blocks": 4,
+        "neighborhood": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ]
+        ],
+        "page": 6,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "record_sha256": "a93aff890f4ba5bb821b5091707838725058929f268b628223066e179d621dd4",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-4",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "5",
+        "label_ref": [
+          20,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            20,
+            2
+          ]
+        ],
+        "page": 6,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-5",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "6",
+        "label_ref": [
+          7,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "page": 7,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-6",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "7",
+        "label_ref": [
+          10,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "page": 8,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P004-label-seed-7",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "8",
+        "label_ref": [
+          13,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "page": 8,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P004-label-seed-8",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "9",
+        "label_ref": [
+          21,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            21,
+            1
+          ]
+        ],
+        "page": 8,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P004-label-seed-9",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "10",
+        "label_ref": [
+          27,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "page": 8,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P004-label-seed-10",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "11",
+        "label_ref": [
+          4,
+          7
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "page": 10,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-11",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "12",
+        "label_ref": [
+          7,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "page": 10,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-12",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "13",
+        "label_ref": [
+          11,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "page": 10,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-13",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "14",
+        "label_ref": [
+          14,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            2
+          ]
+        ],
+        "page": 10,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.8545548183466,
+          109.28676104304766,
+          844.3594539866727,
+          151.38291830968376
+        ],
+        "candidate_id": "P004-label-seed-14",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 56,
+        "label": "15",
+        "label_ref": [
+          9,
+          3
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "native_blocks": 9,
+        "neighborhood": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ]
+        ],
+        "page": 11,
+        "paper": "P004",
+        "prototype_conflicts": [
+          2
+        ],
+        "record_sha256": "08fe9504323ff49506c45ecb9f1e0427b52727b27726c9dc8a6f660211b19319",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-15",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "16",
+        "label_ref": [
+          12,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "page": 11,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-16",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "17",
+        "label_ref": [
+          17,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "page": 11,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-17",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "18",
+        "label_ref": [
+          19,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            19,
+            0
+          ]
+        ],
+        "page": 11,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-18",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "19",
+        "label_ref": [
+          3,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "page": 12,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-19",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "20",
+        "label_ref": [
+          9,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "page": 12,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-20",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "21",
+        "label_ref": [
+          2,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            2,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-21",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "22",
+        "label_ref": [
+          3,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-22",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "23",
+        "label_ref": [
+          4,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            4,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-23",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "24",
+        "label_ref": [
+          5,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            5,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-24",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "25",
+        "label_ref": [
+          6,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            6,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.8545548183466,
+          275.20680668378117,
+          844.3594539866727,
+          299.2600142353713
+        ],
+        "candidate_id": "P004-label-seed-25",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 58,
+        "label": "26",
+        "label_ref": [
+          7,
+          1
+        ],
+        "legacy_conflicts": [
+          5
+        ],
+        "line_refs": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            7,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [
+          3
+        ],
+        "record_sha256": "80fdc87bfe384d4d7c14c81b81405729bb2c41cb9be82eb6d29c55fef626d948",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-26",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "27",
+        "label_ref": [
+          9,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            9,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.85445508769914,
+          575.8468936188052,
+          844.3592545253779,
+          601.1160262907395
+        ],
+        "candidate_id": "P004-label-seed-27",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 55,
+        "label": "28",
+        "label_ref": [
+          10,
+          1
+        ],
+        "legacy_conflicts": [
+          6
+        ],
+        "line_refs": [
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            10,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [
+          4
+        ],
+        "record_sha256": "80fdc87bfe384d4d7c14c81b81405729bb2c41cb9be82eb6d29c55fef626d948",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-28",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "29",
+        "label_ref": [
+          11,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            11,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-29",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "30",
+        "label_ref": [
+          12,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            12,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P004-label-seed-30",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "31",
+        "label_ref": [
+          13,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            13,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          234.8542556264042,
+          671.4478309708412,
+          844.3591547947304,
+          696.898720481179
+        ],
+        "candidate_id": "P004-label-seed-31",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 56,
+        "label": "32",
+        "label_ref": [
+          14,
+          1
+        ],
+        "legacy_conflicts": [
+          8
+        ],
+        "line_refs": [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            14,
+            0
+          ]
+        ],
+        "page": 21,
+        "paper": "P004",
+        "prototype_conflicts": [
+          5
+        ],
+        "record_sha256": "80fdc87bfe384d4d7c14c81b81405729bb2c41cb9be82eb6d29c55fef626d948",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-0",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "1",
+        "label_ref": [
+          11,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "page": 4,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-1",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "2",
+        "label_ref": [
+          8,
+          5
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "page": 6,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-2",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "3",
+        "label_ref": [
+          9,
+          4
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "page": 6,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-3",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "6",
+        "label_ref": [
+          33,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            32,
+            0
+          ],
+          [
+            33,
+            0
+          ],
+          [
+            33,
+            1
+          ]
+        ],
+        "page": 9,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-4",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "7",
+        "label_ref": [
+          43,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            34,
+            0
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            36,
+            1
+          ],
+          [
+            37,
+            0
+          ],
+          [
+            38,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            41,
+            0
+          ],
+          [
+            42,
+            0
+          ],
+          [
+            42,
+            1
+          ],
+          [
+            43,
+            0
+          ],
+          [
+            43,
+            1
+          ],
+          [
+            43,
+            2
+          ]
+        ],
+        "page": 9,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-5",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "8",
+        "label_ref": [
+          9,
+          4
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "page": 10,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          281.05851715686276,
+          144.68184384432706,
+          887.2549019607843,
+          183.36365439675072
+        ],
+        "candidate_id": "P006-label-seed-6",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 82,
+        "label": "9",
+        "label_ref": [
+          17,
+          1
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "native_blocks": 8,
+        "neighborhood": [
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ]
+        ],
+        "page": 10,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "record_sha256": "0bc808b1bb1b286f4a4af82c9fe2bf323559695605505829cddf7e932263623a",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-7",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "15",
+        "label_ref": [
+          26,
+          3
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            26,
+            2
+          ]
+        ],
+        "page": 15,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-8",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "16",
+        "label_ref": [
+          9,
+          5
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "page": 16,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-9",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "17",
+        "label_ref": [
+          15,
+          4
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ]
+        ],
+        "page": 25,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P006-label-seed-10",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "20",
+        "label_ref": [
+          12,
+          2
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "page": 34,
+        "paper": "P006",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P007-label-seed-0",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "1",
+        "label_ref": [
+          3,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          196.2188147251902,
+          922.3496408173532,
+          490.2332779628779,
+          952.0675967438052
+        ],
+        "candidate_id": "P007-label-seed-1",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 27,
+        "label": "2a",
+        "label_ref": [
+          8,
+          2
+        ],
+        "legacy_conflicts": [
+          0
+        ],
+        "line_refs": [
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "native_blocks": 2,
+        "neighborhood": [
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [
+          7
+        ],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          601.039213292739,
+          65.86978411433672,
+          919.9929829516442,
+          95.58775930693655
+        ],
+        "candidate_id": "P007-label-seed-2",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 35,
+        "label": "2b",
+        "label_ref": [
+          10,
+          2
+        ],
+        "legacy_conflicts": [
+          1
+        ],
+        "line_refs": [
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "native_blocks": 2,
+        "neighborhood": [
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [
+          0
+        ],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          662.5391143599367,
+          107.95180002848308,
+          919.9930826822916,
+          120.98497332948627
+        ],
+        "candidate_id": "P007-label-seed-3",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 18,
+        "label": "2c",
+        "label_ref": [
+          11,
+          1
+        ],
+        "legacy_conflicts": [
+          2
+        ],
+        "line_refs": [
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            11,
+            0
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          645.1387093737235,
+          138.71821971854777,
+          919.9928832209968,
+          151.751393019551
+        ],
+        "candidate_id": "P007-label-seed-4",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 24,
+        "label": "2d",
+        "label_ref": [
+          12,
+          1
+        ],
+        "legacy_conflicts": [
+          3
+        ],
+        "line_refs": [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            12,
+            0
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          608.2007713567198,
+          223.25991620921124,
+          919.9930826822916,
+          237.06393771701389
+        ],
+        "candidate_id": "P007-label-seed-5",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 34,
+        "label": "3a",
+        "label_ref": [
+          14,
+          1
+        ],
+        "legacy_conflicts": [
+          4
+        ],
+        "line_refs": [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            14,
+            0
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [
+          1
+        ],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          605.200823615579,
+          251.67297594475025,
+          919.9930826822916,
+          281.3907970081676
+        ],
+        "candidate_id": "P007-label-seed-6",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 34,
+        "label": "3b",
+        "label_ref": [
+          16,
+          2
+        ],
+        "legacy_conflicts": [
+          5
+        ],
+        "line_refs": [
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            2
+          ]
+        ],
+        "native_blocks": 2,
+        "neighborhood": [
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [
+          2
+        ],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          527.9330085305606,
+          296.3635801064848,
+          919.9931824129392,
+          326.0801681364425
+        ],
+        "candidate_id": "P007-label-seed-7",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 55,
+        "label": "3c",
+        "label_ref": [
+          18,
+          2
+        ],
+        "legacy_conflicts": [
+          6
+        ],
+        "line_refs": [
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            18,
+            2
+          ]
+        ],
+        "native_blocks": 2,
+        "neighborhood": [
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [
+          3
+        ],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          614.7499333799275,
+          606.589153559521,
+          919.9929829516442,
+          646.9475331932607
+        ],
+        "candidate_id": "P007-label-seed-8",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 32,
+        "label": "4a",
+        "label_ref": [
+          25,
+          2
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            25,
+            2
+          ]
+        ],
+        "native_blocks": 3,
+        "neighborhood": [
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            25,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          596.1484223409416,
+          664.0588779642125,
+          919.9927834903492,
+          704.4172190656566
+        ],
+        "candidate_id": "P007-label-seed-9",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 37,
+        "label": "4b",
+        "label_ref": [
+          28,
+          2
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            28,
+            2
+          ]
+        ],
+        "native_blocks": 3,
+        "neighborhood": [
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            28,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "8d9c0c8fa9e0487743048ed0a74d20c773322a92ab61899c5db108a0014f4bf3",
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P007-label-seed-10",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "5",
+        "label_ref": [
+          30,
+          1
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            1
+          ]
+        ],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "candidate_id": "P007-label-seed-11",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "6",
+        "label_ref": [
+          32,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [],
+        "page": 2,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          177.80580707624847,
+          232.36848850442905,
+          490.23282917496425,
+          252.0387437608507
+        ],
+        "candidate_id": "P007-label-seed-12",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 38,
+        "label": "7",
+        "label_ref": [
+          6,
+          4
+        ],
+        "legacy_conflicts": [
+          8
+        ],
+        "line_refs": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "page": 3,
+        "paper": "P007",
+        "prototype_conflicts": [
+          11
+        ],
+        "record_sha256": "b5de13180ecb1a46fd5877b0df1b585587fc112792f4b9573f2200b5ea48be4b",
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          159.12765303468393,
+          258.76272567594896,
+          490.23282917496425,
+          280.20562065972223
+        ],
+        "candidate_id": "P007-label-seed-13",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 42,
+        "label": "8",
+        "label_ref": [
+          7,
+          4
+        ],
+        "legacy_conflicts": [
+          9
+        ],
+        "line_refs": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "page": 3,
+        "paper": "P007",
+        "prototype_conflicts": [
+          12
+        ],
+        "record_sha256": "b5de13180ecb1a46fd5877b0df1b585587fc112792f4b9573f2200b5ea48be4b",
+        "reviewed": false
+      },
+      {
+        "bbox": [
+          177.60150884491165,
+          288.7021652375809,
+          490.23277930964053,
+          308.3723434294113
+        ],
+        "candidate_id": "P007-label-seed-14",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 35,
+        "label": "9",
+        "label_ref": [
+          8,
+          2
+        ],
+        "legacy_conflicts": [
+          10
+        ],
+        "line_refs": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            8,
+            0
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "page": 3,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "b5de13180ecb1a46fd5877b0df1b585587fc112792f4b9573f2200b5ea48be4b",
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P007-label-seed-15",
+        "competing_labels": [],
+        "disposition": "INTERVENING_OR_EXCLUDED_LINE",
+        "label": "10",
+        "label_ref": [
+          13,
+          5
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            4
+          ]
+        ],
+        "page": 3,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P007-label-seed-16",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "11",
+        "label_ref": [
+          16,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            15,
+            13
+          ]
+        ],
+        "page": 3,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": false
+      },
+      {
+        "candidate_id": "P007-label-seed-17",
+        "competing_labels": [],
+        "disposition": "NO_MATH_SEED",
+        "label": "12",
+        "label_ref": [
+          13,
+          0
+        ],
+        "legacy_conflicts": [],
+        "neighborhood": [
+          [
+            8,
+            2
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "page": 6,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          618.4102476032731,
+          488.62958195233585,
+          919.9947781032986,
+          505.737998268821
+        ],
+        "candidate_id": "P007-label-seed-18",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 35,
+        "label": "13",
+        "label_ref": [
+          14,
+          4
+        ],
+        "legacy_conflicts": [
+          11
+        ],
+        "line_refs": [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            3
+          ]
+        ],
+        "page": 6,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "2a5326ea98da43e0cd8dbe6fb536317b464a5b1bea454759ac55491aaaa79f24",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          652.7812184851153,
+          541.4681482796717,
+          919.9930826822916,
+          578.1745525321575
+        ],
+        "candidate_id": "P007-label-seed-19",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 28,
+        "label": "14",
+        "label_ref": [
+          16,
+          7
+        ],
+        "legacy_conflicts": [
+          12
+        ],
+        "line_refs": [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            16,
+            7
+          ]
+        ],
+        "native_blocks": 1,
+        "neighborhood": [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            6
+          ]
+        ],
+        "page": 6,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "2a5326ea98da43e0cd8dbe6fb536317b464a5b1bea454759ac55491aaaa79f24",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          619.0783930759804,
+          614.6177812056108,
+          919.9930826822916,
+          650.4741630168876
+        ],
+        "candidate_id": "P007-label-seed-20",
+        "competing_labels": [],
+        "disposition": "NEW_REVIEW",
+        "glyph_count": 37,
+        "label": "15",
+        "label_ref": [
+          20,
+          2
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            20,
+            2
+          ]
+        ],
+        "native_blocks": 3,
+        "neighborhood": [
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        "page": 6,
+        "paper": "P007",
+        "prototype_conflicts": [],
+        "record_sha256": "2a5326ea98da43e0cd8dbe6fb536317b464a5b1bea454759ac55491aaaa79f24",
+        "reviewed": true
+      },
+      {
+        "bbox": [
+          615.818497402216,
+          696.5440692323627,
+          919.9931824129392,
+          736.5499168935448
+        ],
+        "candidate_id": "P007-label-seed-21",
+        "competing_labels": [],
+        "disposition": "EXISTING_CONFLICT",
+        "glyph_count": 42,
+        "label": "16",
+        "label_ref": [
+          27,
+          1
+        ],
+        "legacy_conflicts": [],
+        "line_refs": [
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "native_blocks": 6,
+        "neighborhood": [
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ]
+        ],
+        "page": 6,
+        "paper": "P007",
+        "prototype_conflicts": [
+          13
+        ],
+        "record_sha256": "2a5326ea98da43e0cd8dbe6fb536317b464a5b1bea454759ac55491aaaa79f24",
+        "reviewed": true
+      }
+    ],
+    "lost": [],
+    "metrics": {
+      "after": {
+        "fn": 17,
+        "fp": 11,
+        "precision": 0.5925925925925926,
+        "recall": 0.48484848484848486,
+        "tp": 16
+      },
+      "before": {
+        "fn": 20,
+        "fp": 11,
+        "precision": 0.5416666666666666,
+        "recall": 0.3939393939393939,
+        "tp": 13
+      }
+    },
+    "papers": [
+      {
+        "dispositions": {
+          "EXISTING_CONFLICT": 3,
+          "INTERVENING_OR_EXCLUDED_LINE": 5,
+          "NEW_REVIEW": 1,
+          "NO_MATH_SEED": 5
+        },
+        "id": "P001",
+        "new_review": 1,
+        "pages": 16
+      },
+      {
+        "dispositions": {
+          "NO_MATH_SEED": 9
+        },
+        "id": "P002",
+        "new_review": 0,
+        "pages": 22
+      },
+      {
+        "dispositions": {
+          "NO_MATH_SEED": 7
+        },
+        "id": "P003",
+        "new_review": 0,
+        "pages": 31
+      },
+      {
+        "dispositions": {
+          "EXISTING_CONFLICT": 4,
+          "INTERVENING_OR_EXCLUDED_LINE": 2,
+          "NEW_REVIEW": 2,
+          "NO_MATH_SEED": 24
+        },
+        "id": "P004",
+        "new_review": 2,
+        "pages": 31
+      },
+      {
+        "dispositions": {},
+        "id": "P005",
+        "new_review": 0,
+        "pages": 17
+      },
+      {
+        "dispositions": {
+          "INTERVENING_OR_EXCLUDED_LINE": 7,
+          "NEW_REVIEW": 1,
+          "NO_MATH_SEED": 3
+        },
+        "id": "P006",
+        "new_review": 1,
+        "pages": 45
+      },
+      {
+        "dispositions": {
+          "EXISTING_CONFLICT": 13,
+          "INTERVENING_OR_EXCLUDED_LINE": 2,
+          "NEW_REVIEW": 3,
+          "NO_MATH_SEED": 4
+        },
+        "id": "P007",
+        "new_review": 3,
+        "pages": 8
+      }
+    ],
+    "plan_sha256": "8ee207aeb407c5488eb4a80f97c5792eeb693c469d959b15e0ea24dafaa55e8f",
+    "product_changed": false,
+    "recovered": [
+      "P007-p2-09",
+      "P007-p2-10",
+      "P007-p6-07"
+    ],
+    "rows": [
+      {
+        "after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "before": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 4,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "before": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 8,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "before": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 12,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 11,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 17,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "before": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 8,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 16,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 24,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "before": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 8,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 16,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 24,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 5,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 9,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 13,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 12,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 23,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 34,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            },
+            {
+              "candidate_id": "P007-label-seed-8",
+              "iou": 0.840092,
+              "reference_id": "P007-p2-09"
+            },
+            {
+              "candidate_id": "P007-label-seed-9",
+              "iou": 0.918276,
+              "reference_id": "P007-p2-10"
+            }
+          ],
+          "tp": 10,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-12"
+          ]
+        },
+        "before": {
+          "fn": 4,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            }
+          ],
+          "tp": 8,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-09",
+            "P007-p2-10",
+            "P007-p2-12"
+          ]
+        },
+        "new_candidates": [
+          {
+            "bbox": [
+              614.7499333799275,
+              606.589153559521,
+              919.9929829516442,
+              646.9475331932607
+            ],
+            "label": "4a",
+            "object_id": "P007-label-seed-8",
+            "page": 2
+          },
+          {
+            "bbox": [
+              596.1484223409416,
+              664.0588779642125,
+              919.9927834903492,
+              704.4172190656566
+            ],
+            "label": "4b",
+            "object_id": "P007-label-seed-9",
+            "page": 2
+          }
+        ],
+        "new_matches": [
+          {
+            "candidate_id": "P007-label-seed-8",
+            "iou": 0.840092,
+            "label_exact": true,
+            "reference_id": "P007-p2-09"
+          },
+          {
+            "candidate_id": "P007-label-seed-9",
+            "iou": 0.918276,
+            "label_exact": true,
+            "reference_id": "P007-p2-10"
+          }
+        ],
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "new_candidates": [],
+        "new_matches": [],
+        "page": 4,
+        "paper": "P007"
+      },
+      {
+        "after": {
+          "fn": 2,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            },
+            {
+              "candidate_id": "P007-label-seed-20",
+              "iou": 0.851662,
+              "reference_id": "P007-p6-07"
+            }
+          ],
+          "tp": 3,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-08"
+          ]
+        },
+        "before": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            }
+          ],
+          "tp": 2,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-07",
+            "P007-p6-08"
+          ]
+        },
+        "new_candidates": [
+          {
+            "bbox": [
+              619.0783930759804,
+              614.6177812056108,
+              919.9930826822916,
+              650.4741630168876
+            ],
+            "label": "15",
+            "object_id": "P007-label-seed-20",
+            "page": 6
+          }
+        ],
+        "new_matches": [
+          {
+            "candidate_id": "P007-label-seed-20",
+            "iou": 0.851662,
+            "label_exact": true,
+            "reference_id": "P007-p6-07"
+          }
+        ],
+        "page": 6,
+        "paper": "P007"
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "summary": {
+    "label_decisions": 95,
+    "dispositions": {
+      "EXISTING_CONFLICT": 20,
+      "INTERVENING_OR_EXCLUDED_LINE": 16,
+      "NO_MATH_SEED": 52,
+      "NEW_REVIEW": 7
+    },
+    "new_review": 7,
+    "reviewed_new": 3,
+    "unreviewed_new": [
+      {
+        "paper": "P001",
+        "page": 14,
+        "label": "27",
+        "candidate_id": "P001-label-seed-12"
+      },
+      {
+        "paper": "P004",
+        "page": 6,
+        "label": "2",
+        "candidate_id": "P004-label-seed-1"
+      },
+      {
+        "paper": "P004",
+        "page": 6,
+        "label": "4",
+        "candidate_id": "P004-label-seed-3"
+      },
+      {
+        "paper": "P006",
+        "page": 10,
+        "label": "9",
+        "candidate_id": "P006-label-seed-6"
+      }
+    ],
+    "recovered": [
+      "P007-p2-09",
+      "P007-p2-10",
+      "P007-p6-07"
+    ],
+    "lost": []
+  },
+  "gate": {
+    "context_sha256": "a6b6c283eb0f59d745b8658373b1c2600c172f5c5de1e24bba45531f4842082a",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T23:53:54.8159559Z SHA256 digest of uploaded artifact zip is fda0f39f8018ee42619cb172deec881d26bbf52bdacb34519774d6ce2e6f19cd",
+      "2026-12-11T23:53:55.1523000Z Artifact rev04e05o-evidence.zip successfully finalized. Artifact ID 16584332093",
+      "2026-12-11T23:53:55.1523828Z Artifact rev04e05o-evidence has been successfully uploaded! Final size is 105780 bytes. Artifact ID is 16584332093"
+    ],
+    "corpus": [
+      "2026-12-11T23:54:49.7764069Z SHA256 digest of uploaded artifact zip is 58e23d6b0a2af0b92ed67452f0cc28f238326ae7d8dff178aae4012e5e5cae2c",
+      "2026-12-11T23:54:50.0764779Z Artifact rev04e05o-corpus-report.zip successfully finalized. Artifact ID 16584437257",
+      "2026-12-11T23:54:50.0765988Z Artifact rev04e05o-corpus-report has been successfully uploaded! Final size is 17206 bytes. Artifact ID is 16584437257"
+    ]
+  },
+  "new_tests": 7,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05P source-bound failure trace of remaining 17 missed and 11 unmatched queue candidates; distinguish blocked or truncated label neighborhoods, existing conflicts, starred and unnumbered labels; freeze subsequent corrective design before implementation"
+}

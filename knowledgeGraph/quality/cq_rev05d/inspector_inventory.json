@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "revision": "CQ-REV-05D",
+  "baseline": "1a7cd01d3d8fcc9b5215af28538014fc01905a24",
+  "inspectors": [
+    {
+      "path": "adequacy.py",
+      "applicability": "GENERIC",
+      "capability": "Mutation campaigns and retirement/discovery records",
+      "limitation": "Explicit mutants only; trusted fixtures; no sufficiency guarantee"
+    },
+    {
+      "path": "architecture.py",
+      "applicability": "HISTORICAL",
+      "capability": "Legacy static import boundaries and shared AST import parser",
+      "limitation": "Legacy research_app layout; not current acceptance"
+    },
+    {
+      "path": "architecture_current.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Root-layout import boundary and cycle checks",
+      "limitation": "Static only; no dynamic independence or scientific correctness"
+    },
+    {
+      "path": "conformance.py",
+      "applicability": "GENERIC",
+      "capability": "Requirement/test/case/implementation traceability",
+      "limitation": "Requires current specs; registered evidence is not validated"
+    },
+    {
+      "path": "execution.py",
+      "applicability": "GENERIC",
+      "capability": "Isolated declared unittest execution and result validity",
+      "limitation": "Requires trusted target, matching current cases and fixture pins"
+    },
+    {
+      "path": "improvements.py",
+      "applicability": "GENERIC",
+      "capability": "Roadmap linkage and closure records",
+      "limitation": "Does not discover missing requirements or authenticate evidence"
+    },
+    {
+      "path": "independence.py",
+      "applicability": "GENERIC",
+      "capability": "Static oracle dependency and dataset exposure review",
+      "limitation": "Dynamic imports and shared derivation not proven independent"
+    },
+    {
+      "path": "inspector_audit.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Inventory completeness, source fingerprints and root architecture report",
+      "limitation": "No gate or full runtime adequacy"
+    },
+    {
+      "path": "lifecycle.py",
+      "applicability": "GENERIC",
+      "capability": "CLI for snapshots, history, independence, roadmap",
+      "limitation": "Current applicable inputs needed; no mandatory orchestration"
+    },
+    {
+      "path": "profiles/layout_probe.py",
+      "applicability": "HISTORICAL",
+      "capability": "Legacy layout behavioral probes",
+      "limitation": "Old imports and historical fixtures"
+    },
+    {
+      "path": "review.py",
+      "applicability": "HISTORICAL",
+      "capability": "Legacy aggregate layout review",
+      "limitation": "Old root, protected source hashes and old profile; not current acceptance"
+    },
+    {
+      "path": "versioning.py",
+      "applicability": "GENERIC",
+      "capability": "Artifact hashes and specification version history",
+      "limitation": "Hashes detect change, not authenticity or adequacy"
+    },
+    {
+      "path": "quality_specification.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Validate versioned quality specification, applicability and evidence records",
+      "limitation": "Structural admissibility only; no gate decision or evidence authenticity"
+    },
+    {
+      "path": "meta_verification.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Execute frozen synthetic inspector fault matrix",
+      "limitation": "Known defects only; expected observations not independently authored externally"
+    },
+    {
+      "path": "inspector_mutation.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Execute isolated exact-site inspector mutation campaign",
+      "limitation": "Preselected cases, not comprehensive or externally independent"
+    },
+    {
+      "path": "quality_gate.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Cumulative criterion and trusted-review gate evaluator",
+      "limitation": "Conditional on externally established review trust; no authentication"
+    },
+    {
+      "path": "quality_controller.py",
+      "applicability": "CURRENT_STATIC",
+      "capability": "Fixed current checks and evidence collection",
+      "limitation": "Scoped checks not full criterion verification"
+    }
+  ],
+  "self_tests": [
+    "tests/test_adequacy.py",
+    "tests/test_conformance.py",
+    "tests/test_execution.py",
+    "tests/test_execution_reinforcement.py",
+    "tests/test_independence_reinforcement.py",
+    "tests/test_lifecycle.py",
+    "tests/test_review.py",
+    "tests/test_inspector_audit.py",
+    "tests/test_quality_specification.py",
+    "tests/test_meta_verification.py",
+    "tests/test_inspector_mutation.py",
+    "tests/test_quality_gate.py"
+  ],
+  "acceptance_eligibility": "NOT_EVALUATED; inventory is not an approval"
+}

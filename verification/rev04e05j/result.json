@@ -1,0 +1,3870 @@
+{
+  "revision": "REV-04E-05J",
+  "baseline_commit": "7c42d00f71626e12ec4b27327721b83b400a17f8",
+  "verified_commit": "3b6d79794438b74eadabfd3d265b4ebc00952040",
+  "frozen_plan_commit": "cd3eb791a5fc2444d6bef035bc4b576788cfbd93",
+  "status": "KNOWN_CELL_FRAGMENT_RECOVERY_PASS_SCOPED",
+  "run_id": 48891814122,
+  "controller": {
+    "bundle_sha256": "e7a1f4a876709be54a4deace93c89bc553ab6be397be4b52f0f8c49f1d308738",
+    "checkout_sha": "3b6d79794438b74eadabfd3d265b4ebc00952040",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 313
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "baseline_sha256": "3595051f4400bae84d8a4f5e691b6938739a78e2f6ecd27ca159f7b3fb9b2e93",
+    "papers": [
+      {
+        "id": "P001",
+        "pages": 16,
+        "reports": 0
+      },
+      {
+        "id": "P002",
+        "pages": 22,
+        "reports": 1
+      },
+      {
+        "id": "P003",
+        "pages": 31,
+        "reports": 0
+      },
+      {
+        "id": "P004",
+        "pages": 31,
+        "reports": 0
+      },
+      {
+        "id": "P005",
+        "pages": 17,
+        "reports": 0
+      },
+      {
+        "id": "P006",
+        "pages": 45,
+        "reports": 0
+      },
+      {
+        "id": "P007",
+        "pages": 8,
+        "reports": 0
+      }
+    ],
+    "plan_sha256": "1ebaa324bb79e1ba7f5d2edeca99edc31ec01f3017d1c8b7e1a71c6c5bebf6ea",
+    "product_changed": false,
+    "results": [
+      {
+        "additions": [
+          {
+            "bbox": [
+              393.1652393216401,
+              297.3959951689749,
+              398.7081689772263,
+              303.6855061848958
+            ],
+            "column": 1,
+            "fragment": [
+              3,
+              65,
+              0
+            ],
+            "glyph_count": 1,
+            "glyph_refs": [
+              [
+                3,
+                65,
+                0,
+                0
+              ]
+            ],
+            "row": 12
+          },
+          {
+            "bbox": [
+              377.4675855449602,
+              308.68896330245815,
+              383.01051520054637,
+              314.9784743183791
+            ],
+            "column": 1,
+            "fragment": [
+              3,
+              71,
+              0
+            ],
+            "glyph_count": 1,
+            "glyph_refs": [
+              [
+                3,
+                71,
+                0,
+                0
+              ]
+            ],
+            "row": 13
+          },
+          {
+            "bbox": [
+              295.8694408142489,
+              420.9868305861348,
+              412.945890738294,
+              433.80409780174796
+            ],
+            "column": 1,
+            "fragment": [
+              3,
+              116,
+              0
+            ],
+            "glyph_count": 16,
+            "glyph_refs": [
+              [
+                3,
+                116,
+                0,
+                0
+              ],
+              [
+                3,
+                116,
+                1,
+                0
+              ],
+              [
+                3,
+                116,
+                2,
+                0
+              ],
+              [
+                3,
+                116,
+                3,
+                0
+              ],
+              [
+                3,
+                116,
+                3,
+                1
+              ],
+              [
+                3,
+                116,
+                4,
+                0
+              ],
+              [
+                3,
+                116,
+                5,
+                0
+              ],
+              [
+                3,
+                116,
+                5,
+                1
+              ],
+              [
+                3,
+                116,
+                5,
+                2
+              ],
+              [
+                3,
+                116,
+                5,
+                3
+              ],
+              [
+                3,
+                116,
+                5,
+                4
+              ],
+              [
+                3,
+                116,
+                5,
+                5
+              ],
+              [
+                3,
+                116,
+                5,
+                6
+              ],
+              [
+                3,
+                116,
+                6,
+                0
+              ],
+              [
+                3,
+                116,
+                7,
+                0
+              ],
+              [
+                3,
+                116,
+                7,
+                1
+              ]
+            ],
+            "row": 21
+          }
+        ],
+        "after_fragments": 114,
+        "after_glyphs": 957,
+        "before_fragments": 111,
+        "before_glyphs": 939,
+        "body_bbox": [
+          194.66340308095894,
+          144.02820124770656,
+          805.3692088407629,
+          433.80409780174796
+        ],
+        "iou": 0.878723198512381,
+        "ledger": [
+          {
+            "bbox": [
+              82.35294366973677,
+              38.71075793950244,
+              381.99605505450876,
+              51.28979923749211
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              0,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              909.5082002527573,
+              38.71075793950244,
+              917.6476173151552,
+              51.28979923749211
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              0,
+              1,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35298106872958,
+              64.13653884271179,
+              917.4004847707312,
+              74.19979692709566
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              1,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35298730189504,
+              76.08602022883868,
+              917.5985498366013,
+              87.37491838859789
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              1,
+              1,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35298106872958,
+              88.03681652955335,
+              175.80633225783802,
+              98.10007461393722
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              1,
+              2,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              117.70046118533972,
+              244.6309257956112,
+              126.50575541486644
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              2,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7342804553462,
+              115.788363447093,
+              623.5250834546058,
+              126.50575541486644
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              2,
+              1,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              117.70046118533972,
+              728.7406173406863,
+              127.29074497415561
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              2,
+              2,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2718174753626,
+              117.70046118533972,
+              771.2215348785999,
+              126.50575541486644
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              2,
+              3,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.43137175117442,
+              134.079229952109,
+              358.7323855730443,
+              142.8845241816357
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66340308095894,
+              144.1423242742365,
+              210.60514761731517,
+              152.9476185037632
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              1,
+              0
+            ],
+            "options": [
+              [
+                0,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1621009976256,
+              144.02820124770656,
+              409.6891116472631,
+              153.65554347182766
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              2,
+              0
+            ],
+            "options": [
+              [
+                0,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73373193678515,
+              144.1423242742365,
+              529.21300152548,
+              152.9476185037632
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              3,
+              0
+            ],
+            "options": [
+              [
+                0,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              144.02820124770656,
+              691.0876105813419,
+              152.8335051103072
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              4,
+              0
+            ],
+            "options": [
+              [
+                0,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2876247829861,
+              144.1423242742365,
+              786.9967790990094,
+              152.9476185037632
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              5,
+              0
+            ],
+            "options": [
+              [
+                0,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6634529462827,
+              154.20541859636404,
+              210.60519748263889,
+              163.01072245896464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              6,
+              0
+            ],
+            "options": [
+              [
+                1,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1621508629494,
+              154.09129556983407,
+              410.38425919277216,
+              163.71863779395517
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              7,
+              0
+            ],
+            "options": [
+              [
+                1,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73373193678515,
+              154.20541859636404,
+              529.21300152548,
+              163.01072245896464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              8,
+              0
+            ],
+            "options": [
+              [
+                1,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              154.09129556983407,
+              691.0876105813419,
+              162.8966090655086
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              9,
+              0
+            ],
+            "options": [
+              [
+                1,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2876247829861,
+              154.20541859636404,
+              786.9967790990094,
+              163.01072245896464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              10,
+              0
+            ],
+            "options": [
+              [
+                1,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6634529462827,
+              164.26851291849155,
+              210.60519748263889,
+              173.07381678109218
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              11,
+              0
+            ],
+            "options": [
+              [
+                2,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1621508629494,
+              164.1543995250355,
+              394.6865555507685,
+              173.7817321160827
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              12,
+              0
+            ],
+            "options": [
+              [
+                2,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73373193678515,
+              164.26851291849155,
+              529.21300152548,
+              173.07381678109218
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              13,
+              0
+            ],
+            "options": [
+              [
+                2,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              164.1543995250355,
+              691.0876105813419,
+              172.95970338763613
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              14,
+              0
+            ],
+            "options": [
+              [
+                2,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2876247829861,
+              164.26851291849155,
+              786.9967790990094,
+              173.07381678109218
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              15,
+              0
+            ],
+            "options": [
+              [
+                2,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6634529462827,
+              175.13716341269136,
+              210.60519748263889,
+              183.942467275292
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              16,
+              0
+            ],
+            "options": [
+              [
+                3,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1621508629494,
+              173.3065903788865,
+              399.5617635888991,
+              183.942467275292
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              17,
+              0
+            ],
+            "options": [
+              [
+                3,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7336820714614,
+              175.13716341269136,
+              529.2129516601562,
+              183.942467275292
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              18,
+              0
+            ],
+            "options": [
+              [
+                3,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              175.0230500192353,
+              691.0876105813419,
+              183.82835388183594
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              19,
+              0
+            ],
+            "options": [
+              [
+                3,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2876247829861,
+              175.13716341269136,
+              786.9967790990094,
+              183.942467275292
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              20,
+              0
+            ],
+            "options": [
+              [
+                3,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6634529462827,
+              183.28816962964606,
+              222.58419460720486,
+              194.0055615974195
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              21,
+              0
+            ],
+            "options": [
+              [
+                4,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1650929170496,
+              185.08614434136285,
+              418.5887255699806,
+              194.71347693241003
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              22,
+              0
+            ],
+            "options": [
+              [
+                4,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73373193678515,
+              185.2002577348189,
+              529.21300152548,
+              194.0055615974195
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              23,
+              0
+            ],
+            "options": [
+              [
+                4,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9117934283088,
+              185.08614434136285,
+              691.0876105813419,
+              193.89144820396345
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              24,
+              0
+            ],
+            "options": [
+              [
+                4,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2876247829861,
+              185.2002577348189,
+              786.9967790990094,
+              194.0055615974195
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              25,
+              0
+            ],
+            "options": [
+              [
+                4,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.43142161649817,
+              195.26335205694642,
+              370.12753455467475,
+              204.06865591954704
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              26,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6634529462827,
+              206.13200255114623,
+              210.60519748263889,
+              214.93730641374685
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              27,
+              0
+            ],
+            "options": [
+              [
+                5,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1621508629494,
+              204.30142951734138,
+              418.4399773092831,
+              215.64522174873738
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              28,
+              0
+            ],
+            "options": [
+              [
+                5,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73378180210887,
+              206.13200255114623,
+              529.2130513908037,
+              214.93730641374685
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              29,
+              0
+            ],
+            "options": [
+              [
+                5,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046128216912,
+              206.13200255114623,
+              704.07084546058,
+              214.93730641374685
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              30,
+              0
+            ],
+            "options": [
+              [
+                5,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952043121936,
+              206.13200255114623,
+              787.0043586282169,
+              214.93730641374685
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              31,
+              0
+            ],
+            "options": [
+              [
+                5,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.6635028116064,
+              217.00065304534604,
+              210.60524734796263,
+              225.80595690794667
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              32,
+              0
+            ],
+            "options": [
+              [
+                6,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1622007282731,
+              215.1700800115412,
+              464.1926584680096,
+              226.5138722429372
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              33,
+              0
+            ],
+            "options": [
+              [
+                6,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              217.00065304534604,
+              529.2131012561274,
+              225.80595690794667
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              34,
+              0
+            ],
+            "options": [
+              [
+                6,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              217.00065304534604,
+              704.0708953259038,
+              225.80595690794667
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              35,
+              0
+            ],
+            "options": [
+              [
+                6,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              217.00065304534604,
+              787.0044084935406,
+              225.80595690794667
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              36,
+              0
+            ],
+            "options": [
+              [
+                6,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              227.86807050608624,
+              210.60529721328635,
+              236.67337436868686
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              37,
+              0
+            ],
+            "options": [
+              [
+                7,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1622505935968,
+              226.03880757033224,
+              402.7407029095818,
+              237.38259980172822
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              38,
+              0
+            ],
+            "options": [
+              [
+                7,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              227.86807050608624,
+              529.2131012561274,
+              236.67337436868686
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              39,
+              0
+            ],
+            "options": [
+              [
+                7,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              227.86807050608624,
+              704.0708953259038,
+              236.67337436868686
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              40,
+              0
+            ],
+            "options": [
+              [
+                7,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              227.86807050608624,
+              787.0044084935406,
+              236.67337436868686
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              41,
+              0
+            ],
+            "options": [
+              [
+                7,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              238.73672100028605,
+              210.60529721328635,
+              247.54202486288668
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              42,
+              0
+            ],
+            "options": [
+              [
+                8,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1622505935968,
+              236.90614796648123,
+              448.4933092703227,
+              248.2499401978772
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              43,
+              0
+            ],
+            "options": [
+              [
+                8,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              238.73672100028605,
+              529.2131012561274,
+              247.54202486288668
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              44,
+              0
+            ],
+            "options": [
+              [
+                8,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              238.73672100028605,
+              704.0708953259038,
+              247.54202486288668
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              45,
+              0
+            ],
+            "options": [
+              [
+                8,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              238.73672100028605,
+              787.0044084935406,
+              247.54202486288668
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              46,
+              0
+            ],
+            "options": [
+              [
+                8,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              249.60537149448587,
+              217.10050495621425,
+              258.4106753570865
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              47,
+              0
+            ],
+            "options": [
+              [
+                9,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1736697527318,
+              247.77479846068104,
+              403.44168469796773,
+              259.118590692077
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              48,
+              0
+            ],
+            "options": [
+              [
+                9,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              249.60537149448587,
+              529.2131012561274,
+              258.4106753570865
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              49,
+              0
+            ],
+            "options": [
+              [
+                9,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              249.60537149448587,
+              704.0708953259038,
+              258.4106753570865
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              50,
+              0
+            ],
+            "options": [
+              [
+                9,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              249.60537149448587,
+              787.0044084935406,
+              258.4106753570865
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              51,
+              0
+            ],
+            "options": [
+              [
+                9,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              260.4740219886857,
+              217.10050495621425,
+              269.2793258512863
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              52,
+              0
+            ],
+            "options": [
+              [
+                10,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1736697527318,
+              258.64344895488085,
+              449.1942661260468,
+              269.98724118627683
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              53,
+              0
+            ],
+            "options": [
+              [
+                10,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              260.4740219886857,
+              529.2131012561274,
+              269.2793258512863
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              54,
+              0
+            ],
+            "options": [
+              [
+                10,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              260.4740219886857,
+              704.0708953259038,
+              269.2793258512863
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              55,
+              0
+            ],
+            "options": [
+              [
+                10,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              260.4740219886857,
+              787.0044084935406,
+              269.2793258512863
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              56,
+              0
+            ],
+            "options": [
+              [
+                10,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              271.3414394494259,
+              217.10050495621425,
+              280.1467433120265
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              57,
+              0
+            ],
+            "options": [
+              [
+                11,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1736697527318,
+              269.5121765136719,
+              444.22463809742646,
+              280.85596874506786
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              58,
+              0
+            ],
+            "options": [
+              [
+                11,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7338316674326,
+              271.3414394494259,
+              529.2131012561274,
+              280.1467433120265
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              59,
+              0
+            ],
+            "options": [
+              [
+                11,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9046626870149,
+              271.3414394494259,
+              697.5756875829759,
+              280.1467433120265
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              60,
+              0
+            ],
+            "options": [
+              [
+                11,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2952541775173,
+              271.3414394494259,
+              786.9929394690819,
+              280.1467433120265
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              61,
+              0
+            ],
+            "options": [
+              [
+                11,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.43152134714563,
+              281.4045337715534,
+              359.71251344369125,
+              290.20983763415404
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              62,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              292.6987349384963,
+              217.10050495621425,
+              301.5040388010969
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              63,
+              0
+            ],
+            "options": [
+              [
+                12,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1736697527318,
+              290.5828687879774,
+              401.5325159808389,
+              302.21195413608746
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              64,
+              0
+            ],
+            "options": [
+              [
+                12,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              393.1652393216401,
+              297.3959951689749,
+              398.7081689772263,
+              303.6855061848958
+            ],
+            "disposition": "ADDED",
+            "fragment": [
+              3,
+              65,
+              0
+            ],
+            "options": [
+              [
+                12,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73388153275636,
+              292.6987349384963,
+              529.2131511214512,
+              301.5040388010969
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              66,
+              0
+            ],
+            "options": [
+              [
+                12,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              292.58462154504025,
+              691.0878100426369,
+              301.3899254076409
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              67,
+              0
+            ],
+            "options": [
+              [
+                12,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              292.6987349384963,
+              786.9969785603043,
+              301.5040388010969
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              68,
+              0
+            ],
+            "options": [
+              [
+                12,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              303.99170307197954,
+              217.10060468686171,
+              312.79700693458017
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              69,
+              0
+            ],
+            "options": [
+              [
+                13,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              301.8770699549203,
+              385.834862204159,
+              313.5049222695707
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              70,
+              0
+            ],
+            "options": [
+              [
+                13,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              377.4675855449602,
+              308.68896330245815,
+              383.01051520054637,
+              314.9784743183791
+            ],
+            "disposition": "ADDED",
+            "fragment": [
+              3,
+              71,
+              0
+            ],
+            "options": [
+              [
+                13,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              303.99170307197954,
+              529.213200986775,
+              312.79700693458017
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              72,
+              0
+            ],
+            "options": [
+              [
+                13,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              303.8775896785235,
+              691.0878100426369,
+              312.68289354112414
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              73,
+              0
+            ],
+            "options": [
+              [
+                13,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              303.99170307197954,
+              786.9969785603043,
+              312.79700693458017
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              74,
+              0
+            ],
+            "options": [
+              [
+                13,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              314.9993010241576,
+              217.10060468686171,
+              323.8046048867582
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              75,
+              0
+            ],
+            "options": [
+              [
+                14,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              313.17003808840354,
+              388.09463401245915,
+              323.8046048867582
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              76,
+              0
+            ],
+            "options": [
+              [
+                14,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.73388153275636,
+              314.9993010241576,
+              529.2131511214512,
+              323.8046048867582
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              77,
+              0
+            ],
+            "options": [
+              [
+                14,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              314.8851876307015,
+              691.0878100426369,
+              323.6904722271544
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              78,
+              0
+            ],
+            "options": [
+              [
+                14,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              314.9993010241576,
+              786.9969785603043,
+              323.8046048867582
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              79,
+              0
+            ],
+            "options": [
+              [
+                14,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              326.0081127436474,
+              217.10060468686171,
+              334.8134358723958
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              80,
+              0
+            ],
+            "options": [
+              [
+                15,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              324.0960246384746,
+              389.35682508680554,
+              334.8134358723958
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              81,
+              0
+            ],
+            "options": [
+              [
+                15,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              326.0081127436474,
+              529.213200986775,
+              334.8134358723958
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              82,
+              0
+            ],
+            "options": [
+              [
+                15,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              325.89401861633917,
+              691.0878100426369,
+              334.69930321279196
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              83,
+              0
+            ],
+            "options": [
+              [
+                15,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              326.0081127436474,
+              786.9969785603043,
+              334.8134358723958
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              84,
+              0
+            ],
+            "options": [
+              [
+                15,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              336.07120706577496,
+              431.34223090277777,
+              344.87653019452335
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              85,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              347.08003805141254,
+              217.10060468686171,
+              355.885361180161
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              86,
+              0
+            ],
+            "options": [
+              [
+                16,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              345.2494842837555,
+              452.7254291609222,
+              356.5933150474471
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              87,
+              0
+            ],
+            "options": [
+              [
+                16,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              347.07999951911694,
+              529.213200986775,
+              355.8853226478654
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              88,
+              0
+            ],
+            "options": [
+              [
+                16,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              346.9659053918087,
+              691.0878100426369,
+              355.77118998826154
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              89,
+              0
+            ],
+            "options": [
+              [
+                16,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              347.07999951911694,
+              786.9969785603043,
+              355.8853226478654
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              90,
+              0
+            ],
+            "options": [
+              [
+                16,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              358.0875589389994,
+              217.10060468686171,
+              366.8928820677478
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              91,
+              0
+            ],
+            "options": [
+              [
+                17,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              356.2570437036379,
+              446.921504400914,
+              367.60083593503396
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              92,
+              0
+            ],
+            "options": [
+              [
+                17,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              358.0875589389994,
+              529.213200986775,
+              366.8928820677478
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              93,
+              0
+            ],
+            "options": [
+              [
+                17,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9119928896038,
+              357.97346481169114,
+              691.0878100426369,
+              366.77874940814394
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              94,
+              0
+            ],
+            "options": [
+              [
+                17,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2878242442811,
+              358.0875589389994,
+              786.9969785603043,
+              366.8928820677478
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              95,
+              0
+            ],
+            "options": [
+              [
+                17,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              368.1506917934225,
+              438.0653231751685,
+              376.95601492217094
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              96,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              379.1595227790601,
+              217.10060468686171,
+              387.9648459078086
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              97,
+              0
+            ],
+            "options": [
+              [
+                18,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              377.2474732061829,
+              425.788181279999,
+              388.6727997750947
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              98,
+              0
+            ],
+            "options": [
+              [
+                18,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              379.1595227790601,
+              529.213200986775,
+              387.9648459078086
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              99,
+              0
+            ],
+            "options": [
+              [
+                18,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9047624176624,
+              379.1595227790601,
+              704.0709950565513,
+              387.9648459078086
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              100,
+              0
+            ],
+            "options": [
+              [
+                18,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2953539081649,
+              379.1595227790601,
+              787.0045082241882,
+              387.9648459078086
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              101,
+              0
+            ],
+            "options": [
+              [
+                18,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              390.1670821989425,
+              217.10060468686171,
+              398.972405327691
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              102,
+              0
+            ],
+            "options": [
+              [
+                19,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1737694833793,
+              388.25626565952496,
+              410.0888320823121,
+              399.68035919497714
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              103,
+              0
+            ],
+            "options": [
+              [
+                19,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7339313980801,
+              390.1670821989425,
+              529.213200986775,
+              398.972405327691
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              104,
+              0
+            ],
+            "options": [
+              [
+                19,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.9047624176624,
+              390.1670821989425,
+              704.0709950565513,
+              398.972405327691
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              105,
+              0
+            ],
+            "options": [
+              [
+                19,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.2953539081649,
+              390.1670821989425,
+              787.0045082241882,
+              398.972405327691
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              106,
+              0
+            ],
+            "options": [
+              [
+                19,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              204.4316210777931,
+              400.23021505336567,
+              454.82750188291465,
+              409.0355381821141
+            ],
+            "disposition": "UNRESOLVED_IN_ENVELOPE",
+            "fragment": [
+              3,
+              107,
+              0
+            ],
+            "options": [],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66365240757762,
+              409.6123281151357,
+              223.08234919130413,
+              420.3284677833018
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              108,
+              0
+            ],
+            "options": [
+              [
+                20,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1652923783446,
+              409.4085308036419,
+              304.2368172040952,
+              420.3284677833018
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              109,
+              0
+            ],
+            "options": [
+              [
+                20,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              295.8695405448963,
+              409.6938624526515,
+              367.1933841082006,
+              422.5098966348051
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              110,
+              0
+            ],
+            "options": [
+              [
+                20,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              483.7310392093035,
+              409.6123281151357,
+              660.5659933651195,
+              421.03769321634314
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              111,
+              0
+            ],
+            "options": [
+              [
+                20,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.91194302428,
+              411.52314465455333,
+              704.078175663169,
+              420.3284677833018
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              112,
+              0
+            ],
+            "options": [
+              [
+                20,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.3025345147825,
+              411.52314465455333,
+              805.3692088407629,
+              420.3284677833018
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              113,
+              0
+            ],
+            "options": [
+              [
+                20,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              194.66355267693015,
+              420.905296248619,
+              223.08224946065667,
+              431.62266895024464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              114,
+              0
+            ],
+            "options": [
+              [
+                21,
+                0
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              264.1651926476971,
+              420.70146040482956,
+              304.2367174734477,
+              431.62266895024464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              115,
+              0
+            ],
+            "options": [
+              [
+                21,
+                1
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              295.8694408142489,
+              420.9868305861348,
+              412.945890738294,
+              433.80409780174796
+            ],
+            "disposition": "ADDED",
+            "fragment": [
+              3,
+              116,
+              0
+            ],
+            "options": [
+              [
+                21,
+                1
+              ]
+            ],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              483.7322359770731,
+              420.905296248619,
+              660.5659933651195,
+              432.33062281753075
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              117,
+              0
+            ],
+            "options": [
+              [
+                21,
+                2
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              680.91194302428,
+              422.8173458214962,
+              704.078175663169,
+              431.62266895024464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              118,
+              0
+            ],
+            "options": [
+              [
+                21,
+                3
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              748.3025345147825,
+              422.8173458214962,
+              805.3692088407629,
+              431.62266895024464
+            ],
+            "disposition": "BASELINE",
+            "fragment": [
+              3,
+              119,
+              0
+            ],
+            "options": [
+              [
+                21,
+                4
+              ]
+            ],
+            "outside_envelope": false
+          },
+          {
+            "bbox": [
+              114.91012573242188,
+              461.6242225724037,
+              917.7466498480903,
+              475.9337300001973
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91011326609095,
+              476.7201741536458,
+              917.645223779616,
+              492.0903215504656
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              1,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91015066508375,
+              493.54406799932923,
+              258.05624170241015,
+              506.1230900311711
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              2,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              101.34478799657884,
+              510.6865083328401,
+              917.637345058466,
+              525.9438331681068
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              3,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91010079976,
+              527.3975796169705,
+              917.6522049249387,
+              541.0385131835938
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              4,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91005093443627,
+              542.4922596324574,
+              917.6806281594669,
+              555.0712816642992
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              5,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91005093443627,
+              557.5869396479443,
+              917.674045936734,
+              571.2278732145676
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              6,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91005093443627,
+              572.6816196634312,
+              917.6809273514093,
+              585.2606416952731
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              7,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.91005093443627,
+              587.7762996789181,
+              917.6583882250817,
+              601.4185048112965
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              8,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90995120378881,
+              602.870979694405,
+              917.657390918607,
+              615.4500017262468
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              9,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              101.3445885352839,
+              621.6298112965593,
+              917.6643720639297,
+              635.2707448631826
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              10,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90995120378881,
+              636.7245298443419,
+              254.30277905433007,
+              649.3035518761837
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              11,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              101.34460100161483,
+              653.8669316455571,
+              917.6426307827819,
+              668.0610733802872
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              12,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90995120378881,
+              668.9615731287485,
+              917.6726497076695,
+              684.6028337574968
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              13,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              685.67272147747,
+              917.6563936121323,
+              699.6974752406882
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              14,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              700.7673629606613,
+              917.6807278901143,
+              713.3463849925032
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              15,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              715.8620815084438,
+              917.7258061427696,
+              729.8881453697128
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              16,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              730.9568000562264,
+              917.7164314619076,
+              744.9828639174953
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              17,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.9098764058032,
+              746.0515186040088,
+              917.6156037773183,
+              758.6305406358507
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              18,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              101.3445137372983,
+              764.8103502061632,
+              917.7242104524101,
+              777.3893722380051
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              19,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.9098764058032,
+              778.1745062934028,
+              917.6649704478145,
+              792.4840137211963
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              20,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              794.999710237137,
+              917.7293964460785,
+              807.5787322689788
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              21,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              810.0944287849195,
+              260.70239497166057,
+              822.6734508167614
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              4,
+              22,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35271304261451,
+              851.0590370255287,
+              384.9869522393918,
+              864.7000091244475
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              0,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35270680944905,
+              866.1537555733113,
+              917.7257064121221,
+              879.7947276722301
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              1,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35270680944905,
+              881.2484741210938,
+              917.7295959073733,
+              893.8274961529356
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              2,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35270680944905,
+              896.3431926688762,
+              696.8431659773285,
+              908.9222147007181
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              3,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              114.90990133846508,
+              911.4379112166588,
+              917.6507089652267,
+              925.0801163490372
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              4,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          },
+          {
+            "bbox": [
+              82.35263201146344,
+              926.53255269985,
+              917.6701564414828,
+              940.1747578322286
+            ],
+            "disposition": "UNASSIGNED_OUTSIDE_ENVELOPE",
+            "fragment": [
+              5,
+              5,
+              0
+            ],
+            "options": [],
+            "outside_envelope": true
+          }
+        ],
+        "ledger_counts": {
+          "ADDED": 3,
+          "BASELINE": 111,
+          "UNASSIGNED_OUTSIDE_ENVELOPE": 34,
+          "UNRESOLVED_IN_ENVELOPE": 10
+        },
+        "page": 6,
+        "paper": "P002",
+        "reaction_coverage": [
+          {
+            "coverage": 1,
+            "id": "P002-prototype-1"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-2"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-3"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-4"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-5"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-6"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-7"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-8"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-9"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-10"
+          },
+          {
+            "coverage": 1,
+            "id": "P002-prototype-11"
+          },
+          {
+            "coverage": 0.967139521833814,
+            "id": "P002-prototype-12"
+          }
+        ],
+        "record_sha256": "3a3125abb8591cd9948b33df144aeda0dbe92af5098ad4b2b6ae5a95d37625ee",
+        "shape": [
+          22,
+          5
+        ],
+        "status": "REVIEW_ONLY"
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "local_source_check": {
+    "paper": "P002",
+    "page": 6,
+    "pymupdf": "1.26.7",
+    "pdf_sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+    "method": "Same-assistant local reproduction of center-based glyph mapping on 114 body native lines, excluding six visually identified section heading lines [0,26,62,85,96,107] of native block 3; before/after selected fragment IDs from CI. Not direct full-output independent adjudication.",
+    "nonblank_source": 823,
+    "nonblank_before": 808,
+    "nonblank_after": 823,
+    "all_glyphs_before": 939,
+    "all_glyphs_after": 957,
+    "semantic_fidelity": "NOT_EVALUATED",
+    "review": "R13/R14 detached subscript 2 and R22 detached reaction products visibly correspond to source; exact CI boxes inspected on local original PDF"
+  },
+  "gate": {
+    "context_sha256": "6819d3db36f444ca5441ff6946e42e73b0755c7b877eec9c2d9cfe903472a486",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T22:45:14.5327564Z SHA256 digest of uploaded artifact zip is c1518a5885d59f940e613971c87580bf2eb6f18fbc1bd7a27a883fb002dd9d9a",
+      "2026-12-11T22:45:14.8710069Z Artifact rev04e05j-evidence.zip successfully finalized. Artifact ID 16578525837",
+      "2026-12-11T22:45:14.8710936Z Artifact rev04e05j-evidence has been successfully uploaded! Final size is 102392 bytes. Artifact ID is 16578525837"
+    ],
+    "corpus": [
+      "2026-12-11T22:46:04.7199468Z SHA256 digest of uploaded artifact zip is 2e336145fac8e2ebfd81cab70277c0852ac191e19de20aa618a4a3baae85ab6e",
+      "2026-12-11T22:46:05.0850847Z Artifact rev04e05j-corpus-report.zip successfully finalized. Artifact ID 16578605906",
+      "2026-12-11T22:46:05.0852208Z Artifact rev04e05j-corpus-report has been successfully uploaded! Final size is 17439 bytes. Artifact ID is 16578605906"
+    ]
+  },
+  "new_tests": 7,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05K header and process-group reconstruction with explicit span hypotheses and source review"
+}

@@ -1,0 +1,12 @@
+{
+  "revision": "REV-04E-05S4",
+  "baseline": "b35666637adc97a85ffe730ef59ef103429b1cb7",
+  "scope": "Integrate S3 source-safe single-target preference as explicit opt-in review queue; preserve all original hypotheses and default extraction",
+  "criteria": [
+    "S3 ownership decisions replay unchanged, candidate P007 retains all 44 glyphs and adds 35; no source mutation.",
+    "Expose immutable queue keys and per-candidate decisions; preserve S2 and Q report; replace only one safe Q target; retain original objects. Reject competing selections and conflicts with R alias proposals. No reference data in product code.",
+    "Frozen S3 counterfactual metrics 19/8/14 reproduced if no additional alias conflict; otherwise explicitly report rejection, not tune. No lost previously matched reference.",
+    "Run cumulative product, 42 legacy synthetic, seven frozen corpus, S3 controls, DevPolicy pinned integration on prospective main. Main merge candidate-only; independent human review waived by owner indefinitely; no scientific acceptance/G5/RI closure."
+  ],
+  "rollback": "No default switch. Revert candidate integration PR non-destructively if postmerge regression."
+}

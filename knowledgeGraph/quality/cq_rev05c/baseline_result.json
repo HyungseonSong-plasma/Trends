@@ -1,0 +1,438 @@
+{
+  "run_id": 48785529752,
+  "verified_commit": "5a5792574f912ca74c959a2b34b20144ef2585bb",
+  "artifact_id": 16521629918,
+  "artifact_sha256": "6b50841b256fb3319dec3bb8a839339938457bae6fe39e8b19fe243de70d4e12",
+  "report": {
+    "counts": {
+      "ERROR": 0,
+      "FALSE_NEGATIVE": 5,
+      "FALSE_POSITIVE": 0,
+      "MATCH": 26,
+      "MISMATCH": 0
+    },
+    "gate_status": "NOT_EVALUATED",
+    "inspector_sources": [
+      {
+        "path": "code_quality/architecture.py",
+        "sha256": "86087c3114e778f349fd3deae53269d93c7e68c4d59041a50e6820eb95f550da",
+        "size": 6221
+      },
+      {
+        "path": "code_quality/architecture_current.py",
+        "sha256": "bf3dd3bd3c219c305c2310fb9569307e8067898602382f461a82b68635fd1b93",
+        "size": 5994
+      },
+      {
+        "path": "code_quality/independence.py",
+        "sha256": "9d43b9c1b95e99de1823dbbd967f531321b2fee601234e601e1af205a06b2796",
+        "size": 7306
+      },
+      {
+        "path": "code_quality/quality_specification.py",
+        "sha256": "c72b9b900e156910122a9bd9c7a80ddc8e2057a9bc1ef41b6f117f03a3308871",
+        "size": 10929
+      },
+      {
+        "path": "code_quality/execution.py",
+        "sha256": "56076e0232428905a6031e236da301e32d41b0572348b437087099a2728073ad",
+        "size": 11127
+      },
+      {
+        "path": "code_quality/adequacy.py",
+        "sha256": "c16f28bc9c70e09726877bbc5a0a8a1dc9d9e3cc73907529defe1fcf6676ba8c",
+        "size": 7248
+      },
+      {
+        "path": "code_quality/conformance.py",
+        "sha256": "d56b5c82686cbfdac0b0b8f3b8c58add5ca91b9af95cd1463709f233b633ae68",
+        "size": 19791
+      },
+      {
+        "path": "code_quality/versioning.py",
+        "sha256": "7063f030df0c8e96fb50d145788e1b0b285e91b60d3d405bc64add7e00230336",
+        "size": 4883
+      }
+    ],
+    "plan_sha256": "8d011ef357d0f73ead55e94405e48a7436ca8f3236c37d831108f69049936394",
+    "policy_sha256": "264090473e82c95a68e1f6fefc2d1ab424192040fd6d1f849273a10dd79af6e3",
+    "rows": [
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV001",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "document/contracts.py:1: product imports development code: code_quality.review"
+        ],
+        "expected": "REJECT",
+        "fixture": "development_import",
+        "id": "MV002",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "import cycle: document.contracts -> document.evidence -> document.contracts"
+        ],
+        "expected": "REJECT",
+        "fixture": "cycle",
+        "id": "MV003",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "Packaging scope differs from registered product modules"
+        ],
+        "expected": "REJECT",
+        "fixture": "packaging_drift",
+        "id": "MV004",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "verification/reader_candidate.py:1: candidate imports product implementation: document.evidence"
+        ],
+        "expected": "REJECT",
+        "fixture": "candidate_private_import",
+        "id": "MV005",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "architecture",
+        "classification": "MATCH",
+        "criterion": "QA-02-001",
+        "detail": [
+          "document/contracts.py:1: unapproved PDF engine or engine outside reader: pymupdf"
+        ],
+        "expected": "REJECT",
+        "fixture": "engine_boundary",
+        "id": "MV006",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [],
+        "expected": "NO_FLAG",
+        "fixture": "pure",
+        "id": "MV007",
+        "kind": "normal",
+        "observed": "NO_FLAG"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "LOCAL_TARGET_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_TARGET",
+        "fixture": "direct",
+        "id": "MV008",
+        "kind": "defect",
+        "observed": "FLAG_TARGET"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "LOCAL_TARGET_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_TARGET",
+        "fixture": "transitive",
+        "id": "MV009",
+        "kind": "defect",
+        "observed": "FLAG_TARGET"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "RELATIVE_IMPORT_REVIEW"
+        ],
+        "expected": "FLAG_RELATIVE",
+        "fixture": "relative",
+        "id": "MV010",
+        "kind": "defect",
+        "observed": "FLAG_RELATIVE"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "MATCH",
+        "criterion": "QA-05-003",
+        "detail": [
+          "DYNAMIC_DEPENDENCY_REVIEW"
+        ],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "dynamic",
+        "id": "MV011",
+        "kind": "defect",
+        "observed": "FLAG_DYNAMIC"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "FALSE_NEGATIVE",
+        "criterion": "QA-05-003",
+        "detail": [],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "aliased_dynamic",
+        "id": "MV012",
+        "kind": "defect",
+        "observed": "NO_FLAG"
+      },
+      {
+        "adapter": "dependency",
+        "classification": "FALSE_NEGATIVE",
+        "criterion": "QA-05-003",
+        "detail": [],
+        "expected": "FLAG_DYNAMIC",
+        "fixture": "aliased_builtin",
+        "id": "MV013",
+        "kind": "defect",
+        "observed": "NO_FLAG"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV014",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-001",
+        "detail": [
+          "Unregistered or historical inspector"
+        ],
+        "expected": "REJECT",
+        "fixture": "historical_binding",
+        "id": "MV015",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "FALSE_NEGATIVE",
+        "criterion": "QA-08-001",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "invalid_inventory_state",
+        "id": "MV016",
+        "kind": "defect",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "FALSE_NEGATIVE",
+        "criterion": "QA-08-005",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "numeric_principles",
+        "id": "MV017",
+        "kind": "defect",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "policy",
+        "classification": "MATCH",
+        "criterion": "QA-08-005",
+        "detail": [
+          "Duplicate identifier: QA-01-001"
+        ],
+        "expected": "REJECT",
+        "fixture": "duplicate_criterion",
+        "id": "MV018",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV019",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Evidence hash mismatch"
+        ],
+        "expected": "REJECT",
+        "fixture": "tampered_artifact",
+        "id": "MV020",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Stale result context"
+        ],
+        "expected": "REJECT",
+        "fixture": "stale_context",
+        "id": "MV021",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "missing/unsafe artifact: architecture.json"
+        ],
+        "expected": "REJECT",
+        "fixture": "missing_artifact",
+        "id": "MV022",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-04-002",
+        "detail": [
+          "Duplicate snapshot path"
+        ],
+        "expected": "REJECT",
+        "fixture": "duplicate_snapshot_alias",
+        "id": "MV023",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "evidence",
+        "classification": "MATCH",
+        "criterion": "QA-08-002",
+        "detail": [
+          "Unimplemented criterion cannot PASS"
+        ],
+        "expected": "REJECT",
+        "fixture": "unimplemented_pass",
+        "id": "MV024",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "MATCH",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "ACCEPT",
+        "fixture": "clean",
+        "id": "MV025",
+        "kind": "normal",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "FALSE_NEGATIVE",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "duplicate_case_ids",
+        "id": "MV026",
+        "kind": "defect",
+        "observed": "ACCEPT"
+      },
+      {
+        "adapter": "execution",
+        "classification": "MATCH",
+        "criterion": "QA-05-001",
+        "detail": [],
+        "expected": "REJECT",
+        "fixture": "wrong_case_count",
+        "id": "MV027",
+        "kind": "defect",
+        "observed": "REJECT"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "KILLED",
+        "fixture": "killed",
+        "id": "MV028",
+        "kind": "normal",
+        "observed": "KILLED"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "SURVIVED",
+        "fixture": "survived",
+        "id": "MV029",
+        "kind": "normal",
+        "observed": "SURVIVED"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "INCONCLUSIVE",
+        "fixture": "different_case_ids",
+        "id": "MV030",
+        "kind": "defect",
+        "observed": "INCONCLUSIVE"
+      },
+      {
+        "adapter": "mutation",
+        "classification": "MATCH",
+        "criterion": "QA-05-002",
+        "detail": [],
+        "expected": "INCONCLUSIVE",
+        "fixture": "error_is_not_kill",
+        "id": "MV031",
+        "kind": "defect",
+        "observed": "INCONCLUSIVE"
+      }
+    ],
+    "runner_sha256": "65cd0adc501654db7987dd7064388b79d3df70f8fd587a16ce03bac1aad4b830",
+    "schema_version": "1.0",
+    "scope": "frozen synthetic cases only; no independent external adjudication"
+  }
+}

@@ -1,0 +1,3132 @@
+{
+  "revision": "REV-04E-05Q",
+  "baseline_commit": "f59b61816ad62ad51e68825d5dc935d2b6e9bfd8",
+  "verified_commit": "c9748be4c45ba08667d273b0f9391ee87ac4895a",
+  "frozen_plan_commit": "43f6c38034ff0be7df762778c094aad3e4490e72",
+  "status": "SOURCE_CONTAINMENT_PREFERENCE_PASS_SCOPED",
+  "run_id": 48903230792,
+  "controller": {
+    "bundle_sha256": "8a4f49adf420791efdad847477fbff5dc86b1f1b17d6a69f78f5af73d7feaa80",
+    "checkout_sha": "c9748be4c45ba08667d273b0f9391ee87ac4895a",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 354
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "diagnostic": {
+    "approval": "NOT_EVALUATED",
+    "baseline_sha256": "aa938925d762c732b92dd1d8c360a4890aef0094b348d78dcf3e62759480fd19",
+    "decisions": [
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "1",
+        "page": 3,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-0",
+        "target_id": "P001-equation-0"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "2",
+        "page": 4,
+        "paper": "P001",
+        "reviewed": true,
+        "seed_id": "P001-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 6,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_nonblank": 31,
+        "added_refs": [
+          [
+            39,
+            0,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            1,
+            0
+          ],
+          [
+            40,
+            0,
+            2,
+            0
+          ],
+          [
+            40,
+            0,
+            3,
+            0
+          ],
+          [
+            40,
+            0,
+            4,
+            0
+          ],
+          [
+            40,
+            0,
+            4,
+            1
+          ],
+          [
+            40,
+            0,
+            5,
+            0
+          ],
+          [
+            40,
+            0,
+            6,
+            0
+          ],
+          [
+            40,
+            0,
+            7,
+            0
+          ],
+          [
+            40,
+            0,
+            7,
+            1
+          ],
+          [
+            40,
+            0,
+            8,
+            0
+          ],
+          [
+            40,
+            0,
+            9,
+            0
+          ],
+          [
+            40,
+            0,
+            9,
+            1
+          ],
+          [
+            40,
+            0,
+            9,
+            2
+          ],
+          [
+            40,
+            1,
+            0,
+            0
+          ],
+          [
+            40,
+            2,
+            0,
+            0
+          ],
+          [
+            40,
+            3,
+            0,
+            0
+          ],
+          [
+            41,
+            0,
+            0,
+            0
+          ],
+          [
+            41,
+            0,
+            1,
+            0
+          ],
+          [
+            41,
+            0,
+            2,
+            0
+          ],
+          [
+            41,
+            0,
+            3,
+            0
+          ],
+          [
+            41,
+            0,
+            4,
+            0
+          ],
+          [
+            41,
+            0,
+            4,
+            1
+          ],
+          [
+            41,
+            0,
+            5,
+            0
+          ],
+          [
+            41,
+            0,
+            5,
+            1
+          ],
+          [
+            41,
+            0,
+            5,
+            2
+          ],
+          [
+            41,
+            1,
+            0,
+            0
+          ],
+          [
+            41,
+            2,
+            0,
+            0
+          ],
+          [
+            41,
+            2,
+            0,
+            1
+          ],
+          [
+            41,
+            2,
+            0,
+            2
+          ],
+          [
+            41,
+            2,
+            1,
+            0
+          ],
+          [
+            41,
+            3,
+            0,
+            0
+          ],
+          [
+            41,
+            3,
+            0,
+            1
+          ],
+          [
+            41,
+            3,
+            0,
+            2
+          ],
+          [
+            41,
+            3,
+            0,
+            3
+          ]
+        ],
+        "after_glyphs": 44,
+        "before_glyphs": 8,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "16",
+        "old_label": null,
+        "page": 9,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-3",
+        "target_id": "P001-prototype-15"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "17",
+        "page": 10,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-4",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "18",
+        "page": 10,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "19",
+        "page": 12,
+        "paper": "P001",
+        "reviewed": true,
+        "seed_id": "P001-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_nonblank": 18,
+        "added_refs": [
+          [
+            47,
+            0,
+            0,
+            0
+          ],
+          [
+            47,
+            0,
+            1,
+            0
+          ],
+          [
+            47,
+            0,
+            2,
+            0
+          ],
+          [
+            47,
+            0,
+            2,
+            1
+          ],
+          [
+            47,
+            0,
+            3,
+            0
+          ],
+          [
+            47,
+            0,
+            3,
+            1
+          ],
+          [
+            47,
+            0,
+            4,
+            0
+          ],
+          [
+            47,
+            0,
+            5,
+            0
+          ],
+          [
+            47,
+            0,
+            6,
+            0
+          ],
+          [
+            47,
+            0,
+            7,
+            0
+          ],
+          [
+            47,
+            0,
+            8,
+            0
+          ],
+          [
+            47,
+            0,
+            9,
+            0
+          ],
+          [
+            47,
+            0,
+            10,
+            0
+          ],
+          [
+            47,
+            0,
+            11,
+            0
+          ],
+          [
+            47,
+            0,
+            12,
+            0
+          ],
+          [
+            47,
+            0,
+            13,
+            0
+          ],
+          [
+            47,
+            0,
+            14,
+            0
+          ],
+          [
+            47,
+            0,
+            15,
+            0
+          ],
+          [
+            47,
+            0,
+            16,
+            0
+          ],
+          [
+            47,
+            0,
+            16,
+            1
+          ],
+          [
+            47,
+            0,
+            17,
+            0
+          ]
+        ],
+        "after_glyphs": 56,
+        "before_glyphs": 35,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "21",
+        "old_label": "21",
+        "page": 12,
+        "paper": "P001",
+        "reviewed": true,
+        "seed_id": "P001-label-seed-7",
+        "target_id": "P001-equation-3"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "22",
+        "page": 13,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-8",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "23",
+        "page": 13,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-9",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "24",
+        "page": 13,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-10",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "25",
+        "page": 13,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-11",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "27",
+        "page": 14,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-12",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "29",
+        "page": 14,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-13",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "1",
+        "page": 3,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-0",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "2",
+        "page": 3,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "3",
+        "page": 4,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "4",
+        "page": 4,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-3",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "5",
+        "page": 4,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-4",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 4,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "7",
+        "page": 4,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "8",
+        "page": 9,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-7",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "9",
+        "page": 9,
+        "paper": "P002",
+        "reviewed": false,
+        "seed_id": "P002-label-seed-8",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "1",
+        "page": 7,
+        "paper": "P003",
+        "reviewed": false,
+        "seed_id": "P003-label-seed-0",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "2",
+        "page": 7,
+        "paper": "P003",
+        "reviewed": false,
+        "seed_id": "P003-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "3",
+        "page": 7,
+        "paper": "P003",
+        "reviewed": false,
+        "seed_id": "P003-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "4",
+        "page": 8,
+        "paper": "P003",
+        "reviewed": true,
+        "seed_id": "P003-label-seed-3",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "5",
+        "page": 8,
+        "paper": "P003",
+        "reviewed": true,
+        "seed_id": "P003-label-seed-4",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 9,
+        "paper": "P003",
+        "reviewed": false,
+        "seed_id": "P003-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "7",
+        "page": 10,
+        "paper": "P003",
+        "reviewed": false,
+        "seed_id": "P003-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "1",
+        "page": 6,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-0",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "2",
+        "page": 6,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "3",
+        "page": 6,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "4",
+        "page": 6,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-3",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "5",
+        "page": 6,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-4",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 7,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "7",
+        "page": 8,
+        "paper": "P004",
+        "reviewed": true,
+        "seed_id": "P004-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "8",
+        "page": 8,
+        "paper": "P004",
+        "reviewed": true,
+        "seed_id": "P004-label-seed-7",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "9",
+        "page": 8,
+        "paper": "P004",
+        "reviewed": true,
+        "seed_id": "P004-label-seed-8",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "10",
+        "page": 8,
+        "paper": "P004",
+        "reviewed": true,
+        "seed_id": "P004-label-seed-9",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "11",
+        "page": 10,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-10",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "12",
+        "page": 10,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-11",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "13",
+        "page": 10,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-12",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "14",
+        "page": 10,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-13",
+        "target_id": null
+      },
+      {
+        "added_nonblank": 50,
+        "added_refs": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            2,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1,
+            0
+          ],
+          [
+            7,
+            0,
+            2,
+            0
+          ],
+          [
+            7,
+            0,
+            3,
+            0
+          ],
+          [
+            7,
+            0,
+            4,
+            0
+          ],
+          [
+            7,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            1,
+            0
+          ],
+          [
+            8,
+            0,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            1,
+            1,
+            0
+          ],
+          [
+            8,
+            1,
+            2,
+            0
+          ],
+          [
+            8,
+            1,
+            3,
+            0
+          ],
+          [
+            8,
+            1,
+            3,
+            1
+          ],
+          [
+            8,
+            1,
+            4,
+            0
+          ],
+          [
+            8,
+            1,
+            4,
+            1
+          ],
+          [
+            8,
+            1,
+            5,
+            0
+          ],
+          [
+            8,
+            1,
+            6,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            1,
+            0
+          ],
+          [
+            9,
+            0,
+            2,
+            0
+          ],
+          [
+            9,
+            1,
+            0,
+            0
+          ],
+          [
+            9,
+            1,
+            1,
+            0
+          ],
+          [
+            9,
+            1,
+            2,
+            0
+          ],
+          [
+            9,
+            1,
+            3,
+            0
+          ],
+          [
+            9,
+            1,
+            4,
+            0
+          ],
+          [
+            9,
+            1,
+            5,
+            0
+          ],
+          [
+            9,
+            1,
+            5,
+            1
+          ],
+          [
+            9,
+            2,
+            0,
+            0
+          ],
+          [
+            9,
+            3,
+            0,
+            0
+          ],
+          [
+            9,
+            3,
+            0,
+            1
+          ],
+          [
+            9,
+            3,
+            0,
+            2
+          ],
+          [
+            9,
+            3,
+            0,
+            3
+          ]
+        ],
+        "after_glyphs": 56,
+        "before_glyphs": 3,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "15",
+        "old_label": null,
+        "page": 11,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-14",
+        "target_id": "P004-prototype-2"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "16",
+        "page": 11,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-15",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "17",
+        "page": 11,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-16",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "18",
+        "page": 11,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-17",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "19",
+        "page": 12,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-18",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "20",
+        "page": 12,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-19",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "21",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-20",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "22",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-21",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "23",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-22",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "24",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-23",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "25",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-24",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "26",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-25",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "27",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-26",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "28",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-27",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "29",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-28",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "30",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-29",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "31",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-30",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "32",
+        "page": 21,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-31",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "1",
+        "page": 4,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-0",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "2",
+        "page": 6,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "3",
+        "page": 6,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 9,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-3",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "7",
+        "page": 9,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-4",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "8",
+        "page": 10,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "9",
+        "page": 10,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "15",
+        "page": 15,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-7",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "16",
+        "page": 16,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-8",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "17",
+        "page": 25,
+        "paper": "P006",
+        "reviewed": false,
+        "seed_id": "P006-label-seed-9",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "20",
+        "page": 34,
+        "paper": "P006",
+        "reviewed": true,
+        "seed_id": "P006-label-seed-10",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "1",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-0",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "2a",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-1",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "2b",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-2",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "2c",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-3",
+        "target_id": "P007-equation-2"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "2d",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-4",
+        "target_id": "P007-equation-3"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "3a",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-5",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "3b",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-6",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "3c",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-7",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "4a",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-8",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "4b",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-9",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "5",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-10",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "6",
+        "page": 2,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-11",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "7",
+        "page": 3,
+        "paper": "P007",
+        "reviewed": false,
+        "seed_id": "P007-label-seed-12",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NONUNIQUE_CONFLICT",
+        "label": "8",
+        "page": 3,
+        "paper": "P007",
+        "reviewed": false,
+        "seed_id": "P007-label-seed-13",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "9",
+        "page": 3,
+        "paper": "P007",
+        "reviewed": false,
+        "seed_id": "P007-label-seed-14",
+        "target_id": "P007-equation-10"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "10",
+        "page": 3,
+        "paper": "P007",
+        "reviewed": false,
+        "seed_id": "P007-label-seed-15",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "11",
+        "page": 3,
+        "paper": "P007",
+        "reviewed": false,
+        "seed_id": "P007-label-seed-16",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "12",
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-17",
+        "target_id": null
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "13",
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-18",
+        "target_id": "P007-equation-11"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_STRICT_CONTAINMENT",
+        "label": "14",
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-19",
+        "target_id": "P007-equation-12"
+      },
+      {
+        "added_refs": [],
+        "disposition": "NOT_CONFLICT_PROPOSAL",
+        "label": "15",
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-20",
+        "target_id": null
+      },
+      {
+        "added_nonblank": 28,
+        "added_refs": [
+          [
+            23,
+            0,
+            0,
+            0
+          ],
+          [
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            23,
+            0,
+            1,
+            1
+          ],
+          [
+            23,
+            0,
+            2,
+            0
+          ],
+          [
+            23,
+            0,
+            3,
+            0
+          ],
+          [
+            23,
+            0,
+            4,
+            0
+          ],
+          [
+            23,
+            0,
+            5,
+            0
+          ],
+          [
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            24,
+            0,
+            2,
+            0
+          ],
+          [
+            24,
+            0,
+            2,
+            1
+          ],
+          [
+            24,
+            0,
+            2,
+            2
+          ],
+          [
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            25,
+            0,
+            1,
+            0
+          ],
+          [
+            25,
+            0,
+            2,
+            0
+          ],
+          [
+            25,
+            0,
+            3,
+            0
+          ],
+          [
+            25,
+            1,
+            0,
+            0
+          ],
+          [
+            26,
+            0,
+            0,
+            0
+          ],
+          [
+            26,
+            0,
+            1,
+            0
+          ],
+          [
+            26,
+            0,
+            2,
+            0
+          ],
+          [
+            27,
+            0,
+            0,
+            0
+          ],
+          [
+            27,
+            0,
+            1,
+            0
+          ],
+          [
+            27,
+            0,
+            2,
+            0
+          ],
+          [
+            27,
+            0,
+            3,
+            0
+          ],
+          [
+            27,
+            0,
+            4,
+            0
+          ],
+          [
+            27,
+            0,
+            4,
+            1
+          ],
+          [
+            27,
+            1,
+            0,
+            0
+          ],
+          [
+            27,
+            1,
+            0,
+            1
+          ],
+          [
+            27,
+            1,
+            0,
+            2
+          ],
+          [
+            27,
+            1,
+            0,
+            3
+          ]
+        ],
+        "after_glyphs": 42,
+        "before_glyphs": 12,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "16",
+        "old_label": null,
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-21",
+        "target_id": "P007-prototype-13"
+      }
+    ],
+    "lost": [],
+    "metrics": {
+      "after": {
+        "fn": 15,
+        "fp": 9,
+        "precision": 0.6666666666666666,
+        "recall": 0.5454545454545454,
+        "tp": 18
+      },
+      "before": {
+        "fn": 17,
+        "fp": 11,
+        "precision": 0.5925925925925926,
+        "recall": 0.48484848484848486,
+        "tp": 16
+      }
+    },
+    "papers": [
+      {
+        "dispositions": {
+          "NOT_CONFLICT_PROPOSAL": 11,
+          "NOT_STRICT_CONTAINMENT": 1,
+          "PREFERRED_REVIEW": 2
+        },
+        "id": "P001",
+        "original_count": 28,
+        "pages": 16,
+        "preferred_count": 28
+      },
+      {
+        "dispositions": {
+          "NOT_CONFLICT_PROPOSAL": 9
+        },
+        "id": "P002",
+        "original_count": 24,
+        "pages": 22,
+        "preferred_count": 24
+      },
+      {
+        "dispositions": {
+          "NOT_CONFLICT_PROPOSAL": 7
+        },
+        "id": "P003",
+        "original_count": 2,
+        "pages": 31,
+        "preferred_count": 2
+      },
+      {
+        "dispositions": {
+          "NONUNIQUE_CONFLICT": 3,
+          "NOT_CONFLICT_PROPOSAL": 28,
+          "PREFERRED_REVIEW": 1
+        },
+        "id": "P004",
+        "original_count": 14,
+        "pages": 31,
+        "preferred_count": 14
+      },
+      {
+        "dispositions": {},
+        "id": "P005",
+        "original_count": 1,
+        "pages": 17,
+        "preferred_count": 1
+      },
+      {
+        "dispositions": {
+          "NOT_CONFLICT_PROPOSAL": 11
+        },
+        "id": "P006",
+        "original_count": 9,
+        "pages": 45,
+        "preferred_count": 9
+      },
+      {
+        "dispositions": {
+          "NONUNIQUE_CONFLICT": 7,
+          "NOT_CONFLICT_PROPOSAL": 9,
+          "NOT_STRICT_CONTAINMENT": 5,
+          "PREFERRED_REVIEW": 1
+        },
+        "id": "P007",
+        "original_count": 23,
+        "pages": 8,
+        "preferred_count": 23
+      }
+    ],
+    "plan_sha256": "ed5a81955ce89a6c9b6e7c19fe9a92edfd9e9375bf005c9d745a2b8430c216b8",
+    "product_changed": false,
+    "recovered": [
+      "P001-p12-05",
+      "P007-p6-08"
+    ],
+    "rows": [
+      {
+        "after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "before": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-0",
+            "P001-prototype-1",
+            "P001-prototype-2"
+          ],
+          "unmatched_references": [
+            "P001-p4-02",
+            "P001-p4-03"
+          ]
+        },
+        "page": 4,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "before": {
+          "fn": 3,
+          "fp": 2,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-prototype-13",
+            "P001-prototype-14"
+          ],
+          "unmatched_references": [
+            "P001-p8-01",
+            "P001-p8-02",
+            "P001-p8-03"
+          ]
+        },
+        "page": 8,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 2,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P001-label-seed-7",
+              "iou": 0.898983,
+              "reference_id": "P001-p12-05"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04"
+          ]
+        },
+        "before": {
+          "fn": 3,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P001-equation-3"
+          ],
+          "unmatched_references": [
+            "P001-p12-03",
+            "P001-p12-04",
+            "P001-p12-05"
+          ]
+        },
+        "page": 12,
+        "paper": "P001"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 6,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 11,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 17,
+        "paper": "P002"
+      },
+      {
+        "after": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "before": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P003-equation-0",
+              "iou": 0.602664,
+              "reference_id": "P003-p8-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P003-p8-02"
+          ]
+        },
+        "page": 8,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P003"
+      },
+      {
+        "after": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "before": {
+          "fn": 4,
+          "fp": 1,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [
+            "P004-prototype-0"
+          ],
+          "unmatched_references": [
+            "P004-p8-01",
+            "P004-p8-02",
+            "P004-p8-03",
+            "P004-p8-04"
+          ]
+        },
+        "page": 8,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 16,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 24,
+        "paper": "P004"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 5,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P005-prototype-0",
+              "iou": 0.866664,
+              "reference_id": "P005-p9-02"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 9,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 13,
+        "paper": "P005"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 12,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 23,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P006-equation-3",
+              "iou": 0.867896,
+              "reference_id": "P006-p34-01"
+            }
+          ],
+          "tp": 1,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 34,
+        "paper": "P006"
+      },
+      {
+        "after": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            },
+            {
+              "candidate_id": "P007-label-seed-8",
+              "iou": 0.840092,
+              "reference_id": "P007-p2-09"
+            },
+            {
+              "candidate_id": "P007-label-seed-9",
+              "iou": 0.918276,
+              "reference_id": "P007-p2-10"
+            }
+          ],
+          "tp": 10,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-12"
+          ]
+        },
+        "before": {
+          "fn": 2,
+          "fp": 3,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-0",
+              "iou": 0.523147,
+              "reference_id": "P007-p2-02"
+            },
+            {
+              "candidate_id": "P007-equation-1",
+              "iou": 0.580329,
+              "reference_id": "P007-p2-03"
+            },
+            {
+              "candidate_id": "P007-equation-2",
+              "iou": 0.739247,
+              "reference_id": "P007-p2-04"
+            },
+            {
+              "candidate_id": "P007-equation-3",
+              "iou": 0.668574,
+              "reference_id": "P007-p2-05"
+            },
+            {
+              "candidate_id": "P007-equation-4",
+              "iou": 0.699153,
+              "reference_id": "P007-p2-06"
+            },
+            {
+              "candidate_id": "P007-equation-5",
+              "iou": 0.50955,
+              "reference_id": "P007-p2-07"
+            },
+            {
+              "candidate_id": "P007-equation-6",
+              "iou": 0.537295,
+              "reference_id": "P007-p2-08"
+            },
+            {
+              "candidate_id": "P007-equation-7",
+              "iou": 0.938238,
+              "reference_id": "P007-p2-11"
+            },
+            {
+              "candidate_id": "P007-label-seed-8",
+              "iou": 0.840092,
+              "reference_id": "P007-p2-09"
+            },
+            {
+              "candidate_id": "P007-label-seed-9",
+              "iou": 0.918276,
+              "reference_id": "P007-p2-10"
+            }
+          ],
+          "tp": 10,
+          "unmatched_candidates": [
+            "P007-prototype-4",
+            "P007-prototype-5",
+            "P007-prototype-6"
+          ],
+          "unmatched_references": [
+            "P007-p2-01",
+            "P007-p2-12"
+          ]
+        },
+        "page": 2,
+        "paper": "P007"
+      },
+      {
+        "after": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "before": {
+          "fn": 0,
+          "fp": 0,
+          "matches": [],
+          "tp": 0,
+          "unmatched_candidates": [],
+          "unmatched_references": []
+        },
+        "page": 4,
+        "paper": "P007"
+      },
+      {
+        "after": {
+          "fn": 1,
+          "fp": 0,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            },
+            {
+              "candidate_id": "P007-label-seed-20",
+              "iou": 0.851662,
+              "reference_id": "P007-p6-07"
+            },
+            {
+              "candidate_id": "P007-label-seed-21",
+              "iou": 0.798377,
+              "reference_id": "P007-p6-08"
+            }
+          ],
+          "tp": 4,
+          "unmatched_candidates": [],
+          "unmatched_references": [
+            "P007-p6-04"
+          ]
+        },
+        "before": {
+          "fn": 2,
+          "fp": 1,
+          "matches": [
+            {
+              "candidate_id": "P007-equation-11",
+              "iou": 0.714433,
+              "reference_id": "P007-p6-05"
+            },
+            {
+              "candidate_id": "P007-equation-12",
+              "iou": 0.863642,
+              "reference_id": "P007-p6-06"
+            },
+            {
+              "candidate_id": "P007-label-seed-20",
+              "iou": 0.851662,
+              "reference_id": "P007-p6-07"
+            }
+          ],
+          "tp": 3,
+          "unmatched_candidates": [
+            "P007-prototype-13"
+          ],
+          "unmatched_references": [
+            "P007-p6-04",
+            "P007-p6-08"
+          ]
+        },
+        "page": 6,
+        "paper": "P007"
+      }
+    ],
+    "scope": "EXPOSED_DRAFT_REVIEW_ONLY"
+  },
+  "summary": {
+    "dispositions": {
+      "NOT_STRICT_CONTAINMENT": 6,
+      "NOT_CONFLICT_PROPOSAL": 75,
+      "PREFERRED_REVIEW": 4,
+      "NONUNIQUE_CONFLICT": 10
+    },
+    "preferences": [
+      {
+        "added_nonblank": 31,
+        "after_glyphs": 44,
+        "before_glyphs": 8,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "16",
+        "old_label": null,
+        "page": 9,
+        "paper": "P001",
+        "reviewed": false,
+        "seed_id": "P001-label-seed-3",
+        "target_id": "P001-prototype-15",
+        "added_glyphs": 36
+      },
+      {
+        "added_nonblank": 18,
+        "after_glyphs": 56,
+        "before_glyphs": 35,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "21",
+        "old_label": "21",
+        "page": 12,
+        "paper": "P001",
+        "reviewed": true,
+        "seed_id": "P001-label-seed-7",
+        "target_id": "P001-equation-3",
+        "added_glyphs": 21
+      },
+      {
+        "added_nonblank": 50,
+        "after_glyphs": 56,
+        "before_glyphs": 3,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "15",
+        "old_label": null,
+        "page": 11,
+        "paper": "P004",
+        "reviewed": false,
+        "seed_id": "P004-label-seed-14",
+        "target_id": "P004-prototype-2",
+        "added_glyphs": 53
+      },
+      {
+        "added_nonblank": 28,
+        "after_glyphs": 42,
+        "before_glyphs": 12,
+        "disposition": "PREFERRED_REVIEW",
+        "label": "16",
+        "old_label": null,
+        "page": 6,
+        "paper": "P007",
+        "reviewed": true,
+        "seed_id": "P007-label-seed-21",
+        "target_id": "P007-prototype-13",
+        "added_glyphs": 30
+      }
+    ],
+    "added_glyphs": 140,
+    "queue_count": 101,
+    "recovered": [
+      "P001-p12-05",
+      "P007-p6-08"
+    ],
+    "lost": []
+  },
+  "gate": {
+    "context_sha256": "64025c8c9cdfebdb8487f5faf2d8f1d559e2b6d52e0ecd4dc6a0842a70649028",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-12T00:06:52.6829610Z SHA256 digest of uploaded artifact zip is d4b12f67069ea91011949617c15150052055764ff33b092bca4bbaa12806ab5f",
+      "2026-12-12T00:06:53.0917118Z Artifact rev04e05q-evidence.zip successfully finalized. Artifact ID 16585105632",
+      "2026-12-12T00:06:53.0918761Z Artifact rev04e05q-evidence has been successfully uploaded! Final size is 106947 bytes. Artifact ID is 16585105632"
+    ],
+    "corpus": [
+      "2026-12-12T00:08:41.9159523Z SHA256 digest of uploaded artifact zip is 259018c97494778ef3a47e9c07554fc452ac224148c80fc1937f1e70239cebef",
+      "2026-12-12T00:08:42.5057948Z Artifact rev04e05q-corpus-report.zip successfully finalized. Artifact ID 16585510449",
+      "2026-12-12T00:08:42.5059685Z Artifact rev04e05q-corpus-report has been successfully uploaded! Final size is 13824 bytes. Artifact ID is 16585510449"
+    ]
+  },
+  "new_test_methods": 2,
+  "frozen_synthetic_cases": 12,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05R explicit Unicode equation-label aliasing; preserve literal glyphs and compare alias-only changes before separate geometry expansion"
+}

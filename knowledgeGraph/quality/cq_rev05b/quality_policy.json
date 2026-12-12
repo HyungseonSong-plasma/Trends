@@ -1,0 +1,580 @@
+{
+  "schema_version": "1.0",
+  "id": "TRENDS-QA",
+  "version": 1,
+  "domains": [
+    {
+      "id": "QA-01",
+      "name": "Requirement"
+    },
+    {
+      "id": "QA-02",
+      "name": "Architecture"
+    },
+    {
+      "id": "QA-03",
+      "name": "Implementation"
+    },
+    {
+      "id": "QA-04",
+      "name": "Data Integrity"
+    },
+    {
+      "id": "QA-05",
+      "name": "Verification"
+    },
+    {
+      "id": "QA-06",
+      "name": "Scientific Validity"
+    },
+    {
+      "id": "QA-07",
+      "name": "Computational Efficiency"
+    },
+    {
+      "id": "QA-08",
+      "name": "Lifecycle"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Design"
+    },
+    {
+      "id": "G2",
+      "name": "Implementation"
+    },
+    {
+      "id": "G3",
+      "name": "Verification"
+    },
+    {
+      "id": "G4",
+      "name": "Review"
+    },
+    {
+      "id": "G5",
+      "name": "Acceptance"
+    }
+  ],
+  "modes": [
+    "CONFORMANCE",
+    "ADEQUACY",
+    "EXPLORATORY"
+  ],
+  "statuses": [
+    "PASS",
+    "FAIL",
+    "UNKNOWN",
+    "NOT_EVALUATED",
+    "NOT_APPLICABLE",
+    "ERROR"
+  ],
+  "failure_patterns": [
+    {
+      "id": "FP-001",
+      "name": "Redundant Execution"
+    },
+    {
+      "id": "FP-002",
+      "name": "Duplicated Logic"
+    },
+    {
+      "id": "FP-003",
+      "name": "Incomplete Contract Validation"
+    },
+    {
+      "id": "FP-004",
+      "name": "Insufficient Semantic Coverage"
+    },
+    {
+      "id": "FP-005",
+      "name": "Stale Inspector"
+    },
+    {
+      "id": "FP-006",
+      "name": "Missing Mandatory Verification"
+    },
+    {
+      "id": "FP-007",
+      "name": "Unresolved Technical Debt"
+    },
+    {
+      "id": "FP-008",
+      "name": "Common-mode Verification Failure"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "QA-01-001",
+      "version": 1,
+      "domain": "QA-01",
+      "gate": "G1",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "traceability",
+      "inspector": "conformance.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "All in-scope requirements have stable versions, acceptance criteria and bidirectional links.",
+      "evidence": [
+        "traceability_report"
+      ],
+      "patterns": [
+        "FP-004"
+      ]
+    },
+    {
+      "id": "QA-01-002",
+      "version": 1,
+      "domain": "QA-01",
+      "gate": "G1",
+      "mode": "EXPLORATORY",
+      "severity": "HIGH",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Review missing requirements, counterexamples, boundary cases and contradictions; record dispositions.",
+      "evidence": [
+        "review_report"
+      ],
+      "patterns": [
+        "FP-004",
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-01-003",
+      "version": 1,
+      "domain": "QA-01",
+      "gate": "G1",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Freeze measurable acceptance criteria and verification cases before implementation.",
+      "evidence": [
+        "review_report",
+        "case_manifest"
+      ],
+      "patterns": [
+        "FP-004"
+      ]
+    },
+    {
+      "id": "QA-02-001",
+      "version": 1,
+      "domain": "QA-02",
+      "gate": "G2",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "static_import",
+      "inspector": "architecture_current.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Current registered product and candidate scope checked, no static boundary violations.",
+      "evidence": [
+        "architecture_report"
+      ],
+      "patterns": [
+        "FP-005"
+      ]
+    },
+    {
+      "id": "QA-02-002",
+      "version": 1,
+      "domain": "QA-02",
+      "gate": "G4",
+      "mode": "EXPLORATORY",
+      "severity": "HIGH",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Review dynamic dependencies, module responsibility and cross-layer contract changes.",
+      "evidence": [
+        "review_report"
+      ],
+      "patterns": [
+        "FP-002",
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-03-001",
+      "version": 1,
+      "domain": "QA-03",
+      "gate": "G2",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "execution",
+      "inspector": "execution.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Declared exact implementation tests execute with no errors, skips or failures for required cases.",
+      "evidence": [
+        "execution_report",
+        "case_manifest"
+      ],
+      "patterns": [
+        "FP-006"
+      ]
+    },
+    {
+      "id": "QA-03-002",
+      "version": 1,
+      "domain": "QA-03",
+      "gate": "G4",
+      "mode": "EXPLORATORY",
+      "severity": "MEDIUM",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Review duplicated logic, unnecessary abstraction, exceptions and resource duplication; dispositions recorded.",
+      "evidence": [
+        "review_report"
+      ],
+      "patterns": [
+        "FP-001",
+        "FP-002"
+      ]
+    },
+    {
+      "id": "QA-04-001",
+      "version": 1,
+      "domain": "QA-04",
+      "gate": "G3",
+      "mode": "CONFORMANCE",
+      "severity": "CRITICAL",
+      "method": "execution",
+      "inspector": "execution.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Exact original source identity and lossless provenance roundtrip verified; no silent source changes.",
+      "evidence": [
+        "execution_report",
+        "case_manifest"
+      ],
+      "patterns": [
+        "FP-003"
+      ]
+    },
+    {
+      "id": "QA-04-002",
+      "version": 1,
+      "domain": "QA-04",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "CRITICAL",
+      "method": "negative_fixtures",
+      "inspector": "adequacy.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Independently defined malformed, stale and conflicting reference cases rejected; original preserved.",
+      "evidence": [
+        "execution_report",
+        "reference_report"
+      ],
+      "patterns": [
+        "FP-003"
+      ]
+    },
+    {
+      "id": "QA-05-001",
+      "version": 1,
+      "domain": "QA-05",
+      "gate": "G3",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "execution",
+      "inspector": "execution.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Frozen regression suite identities and outcomes match approved baseline or reviewed delta.",
+      "evidence": [
+        "execution_report",
+        "case_manifest"
+      ],
+      "patterns": [
+        "FP-006"
+      ]
+    },
+    {
+      "id": "QA-05-002",
+      "version": 1,
+      "domain": "QA-05",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "mutation",
+      "inspector": "adequacy.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Representative criterion-linked mutations and surviving/inconclusive cases reviewed; coverage alone insufficient.",
+      "evidence": [
+        "mutation_report",
+        "review_report"
+      ],
+      "patterns": [
+        "FP-004",
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-05-003",
+      "version": 1,
+      "domain": "QA-05",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "independence",
+      "inspector": "independence.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Independent reference derivation and transitive dependencies reviewed; no self-approval.",
+      "evidence": [
+        "independence_report",
+        "review_report"
+      ],
+      "patterns": [
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-05-004",
+      "version": 1,
+      "domain": "QA-05",
+      "gate": "G4",
+      "mode": "EXPLORATORY",
+      "severity": "HIGH",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Independent challenge of existing tests, discovery of new failure patterns and explicit follow-up criteria.",
+      "evidence": [
+        "review_report"
+      ],
+      "patterns": [
+        "FP-004",
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-06-001",
+      "version": 1,
+      "domain": "QA-06",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "scientific_reference",
+      "inspector": null,
+      "readiness": "NOT_IMPLEMENTED",
+      "required": true,
+      "threshold": "UNDEFINED",
+      "acceptance": "Per-class precision, recall and abstention against independently annotated frozen development and fresh holdout; thresholds not yet agreed.",
+      "evidence": [
+        "reference_report",
+        "execution_report"
+      ],
+      "patterns": [
+        "FP-004"
+      ]
+    },
+    {
+      "id": "QA-06-002",
+      "version": 1,
+      "domain": "QA-06",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "scientific_reference",
+      "inspector": null,
+      "readiness": "NOT_IMPLEMENTED",
+      "required": true,
+      "threshold": "UNDEFINED",
+      "acceptance": "Assess applicable equation, table, figure transcription, structure, units and physical interpretation separately; no inferred value without evidence.",
+      "evidence": [
+        "reference_report",
+        "execution_report"
+      ],
+      "patterns": [
+        "FP-003",
+        "FP-004"
+      ]
+    },
+    {
+      "id": "QA-07-001",
+      "version": 1,
+      "domain": "QA-07",
+      "gate": "G3",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "execution_trace",
+      "inspector": null,
+      "readiness": "NOT_IMPLEMENTED",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Integrated scientific extraction performs one full Evidence verification; preserves all checks, source and standalone API compatibility.",
+      "evidence": [
+        "resource_report",
+        "execution_report"
+      ],
+      "patterns": [
+        "FP-001"
+      ]
+    },
+    {
+      "id": "QA-07-002",
+      "version": 1,
+      "domain": "QA-07",
+      "gate": "G3",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "resource_profile",
+      "inspector": null,
+      "readiness": "NOT_IMPLEMENTED",
+      "required": true,
+      "threshold": "UNDEFINED",
+      "acceptance": "Paired latency, peak memory and storage against frozen workload and agreed budgets; budgets currently undefined.",
+      "evidence": [
+        "resource_report",
+        "case_manifest"
+      ],
+      "patterns": [
+        "FP-001"
+      ]
+    },
+    {
+      "id": "QA-08-001",
+      "version": 1,
+      "domain": "QA-08",
+      "gate": "G2",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "inventory",
+      "inspector": "inspector_audit.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Current inspector inventory, packaging scope, and compatibility checked; historical tools excluded.",
+      "evidence": [
+        "inventory_report"
+      ],
+      "patterns": [
+        "FP-005"
+      ]
+    },
+    {
+      "id": "QA-08-002",
+      "version": 1,
+      "domain": "QA-08",
+      "gate": "G5",
+      "mode": "CONFORMANCE",
+      "severity": "CRITICAL",
+      "method": "gate_enforcement",
+      "inspector": null,
+      "readiness": "NOT_IMPLEMENTED",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "All required criteria have current valid evidence and mandatory executions; no implicit waiver.",
+      "evidence": [
+        "gate_report",
+        "execution_report"
+      ],
+      "patterns": [
+        "FP-006"
+      ]
+    },
+    {
+      "id": "QA-08-003",
+      "version": 1,
+      "domain": "QA-08",
+      "gate": "G5",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "roadmap",
+      "inspector": "improvements.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Unresolved issues retain owner, revision, risk and original acceptance criteria; no critical bypass.",
+      "evidence": [
+        "roadmap_report",
+        "review_report"
+      ],
+      "patterns": [
+        "FP-007"
+      ]
+    },
+    {
+      "id": "QA-08-004",
+      "version": 1,
+      "domain": "QA-08",
+      "gate": "G5",
+      "mode": "ADEQUACY",
+      "severity": "HIGH",
+      "method": "independent_review",
+      "inspector": null,
+      "readiness": "MANUAL",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Reinforcement reruns affected and cumulative tests; review regression, residual risk and closure evidence.",
+      "evidence": [
+        "review_report",
+        "execution_report"
+      ],
+      "patterns": [
+        "FP-007",
+        "FP-008"
+      ]
+    },
+    {
+      "id": "QA-08-005",
+      "version": 1,
+      "domain": "QA-08",
+      "gate": "G1",
+      "mode": "CONFORMANCE",
+      "severity": "HIGH",
+      "method": "versioning",
+      "inspector": "versioning.py",
+      "readiness": "BOUND_CANDIDATE",
+      "required": true,
+      "threshold": "DEFINED",
+      "acceptance": "Approved policy, plan, target, fixture and inspector identities frozen; changed inputs require new approval.",
+      "evidence": [
+        "snapshot_report"
+      ],
+      "patterns": [
+        "FP-005",
+        "FP-006"
+      ]
+    }
+  ],
+  "principles": {
+    "no_silent_pass": true,
+    "independent_verification": true,
+    "continuous_discovery": true,
+    "evidence_based_acceptance": true,
+    "aggregate_score": false
+  },
+  "scope": "Specification only; no gate execution or semantic approval"
+}

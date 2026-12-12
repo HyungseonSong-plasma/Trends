@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "revision": "CQ-REV-05E",
+  "baseline": "75311b17475946112fb8986c4d2e2a3e807c631e",
+  "product_baseline": "1a7cd01d3d8fcc9b5215af28538014fc01905a24",
+  "cases": [
+    {
+      "id": "PA001",
+      "criterion": "QA-07-001",
+      "expectation": "one full Evidence.verify per bundle; at most one verify_page per source page",
+      "scope": "synthetic mixed fixture, call count only"
+    },
+    {
+      "id": "PA002",
+      "criterion": "QA-04-002",
+      "expectation": "reject out-of-range native fragment reference even if record and manifest hashes are recomputed",
+      "scope": "synthetic counterexample"
+    },
+    {
+      "id": "PA003",
+      "criterion": "QA-04-002",
+      "expectation": "reject contradictory manifest node parent despite unchanged document projection",
+      "scope": "synthetic counterexample"
+    },
+    {
+      "id": "PA004",
+      "criterion": "QA-04-002",
+      "expectation": "reject duplicate raw page identities in structural validation",
+      "scope": "synthetic counterexample"
+    },
+    {
+      "id": "PA005",
+      "criterion": "QA-06-001",
+      "expectation": "record detection of explicitly displayed numbered and unnumbered equation, do not claim semantic accuracy",
+      "scope": "synthetic illustration; no holdout"
+    },
+    {
+      "id": "PA006",
+      "criterion": "QA-03-002",
+      "expectation": "report repeated geometry and glyph traversal logic, not automatically refactor",
+      "scope": "static review"
+    },
+    {
+      "id": "PA007",
+      "criterion": "QA-04-001",
+      "expectation": "report whether scientific aggregate is exposed through persistence and CLI",
+      "scope": "static review"
+    }
+  ],
+  "corpus": "Frozen P001-P007 only; exact source, object and aggregate hashes; not scientific accuracy or fresh holdout",
+  "acceptance": "audit completeness, evidence preservation and explicit nonpass results; not product approval"
+}

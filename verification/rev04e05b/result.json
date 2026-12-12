@@ -1,0 +1,898 @@
+{
+  "revision": "REV-04E-05B",
+  "baseline_commit": "c5beb933e5281713b597e34397c2ee8cbac11749",
+  "verified_commit": "772bffab5ad8a0a547f5614d1d87dcc6daa15975",
+  "frozen_stage_commit": "02154c4fe2b2c9afaa916983caf53f99116083e4",
+  "status": "PROTOTYPE_PASS_SCOPED",
+  "run_id": 48797808327,
+  "controller": {
+    "bundle_sha256": "7962964e24ea28754304f4ac347eba7af7df7e4dca72c8b1526b8124ba9bbf9a",
+    "checkout_sha": "772bffab5ad8a0a547f5614d1d87dcc6daa15975",
+    "checks": [
+      {
+        "id": "inspector_tests",
+        "status": "PASS",
+        "tests": 165
+      },
+      {
+        "id": "product_tests",
+        "status": "PASS",
+        "tests": 263
+      },
+      {
+        "id": "reader_tests",
+        "status": "PASS",
+        "tests": 23
+      },
+      {
+        "id": "inventory",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "policy",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "meta",
+        "status": "PASS",
+        "tests": null
+      },
+      {
+        "id": "mutation",
+        "status": "PASS",
+        "tests": null
+      }
+    ],
+    "controller_status": "PASS",
+    "criteria": 22,
+    "gate_status": "BLOCKED",
+    "recorded_pass": 2,
+    "stages": [
+      {
+        "blocking": 4,
+        "gate": "G1",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G2",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 9,
+        "gate": "G3",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G4",
+        "status": "BLOCKED"
+      },
+      {
+        "blocking": 3,
+        "gate": "G5",
+        "status": "BLOCKED"
+      }
+    ],
+    "tracked_inputs_unchanged": true
+  },
+  "corpus": {
+    "aggregate_comparison": "PASS",
+    "corpus_summary": [
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P001",
+        "overlaps": {},
+        "pages": 16,
+        "result_sha256": "922690c60eb3a673111127abe6a5240d27b9e20a0fda80ec73f67c8979daede7",
+        "tables": 0
+      },
+      {
+        "equations": 5,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P002",
+        "overlaps": {},
+        "pages": 22,
+        "result_sha256": "0695e2a29cdbb73404c1c8d9a79763dc53f9f2c128ad7cc5d968ed5ff270a5fe",
+        "tables": 3
+      },
+      {
+        "equations": 2,
+        "figures": 0,
+        "frozen_comparison": "PASS",
+        "id": "P003",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "392b7925b4852090984d68a710c181c930ad8812793c6ad3840ced5b22515814",
+        "tables": 1
+      },
+      {
+        "equations": 9,
+        "figures": 6,
+        "frozen_comparison": "PASS",
+        "id": "P004",
+        "overlaps": {},
+        "pages": 31,
+        "result_sha256": "64a0e3b7eca11c8d52705c444d3fe35925cfc55ed863aca06b8eab935c85ac63",
+        "tables": 1
+      },
+      {
+        "equations": 0,
+        "figures": 10,
+        "frozen_comparison": "PASS",
+        "id": "P005",
+        "overlaps": {},
+        "pages": 17,
+        "result_sha256": "6ec5eb6d1f169ac0031d68965b6da62852126817d2792227a944886673b0005d",
+        "tables": 3
+      },
+      {
+        "equations": 4,
+        "figures": 9,
+        "frozen_comparison": "PASS",
+        "id": "P006",
+        "overlaps": {},
+        "pages": 45,
+        "result_sha256": "48b391d0015c734e08b7fafaeed2391bee25c9796cde085e118c37a434e379af",
+        "tables": 0
+      },
+      {
+        "equations": 13,
+        "figures": 7,
+        "frozen_comparison": "PASS",
+        "id": "P007",
+        "overlaps": {},
+        "pages": 8,
+        "result_sha256": "b3504f6444e01a477d6787046bbd486ebbe2abfb429ead6d129ad9b939f81b46",
+        "tables": 3
+      }
+    ]
+  },
+  "localization_metrics": {
+    "equation": {
+      "complete_page_scopes": 21,
+      "fn": 21,
+      "fp": 1,
+      "precision": 0.9230769230769231,
+      "recall": 0.36363636363636365,
+      "tp": 12
+    },
+    "figure": {
+      "complete_page_scopes": 20,
+      "fn": 11,
+      "fp": 0,
+      "precision": 1,
+      "recall": 0.42105263157894735,
+      "tp": 8
+    },
+    "table": {
+      "complete_page_scopes": 21,
+      "fn": 1,
+      "fp": 1,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "tp": 2
+    }
+  },
+  "synthetic": {
+    "acceptance": "NOT_EVALUATED",
+    "counts": {
+      "FALSE_NEGATIVE": 4,
+      "FALSE_POSITIVE": 1,
+      "MATCH": 15
+    },
+    "default_changed": false,
+    "external_review": "NOT_EVALUATED",
+    "improved": [
+      "EQ003",
+      "EQ007",
+      "EQ008",
+      "EQ009",
+      "EQ010",
+      "EQ013",
+      "EQ019",
+      "EQ020"
+    ],
+    "legacy_result_sha256": "ee0a28f76ab4bc1978507b9b3a5bec3e361ec98c7196469cfaffdcdc1742b647",
+    "plan_sha256": "3572f1fe4d1625a1101aabae64c995b89decfab5c160f19502e434ba7463b077",
+    "regressed": [
+      "EQ004",
+      "EQ005",
+      "EQ011",
+      "EQ018"
+    ],
+    "required_count": 15,
+    "required_matches": 15,
+    "rows": [
+      {
+        "family": "numbered",
+        "id": "EQ001",
+        "legacy": "MATCH",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "1",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "numbered",
+        "id": "EQ002",
+        "legacy": "MATCH",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "2a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "starred",
+        "id": "EQ003",
+        "legacy": "FALSE_NEGATIVE",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              235,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "3*",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "split_label",
+        "id": "EQ004",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "FALSE_NEGATIVE",
+        "required_in_B": false
+      },
+      {
+        "family": "split_label",
+        "id": "EQ005",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "FALSE_NEGATIVE",
+        "required_in_B": false
+      },
+      {
+        "family": "multiblock",
+        "id": "EQ006",
+        "legacy": "FALSE_NEGATIVE",
+        "observed": [],
+        "prototype": "FALSE_NEGATIVE",
+        "required_in_B": false
+      },
+      {
+        "family": "unnumbered",
+        "id": "EQ007",
+        "legacy": "FALSE_NEGATIVE",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              48,
+              200,
+              58
+            ],
+            "exact_glyph_coverage": true,
+            "label": null,
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              1
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "marker_variants",
+        "id": "EQ008",
+        "legacy": "FALSE_NEGATIVE",
+        "observed": [
+          {
+            "bbox": [
+              70,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "8",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "mixed_block",
+        "id": "EQ009",
+        "legacy": "FALSE_NEGATIVE",
+        "observed": [
+          {
+            "bbox": [
+              80,
+              45,
+              240,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "9",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "two_equations",
+        "id": "EQ010",
+        "legacy": "MEMBERSHIP_LABEL_OR_STATUS_MISMATCH",
+        "observed": [
+          {
+            "bbox": [
+              65,
+              40,
+              240,
+              50
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10a",
+            "lines": [
+              [
+                0,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              65,
+              70,
+              240,
+              80
+            ],
+            "exact_glyph_coverage": true,
+            "label": "10b",
+            "lines": [
+              [
+                0,
+                1
+              ]
+            ],
+            "raw_ordinal_options": [
+              0
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "two_columns",
+        "id": "EQ011",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "FALSE_NEGATIVE",
+        "required_in_B": false
+      },
+      {
+        "family": "negative_prose",
+        "id": "EQ012",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_inline",
+        "id": "EQ013",
+        "legacy": "FALSE_POSITIVE",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_label",
+        "id": "EQ014",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_reference",
+        "id": "EQ015",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_heading",
+        "id": "EQ016",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_caption",
+        "id": "EQ017",
+        "legacy": "MATCH",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "negative_table_context",
+        "id": "EQ018",
+        "legacy": "MATCH",
+        "observed": [
+          {
+            "bbox": [
+              35,
+              45,
+              145,
+              55
+            ],
+            "exact_glyph_coverage": true,
+            "label": "18",
+            "lines": [
+              [
+                1,
+                0
+              ]
+            ],
+            "raw_ordinal_options": [
+              1
+            ],
+            "status": "PROVISIONAL"
+          },
+          {
+            "bbox": [
+              35,
+              60,
+              145,
+              70
+            ],
+            "exact_glyph_coverage": true,
+            "label": "19",
+            "lines": [
+              [
+                1,
+                1
+              ]
+            ],
+            "raw_ordinal_options": [
+              1
+            ],
+            "status": "PROVISIONAL"
+          }
+        ],
+        "prototype": "FALSE_POSITIVE",
+        "required_in_B": false
+      },
+      {
+        "family": "negative_cross_column",
+        "id": "EQ019",
+        "legacy": "FALSE_POSITIVE",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      },
+      {
+        "family": "ambiguity",
+        "id": "EQ020",
+        "legacy": "UNSAFE_UNIQUE_CLAIM",
+        "observed": [],
+        "prototype": "MATCH",
+        "required_in_B": true
+      }
+    ],
+    "scope": "synthetic-only experimental line detector, no real corpus prototype run",
+    "stage_sha256": "a88883eea84d7c812a56abc4c210df6e5476d9be89aa9297e00758587be5bec5"
+  },
+  "gate": {
+    "context_sha256": "85e0c31732dbc65f8fdd4e6ca30f7cd1a9aaa960b8cbfead950f543804f83df3",
+    "contract_status": "VALID",
+    "gate": "G5",
+    "plan_sha256": "eb3f664dd81fb668cee1983d697ecbc45d4b4972fddb148c6e26c9821f8e9ea3",
+    "policy_sha256": "9a5497fe65258be28b5ca46b4711bd1cac64ef6c60cecd8fa4e001eb2df9f8cf",
+    "review_authenticity": "NOT_EVALUATED",
+    "review_sha256": null,
+    "scope": "conditional on externally established trust; no scientific truth claim",
+    "stages": [
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-01-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-005",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G1",
+        "prior_gate_blocked": false,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-001",
+            "reasons": [
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "PASS"
+          }
+        ],
+        "gate": "G2",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-04-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-001",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-06-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-001",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-07-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "UNDEFINED_THRESHOLD",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G3",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-02-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-03-002",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-05-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G4",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      },
+      {
+        "criteria": [
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-002",
+            "reasons": [
+              "NOT_IMPLEMENTED",
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-003",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          },
+          {
+            "blocking": true,
+            "criterion_id": "QA-08-004",
+            "reasons": [
+              "RESULT_NOT_EVALUATED",
+              "REVIEW_MISSING"
+            ],
+            "required": true,
+            "review": "MISSING",
+            "status": "NOT_EVALUATED"
+          }
+        ],
+        "gate": "G5",
+        "prior_gate_blocked": true,
+        "status": "BLOCKED"
+      }
+    ],
+    "status": "BLOCKED"
+  },
+  "artifacts": {
+    "controller": [
+      "2026-12-11T14:01:13.8465501Z SHA256 digest of uploaded artifact zip is 52a3a6eaac225f398ef25e339710bd38cc1bef8c2de8a24ea2578cbb54116b28",
+      "2026-12-11T14:01:14.2444948Z Artifact rev04e05b-evidence.zip successfully finalized. Artifact ID 16528990955",
+      "2026-12-11T14:01:14.2446307Z Artifact rev04e05b-evidence has been successfully uploaded! Final size is 96459 bytes. Artifact ID is 16528990955"
+    ],
+    "corpus": [
+      "2026-12-11T14:01:34.6760758Z SHA256 digest of uploaded artifact zip is a33e0822ea56bb68c2f5ca144290250f8b7dec9ffe5b382044e19ed6174c08cb",
+      "2026-12-11T14:01:35.6226423Z Artifact rev04e05b-corpus-report.zip successfully finalized. Artifact ID 16528796380",
+      "2026-12-11T14:01:35.6227870Z Artifact rev04e05b-corpus-report has been successfully uploaded! Final size is 6586 bytes. Artifact ID is 16528796380"
+    ]
+  },
+  "new_tests": 9,
+  "new_papers": 0,
+  "default_extraction_changed": false,
+  "prototype_real_corpus_executed": false,
+  "external_adjudication": "PENDING",
+  "next": "REV-04E-05C label association and multiline grouping on frozen synthetic fixtures"
+}

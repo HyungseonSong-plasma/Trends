@@ -1,0 +1,1646 @@
+{
+  "schema_version": "1.0",
+  "revision": "REV-04E-04C",
+  "status": "PENDING_EXTERNAL_REVIEW",
+  "reviewer": null,
+  "draft_pins": {
+    "pilot": "fbeb09f8dd3f3a95eb7cc161f5abd49d2ca003885f39a5c24e4984325aa7a99d",
+    "expansion": "a645e3762efba32a79a433784224b4f4cabd64f9e367c287aa4cf9a1c529c7bb"
+  },
+  "coordinate_frame": "visible page top-left; integer thousandths; PDF page index starts at 1",
+  "pages": [
+    {
+      "paper": "P001",
+      "filename": "2612.01003v1.pdf",
+      "sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+      "page": 4,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P001-p4-01",
+          "kind": "figure",
+          "label": "2",
+          "bbox": [
+            104,
+            64,
+            891,
+            446
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p4-02",
+          "kind": "equation",
+          "label": null,
+          "bbox": [
+            132,
+            667,
+            448,
+            700
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p4-03",
+          "kind": "equation",
+          "label": "2",
+          "bbox": [
+            577,
+            688,
+            920,
+            746
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P001",
+      "filename": "2612.01003v1.pdf",
+      "sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+      "page": 8,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P001-p8-01",
+          "kind": "equation",
+          "label": "13*",
+          "bbox": [
+            88,
+            566,
+            490,
+            641
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p8-02",
+          "kind": "equation",
+          "label": "14*",
+          "bbox": [
+            530,
+            90,
+            920,
+            173
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p8-03",
+          "kind": "equation",
+          "label": "15*",
+          "bbox": [
+            570,
+            543,
+            920,
+            565
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P001",
+      "filename": "2612.01003v1.pdf",
+      "sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+      "page": 12,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P001-p12-01",
+          "kind": "figure",
+          "label": "6",
+          "bbox": [
+            90,
+            70,
+            477,
+            322
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p12-02",
+          "kind": "figure",
+          "label": "7",
+          "bbox": [
+            108,
+            465,
+            469,
+            630
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p12-03",
+          "kind": "equation",
+          "label": "19",
+          "bbox": [
+            543,
+            90,
+            920,
+            160
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p12-04",
+          "kind": "equation",
+          "label": "20*",
+          "bbox": [
+            529,
+            422,
+            920,
+            459
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P001-p12-05",
+          "kind": "equation",
+          "label": "21",
+          "bbox": [
+            600,
+            691,
+            920,
+            731
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P002",
+      "filename": "2305.03674.pdf",
+      "sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+      "page": 6,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P002-p6-01",
+          "kind": "table",
+          "label": "1",
+          "bbox": [
+            193,
+            110,
+            807,
+            438
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P002",
+      "filename": "2305.03674.pdf",
+      "sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+      "page": 11,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P002-p11-01",
+          "kind": "figure",
+          "label": "5",
+          "bbox": [
+            103,
+            362,
+            868,
+            575
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P002-p11-02",
+          "kind": "figure",
+          "label": "6",
+          "bbox": [
+            328,
+            665,
+            650,
+            857
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P002",
+      "filename": "2305.03674.pdf",
+      "sha256": "18f5c225f8a65635e1c2a15d0f7b2891cba1df368580bfdd04d42d363e3d2f49",
+      "page": 17,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P002-p17-01",
+          "kind": "figure",
+          "label": "15",
+          "bbox": [
+            299,
+            74,
+            664,
+            291
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P002-p17-02",
+          "kind": "figure",
+          "label": "16",
+          "bbox": [
+            134,
+            362,
+            835,
+            615
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P003",
+      "filename": "1211.5246v2.pdf",
+      "sha256": "0425f5ecc014026574e7cf4805337a166b143de30cf9f1c002b9734b7a7b7672",
+      "page": 8,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P003-p8-01",
+          "kind": "equation",
+          "label": "4",
+          "bbox": [
+            358,
+            155,
+            880,
+            178
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P003-p8-02",
+          "kind": "equation",
+          "label": "5",
+          "bbox": [
+            448,
+            291,
+            880,
+            312
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P003",
+      "filename": "1211.5246v2.pdf",
+      "sha256": "0425f5ecc014026574e7cf4805337a166b143de30cf9f1c002b9734b7a7b7672",
+      "page": 16,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P003",
+      "filename": "1211.5246v2.pdf",
+      "sha256": "0425f5ecc014026574e7cf4805337a166b143de30cf9f1c002b9734b7a7b7672",
+      "page": 24,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P003-p24-01",
+          "kind": "figure",
+          "label": "5",
+          "bbox": [
+            114,
+            103,
+            844,
+            501
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P004",
+      "filename": "2210.16608.pdf",
+      "sha256": "be68789a22b9ff05b77d94d0d9a20d7ac2bf8caf9b523f614ae7524e468c9899",
+      "page": 8,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P004-p8-01",
+          "kind": "equation",
+          "label": "7",
+          "bbox": [
+            234,
+            224,
+            846,
+            267
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P004-p8-02",
+          "kind": "equation",
+          "label": "8",
+          "bbox": [
+            234,
+            373,
+            847,
+            416
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P004-p8-03",
+          "kind": "equation",
+          "label": "9",
+          "bbox": [
+            233,
+            726,
+            847,
+            767
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P004-p8-04",
+          "kind": "equation",
+          "label": "10",
+          "bbox": [
+            233,
+            768,
+            847,
+            811
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P004",
+      "filename": "2210.16608.pdf",
+      "sha256": "be68789a22b9ff05b77d94d0d9a20d7ac2bf8caf9b523f614ae7524e468c9899",
+      "page": 16,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P004-p16-01",
+          "kind": "figure",
+          "label": "4",
+          "bbox": [
+            136,
+            435,
+            831,
+            640
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P004",
+      "filename": "2210.16608.pdf",
+      "sha256": "be68789a22b9ff05b77d94d0d9a20d7ac2bf8caf9b523f614ae7524e468c9899",
+      "page": 24,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P005",
+      "filename": "1604.08753.pdf",
+      "sha256": "752b8270fcc4aaeb5cb28e06dbde4101732e17b9f24174f0fdcb0097010044ab",
+      "page": 5,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P005-p5-01",
+          "kind": "figure",
+          "label": "3",
+          "bbox": [
+            102,
+            350,
+            693,
+            655
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P005",
+      "filename": "1604.08753.pdf",
+      "sha256": "752b8270fcc4aaeb5cb28e06dbde4101732e17b9f24174f0fdcb0097010044ab",
+      "page": 9,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P005-p9-01",
+          "kind": "figure",
+          "label": "10",
+          "bbox": [
+            101,
+            329,
+            888,
+            547
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P005-p9-02",
+          "kind": "equation",
+          "label": null,
+          "bbox": [
+            424,
+            741,
+            565,
+            753
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P005",
+      "filename": "1604.08753.pdf",
+      "sha256": "752b8270fcc4aaeb5cb28e06dbde4101732e17b9f24174f0fdcb0097010044ab",
+      "page": 13,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P006",
+      "filename": "2401.06057.pdf",
+      "sha256": "6e16687676a333596e6f46ca0c02633ed598c7e1bcc4edad6ec382d75863287b",
+      "page": 12,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P006-p12-01",
+          "kind": "figure",
+          "label": "2",
+          "bbox": [
+            121,
+            302,
+            880,
+            723
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P006",
+      "filename": "2401.06057.pdf",
+      "sha256": "6e16687676a333596e6f46ca0c02633ed598c7e1bcc4edad6ec382d75863287b",
+      "page": 23,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P006-p23-01",
+          "kind": "figure",
+          "label": "5",
+          "bbox": [
+            119,
+            92,
+            889,
+            564
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P006",
+      "filename": "2401.06057.pdf",
+      "sha256": "6e16687676a333596e6f46ca0c02633ed598c7e1bcc4edad6ec382d75863287b",
+      "page": 34,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P006-p34-01",
+          "kind": "equation",
+          "label": "20",
+          "bbox": [
+            258,
+            486,
+            886,
+            509
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "PARTIAL",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P007",
+      "filename": "2101.09299.pdf",
+      "sha256": "1df3b04a7f81a28add675c8ef5a40198623b7926936cb6d870421b4c17d3c0f3",
+      "page": 2,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P007-p2-01",
+          "kind": "equation",
+          "label": "1",
+          "bbox": [
+            133,
+            742,
+            492,
+            788
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-02",
+          "kind": "equation",
+          "label": "2a",
+          "bbox": [
+            194,
+            918,
+            492,
+            953
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-03",
+          "kind": "equation",
+          "label": "2b",
+          "bbox": [
+            596,
+            63,
+            924,
+            95
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-04",
+          "kind": "equation",
+          "label": "2c",
+          "bbox": [
+            657,
+            105,
+            924,
+            122
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-05",
+          "kind": "equation",
+          "label": "2d",
+          "bbox": [
+            642,
+            134,
+            924,
+            153
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-06",
+          "kind": "equation",
+          "label": "3a",
+          "bbox": [
+            600,
+            220,
+            924,
+            239
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-07",
+          "kind": "equation",
+          "label": "3b",
+          "bbox": [
+            600,
+            249,
+            924,
+            283
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-08",
+          "kind": "equation",
+          "label": "3c",
+          "bbox": [
+            524,
+            294,
+            924,
+            328
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-09",
+          "kind": "equation",
+          "label": "4a",
+          "bbox": [
+            612,
+            603,
+            924,
+            650
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-10",
+          "kind": "equation",
+          "label": "4b",
+          "bbox": [
+            593,
+            662,
+            924,
+            705
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-11",
+          "kind": "equation",
+          "label": "5",
+          "bbox": [
+            508,
+            878,
+            924,
+            897
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p2-12",
+          "kind": "equation",
+          "label": "6",
+          "bbox": [
+            520,
+            900,
+            951,
+            948
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P007",
+      "filename": "2101.09299.pdf",
+      "sha256": "1df3b04a7f81a28add675c8ef5a40198623b7926936cb6d870421b4c17d3c0f3",
+      "page": 4,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P007-p4-01",
+          "kind": "figure",
+          "label": "1",
+          "bbox": [
+            90,
+            104,
+            455,
+            314
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p4-02",
+          "kind": "figure",
+          "label": "2",
+          "bbox": [
+            94,
+            396,
+            455,
+            605
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p4-03",
+          "kind": "figure",
+          "label": "3",
+          "bbox": [
+            90,
+            687,
+            455,
+            896
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p4-04",
+          "kind": "figure",
+          "label": "4",
+          "bbox": [
+            523,
+            91,
+            878,
+            272
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p4-05",
+          "kind": "table",
+          "label": "I",
+          "bbox": [
+            578,
+            650,
+            846,
+            812
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "paper": "P007",
+      "filename": "2101.09299.pdf",
+      "sha256": "1df3b04a7f81a28add675c8ef5a40198623b7926936cb6d870421b4c17d3c0f3",
+      "page": 6,
+      "visible_page_points": [
+        612,
+        792
+      ],
+      "rotation": 0,
+      "objects": [
+        {
+          "object_id": "P007-p6-01",
+          "kind": "figure",
+          "label": "9",
+          "bbox": [
+            77,
+            83,
+            461,
+            310
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-02",
+          "kind": "figure",
+          "label": "10",
+          "bbox": [
+            92,
+            383,
+            460,
+            605
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-03",
+          "kind": "table",
+          "label": "II",
+          "bbox": [
+            582,
+            103,
+            844,
+            223
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-04",
+          "kind": "equation",
+          "label": "12",
+          "bbox": [
+            505,
+            399,
+            941,
+            450
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-05",
+          "kind": "equation",
+          "label": "13",
+          "bbox": [
+            609,
+            485,
+            923,
+            508
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-06",
+          "kind": "equation",
+          "label": "14",
+          "bbox": [
+            646,
+            540,
+            923,
+            581
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-07",
+          "kind": "equation",
+          "label": "15",
+          "bbox": [
+            614,
+            612,
+            923,
+            653
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        },
+        {
+          "object_id": "P007-p6-08",
+          "kind": "equation",
+          "label": "16",
+          "bbox": [
+            609,
+            700,
+            923,
+            741
+          ],
+          "decision": "PENDING",
+          "proposed_kind": null,
+          "proposed_label": null,
+          "proposed_bbox": null,
+          "reason": null
+        }
+      ],
+      "scopes": [
+        {
+          "kind": "equation",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "table",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        },
+        {
+          "kind": "figure",
+          "draft_coverage": "COMPLETE",
+          "decision": "PENDING",
+          "missing_objects": [],
+          "reason": null
+        }
+      ]
+    }
+  ]
+}

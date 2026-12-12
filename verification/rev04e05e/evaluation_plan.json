@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04E-05E",
+  "baseline": "5a17c60db904666dbdfbba4b500feca7ce7eb78f",
+  "scope": "Exploratory, exposed development/regression corpus only; no independent ground truth, no tuning, no acceptance",
+  "source": "verification/rev04c/corpus_subset.json",
+  "reference": [
+    "verification/rev04e04/reference_draft.json",
+    "verification/rev04e04b/reference_draft.json"
+  ],
+  "detectors": [
+    "document.equations.extract_equations",
+    "document.equation_context.assess_grouped_equations"
+  ],
+  "matching": "same page, same kind, maximum cardinality, IoU >= 0.5; unchanged draft coordinates",
+  "performance": "paired same-process same verified inputs, three repeats each, alternating order by paper/repeat; extraction including evidence verification only; no PDF parsing; median wall and CPU; no extraction-only RSS claim",
+  "report": "per-paper counts, draft TP FP FN, recovered/lost reference IDs, unmatched candidate IDs, label exact matches on localized pairs, source binding/native glyph consistency (not visual transcription), representative before/after geometry, full candidate counts on all 170 pages not accuracy; no article text published",
+  "guard": "Product source and draft remain unchanged; no holdout, no release approval or merge. Stop on input or execution failure; do not modify detector to improve results."
+}

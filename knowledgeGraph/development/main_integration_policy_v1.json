@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "as_of": "2026-12-12",
+  "cycle": [
+    "Design",
+    "Implementation",
+    "Verification",
+    "Review",
+    "Main Integration",
+    "Integration Verification",
+    "Reinforcement"
+  ],
+  "trigger": "Every revision review must include an explicit integration decision; prefer small coherent validated changes at each functional checkpoint, rather than deferring until the end of a major revision.",
+  "statuses": [
+    "NOT_EVALUATED",
+    "READY",
+    "BLOCKED",
+    "MERGED_PENDING_VERIFICATION",
+    "VERIFIED",
+    "REVERT_REQUIRED"
+  ],
+  "principles": [
+    "Main is the integrated development baseline, not a release approval.",
+    "Distinguish isolated opt-in research from default product adoption; no experimental feature is enabled merely by merging its code.",
+    "Existing G1–G5, Reader Migration Gate, release gate and independent acceptance/RI closure criteria remain unchanged. No bypass of a required gate or branch protection. If existing policy prohibits merging the proposed scope, BLOCKED until a separately reviewed integration policy/implementation is accepted.",
+    "Do not mark source or scientific fidelity PASS solely from test counts, draft metrics or same-author review."
+  ],
+  "pre_merge": {
+    "checks": [
+      "Pin main HEAD, candidate HEAD and merge base; review complete diff and scope, including dependencies, schema, CLI, default paths and provenance.",
+      "Freeze acceptance criteria for the proposed integration scope and verify on the actual prospective merged tree, not only the source branch.",
+      "Run required product, inspector, Reader and corpus regression suites; verify frozen inputs, approved deltas and exact evidence binding.",
+      "Resolve merge conflicts, unintended changes, and critical issues affecting proposed scope; retain unresolved issues explicitly.",
+      "Verify independent review and all currently applicable gates and required checks; no administrative bypass.",
+      "Record intended integration type (isolated experimental or accepted default), impact, risk, rollback target, review evidence, and decision."
+    ],
+    "on_failure": "BLOCKED; preserve candidate branch and evidence. Reinforce the blocked scope or prepare a smaller independently valid change; do not merge it by force."
+  },
+  "merge": {
+    "method": "Reviewed pull request with pinned source and target heads; preserve history or an explicitly documented reviewed commit mapping; no force push. Recheck heads and applicable checks before merge.",
+    "record": [
+      "source_sha",
+      "main_before_sha",
+      "merge_base_sha",
+      "prospective_tree_sha",
+      "pr",
+      "review_evidence",
+      "required_checks",
+      "merge_sha",
+      "scope",
+      "rollback_target"
+    ]
+  },
+  "post_merge": {
+    "checks": [
+      "Verify actual main checkout and merged tree identity.",
+      "Rerun applicable controller, regression, integration and compatibility checks on main; compare against approved prospective tree evidence.",
+      "Confirm default behavior and experimental opt-in isolation; keep release/adoption/RI acceptance separate.",
+      "Record actual main SHA, workflow run, results, artifact hashes and remaining issues; start next revision from verified main or explicitly tracked unresolved branch."
+    ],
+    "on_failure": "REVERT_REQUIRED; stop dependent work and use a reviewed non-destructive revert or corrective change, then reverify. No force reset."
+  },
+  "current_checkpoint": {
+    "candidate_branch": "rev04e05r-unicode-labels",
+    "candidate_sha": "976f3c6d3bb66a640aaf7f6ca63d5da88a8073e7",
+    "main_sha": "1a7cd01d3d8fcc9b5215af28538014fc01905a24",
+    "comparison": {
+      "ahead": 100,
+      "behind": 0,
+      "reported_changed_files": 277
+    },
+    "status": "NOT_EVALUATED",
+    "next": "Main integration preflight before REV-04E-05S. Establish admissible scope and verify prospective tree, review existing applicable G5/critical blockers. No actual merge authorized by this policy change alone.",
+    "known_constraints": [
+      "G5 BLOCKED; independent review pending.",
+      "05R additive localization regresses precision; retain Q preferred review queue, R alias evidence only.",
+      "No default extraction promotion or RI closure."
+    ]
+  },
+  "automation_status": "Policy recorded only; integration CI/branch protection not modified or validated."
+}
