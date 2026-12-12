@@ -1,0 +1,54 @@
+name: REV-04E-05U exhaustive conditional search
+on:
+  push:
+    branches: [rev04e05u-conditional-search, main]
+    paths:
+      - 'verification/algorithm_search/**'
+      - 'verification/rev04e05u/evaluation_plan.json'
+      - '.github/workflows/rev04e05u-search.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/algorithm_search/**'
+      - 'verification/rev04e05u/evaluation_plan.json'
+      - '.github/workflows/rev04e05u-search.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install product and check frozen plan
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+          git diff --exit-code 27f3f0cd448eeb93fa5ad2b857d8bcc9b775c8fa HEAD -- document verification/rev04e05u/evaluation_plan.json verification/rev04e04 verification/rev04e04b verification/rev04c/corpus_subset.json
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+      - name: Acquire pinned corpus
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          root=pathlib.Path('local_corpus');root.mkdir()
+          for ident,name,role,pages,size,sha in json.load(open('verification/rev04c/corpus_subset.json'))['papers']:
+              assert role in ('regression','development')
+              p=root/name
+              subprocess.run(['curl','--fail','--location','--retry','1','--max-time','45','https://arxiv.org/pdf/'+name.removesuffix('.pdf'),'-o',str(p)],check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==sha,ident
+          PY
+      - name: Run all 3888 distinct configurations
+        run: python -B -m verification.algorithm_search.exhaustive local_corpus --workers 2 --output "$RUNNER_TEMP/exhaustive-search.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exhaustive-search-evidence
+          path: ${{ runner.temp }}/exhaustive-search.json
+          if-no-files-found: error
