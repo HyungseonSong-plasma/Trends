@@ -1,0 +1,30 @@
+{
+  "review": "ASSISTANT_SOURCE_VISUAL_NOT_INDEPENDENT",
+  "frozen_annotation_unchanged": true,
+  "findings": [
+    {
+      "ids": [
+        "P013-p9-01"
+      ],
+      "page": 9,
+      "observation": "Equation 11 spans two baseline rows, fraction stacks and underbraces with Roman term labels; reference encloses displayed body and right label."
+    },
+    {
+      "ids": [
+        "P013-p9-03"
+      ],
+      "page": 9,
+      "observation": "Equation 13 spans two lines containing ordinary text Term and Roman numerals; reference encloses both rows and label."
+    },
+    {
+      "ids": [
+        "P015-p4-11",
+        "P015-p4-12",
+        "P015-p4-13",
+        "P015-p4-14"
+      ],
+      "page": 4,
+      "observation": "Four normalized parameter definitions appear in two paired rows, each preceded by descriptive prose on the same baseline. Frozen boxes isolate math expressions. Display-versus-embedded categorization ambiguous; retain historical scope and flag for separate annotation version."
+    }
+  ]
+}

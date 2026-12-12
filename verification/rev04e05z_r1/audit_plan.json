@@ -1,0 +1,25 @@
+{
+  "revision": "REV-04E-05Z-R1A",
+  "baseline": "d8f6cd44efadfa86f7c9b429d724a24f37a6fe12",
+  "scope": "Read-only causal screening counterfactuals and geometry diagnostics on exposed G1; no tuning, no candidate generation changes, no reference edits.",
+  "frozen": {
+    "pages": 69,
+    "references": 172,
+    "D3": 166,
+    "D4": 149,
+    "D3_candidates": 173269,
+    "D4_candidates": 24715,
+    "annotation_sha256": "6b08337b7b602c626d1a9b3019ad74c0d545a6f7c7fe1d242f4be1eb4d15ceb0",
+    "misses": 23
+  },
+  "methods": [
+    "Replay frozen D3/D4 on all pages with identical generator, gate and matching. Compare per-paper counts, missed identities and global candidate counts.",
+    "For each missed reference evaluate all D3 candidates with IoU>=0.5; record exact rejected gate sets and inclusion-minimal sets; compute each single-gate removal independently and maximum-cardinality matching on the same pages. Diagnostic only, not new selected configuration.",
+    "For D3 misses, inspect best candidate IoU, native glyph centers inside reference rectangle, glyph source membership, enclosing full-line union versus inside-glyph union, member line count/order, local font sizes, vector stroke presence. Reference-conditioned geometry is an oracle diagnostic only, never a new detector. Bounding-box evidence cannot establish actual glyph truth; classify observed evidence separately from interpretation.",
+    "Keep full native source identities and counts but no article text in committed reports. Visual review of six D3 misses against frozen boxes; note ambiguity or annotation issues without changing G1. No ML, P008/P009 access or independent scientific acceptance."
+  ],
+  "tests": [
+    "exact gate signatures, subset-minimal sets, one-to-one vs independent counterfactual, source membership, frozen replay"
+  ],
+  "acceptance": "Complete audit of all 23 D4 misses; record root-cause evidence and limits; normal PR with all applicable prospective checks."
+}
