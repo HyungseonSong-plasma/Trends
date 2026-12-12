@@ -1,0 +1,506 @@
+{
+  "revision": "REV-04E-05Z-R1D2-SCIENCE",
+  "kind": "branch_ci_log_evidence",
+  "run_id": 48965456728,
+  "job_id": 150604091828,
+  "artifact_id": 16613485377,
+  "head_sha": "d9dc21631be1cfc5849cd017ac840f1ecd11fc72",
+  "unit_tests_passed": 75,
+  "selection_test": "PASS",
+  "summary": {
+    "benchmark_eligibility": "NOT_EVALUATED",
+    "coordinate_feasible_formula_pages": 20,
+    "coordinate_feasible_formula_regions": 65,
+    "coordinate_feasible_pages": 30,
+    "corpus_overlap": "NOT_EVALUATED",
+    "default_changed": false,
+    "detector_evaluation": "NOT_EVALUATED",
+    "discovery_reproduced": true,
+    "failure_reasons": {},
+    "holdout_access": false,
+    "independent_annotation_review": "PENDING",
+    "machine_learning": "DEFERRED",
+    "metadata_counts": {
+      "categories": {
+        "scientific_articles": 964
+      },
+      "formula_pages_by_category": {
+        "scientific_articles": 398
+      },
+      "scientific_document_names": 246,
+      "scientific_formula_document_names": 162,
+      "scientific_missing_source_name": 0
+    },
+    "plan_sha256": "0f2c3655173c4eb2b661212ec0e47c1ff7dd39b416a8870fbf1ed0e73aa5ddbc",
+    "revision": "REV-04E-05Z-R1D2-SCIENCE",
+    "rights_review": "PENDING",
+    "sample_count": 30,
+    "selected_formula_pages": 20,
+    "selected_no_formula_annotation_pages": 10,
+    "selection": [
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0011.pdf",
+        "page_hash": "552df1a58e5f9df85dc43031abc892d3ac07eb47ad749cd8ddc2bd501a396281",
+        "row_index": 3
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.3553.pdf",
+        "page_hash": "e755b8fa7ce4e1c452829329fa3c51dda9f5ad6471bbeebb66d54ae9f33fbccd",
+        "row_index": 4
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0399.pdf",
+        "page_hash": "290fe313cd767710abda3fcc305f3fa064e55a8c363e299631c20cbd182c03fa",
+        "row_index": 8
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.0935.pdf",
+        "page_hash": "1ac20647f13fc805d92fd75fe92381531121d6500a94a2e6e3e5aa27c12d2b50",
+        "row_index": 9
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.3119.pdf",
+        "page_hash": "f15c570029aca1fbac0606406c0af9e932490c441ab36d7b85814e6a78296a4b",
+        "row_index": 10
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.2315.pdf",
+        "page_hash": "cab4e36b49890062a41cf2c87133c1265a17053ec4854f809aadcd68db80cfa0",
+        "row_index": 12
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.2533.pdf",
+        "page_hash": "fc92029ac6e8e72770a379d1e27a250e900be38af5e76f78989905ac3e1dcfe7",
+        "row_index": 17
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.4522.pdf",
+        "page_hash": "de48231c88f2692d3bf726d6930ba87d3f20d468c3e8b229309cd2eac24fb16f",
+        "row_index": 21
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.0993.pdf",
+        "page_hash": "52f42b7446d89e04ae77b077524fed08ed1c3e87218835d62810c8cb638f3d97",
+        "row_index": 24
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.3723.pdf",
+        "page_hash": "8ca262fe07ac42dd082e0c407e1ad1b1a43b8209808cd2db398d820741456885",
+        "row_index": 27
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0819.pdf",
+        "page_hash": "a491f72646d8345b0fd3ed5105b59b62b8a98fe85e89c29d3fb10fbc1e31f004",
+        "row_index": 31
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0657.pdf",
+        "page_hash": "10fda44f50667d4ee0f852c18fa3257d9c4e1086c29c1584788c0899e43e648d",
+        "row_index": 32
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.1176.pdf",
+        "page_hash": "5867b8c052af2ca1cb82a1c8260aba28083255bfa26dae074d5aa4b11f4c6273",
+        "row_index": 33
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.5157.pdf",
+        "page_hash": "ceedd07447e17061ccc37904c38cf4c349dcfc789ecc4b5f3b41492dc1c6a320",
+        "row_index": 37
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.1121.pdf",
+        "page_hash": "f26b221dabfc287d0bdb7e656465b3d3d424e250994d2e4a0e65b15f88249cf0",
+        "row_index": 40
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0301.pdf",
+        "page_hash": "b8bb42d762c3d415475570c14f66cabfc5108a8dcc026ba6756efa7298863647",
+        "row_index": 42
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.5287.pdf",
+        "page_hash": "3260e7b510b495e2a4121ca22deab1f3078e106951e5bbab32df83ef477618bc",
+        "row_index": 43
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.0467.pdf",
+        "page_hash": "9c28f30e89063611a517fcb16932a41dfb11e1b2133fd11956d59ca4ecb46cc7",
+        "row_index": 44
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1002.0055.pdf",
+        "page_hash": "c25f6cc153f02b72cd95853ead751bc87202f47d0581d80e3174134ce2d3a63a",
+        "row_index": 48
+      },
+      {
+        "formula_annotation_present": true,
+        "original_filename": "1001.1513.pdf",
+        "page_hash": "9d597fcbc9a33fc6737d6d52460564ea681c9c7a4d2193feeb25d3fc01f81ea5",
+        "row_index": 49
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.1227.pdf",
+        "page_hash": "b51c820cf0b155baf9f6334fd939af6bd93ad511c983bfd182f91dfda5bfe6bf",
+        "row_index": 0
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.1789.pdf",
+        "page_hash": "d1d1d6f6ac75a135ebde54504858267f9d7389e6b146c1349e8d7dda60f676f1",
+        "row_index": 1
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1001.3618.pdf",
+        "page_hash": "5aadb2ac349962b2089a1d383ca7711d1507fc040054cc3453afc8617740f097",
+        "row_index": 2
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1001.0583.pdf",
+        "page_hash": "53ae9919f934ffeb456788f5b619904f64b7aa30c91bfcdf2b249827ed9cbf1c",
+        "row_index": 5
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.3571.pdf",
+        "page_hash": "d76bdc60295f0ba3b04a33477a915153484b7cd909bb45127c22d4c9fbf3099b",
+        "row_index": 6
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1001.1956.pdf",
+        "page_hash": "a4bd11b0141cbad2e7ff5bdae023765418013f5fc6b1b039adf5aea047991cf3",
+        "row_index": 7
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.0204.pdf",
+        "page_hash": "9cc8045404dc7ec7039527a6c69d94d1ee57c8f05f9df0dda7a22d0f087d6738",
+        "row_index": 11
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.0861.pdf",
+        "page_hash": "8bbed85f30d9fdc3524efeb61922dee07d91aa6da2015005e3b665392c0cd6fe",
+        "row_index": 13
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.3756.pdf",
+        "page_hash": "b5d8061a1f4770b09968e68c7e8f5b485ceb12afb24411e44304f9642d4a5aad",
+        "row_index": 14
+      },
+      {
+        "formula_annotation_present": false,
+        "original_filename": "1002.0202.pdf",
+        "page_hash": "f6ab0702c1a975e80aab56a0003ae2258625bdcc468a6d4f019ed6e551d8abe4",
+        "row_index": 15
+      }
+    ],
+    "shard_verified": true,
+    "source": {
+      "bytes": 367918557,
+      "class_id": 3,
+      "commit": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+      "dataset": "docling-project/DocLayNet-v1.2",
+      "license": "CDLA-Permissive-1.0 per dataset card; underlying PDF rights pending review",
+      "path": "data/train-00024-of-00072.parquet",
+      "sha256": "5983b6f81f81e98a309c0dd1e9af05058dac657aa9d6585f48057df92814c61e"
+    },
+    "test_inference": false
+  },
+  "pins": [
+    {
+      "annotation_sha256": "8ad4c41421b61f78e83cdc9ba73ec850af306e9c03e980fdce05b0e9027db363",
+      "coordinate_feasible": true,
+      "formula_annotations": 9,
+      "image_sha256": "d24a41923de31b7003bf6f1c5d56bda2d9a7c290b093be7fc81d8827532ed693",
+      "pdf_sha256": "09d5ea7b1051a11ed8d580bf656ceb3d2e2ba42bdc69eda37ef1f82142ba3f66",
+      "reasons": [],
+      "row_index": 3
+    },
+    {
+      "annotation_sha256": "67e392edfef650dd46dc2283b84268b5232ccab7214d524efdd314d3d794ba70",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "ca2cae22d66d4f0802fc5bf81157ae741c5a1d4f91bb4200b9d45acbfc625986",
+      "pdf_sha256": "837142f38d0ebecf71ad40627d8520a72bd8958f24de011e5ba9c43acff49662",
+      "reasons": [],
+      "row_index": 4
+    },
+    {
+      "annotation_sha256": "cb522ea8c3f263fc6c8f46c0e3699d18caf23780d5800f117076f8f7693408fb",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "691120cda9ea1ee32e1fb391679a3ef0c7ab038aa1c46927db30800d2af80675",
+      "pdf_sha256": "940f4f2e002bf9cfa318684bbcca5f1e95bda617f4368d0a3334d03bd4c58d9b",
+      "reasons": [],
+      "row_index": 8
+    },
+    {
+      "annotation_sha256": "5d2cf6ecd470fd37579f1500755279842f11ebcf4d4e86debcb7fadff9e53345",
+      "coordinate_feasible": true,
+      "formula_annotations": 4,
+      "image_sha256": "b2171c5707f3fd4aef3fbd1f1aaa001848b67b0724d52355e052e38d25aeb20e",
+      "pdf_sha256": "c8376888b7e857ca774b4bac2721984e412a235b8c41af86da6e49ad1ddae8c3",
+      "reasons": [],
+      "row_index": 9
+    },
+    {
+      "annotation_sha256": "5e1af47f68b1eef67352a5699633cc0d87a8800e88603df51cd7ce34502599a1",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "f9b5523542e737626f0de697755804627860b3ce2497002bcf117e0de224acf3",
+      "pdf_sha256": "98ff6c8ad287a5b47d4bdc754d0f50569ce7f7ccaee93f5084cfd770f93da736",
+      "reasons": [],
+      "row_index": 10
+    },
+    {
+      "annotation_sha256": "d0460632925453705000ac8425ba1205ef591283a540cb1dbdc90a88796fa4e5",
+      "coordinate_feasible": true,
+      "formula_annotations": 4,
+      "image_sha256": "6283036a74e36a946f25f6e3c54443dae86baf236c84b986199dfc90072a233a",
+      "pdf_sha256": "d1144fffe1f0348b5f8300a70e93956c157b12c7b83d3d063c8deefab3d4796b",
+      "reasons": [],
+      "row_index": 12
+    },
+    {
+      "annotation_sha256": "3c8fdde2d43f46b12aa3f68a57721aa06aeda43696c00d02e00bd05c42d80af0",
+      "coordinate_feasible": true,
+      "formula_annotations": 2,
+      "image_sha256": "6940c28d51c4b2e16c54b2ff882c9579436f9af4ffca180373ea3285d6ed4cef",
+      "pdf_sha256": "052166d23c58f372745a2d9114ae0d28c464502f6ef6e1646e8c7119c295c14e",
+      "reasons": [],
+      "row_index": 17
+    },
+    {
+      "annotation_sha256": "849f659fedbe6454d2e9eaaa2d134065801a3bf968b55abcbd18c44e36b85ea8",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "31192e59e12e95d07857fdc550f6485cf4e0f9b3bcdef056f88fb9b5413d07c0",
+      "pdf_sha256": "4d2b421cfa780765445567482d411caaa83b8d49777760781156c758a0873bf9",
+      "reasons": [],
+      "row_index": 21
+    },
+    {
+      "annotation_sha256": "248e7270a4afd7bacb12184f1bc74279fbd628327345af08ae44fc7d848cc8e4",
+      "coordinate_feasible": true,
+      "formula_annotations": 2,
+      "image_sha256": "5a76b818f0d4592f2ee07c9c30fbe7499bf2be25a9f6bf1330846a558ae310ed",
+      "pdf_sha256": "ab112f17019493bd0f94413038b8567fa01826f504b9e3036276588a81aca229",
+      "reasons": [],
+      "row_index": 24
+    },
+    {
+      "annotation_sha256": "175f807ea2c7e432fb80d7e984de64ba91177ccf78d7af5062c04ecb81b36cf9",
+      "coordinate_feasible": true,
+      "formula_annotations": 9,
+      "image_sha256": "bb5aa6ee2fdcaff40682faa14841fd116a8805bdeccb86a077f56fafdcdafc66",
+      "pdf_sha256": "9af8d5897cb8e1b10cb0407a3f27dd6b68dcfb3c00aab4a6ea3f5dd721780d5d",
+      "reasons": [],
+      "row_index": 27
+    },
+    {
+      "annotation_sha256": "61db35c1db924136821eb2245d4b670b157c92987a79f0529d18d4866d9f0d80",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "eaeb838192388d64a2c7314393fa98c9d3465e42cdf88a15639c3efb0dc5cd9d",
+      "pdf_sha256": "123efb70ecb5b80326d72a23e9dc227e25287b7a851e3ce28af60064b27b3230",
+      "reasons": [],
+      "row_index": 31
+    },
+    {
+      "annotation_sha256": "f3f0db181e45598b939963513575416255d5c3091b77df6fbccec5da353eeeea",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "9c4d21e07a687cbc22d2bf74c9c7614c404a33ef486fca2ccfcc078bad879706",
+      "pdf_sha256": "9e8194141946af5450700889b5d96abe4c43a6585404196ef1e3e2f877adb14e",
+      "reasons": [],
+      "row_index": 32
+    },
+    {
+      "annotation_sha256": "bb689c23020c33d0c0dc55eeeca26e53407652884ecfbfea3ae9005a53542a44",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "4d0845b32db45c1bfd28e38f9c7aee660b789ba7cba9cedcfbc5189bb1f0abcf",
+      "pdf_sha256": "5dfe8cf45f65307cae949eb7e6b318787f616d3f38ec7dc154159af08d2444c3",
+      "reasons": [],
+      "row_index": 33
+    },
+    {
+      "annotation_sha256": "c5ebfa0fd744f094e77c66205e87f7a160e25271b152a8cf6dab3d11a40729c2",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "05c40768a47a1e6bfb10005cd058d676235a4e47d26d67a6853f045aa400d375",
+      "pdf_sha256": "ab0fe268dfa475000fae6ad66c6870b3d4632e63bd85d6aed54bdb2ca64a691e",
+      "reasons": [],
+      "row_index": 37
+    },
+    {
+      "annotation_sha256": "bdbbbc588f90ed301726fcb80a0b79091915d2307490bca7c5edc0bfadc14f94",
+      "coordinate_feasible": true,
+      "formula_annotations": 6,
+      "image_sha256": "5861ad64991c1fa35f55f742bd49fc0fb91d6ef9bba4df13ea1e907a600f073b",
+      "pdf_sha256": "ef0908b294026a340f20f575c9c13b1fe49b7a8b84d0153d2094c0053e505cba",
+      "reasons": [],
+      "row_index": 40
+    },
+    {
+      "annotation_sha256": "545551a500de0dbfd22b31acc73b169c20e9074fd458ecb87428259753991080",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "d72b06a39387c255e1c46e40c21cce967919de6aaf4c97da7bff1edcf188146a",
+      "pdf_sha256": "fbd97c027100afe6d90ab0ee4faff0a547fe29e542f6fada36d9d513bbc91860",
+      "reasons": [],
+      "row_index": 42
+    },
+    {
+      "annotation_sha256": "d175fa4549c2c433858c7de28b4404b32e5b6dc58d13f593c075322128a08786",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "f8b6b11b08431663e20348273f0f8fabc536069f6db16817a0170dbb4dc0c6d8",
+      "pdf_sha256": "4d87379e5f58d749aa881704225ce8c1a396e8b271a763ea6c1bacb0b85d959f",
+      "reasons": [],
+      "row_index": 43
+    },
+    {
+      "annotation_sha256": "0ddeb06eadc7086dd55f72cc67dc8989ab10c576bade1f27065cfc84db8f5988",
+      "coordinate_feasible": true,
+      "formula_annotations": 1,
+      "image_sha256": "0e30577fb9cce20ff1d07231205375e34e8af11ad0c81c927b93b9ca37a2fcdb",
+      "pdf_sha256": "18e1f6b16fd6d44b6e4980ddb910936c2a1b68c321a36e1e3a5bde90d51265cb",
+      "reasons": [],
+      "row_index": 44
+    },
+    {
+      "annotation_sha256": "1cd7d1d07f6a621f8833a4b7b0f5558dffe28a2ecc791a3574d471f5c275798c",
+      "coordinate_feasible": true,
+      "formula_annotations": 3,
+      "image_sha256": "3f779f9de4a8b548112e47fead9277588fd22c595a014cd5dec9886a6e6babfc",
+      "pdf_sha256": "50b89c3aa96590bdf263f044bcaab84c7e3707b9cb5001375b4577356a6f4237",
+      "reasons": [],
+      "row_index": 48
+    },
+    {
+      "annotation_sha256": "8b8d8d04c53d5094239ca2335d92c36c980baa76be8a5dbfa54bc14b793b8e57",
+      "coordinate_feasible": true,
+      "formula_annotations": 5,
+      "image_sha256": "b8749e71aa29098f20c8f085474250c55ad436f085f8c7728e954ca6a8152999",
+      "pdf_sha256": "358fc5ff74be2b332d434887604c55fe3e623d29b9a16e92a780e76bc650f01d",
+      "reasons": [],
+      "row_index": 49
+    },
+    {
+      "annotation_sha256": "6537454dd927096833ec85ef3dfbf2ba06516e76216a3dd50dcfddb674462f46",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "04da21d87598f55d79376f9da870aa195f0006740d48b0549fdedd489b234e05",
+      "pdf_sha256": "954851b2c9f1fb282d84ee68730c1108f032938d6ee7bca77ce03a73929cdc39",
+      "reasons": [],
+      "row_index": 0
+    },
+    {
+      "annotation_sha256": "5ebd78b611331d9629efc98606598587cd3053a7ac8494984a525b20cfd1959c",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "62349548f8cae06402e71b3abdb77103a12946dc803739e6c524a02ba40e668b",
+      "pdf_sha256": "44965d706ea2fb45e9d0cd103afd1dffb95fed55fb241d2ba5283ed943f3fea7",
+      "reasons": [],
+      "row_index": 1
+    },
+    {
+      "annotation_sha256": "fee6ffff8bf95ee31972ed44232325a4d630169894913370c22ec516d628debd",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "832558f610b6c146f6b4c7ad90fd850f66c60fd0a8a57fc75675e6cd283aebef",
+      "pdf_sha256": "c98f7d109969a82eb48801d48e04864e960e56a102a5e207774658465cb9b4f0",
+      "reasons": [],
+      "row_index": 2
+    },
+    {
+      "annotation_sha256": "242016f2bd6ed7c5c2e4275cf28e553150213bf4bbc53d122a358f2896a2e18e",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "6cb343778ac80f601d5204d0fd0b7c2ea7de65d88b8a5fa5f416c8be15d06013",
+      "pdf_sha256": "0e9318fdb10e9f01590647d213c457914204cab2f7d57c70bec084e1dbd89b5b",
+      "reasons": [],
+      "row_index": 5
+    },
+    {
+      "annotation_sha256": "3803ee8c87722265c42cd614009248360e1f27ef13b3c2a3acaaad04d0dd4656",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "1c2d3183dc23805ac239cd34b2225964ccb6cc959f12a0d66ca2e2ec0318e549",
+      "pdf_sha256": "81b5448e3ab97d6f2c7e84c562e32d1413ebfcf2e96fcb27dff10b5ccec39c62",
+      "reasons": [],
+      "row_index": 6
+    },
+    {
+      "annotation_sha256": "79e35cb62ea8bb41e184afe99ebe91493f9432989f4e3eb144e75c0907824983",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "f55dbc05e1ae43b5aa28a83fb8bde906046551dfdd0e8d8b59cb925d3d13aefb",
+      "pdf_sha256": "439ce52e7f0cce33ac7a0b6467f46184cbe767dfbb0f17a156ff0b6c8e8bd892",
+      "reasons": [],
+      "row_index": 7
+    },
+    {
+      "annotation_sha256": "a2390d537fd27f13025fc7d816e83768c1ef18903eac2780160d3489f4efa051",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "5060d4f0a0acf061be0c39164b1b0fd19b27b1143624ca2d50111de3cf505acd",
+      "pdf_sha256": "a9194409dcf6c659a1917ece6471df142862fcd16e0b41ff08de737425e3c8c6",
+      "reasons": [],
+      "row_index": 11
+    },
+    {
+      "annotation_sha256": "e5317034971ffa38321b25c99f67b38c734f5c67bf05080ee9cb6ff2d4f31d01",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "8a07b41a9c1e62e7e3e66058f3bfb85cf08d69cd51e523a8bdb7650f57181cae",
+      "pdf_sha256": "a058cf9390b616a5ce2f114376de032b1e3ecf241d2817b5c5b5609999f63dc4",
+      "reasons": [],
+      "row_index": 13
+    },
+    {
+      "annotation_sha256": "3b83921dc4e4aedf6f32446236a60f7f182d26a90d9bd91ae604689609b2e497",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "b12dd21aed0e89b0f3ed99f190355c9cf2ffa4548d99791ecc1123e72ccb3f88",
+      "pdf_sha256": "0ae8c6b52eb34343ae7ee09f1c51e48b5182a8b336dbc2aa3aeb4c7fbb08ab80",
+      "reasons": [],
+      "row_index": 14
+    },
+    {
+      "annotation_sha256": "0e6e668938fd953cf205d72426b737676e6eff5334e8f61e71f6f8907db17ea7",
+      "coordinate_feasible": true,
+      "formula_annotations": 0,
+      "image_sha256": "257caf9142dc2a35454c3bc82e54e23f668044864dfebb1dc0f5121d1ab5099d",
+      "pdf_sha256": "4560e5b5464bea62e05bd69ef5981a53d7a7e2d73d87fa3708c5de1528a97dc6",
+      "reasons": [],
+      "row_index": 15
+    }
+  ]
+}
