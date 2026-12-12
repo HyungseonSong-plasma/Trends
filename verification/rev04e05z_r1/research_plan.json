@@ -1,0 +1,135 @@
+{
+  "revision": "REV-04E-05Z-R1",
+  "status": "RESEARCH_DESIGN_ONLY",
+  "baseline": "820de9148ba0eafb3acf405ce6c3a78406d826b2",
+  "scope": "Literature-driven native mathematical document layout and relation reconstruction. No blind grid search, no ML at this stage, no product changes.",
+  "sources": [
+    {
+      "id": "R01",
+      "title": "Towards Reverse Engineering of PDF Documents",
+      "authors": "Baker, Sexton, Sorge",
+      "year": 2011,
+      "url": "https://dml.cz/handle/10338.dmlcz/702603",
+      "locator": "Sections 3.1–3.3, 4; pp. 69–73",
+      "finding": "Uses font/symbol/spacing, projection cuts, parse-based text/math separation, display grouping and detached tag identification; discusses failure of line-first segmentation on figures, overlapping lines, and multi-line mathematics.",
+      "access": "FULL_TEXT_AND_PAGE_IMAGES",
+      "transfer": "Native glyph/run graph and document-local spacing; retain uncertain alternative groupings; tag separate."
+    },
+    {
+      "id": "R02",
+      "title": "MaxTract: Converting PDF to LaTeX, MathML and Text",
+      "year": 2012,
+      "doi": "10.1007/978-3-642-31374-5_29",
+      "finding": "Character/font features and linear grammar for spatial relationships and parse representation.",
+      "access": "ABSTRACT",
+      "transfer": "Separate layout graph from expression grammar and AST; no claim of semantic equivalence."
+    },
+    {
+      "id": "R03",
+      "title": "Mathematical formula identification and performance evaluation in PDF documents",
+      "year": 2014,
+      "doi": "10.1007/s10032-013-0216-1",
+      "finding": "PDF-native identification, heuristics and ML, preprocessing/postprocessing for isolated and embedded formulas.",
+      "access": "ABSTRACT",
+      "transfer": "Locate boundaries and separate isolated/embedded categories; obtain full method before reproducing."
+    },
+    {
+      "id": "R04",
+      "title": "A Math Formula Extraction and Evaluation Framework for PDF Documents",
+      "year": 2021,
+      "doi": "10.1007/978-3-030-86331-9_2",
+      "url": "https://www.cs.rit.edu/~rlaz/files/ICDAR2021_MathSeer_Pipeline.pdf",
+      "locator": "Section 3, Figure 2, p. 5",
+      "finding": "Native symbol extraction, image detector and graph structure parser separated; Symbol Layout Tree output.",
+      "access": "FULL_TEXT_AND_PAGE_IMAGE",
+      "transfer": "Architecture only; no adoption of trained detector or parser. Preserve symbol identities and explicit spatial edges."
+    },
+    {
+      "id": "R05",
+      "title": "Mathematical formula detection in document images: A new dataset and a new approach",
+      "year": 2024,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031320323009093",
+      "dataset": "https://github.com/microsoft/ArxivFormula",
+      "finding": "Formula entity detection and relation extraction; display formula lines, equation numbers, inline entities, next-line and reference-number links; avoids artificial empty-space union boxes.",
+      "access": "ABSTRACT_AND_PUBLIC_DATASET_README",
+      "transfer": "Typed logical formula graph; do not import CNN/transformer methods or assume same accuracy."
+    },
+    {
+      "id": "R06",
+      "title": "Benchmarking Document Parsers on Mathematical Formula Extraction from PDFs",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2512.09874",
+      "code": "https://github.com/phorn1/pdf-parse-bench",
+      "finding": "Controlled LaTeX-generated PDF with known source and semantic assessment; over 2000 formulas in 100 synthetic documents.",
+      "access": "ABSTRACT_AND_REPOSITORY_README",
+      "transfer": "Use controlled fixtures and exact source provenance; no LLM scoring as ground truth."
+    },
+    {
+      "id": "R07",
+      "title": "Performance Evaluation of Mathematical Formula Identification",
+      "year": 2012,
+      "doi": "10.1109/DAS.2012.68",
+      "finding": "Area-based and symbol-based evaluation, typed localization errors.",
+      "access": "ABSTRACT_AND_PUBLIC_EXCERPT",
+      "transfer": "Split/merge/missing/extra, glyph coverage and boundary evaluation."
+    }
+  ],
+  "baseline_evidence": {
+    "development": {
+      "D3": "69/69",
+      "D4": "69/69"
+    },
+    "G1": {
+      "D3": "166/172",
+      "D4": "149/172",
+      "numbered_D4": "140/149",
+      "unnumbered_D4": "9/23"
+    },
+    "code_findings": [
+      "document/equation_detector.py _lines uses rawdict line as indivisible unit and drops whole invalid line; native horizontal only.",
+      "verification/algorithm_search/math_structure.py Feature stores ref/bbox/origin/role but not font/size; typed_relations operate on whole lines and _eligible first.",
+      "verification/recall_screening/screen.py generate builds contiguous 1..24 whole-line windows; #869 strict marker or label omits arrows alone; actual per-miss causality not yet proven.",
+      "reader/pdf_reader.py _detail preserves rawdict spans and chars, horizontal_fragments computes gap-based geometric boxes but not retained glyph membership. Vector paths not in _detail."
+    ]
+  },
+  "stages": [
+    {
+      "id": "R1A",
+      "task": "Root-cause audit",
+      "deliverables": [
+        "Replay immutable G1 and inspect six D3 and seventeen further D4 losses by source glyphs and actual gate counterfactuals; distinguish missed glyph, inappropriate line partition, boundary/label convention, gating, and annotation uncertainty. Preserve frozen historical labels; version corrections separately and report both."
+      ]
+    },
+    {
+      "id": "R1B",
+      "task": "Native layout primitive inventory",
+      "deliverables": [
+        "Verified glyph reference, Unicode, origin, bbox, span font and size; audit text flags and clipping, vector stroke evidence with independently pinned provenance (not fabricated bars); body font/baseline/spacing statistics estimated locally; no semantic ownership changes."
+      ]
+    },
+    {
+      "id": "R1C",
+      "task": "Mathematical spatial relation graph",
+      "deliverables": [
+        "Segment native runs at geometry and font transitions, detect same-baseline adjacency, superscript/subscript, fraction, radical, delimiter pairing, aligned rows and optional tag association. Distinguish entity and relation hypotheses; label-independent candidate generation, reaction-arrow and definition evidence. Preserve competing edges; abstain on ambiguous relations. D3 fallback remains available."
+      ]
+    },
+    {
+      "id": "R1D",
+      "task": "Public benchmark acquisition and controlled fixtures",
+      "deliverables": [
+        "First check official Marmot Math download/license (400 born-digital pages, 1575 isolated and 7907 embedded; public research-purpose description but file availability unverified). Alternatives IBEM https://zenodo.org/records/4757865 (verify file types/rights), DocLayNet v1.2 https://huggingface.co/datasets/docling-project/DocLayNet-v1.2 (native PDF, layout boxes), ArxivFormula (relations and page images, native PDF mapping/license to verify). Select deterministic document-level development and untouched test splits before inference; exclude all overlap/derivative arXiv IDs and hashes. Synthetic fixtures vary fonts, baseline, columns, spacing, label positions, unnumbered definitions, reaction lines, split/multi-line structures; exact generated geometry and symbol membership, no LLM-as-judge."
+      ]
+    },
+    {
+      "id": "R1E",
+      "task": "Evaluation and adoption gates",
+      "deliverables": [
+        "Report candidate recall and burden, body-only and legacy label-inclusive IoU (0.5 and 0.75 separately), glyph completeness and contamination where gold membership available, entity/relationship P/R, split/merge error counts, timing. No aggregate reliability score; no final precision until classification. Compare fixed D3/D4 and ablate one mechanism at a time, no thousands of arbitrary settings. G1 is now exposed; explicitly designate development before tuning, leave P008/P009 untouched and freeze new public test. 100% development goal, no guaranteed generalization."
+      ]
+    }
+  ],
+  "constraints": [
+    "Literature-inspired design not reproduced published algorithms or claimed published performance. Access limits explicitly documented; acquire exact sources/license before using external data or code. No independent scientific acceptance, no ML, no default change."
+  ]
+}
