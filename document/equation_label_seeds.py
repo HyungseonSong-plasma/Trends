@@ -32,11 +32,11 @@ def _cy(box):return (box[1]+box[3])/2
 
 def _gap(a,b,i):return max(0,a[i]-b[i+2],b[i]-a[i+2])
 
-def _body_allowed(l):
+def _body_allowed(l,label_pattern=_LABEL):
     words=_WORD.findall(l.text)
-    return bool(l.text.strip()) and not _LABEL.fullmatch(l.text.strip()) and len(words)<=5 and sum(w.casefold() not in _FUNCTIONS for w in words)<=2
+    return bool(l.text.strip()) and not label_pattern.fullmatch(l.text.strip()) and len(words)<=5 and sum(w.casefold() not in _FUNCTIONS for w in words)<=2
 
-def _neighborhood(label,labels,lines,blocked,gutter):
+def _neighborhood(label,labels,lines,blocked,gutter,label_pattern=_LABEL):
     b=label.bbox;h=b[3]-b[1];cy=_cy(b)
     left=max(0,b[0]-30*h)
     if gutter is not None:
@@ -53,7 +53,7 @@ def _neighborhood(label,labels,lines,blocked,gutter):
     nearby=tuple(l for l in lines if l.ref!=label.ref and
                  left<=l.bbox[0]<l.bbox[2]<=b[0]+0.1*h and lo<_cy(l.bbox)<hi)
     refs=tuple(l.ref for l in nearby)
-    eligible=[l for l in nearby if l.ref not in blocked and _body_allowed(l)]
+    eligible=[l for l in nearby if l.ref not in blocked and _body_allowed(l,label_pattern)]
     selected={l.ref:l for l in eligible if _gap(l.bbox,b,0)<=10*h and _gap(l.bbox,b,1)<=0.75*h}
     while True:
         more=[l for l in eligible if l.ref not in selected and any(_gap(l.bbox,q.bbox,0)<=4*h and
@@ -68,10 +68,10 @@ def _neighborhood(label,labels,lines,blocked,gutter):
         return 'INTERVENING_OR_EXCLUDED_LINE',refs,()
     return 'PROPOSED',refs,group
 
-def _page(document,raw,record,sha,tables):
+def _page(document,raw,record,sha,tables,label_pattern=_LABEL,alias_only=False):
     if raw.geometry.rotation!=0:return ()
     x0,y0,x1,y1=raw.geometry.cropbox
-    lines=tuple(_lines(record['detail'],x1-x0,y1-y0));labels=tuple(l for l in lines if _LABEL.fullmatch(l.text.strip()))
+    lines=tuple(_lines(record['detail'],x1-x0,y1-y0));labels=tuple(l for l in lines if label_pattern.fullmatch(l.text.strip()))
     if not labels:return ()
     blocked=set(_context(lines,raw,record))
     raw_kinds={l['ordinal']:l['kind'] for l in record['semantic']['blocks']}
@@ -87,10 +87,11 @@ def _page(document,raw,record,sha,tables):
     gutter=record['semantic']['physical']['segmentation']['layout']['gutter']
     out=[]
     for label in labels:
-        value=_LABEL.fullmatch(label.text.strip())[1]
+        if alias_only and _LABEL.fullmatch(label.text.strip()):continue
+        value=label_pattern.fullmatch(label.text.strip())[1].replace('∗','*')
         if label.ref in blocked:
             out.append(SeedDecision(raw.number,label.ref,value,'CONTEXT_BLOCKED',()));continue
-        status,near,group=_neighborhood(label,labels,lines,blocked,gutter)
+        status,near,group=_neighborhood(label,labels,lines,blocked,gutter,label_pattern)
         p=None
         if group:
             parts=tuple(EquationLinePart(l.ref,'LABEL' if l is label else 'BODY',l.text,l.glyphs,l.bbox,
@@ -115,7 +116,10 @@ def _classify(decisions,baseline):
 
 def detect_label_centered_seeds(document,raw_pages,configuration,evidence):
     snap=evidence.verify(document,raw_pages,configuration,_snapshot=True)
+    return _detect_verified(document,raw_pages,snap)[0]
+
+def _detect_verified(document,raw_pages,snap):
     m,tables=_reconcile_with_tables(document,raw_pages,snap)
     baseline=ComponentReport(m,tuple(_decide(i,m) for i in range(len(m.prototype.candidates))))
     decisions=tuple(d for p,r,s in zip(raw_pages,snap.pages,snap.manifest['page_sha256'],strict=True) for d in _page(document,p,r,s,tables))
-    return SeedReport(baseline,_classify(decisions,baseline))
+    return SeedReport(baseline,_classify(decisions,baseline)),tables
