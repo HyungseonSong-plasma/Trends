@@ -1,0 +1,71 @@
+name: R1D2 one-time encrypted blind review transfer
+on:
+  push:
+    branches: [rev04e05z-r1d2-review-transfer]
+    paths:
+      - '.github/workflows/r1d2-review-transfer.yml'
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install and verify unchanged review inputs
+        run: |
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+          git diff --exit-code d5e6cf81fca6cfdeca595b41dbc051a9ccbe2a4a HEAD -- document reader verification
+      - name: Generate blind renders on ephemeral runner only
+        run: |
+          umask 077
+          python -B -m verification.doclaynet_pilot.review "$RUNNER_TEMP/review-data" --output "$RUNNER_TEMP/review.json" --local-render-dir "$RUNNER_TEMP/blind" --phase blind
+          test "$(find "$RUNNER_TEMP/blind" -name '*.png' | wc -l)" -eq 30
+      - name: Encrypt blind renders for single review recipient
+        run: |
+          umask 077
+          cat > "$RUNNER_TEMP/review-recipient.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIENTCCAp2gAwIBAgIUPYbMjAfKExK+yLrqm/iLz1uACDkwDQYJKoZIhvcNAQEL
+          BQAwKjEoMCYGA1UEAwwfVHJlbmRzIG9uZS10aW1lIHJldmlldyB0cmFuc2ZlcjAe
+          Fw0yNjEyMTIxMTAxMjdaFw0yNjEyMTMxMTAxMjdaMCoxKDAmBgNVBAMMH1RyZW5k
+          cyBvbmUtdGltZSByZXZpZXcgdHJhbnNmZXIwggGiMA0GCSqGSIb3DQEBAQUAA4IB
+          jwAwggGKAoIBgQDWWfermgy12RK1OVtPI3p8ZrS0byy2lSXRJx8d37A6WcHrf/+k
+          N8Vf/9NEy6k9EI84GXnD3mZ1E/f4TbHMoaNm9AvVZvFSe3ah+RX31aLNDceEV4Ud
+          5CKkE7QBdwgWP/dwVBmC3xg3Msh4pDioIuX6aCG9fwC1kGbp50wi8bl2Kt0pUOB+
+          d9g6ajjDJHX3ilW47NRskUHyaYMgfmzE1Efl/xWCjEhb2yexzacrQ0NbtzDtSGjR
+          XsOv2RKBP++3ZHHZ0iiu+FWWsqa9m+S6VIu50hQxBJEhqWhxfSjZ/JAdiHK8eI7X
+          WTDN/L7ckyFlb4hqg15HW2oR+PEw193afVCi15V9LYL5bKbuELsE/ukGEwyIRKFN
+          JFwxcqjn743Asa+SGIWaBARQbpNmdtafrMGXqGLauQ8yaAvMDURmPH8aHJ6VjdP4
+          SKwZM+5sQj1JUv5p5u4MfdO6IxKXydwzFlPF10NVXFuPrVaVL9FS1fPHHPz3dBUj
+          /lbB6DFtfEodxN8CAwEAAaNTMFEwHQYDVR0OBBYEFC3yiMemLFsAvF52cuEK1ldQ
+          Q2ZPMB8GA1UdIwQYMBaAFC3yiMemLFsAvF52cuEK1ldQQ2ZPMA8GA1UdEwEB/wQF
+          MAMBAf8wDQYJKoZIhvcNAQELBQADggGBAMR81ZkecxADbfK2LyS3xRDbUt7ejwiy
+          4IgD+D8Pf8l7mzh7ZKgX2NJXZoBganUo7T23ykkoYYHW+2JIE1tIsbvQKuKF5Mbu
+          O4QL2UeE04/LCiYRYePM3BfWHa8PZFNdiaB8lXmkuyBx/iblXtXhGl7zcQfz5RmY
+          Daxk7Q0CcHvtAulbwSKc1F8B1Q+GcFWR5bXez8hyBEIYWhBeaQFr0H+Zb3jBJdIC
+          3tRyS55RVunK1l+ZJ8zAJHEA7dAI8cVQclLLqx0q4KEzrI7/aExnTIdBw5so3OgZ
+          oUi79XHqsKBJc6ETvHxtxboL3cwRTd1a8oaIfmWXR+zDnF853a+7iA2n1b0OdTo9
+          2CuoNVhy1GghIx07hQJgRNEdot8jz+O5QlYccP2gskQR0q0iueJWOSw4KlkzbCpX
+          36qOe6SQkrHKHv7aGIJzq4y8ZCRsiAnifpObNeH0ZCLk2nPiwW+NyP35m9fOGnQR
+          MOTUsDX1/MNDdG9pPgDuopq1fScIZvaB6Q==
+          -----END CERTIFICATE-----
+          CERT
+          python -m zipfile -c "$RUNNER_TEMP/blind.zip" "$RUNNER_TEMP/blind"
+          openssl cms -encrypt -aes-256-gcm -binary -in "$RUNNER_TEMP/blind.zip" -out "$RUNNER_TEMP/blind.cms" -outform DER "$RUNNER_TEMP/review-recipient.pem"
+          test -s "$RUNNER_TEMP/blind.cms"
+          rm -rf "$RUNNER_TEMP/blind" "$RUNNER_TEMP/blind.zip" "$RUNNER_TEMP/review-data"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r1d2-encrypted-blind-only
+          path: ${{ runner.temp }}/blind.cms
+          retention-days: 1
+          if-no-files-found: error
