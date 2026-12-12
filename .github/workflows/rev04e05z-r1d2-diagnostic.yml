@@ -21,7 +21,8 @@ jobs:
           python-version: '3.11'
       - name: Verify unchanged frozen detector and source evidence
         run: |
-          git diff --exit-code 845825b345c7139ee135ac2c3686cdb53e972e0c HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py
+          git diff --exit-code 845825b345c7139ee135ac2c3686cdb53e972e0c HEAD -- document reader verification/rev04e05z_r1d2 ':!verification/rev04e05z_r1d2/diagnostic_replay_amendment.json' verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py
+          git diff --exit-code 0683e557d9d7e70b214d1a22f7b69356e177f7d7 HEAD -- verification/rev04e05z_r1d2/diagnostic_replay_amendment.json
           mkdir "$RUNNER_TEMP/build"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
           python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
