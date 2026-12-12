@@ -5,6 +5,7 @@ The accepted CMap grammar is intentionally narrow and fails closed.
 """
 from io import BytesIO
 import hashlib
+import base64
 import re
 import json
 
@@ -12,6 +13,7 @@ from pypdf import PdfReader
 from pypdf.generic import ContentStream, IndirectObject, NameObject, StreamObject
 from .source_character_inventory import inventory, string_bytes, Unsupported, require
 from .character_observation import capture, serialize
+from .character_occurrence_audit import codepoints
 from document.evidence import canonical
 
 # Standard fixture prologue/epilogue only, no executable PostScript or usecmap.
@@ -135,11 +137,17 @@ def audit(data,page_number,*,trusted_fixture=False):
     if not isinstance(data,bytes) or type(page_number) is not int or page_number<1:
         raise ValueError("Invalid input")
     out={"source_sha256":hashlib.sha256(data).hexdigest(),"page":page_number,
-         "status":"UNSUPPORTED","reason":None,"rows":[],"observation":None}
+         "status":"UNSUPPORTED","reason":None,"rows":[],"stream":None,"observation":None}
     try:
         reader=PdfReader(BytesIO(data),strict=True)
         require(not reader.is_encrypted and page_number<=len(reader.pages),"UNSUPPORTED_DOCUMENT")
         page=reader.pages[page_number-1]
+        ref=page.raw_get("/Contents")
+        require(isinstance(ref,IndirectObject) and isinstance(ref.get_object(),StreamObject),"UNSUPPORTED_CONTENT")
+        decoded=ref.get_object().get_data()
+        out["stream"]={"xref":ref.idnum,"generation":ref.generation,
+                       "decoded_sha256":hashlib.sha256(decoded).hexdigest(),
+                       "decoded_b64":base64.b64encode(decoded).decode("ascii")}
         fonts=page["/Resources"]["/Font"]
         require(len(fonts)==1,"MULTIPLE_FONT_RESOURCES")
         name=next(iter(fonts))
@@ -153,6 +161,7 @@ def audit(data,page_number,*,trusted_fixture=False):
                    "byte_offset":r["byte_offset"],"font_resource":r["font_resource"],
                    "source_code_hex":f'{r["source_code"]:02X}'} for r in native["occurrences"]]
         out["rows"]=rows
+        require(bool(rows),"NO_SOURCE_CODES")
         width,table,method=font_mapping(font)
         for row in rows:
             code=bytes.fromhex(row["source_code_hex"])
@@ -170,6 +179,14 @@ def audit(data,page_number,*,trusted_fixture=False):
     out["observation"]=json.loads(serialize(obs))
     out["native_codepoints"]=[r.codepoint for r in obs.trace_refs]
     out["native_correspondence"]="NOT_EVALUATED"
+    expected=([cp for row in out["rows"] for cp in row["unicode_codepoints"]]
+              if out["status"]=="MAPPED" else None)
+    channels={"rawdict":codepoints(json.loads(obs.rawdict_json),True),
+              "strict_rawdict":codepoints(json.loads(obs.strict_rawdict_json),True),
+              "texttrace":out["native_codepoints"]}
+    out["channel_sequence_comparison"]={name:{"observed":values,
+        "status":"NOT_EVALUATED" if expected is None else "PASS" if values==expected else "FAIL"}
+        for name,values in channels.items()}
     return out
 
 
