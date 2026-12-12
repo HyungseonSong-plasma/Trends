@@ -10,3 +10,9 @@ The immutable plan defines 256 distinct stratified random configurations over th
 `python -B -m verification.algorithm_search.exhaustive local_corpus --workers 2 --output /tmp/exhaustive-search.json`
 
 The frozen U registry enumerates 3,456 graph and 432 density configurations. Each family has independent active parameters. Discovery and zero-loss additive Pareto fronts are selected separately using train TP/FP, with pair evaluations and canonical ID as tie-breakers. Pair counts do not represent all algorithm cost. All six T representatives replay exactly. The density method is a custom DBSCAN variant using normalized dissimilarities, conservative ambiguous-border abstention and source-context checks, not a third-party library. The exposed check papers are not a fresh holdout. Do not promote any candidate automatically.
+
+## Layout clustering (V)
+
+`python -B -m verification.algorithm_search.exhaustive local_corpus --revision V --workers 2 --output /tmp/layout-search.json`
+
+V adds 432 deterministic agglomerative configurations (single, complete and size-weighted average linkage) and 324 recursive line-projection XY-cut configurations. All 4,644 combinations use the same prepared source features and train/check split; T and U representative results replay. Distances are line-height-normalized dissimilarities, not necessarily mathematical metrics. XY-cut partitions eligible body lines rather than page pixels. Both share conservative label attachment and context/glyph constraints. The work counter differs by algorithm and is not a cross-family CPU measure. No scientific/holdout acceptance or runtime promotion.
