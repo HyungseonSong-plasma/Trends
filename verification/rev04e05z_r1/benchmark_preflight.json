@@ -1,0 +1,42 @@
+{
+  "status": "METADATA_VERIFIED_DOWNLOAD_PENDING",
+  "sources": [
+    {
+      "name": "Marmot Math",
+      "url": "https://wict.pku.edu.cn/fqlm/szwdclyjs/sjzy/1201844icst1302750.htm",
+      "pages": 400,
+      "isolated": 1575,
+      "embedded": 7907,
+      "availability": "Official page describes native PDFs and object-level labels; math archive link not exposed in retrieved page; not downloaded.",
+      "license": "Research-only permission; commercial use requires permission."
+    },
+    {
+      "name": "TFD-ICDAR2019 v2",
+      "url": "https://github.com/MaliParag/TFD-ICDAR2019",
+      "pages": 805,
+      "documents": 46,
+      "train_pages": 569,
+      "test_pages": 236,
+      "availability": "Native PDF URLs plus character and region CSVs, seven relation labels, image dimensions in v2; not downloaded.",
+      "license": "GTDB creator permission for this derivative; confirm intended use with rights holder, no redistribution assumption.",
+      "coordinate_risk": "600 dpi image-coordinate annotations; verify PDF version, page geometry, scale and translation."
+    },
+    {
+      "name": "IBEM 2021",
+      "url": "https://zenodo.org/records/4757865",
+      "pages": 8272,
+      "isolated": 29593,
+      "embedded": 136635,
+      "availability": "2.7 GB archive listed with MD5 b87043aa01cf9021d7a57b6b7b7e5bf4; not downloaded.",
+      "license": "CC BY 4.0 for dataset record; verify native PDF availability and source rights."
+    },
+    {
+      "name": "FormulaNet",
+      "url": "https://github.com/felix-schmitt/FormulaNet",
+      "pages": 46672,
+      "availability": "Source arXiv list and annotations via Dropbox; requires reconstruction workflow; not downloaded.",
+      "license": "CC BY 4.0 for dataset work; original paper rights separate."
+    }
+  ],
+  "decision": "Prefer TFD-ICDAR2019 v2 for an acquisition pilot if rights and native source mapping can be verified; Marmot remains preferred object-level dataset if obtainable. Freeze document IDs and source hashes before any evaluation. No claims of downloaded data or new benchmark performance."
+}

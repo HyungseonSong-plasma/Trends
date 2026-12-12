@@ -20,6 +20,9 @@ def failed(f,c):
 def minimal(sets):
     sets=set(map(frozenset,sets))
     return [sorted(s) for s in sorted(sets,key=lambda x:(len(x),sorted(x))) if not any(t<s for t in sets)]
+def stroke_intersects(box,path_box):
+    # Closed intersection retains zero-height/zero-width vector line paths.
+    return max(box[0],path_box[0])<=min(box[2],path_box[2]) and max(box[1],path_box[1])<=min(box[3],path_box[3])
 def geometry(page,ref,detail,strokes):
     b=ref['bbox'];w,h=page.width,page.height
     box=tuple(v*s/1000 for v,s in zip(b,(w,h,w,h)))
@@ -42,7 +45,7 @@ def geometry(page,ref,detail,strokes):
             'outside_nonspace':sum(g.role!='space' and not within(g.bbox) for g in l.features),
             'label':l.label,'words':l.words,'strict':l.strict,'extended':l.extended,'blocked':l.blocked} for l in touched],
         'font_sizes':[{'font':k[0],'size':k[1],'glyphs':n} for k,n in sorted(fonts.items())],
-        'vector_paths_intersecting':sum(max(box[0],x[0])<min(box[2],x[2]) and max(box[1],x[1])<min(box[3],x[3]) for x in strokes),
+        'vector_paths_intersecting':sum(stroke_intersects(box,x) for x in strokes),
         'inside_glyph_refs':sorted(inside),'diagnostic_only':True}
 def run(root):
     start=time.perf_counter();plan=load(PLAN);old=load(G1/'result.json');config=old['config']
