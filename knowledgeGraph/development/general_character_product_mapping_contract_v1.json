@@ -1,0 +1,8 @@
+{
+  "revision": "REV-04G-G02-06E1",
+  "baseline": "8e53b5a41247b4239d2de510607467e222bc76e0",
+  "scope": "Opt-in product fixed-width declared Unicode mapping over extended normalized operand inventory. Reuse qualified 05A CMap grammar and 06D2 stream walker, no pypdf runtime dependency. Type1 and TrueType WinAnsi subset, Type0 Identity-H/V with CIDFontType0/2 and explicit ToUnicode, bounded full-domain fixed-width CMaps only. No glyph fallback, no inferred original lexical offset.",
+  "contract": "Same bounded worker reads original bytes, extracts normalized operands and resolves referenced indirect generation-zero font objects, retains explicit ToUnicode bytes/hash and declared mappings. Every accepted operand byte partition exact or whole operand retained with UNSUPPORTED; absent individual entry UNKNOWN, invalid CMap UNSUPPORTED, no partial accepted map for malformed operands. MAPPED means declared Unicode, not independently proven rendered glyph. Preserve full normalized source record; no trace linkage yet.",
+  "tests": "Reuse prior simple and composite authored fixtures, compare explicit expected codes and codepoints, nested font shadowing, missing/invalid mapping, incomplete code, source operand rejection and replay/tamper. Replay previous 56 G02 tests, G01 and existing 372 regression tests. Keep existing APIs intact.",
+  "remaining": "Variable-width encoding CMaps, Differences and broader font support, original lexical identities, source/trace correspondence, approved cross-platform gate, real-paper coverage and final closure. Linux only in this revision. No Main merge."
+}
