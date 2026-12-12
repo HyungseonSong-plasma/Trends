@@ -1,0 +1,58 @@
+{
+  "revision": "REV-04G-G02-06D2",
+  "head_sha": "d32152bb4bc563ddccf1dbeafc43655110ed1327",
+  "run_id": 48988373081,
+  "audit_job": 150677006166,
+  "regression_job": 150677005889,
+  "product_stream_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 50,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:56:48.2598233Z Ran 5 tests in 0.030s",
+      "2026-12-12T14:56:48.2598431Z OK",
+      "2026-12-12T14:56:49.1918212Z Ran 6 tests in 0.012s",
+      "2026-12-12T14:56:49.1918424Z OK",
+      "2026-12-12T14:56:49.4715745Z Ran 7 tests in 0.056s",
+      "2026-12-12T14:56:49.4715904Z OK",
+      "2026-12-12T14:56:49.7442271Z Ran 6 tests in 0.031s",
+      "2026-12-12T14:56:49.7442464Z OK",
+      "2026-12-12T14:56:49.9702406Z Ran 5 tests in 0.007s",
+      "2026-12-12T14:56:49.9702618Z OK",
+      "2026-12-12T14:56:50.2228233Z Ran 4 tests in 0.067s",
+      "2026-12-12T14:56:50.2228450Z OK",
+      "2026-12-12T14:56:50.4555669Z Ran 6 tests in 0.019s",
+      "2026-12-12T14:56:50.4555869Z OK",
+      "2026-12-12T14:56:50.7011470Z Ran 6 tests in 0.013s",
+      "2026-12-12T14:56:50.7011698Z OK",
+      "2026-12-12T14:56:53.5854744Z Ran 5 tests in 2.584s",
+      "2026-12-12T14:56:53.5854933Z OK",
+      "2026-12-12T14:56:54.2154370Z test_array_and_repeated_stream (verification.general_processing.test_product_character_streams.ProductStreamTests.test_array_and_repeated_stream) ... ok",
+      "2026-12-12T14:56:54.3300837Z test_graphics_and_image (verification.general_processing.test_product_character_streams.ProductStreamTests.test_graphics_and_image) ... ok",
+      "2026-12-12T14:56:54.4445303Z test_graphics_state_and_form_resource_fallback (verification.general_processing.test_product_character_streams.ProductStreamTests.test_graphics_state_and_form_resource_fallback) ... ok",
+      "2026-12-12T14:56:54.5961539Z test_large_source_and_existing_run (verification.general_processing.test_product_character_streams.ProductStreamTests.test_large_source_and_existing_run) ... ok",
+      "2026-12-12T14:56:54.8254755Z test_nested_reused_form_shadowed_font (verification.general_processing.test_product_character_streams.ProductStreamTests.test_nested_reused_form_shadowed_font) ... ok",
+      "2026-12-12T14:56:55.1689832Z test_reject_no_partial_rows (verification.general_processing.test_product_character_streams.ProductStreamTests.test_reject_no_partial_rows) ... ok",
+      "2026-12-12T14:56:55.1690550Z Ran 6 tests in 1.347s",
+      "2026-12-12T14:56:55.1690684Z OK"
+    ],
+    [
+      "2026-12-12T14:56:49.5210143Z Ran 13 tests in 0.082s",
+      "2026-12-12T14:56:49.5210393Z OK",
+      "2026-12-12T14:56:49.6964801Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:56:52.6447958Z Ran 372 tests in 2.521s",
+      "2026-12-12T14:56:52.6448234Z OK"
+    ]
+  ],
+  "scope": "Linux normalized operands, ordered arrays and nested Forms, bounded graphics and image invocations",
+  "general_acceptance": "BLOCKED",
+  "main_changed": false
+}
