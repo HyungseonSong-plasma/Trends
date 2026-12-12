@@ -1,0 +1,24 @@
+{
+  "revision": "REV-04G-G02-01",
+  "baseline": "2f817221239694160b81dd79806e12bac2f270a9",
+  "scope": "G02 only; audit character occurrence and Unicode fidelity on independently authored Type1 PDF streams. Reuse G01, R1B, previous WinAnsi/ToUnicode evidence. No product change or new semantic heuristics.",
+  "separation": {
+    "source_code": "Authored text-show string bytes and code occurrence count are oracle only, not extracted by rawdict. General source content parser not yet implemented.",
+    "native_records": "Exact rawdict and texttrace observations; trace contains Unicode and engine glyph ID, NOT original PDF character code. Keep both separate, never replace rawdict records.",
+    "unicode": "Exact expected Unicode sequences or per-origin codepoint multiset; no normalization, no invented whitespace, no inferred reading order.",
+    "unmapped": "Use separate rawdict flags with unknown CID/GID fallback disabled; U+FFFD is unresolved-or-literal, not proof of unmapped source. Preserve native value and original PDF bytes; do not label all unknown mappings resolved."
+  },
+  "fixtures": [
+    "Tj, TJ, quote and double-quote text-show operators with authored origins and source bytes",
+    "Repeated same-position text (multiplicity), explicit spaces, separate text objects",
+    "Vertical/rotated text, invisible text rendering mode 3, crop-external text (trace observation vs visible extraction)",
+    "WinAnsi and explicit ToUnicode mapping prior replay, including multi-codepoint mappings",
+    "Simple font encoding Differences with unrecognized glyph name: distinguish observed substitution from validated mapping; diagnostic only"
+  ],
+  "gates": "Per named fixture, compare authored exact known codepoint occurrence multisets, rawdict snapshot partition, texttrace glyph occurrence evidence, exact source-byte identity, stable replay. Explicitly distinguish native observations from authored code occurrence truth. Missing expected occurrence in a channel is FAIL for that channel, not hidden by union. Diagnostic unknown code mappings do not receive a PASS for Unicode accuracy. G01 frozen-file replay plus 13 baseline tests and 372 product tests mandatory.",
+  "limits": [
+    "CID/Type0, Type3, embedded fonts, complex CMap, ActualText, forms, clipping and arbitrary writing modes not closed. Full source code extraction and correlation to native observations not proved. No general G02 closure until explicitly resolved or excluded by contract.",
+    "No independent human review; G03–G12 remain pending."
+  ],
+  "decision": "First measure gaps on authored syntax. Preserve failure evidence and only then implement missing functionality rather than duplicate extractors."
+}

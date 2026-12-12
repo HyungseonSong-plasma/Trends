@@ -1,0 +1,9 @@
+{
+  "revision": "REV-04G-G02-06D2",
+  "baseline": "b846abeaf12988ea6b0376b354c3eee80687736b",
+  "scope": "Add versioned opt-in product API for ordered content stream arrays, reused nested Form XObjects, local/inherited font resource references, basic graphics operators and image Do. Preserve previous single-stream API and its tests. Linux pinned PyMuPDF only, isolated worker. Increase new API source cap to existing 100 MiB source store limit; decoded/normalized aggregate and worker bounds explicit.",
+  "identity": "Page, top-level slot, indirect stream xref/generation, Form invocation path with normalized operator ordinal, font object xref/generation, normalized operand index and exact string bytes. Original lexical ordinal and decoded Unicode remain NOT_EVALUATED. Source/normalized hashes and visits separate.",
+  "verification": "Use resource-aware native processor for each stream; compare flattened normalized operations to whole page processing, fail closed on divergence. Native raw processor without resource dictionary is not an independent comparator for Do (observed in local PyMuPDF 1.26.7 experiment). Per-form processing with local resources, inherited fallback and recursion checks. Reject unsupported operators including ExtGState and inline images, malformed state, direct/unresolved resource objects, cycles and budgets; no accepted partial rows.",
+  "fixtures": "Prior array and repeated Form fixtures, font shadowing, state spanning streams, q/Q, basic vector path and image invocation, >2 MiB source with small selected stream; explicit rejection for unsupported and recursion. Existing 50 G02 tests, G01, 13 baseline and 372 product tests replay. No Main merge.",
+  "limits": "Product Unicode mapping and original source-to-observation links are still not integrated. No arbitrary PDF support, external security signoff, Windows/macOS, or universal G02 closure. Resource limits are provisional engineering decisions, not PDF limits."
+}

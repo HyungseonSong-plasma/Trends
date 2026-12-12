@@ -1,0 +1,16 @@
+{
+  "revision": "REV-04G-G02-06A",
+  "baseline": "36544dbf8e7c0c8a3402b6e73be0b4f87e890c41",
+  "decision": "G02 cannot close: prior audit-only source-code parser pypdf 5.9.0 not approved for untrusted input, existing product rawdict loses overprint and default mapping can mislead. First integrate native observations as read-only product API, not change legacy extraction, storage, or G01.",
+  "allowed_product_additions": [
+    "reader/character_observation.py",
+    "core/character_observation_service.py"
+  ],
+  "contract": "Use pinned PyMuPDF only, existing PDFReader._check/_detail, original immutable bytes verified by run source SHA/size and exact reader identity. Expose rawdict, strict rawdict and texttrace independently, complete trace references, explicit mapping status and schema version. No silent deduplication, no source-code count or glyph identity claim. Source size cap, one-page read, no persisted extra snapshot or automatic ingestion mutation. Existing raw runs remain unchanged.",
+  "verification": "Compare product envelope fields and trace refs to previously passed independent audit envelope on authored fixtures, actual installed package import, existing ingestion/source repository roundtrip, reject invalid page, incorrect run identity, corrupt stored source, tampered observation. Replay G01 exact blob pins and previous 29 G02 tests; prior rawdict failure must remain visible; product regression tests existing + new.",
+  "blockers": [
+    "Secure source-code parser and source-to-paint correspondence not product integrated; variable width CMaps, arbitrary graphics and compound fonts unresolved.",
+    "G09 storage persistence deferred; no claim that native observations already persist in SQLite.",
+    "No Main merge or universal G02 closure."
+  ]
+}

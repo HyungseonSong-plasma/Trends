@@ -1,0 +1,38 @@
+{
+  "revision": "REV-04G-G02-02",
+  "head_sha": "a1c9478c09647e094ee4b4a220955e1d1841476d",
+  "run_id": 48982407488,
+  "audit_job": 150658087870,
+  "regression_job": 150658087557,
+  "observation_tests": {
+    "status": "PASS",
+    "tests": 5
+  },
+  "prior_failed_baseline_replayed": true,
+  "g01_replay": "PASS",
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T13:55:45.9089584Z test_authored_cases (verification.general_processing.test_character_observation.ObservationTests.test_authored_cases) ... ok",
+      "2026-12-12T13:55:45.9101296Z test_fill_stroke_not_source_occurrence_claim (verification.general_processing.test_character_observation.ObservationTests.test_fill_stroke_not_source_occurrence_claim) ... ok",
+      "2026-12-12T13:55:45.9113341Z test_literal_replacement_character_is_not_certified_unmapped (verification.general_processing.test_character_observation.ObservationTests.test_literal_replacement_character_is_not_certified_unmapped) ... ok",
+      "2026-12-12T13:55:45.9125386Z test_overprint_preserved_without_merging_channels (verification.general_processing.test_character_observation.ObservationTests.test_overprint_preserved_without_merging_channels) ... ok",
+      "2026-12-12T13:55:45.9224898Z test_page_identity_and_tamper (verification.general_processing.test_character_observation.ObservationTests.test_page_identity_and_tamper) ... ok",
+      "2026-12-12T13:55:45.9463289Z Ran 5 tests in 0.043s",
+      "2026-12-12T13:55:45.9463536Z OK"
+    ],
+    [
+      "2026-12-12T13:55:46.3770033Z Ran 13 tests in 0.125s",
+      "2026-12-12T13:55:46.3770310Z OK",
+      "2026-12-12T13:55:46.5273982Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T13:55:49.9227094Z Ran 372 tests in 2.942s",
+      "2026-12-12T13:55:49.9227287Z OK"
+    ]
+  ],
+  "source_code_recovery": "NOT_EVALUATED",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

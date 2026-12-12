@@ -1,0 +1,57 @@
+{
+  "revision": "REV-04G-G02-06C",
+  "head_sha": "fe4630fc75959a9c94e50798e73ef6bf23f4cc37",
+  "run_id": 48986870829,
+  "audit_job": 150672254683,
+  "regression_job": 150672254514,
+  "transport_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 39,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:41:38.5753831Z Ran 5 tests in 0.052s",
+      "2026-12-12T14:41:38.5754171Z OK",
+      "2026-12-12T14:41:40.1127097Z Ran 6 tests in 0.020s",
+      "2026-12-12T14:41:40.1127355Z OK",
+      "2026-12-12T14:41:40.4455556Z Ran 7 tests in 0.067s",
+      "2026-12-12T14:41:40.4455900Z OK",
+      "2026-12-12T14:41:40.7545689Z Ran 6 tests in 0.039s",
+      "2026-12-12T14:41:40.7546019Z OK",
+      "2026-12-12T14:41:41.0362584Z Ran 5 tests in 0.012s",
+      "2026-12-12T14:41:41.0362925Z OK",
+      "2026-12-12T14:41:41.3939686Z Ran 4 tests in 0.098s",
+      "2026-12-12T14:41:41.3939974Z OK",
+      "2026-12-12T14:41:41.6644718Z NATIVE_CALLBACK_DISQUALIFIED: length 3, returned string length 1",
+      "2026-12-12T14:41:41.6653102Z NATIVE_RECOVERY_REJECTED: partial normalized output despite parser errors",
+      "2026-12-12T14:41:41.6731244Z Ran 6 tests in 0.026s",
+      "2026-12-12T14:41:41.6731577Z OK",
+      "2026-12-12T14:41:41.9439235Z test_exact_binary_operands (verification.general_processing.test_native_character_transport.NativeTransportTests.test_exact_binary_operands) ... ok",
+      "2026-12-12T14:41:41.9442560Z NATIVE_OBJECT_ACCESSOR_DISQUALIFIED: length 5, returned string length 1",
+      "2026-12-12T14:41:41.9444294Z test_object_accessor_is_not_binary_safe (verification.general_processing.test_native_character_transport.NativeTransportTests.test_object_accessor_is_not_binary_safe) ... ok",
+      "2026-12-12T14:41:41.9539837Z test_prior_source_oracles (verification.general_processing.test_native_character_transport.NativeTransportTests.test_prior_source_oracles) ... ok",
+      "2026-12-12T14:41:41.9568281Z test_reject_partial_recovery_and_unsupported_structures (verification.general_processing.test_native_character_transport.NativeTransportTests.test_reject_partial_recovery_and_unsupported_structures) ... ok",
+      "2026-12-12T14:41:41.9573004Z test_strict_normalized_decoder (verification.general_processing.test_native_character_transport.NativeTransportTests.test_strict_normalized_decoder) ... ok",
+      "2026-12-12T14:41:41.9599752Z test_tamper_and_trust (verification.general_processing.test_native_character_transport.NativeTransportTests.test_tamper_and_trust) ... ok",
+      "2026-12-12T14:41:41.9602177Z Ran 6 tests in 0.020s",
+      "2026-12-12T14:41:41.9602532Z OK"
+    ],
+    [
+      "2026-12-12T14:41:35.5757111Z Ran 13 tests in 0.737s",
+      "2026-12-12T14:41:35.5757383Z OK",
+      "2026-12-12T14:41:35.7799252Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:41:38.6924895Z Ran 372 tests in 2.552s",
+      "2026-12-12T14:41:38.6925168Z OK"
+    ]
+  ],
+  "scope": "Trusted single-stream normalized transport only; original lexical identity not evaluated",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

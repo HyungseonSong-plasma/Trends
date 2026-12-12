@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04G-G02-05B",
+  "baseline": "7aaaa7b7f5b5f08b4ba0db0ce905a4786d53211d",
+  "scope": "Trusted authored fixtures only: page Content Stream arrays, nested/reused Form XObjects, resource scoping and source occurrence identity. Reuse existing pypdf audit parser, string_bytes, declared font_mapping; no production integration.",
+  "contract": "Traverse page streams in array order; preserve text/font/render state across streams when operators are complete within each stream. Each source code identity includes page, content-array slot, stream xref/generation, nested invocation path (caller operator index, form name, referenced object), local operator and operand/byte offset. Repeated Form invocation creates distinct occurrences even when bytes and xrefs equal. Honor Form resource dictionary or caller fallback when absent, local font references and q/Q state, restore caller state after Form. Preserve source code and declared Unicode separately; unknown code stays UNKNOWN. No partial PASS on unsupported traversal.",
+  "limits": "Only explicitly supported complete text operators plus q/Q, cm and Form Do; no inline images, arbitrary graphics, split operands across streams, unsupported encodings, marked content, Type3 or vertical fonts. Bounded depth/invocations/bytes; cycles rejected. No exact source-to-paint correspondence for this extension. Historical vulnerable pypdf trusted fixtures only.",
+  "fixtures": [
+    "Array of streams with BT and font state spanning boundary, repeated stream references",
+    "Nested shared Forms called twice with local font name shadowing; verify invocation paths and mapped codepoints",
+    "Form without Resources inherits caller; font state restored after Form; q/Q restore",
+    "Recursive form cycle, unknown form, unbalanced graphics state, unsupported operators; no partial accepted output"
+  ],
+  "acceptance": "All independent authored code sequences, stream and invocation identities, declared Unicode and state witnesses match; negative controls abstain. Replay all previous G01/G02 gates and product regression. General G02 stays OPEN."
+}

@@ -1,0 +1,30 @@
+{
+  "revision": "REV-04G-GENERAL-01",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "044a773dac5d21baade73af4dd279c0eaee1faa2",
+  "run_id": 48978874062,
+  "job_id": 150646650874,
+  "conclusion": "failure",
+  "scoped_fixture_tests": {
+    "status": "PASS",
+    "tests": 13,
+    "new_tests": 7,
+    "inventory_tests": 6
+  },
+  "product_regression": {
+    "status": "FAIL",
+    "tests_reported": 362,
+    "errors": 2,
+    "reason": "Historical regression fixture missing from CI workspace; StopIteration in test_document.Rev05Integration.test_real_paper_coverage_and_roundtrip and test_modules import."
+  },
+  "remediation": {
+    "commit": "b4734fabab6b9ac539ad84de3e5a3472246964fe",
+    "fixture": "2612.01003v1.pdf",
+    "sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+    "source": "Existing main .github/workflows/rev04d-verification.yml",
+    "test_changes": false
+  },
+  "general_acceptance": "BLOCKED",
+  "product_changed": false,
+  "independent_human_review": "NOT_EVALUATED"
+}

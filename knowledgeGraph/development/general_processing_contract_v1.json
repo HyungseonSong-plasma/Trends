@@ -1,0 +1,148 @@
+{
+  "revision": "REV-04G-GENERAL-01",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "objective": "100% preservation and deterministic correctness within explicitly specified supported inputs, never assume all PDFs are covered. General before specialized; no new equation heuristics or adoption of R1C duplicate rules.",
+  "acceptance": {
+    "status_values": [
+      "PASS",
+      "FAIL",
+      "UNKNOWN",
+      "NOT_EVALUATED",
+      "NOT_APPLICABLE"
+    ],
+    "gates": "Per contract and per scope, denominator > 0, exact expected identities/fields and no silent drops. Any mismatch fails that scope. Numeric coordinates exact on integer fixtures, documented absolute tolerance 1e-5 pt for floating engine outputs; no global average or inferred semantic accuracy.",
+    "reference": "Separate independently authored PDF syntax ground truth, source engine snapshot fidelity, storage replay, and independent engine comparison. Engine self-consistency is not PDF completeness.",
+    "final_release": "All agreed required general scopes PASS; unresolved gaps explicitly block general acceptance. No special-case equation labels or semantic grouping."
+  },
+  "inventory": [
+    {
+      "id": "G01",
+      "name": "Pages",
+      "reuse": [
+        "reader/pdf_reader.py",
+        "core/contracts.py"
+      ],
+      "prior": "Reader and geometry tests; authored multi-page count audit needed",
+      "first_scope": "Unlocked nonempty PDFs within configured page cap; blank pages and rotations"
+    },
+    {
+      "id": "G02",
+      "name": "Native character records",
+      "reuse": [
+        "reader/pdf_reader.py",
+        "verification/native_primitives/inventory.py",
+        "verification/text_candidate.py"
+      ],
+      "prior": "69/69 G1 inventory replay, 238257 raw character records (engine records, not PDF glyph truth)",
+      "first_scope": "Authored base-14 ASCII and exact origin; complete snapshot partition including excluded records; Unicode/CMap, clipping, hidden text, ligatures, arbitrary encodings NOT_EVALUATED"
+    },
+    {
+      "id": "G03",
+      "name": "Images",
+      "reuse": [
+        "reader/pdf_reader.py",
+        "verification/graphics_candidate.py"
+      ],
+      "prior": "Existing PDFium trusted-fixture nested geometry tests; production RawBlock retains occurrence bbox/size/transform but not pixels",
+      "first_scope": "Known repeated image occurrence geometry; payload and masks, inline images, nested forms, clipping are separate unresolved scope"
+    },
+    {
+      "id": "G04",
+      "name": "Vectors",
+      "reuse": [
+        "verification/native_primitives/inventory.py",
+        "verification/graphics_candidate.py"
+      ],
+      "prior": "12393 source-engine drawing paths retained in 69 G1 pages, no product persistence proof",
+      "first_scope": "Authored straight stroke and engine record preservation; arbitrary path operators/clipping/shading/form coverage unresolved"
+    },
+    {
+      "id": "G05",
+      "name": "Coordinates",
+      "reuse": [
+        "reader/geometry.py",
+        "verification/physical_coordinates.py",
+        "tests/test_geometry.py",
+        "tests/test_coordinate_compatibility.py"
+      ],
+      "prior": "Rotation/crop tests; other frames not equivalent",
+      "first_scope": "Crop origin, rotations 0/90/180/270, integer roundtrip; UserUnit/general affine additional audit"
+    },
+    {
+      "id": "G06",
+      "name": "Font evidence",
+      "reuse": [
+        "verification/native_primitives/inventory.py"
+      ],
+      "prior": "Exact span field replay, not embedded font program extraction",
+      "first_scope": "Authored base-14 name and size; font descriptors/program/CMap coverage unresolved"
+    },
+    {
+      "id": "G07",
+      "name": "Source IDs",
+      "reuse": [
+        "storage/source_storage.py",
+        "document/evidence.py",
+        "verification/native_primitives/inventory.py"
+      ],
+      "prior": "Content address and snapshot-local references; cross-document source identity not implied",
+      "first_scope": "SHA256 source bytes; page numbers; unique span/glyph/path ordinals"
+    },
+    {
+      "id": "G08",
+      "name": "Geometry calculations",
+      "reuse": [
+        "document/native_geometry.py",
+        "reader/geometry.py"
+      ],
+      "prior": "Existing functions; do not confuse relation facts with script/fraction hypotheses",
+      "first_scope": "Exact rectangle operations and coordinate transformations on authored integer cases"
+    },
+    {
+      "id": "G09",
+      "name": "Serialization",
+      "reuse": [
+        "storage/document_repository.py",
+        "document/evidence.py"
+      ],
+      "prior": "Existing raw page database; full primitive snapshot persistence not proved",
+      "first_scope": "Raw Page SQLite roundtrip; canonical encoded native snapshot repeat; image payload/vector persistence unresolved"
+    },
+    {
+      "id": "G10",
+      "name": "Integrity",
+      "reuse": [
+        "storage/source_storage.py",
+        "storage/document_repository.py",
+        "verification/native_primitives/inventory.py"
+      ],
+      "first_scope": "Source mutation rejection, missing page transaction rollback, native record tamper checks"
+    },
+    {
+      "id": "G11",
+      "name": "Reproducibility",
+      "reuse": [
+        "reader/pdf_reader.py",
+        "verification/native_primitives/runner.py"
+      ],
+      "prior": "69/69 G1 replay",
+      "first_scope": "Same bytes and pinned engine, repeat content excluding run UUID/time"
+    },
+    {
+      "id": "G12",
+      "name": "Exception management",
+      "reuse": [
+        "core/ingestion_service.py",
+        "reader/pdf_reader.py",
+        "verification/native_primitives/inventory.py"
+      ],
+      "first_scope": "Page cap, malformed file, blank page, rejected run and inventory exclusions; general unsupported-feature inventory unresolved"
+    }
+  ],
+  "phase01": "Only baseline validation harness; independently author simple PDF bytes using stdlib, known content streams and image resource. Reuse product reader, inventory, storage and geometry without modifications. Execute prior tests plus new audit. Report each G status with scope; next fix observed deficits, not repeat existing detectors. Existing trusted-fixture PDFium/pypdf candidate is not production approved; no untrusted files given to it.",
+  "exclusions": [
+    "Scans/OCR semantics, equations, layout/reading order, tables, graph digitization, scientific interpretation",
+    "Unsupported PDF features must remain explicit; source PDF retained even when unsupported",
+    "No main merge, no holdout, no independent human signoff claimed"
+  ]
+}

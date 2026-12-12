@@ -1,0 +1,60 @@
+{
+  "revision": "REV-04G-G02-06E1",
+  "head_sha": "952725adec8224bb78796173ea3e690f925bbc25",
+  "run_id": 48989164566,
+  "audit_job": 150679462710,
+  "regression_job": 150679462449,
+  "product_mapping_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 56,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T15:05:12.9358766Z Ran 5 tests in 0.042s",
+      "2026-12-12T15:05:12.9359129Z OK",
+      "2026-12-12T15:05:13.8188150Z Ran 6 tests in 0.015s",
+      "2026-12-12T15:05:13.8188423Z OK",
+      "2026-12-12T15:05:14.0930108Z Ran 7 tests in 0.054s",
+      "2026-12-12T15:05:14.0930852Z OK",
+      "2026-12-12T15:05:14.3473228Z Ran 6 tests in 0.033s",
+      "2026-12-12T15:05:14.3485646Z OK",
+      "2026-12-12T15:05:14.5767860Z Ran 5 tests in 0.009s",
+      "2026-12-12T15:05:14.5768124Z OK",
+      "2026-12-12T15:05:14.8667445Z Ran 4 tests in 0.066s",
+      "2026-12-12T15:05:14.8667720Z OK",
+      "2026-12-12T15:05:15.1063458Z Ran 6 tests in 0.020s",
+      "2026-12-12T15:05:15.1063716Z OK",
+      "2026-12-12T15:05:15.3469694Z Ran 6 tests in 0.016s",
+      "2026-12-12T15:05:15.3469895Z OK",
+      "2026-12-12T15:05:18.0736086Z Ran 5 tests in 2.430s",
+      "2026-12-12T15:05:18.0745583Z OK",
+      "2026-12-12T15:05:19.6985084Z Ran 6 tests in 1.374s",
+      "2026-12-12T15:05:19.6985342Z OK",
+      "2026-12-12T15:05:20.1059040Z test_composite_ranges_and_exact_partition (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_composite_ranges_and_exact_partition) ... ok",
+      "2026-12-12T15:05:20.4681322Z test_existing_run_and_tamper (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_existing_run_and_tamper) ... ok",
+      "2026-12-12T15:05:20.7471467Z test_incomplete_and_transport_rejection (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_incomplete_and_transport_rejection) ... ok",
+      "2026-12-12T15:05:20.9760552Z test_missing_and_invalid_mapping (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_missing_and_invalid_mapping) ... ok",
+      "2026-12-12T15:05:21.1407184Z test_nested_font_shadowing (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_nested_font_shadowing) ... ok",
+      "2026-12-12T15:05:21.7993200Z test_simple_fonts (verification.general_processing.test_product_character_mapping.ProductMappingTests.test_simple_fonts) ... ok",
+      "2026-12-12T15:05:21.7994200Z Ran 6 tests in 1.859s",
+      "2026-12-12T15:05:21.7994398Z OK"
+    ],
+    [
+      "2026-12-12T15:05:18.2245036Z Ran 13 tests in 0.072s",
+      "2026-12-12T15:05:18.2248622Z OK",
+      "2026-12-12T15:05:18.3249605Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T15:05:20.9201407Z Ran 372 tests in 2.124s",
+      "2026-12-12T15:05:20.9201746Z OK"
+    ]
+  ],
+  "scope": "Linux fixed-width declared Unicode mapping, authored Type1 and Type0 Identity-H controls; other implemented subtypes not independently tested",
+  "general_acceptance": "BLOCKED",
+  "main_changed": false
+}

@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04G-G02-06D",
+  "baseline": "a66f63169c32b0ea0918732ed142e493feee0e7f",
+  "scope": "Product opt-in read-only normalized text-show operand API for bounded single indirect generation-zero content stream, text operators only, pinned MuPDF 1.26.7 on Linux. Reuse verified 06C decoder; do not split variable-width codes, infer Unicode or claim original lexical position.",
+  "decision": "Isolate low-level native parsing in subprocess, Linux resource limits and timeout; reject unsupported platform or worker failure, no accepted partial rows. Historical pypdf excluded from installed API. This is risk reduction, not security certification or approval of arbitrary PDF.",
+  "product_changes": [
+    "reader/native_character_transport.py (promote audit candidate with bounded child process)",
+    "core/character_observation_service.py (reuse same run/source check for new opt-in read_source_operands method)"
+  ],
+  "gates": [
+    "Exact authored normalized string bytes and reference equality with frozen 06C on positive fixtures",
+    "Unsupported stream arrays, forms, malformed stream and native parser failure produce explicit empty accepted records",
+    "Source hash/page/engine/schema anchored to successful run; unchanged legacy read_page and SQLite snapshot",
+    "Linux subprocess time/memory/output limits; worker errors/timeouts reject, no pypdf product dependency",
+    "Frozen G01 file pins unchanged, replay 45 prior G02 tests, 13 baseline, 372 product regressions"
+  ],
+  "remaining": "Full original source-code inventory, compound stream/Form support in product, font decoding and source/trace linkage in product remain unimplemented; separate integration evaluation required. No G02 closure or Main merge."
+}

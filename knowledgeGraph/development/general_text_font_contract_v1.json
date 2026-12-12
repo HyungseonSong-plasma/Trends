@@ -1,0 +1,45 @@
+{
+  "revision": "REV-04G-02",
+  "baseline": "fca9fce981b562780f68f9ccd48913fa3208649f",
+  "scope": "General G02/G06 source-faithful text and font-resource evidence; no equation or layout heuristics. Authored simple Type1 Base14 fonts only initially; existing native inventory and trusted PDFium candidate reused as prior evidence.",
+  "fixtures": [
+    {
+      "id": "WINANSI",
+      "source_hex": "4180E9",
+      "expected_codepoints": [
+        "0041",
+        "20AC",
+        "00E9"
+      ]
+    },
+    {
+      "id": "TOUNICODE",
+      "source_hex": "41424344",
+      "expected_codepoints": [
+        "03B1",
+        "0066",
+        "0069",
+        "1D6FC",
+        "0065",
+        "0301"
+      ],
+      "mappings": {
+        "41": "03B1",
+        "42": "00660069",
+        "43": "D835DEFC",
+        "44": "00650301"
+      }
+    }
+  ],
+  "protocol": [
+    "Write exact PDF bytes with stdlib, not extraction engine. Use exact authored expected Unicode sequence; distinguish codepoint count from painted glyph count, do not normalize ligatures, combining characters or supplementary codepoints.",
+    "Use existing PDFReader._detail and R1B inventory for snapshot roundtrip; compare actual flattened character sequence against authored oracle; preserve codepoint discrepancy without discarding record. Font names/sizes and source resource identity separately checked.",
+    "Add audit-only font resource observation using PyMuPDF get_fonts(full=True), xref_get_key, xref_object and raw/decoded ToUnicode stream bytes. Page-local occurrence IDs; preserve xref and explicit absence versus unsupported/nonstream. No claim xref_object is original lexical PDF bytes. Exact source file hash anchors original. No inferred CMap, no font substitution, no automatic repair.",
+    "For fixture, confirm resource reference, font encoding and exact authored CMap bytes, serialization and second read. Record pass/fail separately for each case, fail scoped accuracy gate if any mismatch. No skipping baseline tests; replay product regression with pinned historical PDF independently even if new audit fails."
+  ],
+  "limitations": [
+    "CID/Type0, Type3, embedded font program/descriptor, missing ToUnicode and arbitrary CMap encodings, invisible/clipped text, OCR and full glyph geometry not yet evaluated. Simple ToUnicode mapped to multiple Unicode codepoints is not multiple physical glyphs.",
+    "Engine-exposed font list is not proof of exhaustive PDF resource traversal. Audit-only module; no production adoption or Main change."
+  ],
+  "acceptance": "All expected codepoints, font resource fields and CMap bytes exactly match within authored scope; mismatch remains FAIL and scope not promoted."
+}

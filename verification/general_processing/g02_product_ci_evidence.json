@@ -1,0 +1,48 @@
+{
+  "revision": "REV-04G-G02-06A",
+  "head_sha": "10c567e25a938459077e7dd3df88f5d1b119c260",
+  "run_id": 48985785338,
+  "audit_job": 150668810675,
+  "regression_job": 150668810874,
+  "product_observation_tests": {
+    "status": "PASS",
+    "tests": 4
+  },
+  "prior_g02_tests": 29,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:30:24.6514505Z Ran 5 tests in 0.041s",
+      "2026-12-12T14:30:24.6514809Z OK",
+      "2026-12-12T14:30:25.6379607Z Ran 6 tests in 0.014s",
+      "2026-12-12T14:30:25.6379799Z OK",
+      "2026-12-12T14:30:25.9063932Z Ran 7 tests in 0.053s",
+      "2026-12-12T14:30:25.9064183Z OK",
+      "2026-12-12T14:30:26.1552178Z Ran 6 tests in 0.033s",
+      "2026-12-12T14:30:26.1552377Z OK",
+      "2026-12-12T14:30:26.3951884Z Ran 5 tests in 0.008s",
+      "2026-12-12T14:30:26.3952135Z OK",
+      "2026-12-12T14:30:26.6288481Z test_actual_ingestion_read (verification.general_processing.test_product_character_observation.ProductObservationTests.test_actual_ingestion_read) ... ok",
+      "2026-12-12T14:30:26.6526967Z test_exact_audit_parity (verification.general_processing.test_product_character_observation.ProductObservationTests.test_exact_audit_parity) ... ok",
+      "2026-12-12T14:30:26.6575339Z test_snapshot_tamper_and_input (verification.general_processing.test_product_character_observation.ProductObservationTests.test_snapshot_tamper_and_input) ... ok",
+      "2026-12-12T14:30:26.6667966Z test_successful_run_and_exact_reader_required (verification.general_processing.test_product_character_observation.ProductObservationTests.test_successful_run_and_exact_reader_required) ... ok",
+      "2026-12-12T14:30:26.6669748Z Ran 4 tests in 0.059s",
+      "2026-12-12T14:30:26.6670017Z OK"
+    ],
+    [
+      "2026-12-12T14:30:33.8288382Z Ran 13 tests in 0.072s",
+      "2026-12-12T14:30:33.8288686Z OK",
+      "2026-12-12T14:30:33.9425861Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:30:36.5026926Z Ran 372 tests in 2.128s",
+      "2026-12-12T14:30:36.5027163Z OK"
+    ]
+  ],
+  "scope": "Read-only product native observation API, no source-code parser",
+  "general_acceptance": "BLOCKED",
+  "main_changed": false
+}

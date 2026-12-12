@@ -1,0 +1,45 @@
+name: REV-04G-01 general completeness baseline
+on:
+  push:
+    branches: [rev04-general-completeness]
+    paths:
+      - 'verification/test_general_completeness.py'
+      - 'knowledgeGraph/development/general_processing_contract_v1.json'
+      - '.github/workflows/rev04g-general-completeness.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/test_general_completeness.py'
+      - 'knowledgeGraph/development/general_processing_contract_v1.json'
+      - '.github/workflows/rev04g-general-completeness.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect product and existing source contracts
+        run: |
+          git diff --exit-code af5b2e12c07d699e5d45366fd76aa73d4db4c5b7 HEAD -- collection core document reader storage cli.py pyproject.toml tests verification/native_primitives
+          git diff --exit-code 5192889ed58dc3cb79690a96e497ee67b63308a3 HEAD -- knowledgeGraph/development/general_processing_contract_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+      - name: Independent authored PDF ground truth and native inventory replay
+        run: python -B -m unittest verification.test_general_completeness verification.native_primitives.test_inventory -v
+      - name: Restore exact historical regression fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v

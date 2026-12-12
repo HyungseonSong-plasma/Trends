@@ -1,0 +1,12 @@
+{
+  "revision": "REV-04G-G02-06B",
+  "baseline": "5baada938d1ad413fa3c1121a808322111a8af53",
+  "scope": "Evaluate existing pinned MuPDF low-level parser transport before adopting source-code parsing. No new external runtime dependency or handwritten general lexer. Only trusted authored fixtures; existing historical pypdf used solely as independent normalized output comparator, never product import.",
+  "hypotheses": [
+    "SWIG PdfProcessor2 text-show callbacks may truncate NUL bytes or decode arbitrary binary incorrectly. Such callback is disqualified if bytes/length mismatch.",
+    "Native buffer processor with hex encoding may preserve source string bytes through normalized serialization; test binary NUL/high bytes, Tj/TJ/quote, literal escapes, array state and form references. Normalized output is not original lexical syntax or a proven original operator index; preserve source PDF independently.",
+    "MuPDF parser may recover from unsupported or malformed syntax and produce partial output. Check cookie.errors/incomplete and abstain on any nonzero value. Test invalid operator; success alone is insufficient."
+  ],
+  "acceptance": "Record exact per-probe results including negative results. Do not promote low-level API into product yet. Required follow-up: safe byte-token transport, source position and resource scope, resource/budget and malformed recovery checks, version compatibility and product tests. No universal security or G02 completeness claim.",
+  "regression": "Replay G01 frozen and all 33 G02 tests; 13 general baseline and 372 product tests. Keep product modules unchanged."
+}

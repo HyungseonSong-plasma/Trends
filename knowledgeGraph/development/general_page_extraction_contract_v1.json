@@ -1,0 +1,19 @@
+{
+  "revision": "REV-04G-G01",
+  "baseline": "c826015ba81d7cc020f59b8216aabd1a4006ed23",
+  "sequence": "G01 exclusively active. G02/G06 partial evidence parked; no further work on G02–G12 before G01 scoped closure.",
+  "contract": "For valid, unlocked PDFs supported by pinned PyMuPDF 1.26.7, within explicit positive integer max_pages (default 2000), enumerate each page-tree leaf exactly once in Kids traversal order, return one-based contiguous Page.number, preserve blank pages and repeated content occurrences, report exact total. Page content fidelity and coordinate accuracy are separate G02–G06 contracts; marker text and distinct page dimensions used solely as identity witnesses.",
+  "acceptance": {
+    "valid": "All authored cases: inspect count and both pages iterators count, exact ordered page witnesses, repeated read identity, no missing or duplicate page indices. Each metric must equal its explicit denominator. Fail on any mismatch.",
+    "invalid": "Reject malformed/unopenable document, locked PDF, empty page tree, over-limit document before yielding any pages. For non-PDF content test inspect and both iterators; no assertion on arbitrary malformed PDF repair behavior.",
+    "closure": "PASS only for named fixture families and exact pinned engine. Universal valid-PDF claim not implied. General product acceptance blocked until other G scopes pass. Independent human review not evaluated."
+  },
+  "fixtures": [
+    "Single leaf, 4-level nested page tree with nonmonotonic object numbers and inherited MediaBox/Resources, blank leaf with no Contents, shared content stream at different leaf identities, identical blank leaves, all rotations, exact 2000-page cap, 2001-page overflow, custom lower cap, malformed and non-PDF, zero-page tree, password-locked fixture."
+  ],
+  "method": "Author classic xref PDF bytes directly with stdlib and predetermined page tree and expected leaf witnesses. Use existing reader methods, no second page extractor. Encryption fixture authored with PyMuPDF solely for rejected input. Reuse baseline 13 tests and 372 product tests. No production change unless a reproducible failure establishes need.",
+  "limitations": [
+    "Cross-reference streams, object streams, incremental revisions, arbitrary repair, extreme page tree depth, unusual encryption/permissions and reader engine security are not certified by this first fixture suite. Add separate tests before broadening supported scope.",
+    "G01 is page enumeration, not correctness of all page contents; no claim of physical extraction or semantic accuracy."
+  ]
+}
