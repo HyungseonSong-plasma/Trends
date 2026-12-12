@@ -1,0 +1,1710 @@
+{
+  "approval": "NOT_EVALUATED",
+  "baseline": {
+    "fn": 14,
+    "fp": 8,
+    "tp": 19
+  },
+  "counts": {
+    "bottom_up": 1152,
+    "dbscan": 432,
+    "hierarchical": 432,
+    "hybrid": 1152,
+    "label": 1152,
+    "xy_cut": 324
+  },
+  "default_changed": false,
+  "front": {
+    "bottom_up": {
+      "discovery": [
+        1738,
+        1736,
+        1734,
+        1958
+      ],
+      "safe_additive": [
+        1738,
+        1880
+      ]
+    },
+    "dbscan": {
+      "discovery": [
+        3568,
+        3676,
+        3712
+      ],
+      "safe_additive": [
+        3712
+      ]
+    },
+    "hierarchical": {
+      "discovery": [
+        3904,
+        3916,
+        3913
+      ],
+      "safe_additive": [
+        3928
+      ]
+    },
+    "hybrid": {
+      "discovery": [
+        2890,
+        3110,
+        2822
+      ],
+      "safe_additive": [
+        2884,
+        2594,
+        2744
+      ]
+    },
+    "label": {
+      "discovery": [
+        656
+      ],
+      "safe_additive": [
+        582
+      ]
+    },
+    "xy_cut": {
+      "discovery": [
+        4552,
+        4561
+      ],
+      "safe_additive": [
+        4612,
+        4609
+      ]
+    }
+  },
+  "holdout": "NOT_EVALUATED",
+  "parse_count": 7,
+  "plan_sha256": "6d4c8386f3266bc434186a62bf2583c2ae4e51085200a36bb54d66a3b9ed5cde",
+  "preparation_seconds": 16.898447338999997,
+  "prepared_pages": 21,
+  "revision": "REV-04E-05V",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 27.464516143999994,
+  "shortlist": [
+    {
+      "config": {
+        "family": "label",
+        "horizontal_gap": 4,
+        "id": 582,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 0
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 20,
+          "fp": 1,
+          "precision": 0.9090909090909091,
+          "recall": 0.3333333333333333,
+          "tp": 10
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 7412
+      }
+    },
+    {
+      "config": {
+        "family": "label",
+        "horizontal_gap": 4,
+        "id": 656,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 1,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 18,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.4,
+          "tp": 12
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "label",
+        "horizontal_gap": 6,
+        "id": 906,
+        "radius": 8,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.5,
+        "word_limit": 0
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 20,
+          "fp": 1,
+          "precision": 0.9090909090909091,
+          "recall": 0.3333333333333333,
+          "tp": 10
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 7412
+      }
+    },
+    {
+      "config": {
+        "family": "label",
+        "horizontal_gap": 6,
+        "id": 1053,
+        "radius": 8,
+        "seed_marker": "extended",
+        "vertical_gap": 1.5,
+        "vertical_overlap": 0.5,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 18,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.4,
+          "tp": 12
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1734,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 0
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 16,
+          "fp": 2,
+          "precision": 0.875,
+          "recall": 0.4666666666666667,
+          "tp": 14
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 7412
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1736,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 11,
+          "fp": 3,
+          "precision": 0.8636363636363636,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1738,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 310
+      },
+      "train": {
+        "discovery": {
+          "fn": 10,
+          "fp": 4,
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "safe_additive": {
+          "fn": 9,
+          "fp": 11,
+          "precision": 0.65625,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "work": 9661
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1774,
+        "radius": 8,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.5,
+        "word_limit": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 310
+      },
+      "train": {
+        "discovery": {
+          "fn": 10,
+          "fp": 4,
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "safe_additive": {
+          "fn": 9,
+          "fp": 11,
+          "precision": 0.65625,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "work": 9661
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1880,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 1.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 15,
+          "fp": 3,
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "tp": 15
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 4,
+        "id": 1958,
+        "radius": 6,
+        "seed_marker": "strict",
+        "vertical_gap": 2,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 17,
+          "fp": 1,
+          "precision": 0.9285714285714286,
+          "recall": 0.43333333333333335,
+          "tp": 13
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "bottom_up",
+        "horizontal_gap": 6,
+        "id": 2058,
+        "radius": 8,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.5,
+        "word_limit": 0
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 16,
+          "fp": 2,
+          "precision": 0.875,
+          "recall": 0.4666666666666667,
+          "tp": 14
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 7412
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 2,
+        "id": 2594,
+        "radius": 2,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 12,
+          "fp": 6,
+          "precision": 0.75,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P001-p8-02",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 11,
+          "precision": 0.6451612903225806,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 2,
+        "id": 2744,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 1.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 13,
+          "fp": 3,
+          "precision": 0.85,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 2,
+        "id": 2822,
+        "radius": 6,
+        "seed_marker": "strict",
+        "vertical_gap": 2,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 13,
+          "fp": 1,
+          "precision": 0.9444444444444444,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 2,
+        "id": 2870,
+        "radius": 6,
+        "seed_marker": "strict",
+        "vertical_gap": 2,
+        "vertical_overlap": 0.75,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 13,
+          "fp": 1,
+          "precision": 0.9444444444444444,
+          "recall": 0.5666666666666667,
+          "tp": 17
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 4,
+        "id": 2884,
+        "radius": 2,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 310
+      },
+      "train": {
+        "discovery": {
+          "fn": 10,
+          "fp": 8,
+          "precision": 0.7142857142857143,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P001-p8-02",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "safe_additive": {
+          "fn": 9,
+          "fp": 13,
+          "precision": 0.6176470588235294,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "work": 9661
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 4,
+        "id": 2890,
+        "radius": 4,
+        "seed_marker": "strict",
+        "vertical_gap": 0.5,
+        "vertical_overlap": 0.25,
+        "word_limit": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 310
+      },
+      "train": {
+        "discovery": {
+          "fn": 10,
+          "fp": 5,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 11,
+          "precision": 0.6451612903225806,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9661
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 4,
+        "id": 3110,
+        "radius": 6,
+        "seed_marker": "strict",
+        "vertical_gap": 2,
+        "vertical_overlap": 0.25,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 11,
+          "fp": 2,
+          "precision": 0.9047619047619048,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hybrid",
+        "horizontal_gap": 6,
+        "id": 3446,
+        "radius": 6,
+        "seed_marker": "strict",
+        "vertical_gap": 2,
+        "vertical_overlap": 0.75,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 11,
+          "fp": 2,
+          "precision": 0.9047619047619048,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 9,
+          "precision": 0.6785714285714286,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "epsilon": 1,
+        "family": "dbscan",
+        "id": 3568,
+        "label_tolerance": 1,
+        "metric": "gap_l1",
+        "min_samples": 1,
+        "seed_marker": "strict",
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 14,
+          "fp": 3,
+          "precision": 0.8421052631578947,
+          "recall": 0.5333333333333333,
+          "tp": 16
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 11,
+          "precision": 0.6333333333333333,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "epsilon": 2,
+        "family": "dbscan",
+        "id": 3676,
+        "label_tolerance": 1,
+        "metric": "gap_l1",
+        "min_samples": 1,
+        "seed_marker": "strict",
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 17,
+          "fp": 1,
+          "precision": 0.9285714285714286,
+          "recall": 0.43333333333333335,
+          "tp": 13
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "epsilon": 2,
+        "family": "dbscan",
+        "id": 3712,
+        "label_tolerance": 1,
+        "metric": "gap_l1",
+        "min_samples": 2,
+        "seed_marker": "strict",
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0,
+          "tp": 0
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 18,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.4,
+          "tp": 12
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 8,
+          "precision": 0.7142857142857143,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 9496
+      }
+    },
+    {
+      "config": {
+        "family": "hierarchical",
+        "id": 3904,
+        "label_tolerance": 1,
+        "linkage": "single",
+        "metric": "gap_l1",
+        "seed_marker": "strict",
+        "threshold": 1,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 14,
+          "fp": 3,
+          "precision": 0.8421052631578947,
+          "recall": 0.5333333333333333,
+          "tp": 16
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 11,
+          "fp": 11,
+          "precision": 0.6333333333333333,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "work": 7073
+      }
+    },
+    {
+      "config": {
+        "family": "hierarchical",
+        "id": 3913,
+        "label_tolerance": 2,
+        "linkage": "single",
+        "metric": "gap_l1",
+        "seed_marker": "strict",
+        "threshold": 2,
+        "word_limit": 0
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 23,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.23333333333333334,
+          "tp": 7
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 5406
+      }
+    },
+    {
+      "config": {
+        "family": "hierarchical",
+        "id": 3916,
+        "label_tolerance": 1,
+        "linkage": "single",
+        "metric": "gap_l1",
+        "seed_marker": "strict",
+        "threshold": 2,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 17,
+          "fp": 1,
+          "precision": 0.9285714285714286,
+          "recall": 0.43333333333333335,
+          "tp": 13
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 7073
+      }
+    },
+    {
+      "config": {
+        "family": "hierarchical",
+        "id": 3928,
+        "label_tolerance": 1,
+        "linkage": "single",
+        "metric": "gap_l1",
+        "seed_marker": "strict",
+        "threshold": 4,
+        "word_limit": 1
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 296
+      },
+      "train": {
+        "discovery": {
+          "fn": 20,
+          "fp": 1,
+          "precision": 0.9090909090909091,
+          "recall": 0.3333333333333333,
+          "tp": 10
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 8,
+          "precision": 0.7142857142857143,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 7073
+      }
+    },
+    {
+      "config": {
+        "axis_policy": "x_first",
+        "family": "xy_cut",
+        "id": 4552,
+        "label_tolerance": 1,
+        "seed_marker": "strict",
+        "word_limit": 1,
+        "x_gap": 4,
+        "y_gap": 0.5
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 204
+      },
+      "train": {
+        "discovery": {
+          "fn": 11,
+          "fp": 1,
+          "precision": 0.95,
+          "recall": 0.6333333333333333,
+          "tp": 19
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 3272
+      }
+    },
+    {
+      "config": {
+        "axis_policy": "y_first",
+        "family": "xy_cut",
+        "id": 4561,
+        "label_tolerance": 2,
+        "seed_marker": "strict",
+        "word_limit": 0,
+        "x_gap": 4,
+        "y_gap": 0.5
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 200
+      },
+      "train": {
+        "discovery": {
+          "fn": 18,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.4,
+          "tp": 12
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 3006
+      }
+    },
+    {
+      "config": {
+        "axis_policy": "largest",
+        "family": "xy_cut",
+        "id": 4609,
+        "label_tolerance": 2,
+        "seed_marker": "strict",
+        "word_limit": 0,
+        "x_gap": 4,
+        "y_gap": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 198
+      },
+      "train": {
+        "discovery": {
+          "fn": 25,
+          "fp": 1,
+          "precision": 0.8333333333333334,
+          "recall": 0.16666666666666666,
+          "tp": 5
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03"
+        ],
+        "safe_additive": {
+          "fn": 12,
+          "fp": 8,
+          "precision": 0.6923076923076923,
+          "recall": 0.6,
+          "tp": 18
+        },
+        "work": 2454
+      }
+    },
+    {
+      "config": {
+        "axis_policy": "largest",
+        "family": "xy_cut",
+        "id": 4612,
+        "label_tolerance": 1,
+        "seed_marker": "strict",
+        "word_limit": 1,
+        "x_gap": 4,
+        "y_gap": 2
+      },
+      "exposed_check": {
+        "discovery": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.3333333333333333,
+          "tp": 1
+        },
+        "lost": [],
+        "recovered": [],
+        "safe_additive": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "work": 198
+      },
+      "train": {
+        "discovery": {
+          "fn": 20,
+          "fp": 2,
+          "precision": 0.8333333333333334,
+          "recall": 0.3333333333333333,
+          "tp": 10
+        },
+        "lost": [],
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02"
+        ],
+        "safe_additive": {
+          "fn": 10,
+          "fp": 9,
+          "precision": 0.6896551724137931,
+          "recall": 0.6666666666666666,
+          "tp": 20
+        },
+        "work": 2696
+      }
+    }
+  ],
+  "t_replayed": 6,
+  "u_replayed": 22,
+  "work_units": {
+    "hierarchical": "initial within-column pair checks",
+    "other": "pair checks",
+    "xy_cut": "projection interval checks"
+  },
+  "workers": 2,
+  "verified_commit": "4d7c3133f3016ec84ebb2208743ffe050ff843e7",
+  "run_id": 48949241365,
+  "artifacts": [
+    {
+      "id": 16605928616,
+      "name": "layout-search-evidence",
+      "digest": "sha256:29bb05747ae7530fe7a4c1ab41eb48a09f91e994977c18c424320879efb5d213"
+    }
+  ],
+  "synthetic_tests": 18,
+  "status": "EXHAUSTIVE_EXECUTION_PASS_EXPOSED_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "note": "Hierarchy and XY-cut are development-only native-line variants. New methods did not improve best zero-extra-FP additive recall; same three recovered reference IDs for best hierarchy and DBSCAN. Cost units differ; no true holdout, semantic or scientific acceptance."
+}
