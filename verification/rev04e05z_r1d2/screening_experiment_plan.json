@@ -1,0 +1,38 @@
+{
+  "revision": "REV-04E-05Z-R1D2-SCREENING-EXPERIMENT-01",
+  "baseline_evidence": "fabc090e110d1af7355b5b28bccda12ef41f3afa",
+  "trace_evidence": "1fee83156562b6a2bb33f003e75442e7424c7f1b",
+  "scope": "Exposed development data only, same 960 pages and 1284 upstream Formula regions. This is a new exploratory experiment, not the previously frozen baseline or a fresh generalization estimate.",
+  "controls": {
+    "baseline": "D4 #869, unchanged",
+    "D3": "Frozen 1..24 line pool",
+    "hard_gates": "All original gates except explicitly investigated seed or mean_words must pass; retain all original D4 candidates in all arms."
+  },
+  "arms": {
+    "D4": "Baseline",
+    "EXTENDED_SEED_CONTROL": "Add candidates failing only seed, with existing extended marker or label",
+    "TYPED_SEED": "Add candidates failing only seed, with a native constituent line having at most one nonfunction word, >=2 symbol/digit glyphs and >=1 relation/operator glyph (no bare bar, bracket, or digit alone)",
+    "WORDS2_CONTROL": "Add candidates failing only mean_words and words <=2*lines",
+    "TYPED_WORDS": "Add candidates failing only mean_words with words <=2*lines and a constituent line having >=2 relation/operator glyphs and 8*marker_count>=nonspace_glyph_count",
+    "TYPED_UNION": "Union of D4, TYPED_SEED and TYPED_WORDS additions"
+  },
+  "metrics": [
+    "Candidate count and reduction versus D3",
+    "Exact maximum-cardinality one-to-one matches at IoU>=0.5, independent hit count and gain versus D4",
+    "Zero-annotation-page candidate count (not false positives)",
+    "Additional candidates per additional independent hit; null if none"
+  ],
+  "limitations": [
+    "No selection, no grid search, no threshold change to baseline. Heuristic thresholds are engineering choices, not scientifically validated.",
+    "Reference labels are used only after all candidate acceptance decisions. Report aggregate only; no coordinate, text, glyph or page-label exports.",
+    "No classification precision, no new coverage metric; no formal benchmark, product integration, ML, or holdout. Any subsequent generalization requires a new unexposed dataset."
+  ],
+  "expected_baseline": {
+    "D3_candidates": 809374,
+    "D4_candidates": 122901,
+    "D3_hits": 1270,
+    "D4_hits": 1208,
+    "pages": 960,
+    "references": 1284
+  }
+}
