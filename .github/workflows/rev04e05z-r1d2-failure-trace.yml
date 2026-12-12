@@ -1,0 +1,68 @@
+name: REV-04E-05Z-R1D2 frozen failure trace
+on:
+  push:
+    branches: [rev04e05z-r1d2-doclaynet]
+    paths:
+      - 'verification/doclaynet_pilot/failure_trace.py'
+      - '.github/workflows/rev04e05z-r1d2-failure-trace.yml'
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen source, controls and trace plan
+        run: |
+          git diff --exit-code 0030454a320ab23f191efd449edacc3a5e0e29a7 HEAD -- document reader verification/rev04e05z_r1d2 verification/rev04e05z_g1 verification/rev04e05z_d3 verification/rev04e05z_d4 verification/recall_first verification/recall_screening verification/generalization_check verification/algorithm_search verification/doclaynet_pilot/expansion.py verification/doclaynet_pilot/region_matching.py
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          p='verification/doclaynet_pilot/development_diagnostic.py'
+          original=subprocess.check_output(['git','show','946f400cb0bec136dcd2300976e9966b4fbeb92b:'+p],text=True)
+          original=original.replace('def run(root):','def run(root, *, observer=None):')
+          marker='                for k,v in scores.items():\n                    totals[k].update(v)'
+          original=original.replace(marker,'                if observer is not None:\n                    observer(page, tuple(refs), tuple(candidates), tuple(fs), dict(config), scores)\n'+marker)
+          assert Path(p).read_text()==original
+          PY
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pillow==11.1.0 numpy==2.2.3 fsspec==2025.3.0
+      - name: Synthetic trace controls
+        run: |
+          python -B -m unittest verification.doclaynet_pilot.test_region_matching -v
+          python - <<'PY'
+          from fractions import Fraction
+          from verification.doclaynet_pilot.failure_trace import gate_summary,iou_band
+          s=gate_summary([{'seed','mean_words'},{'seed'}])
+          assert s['universal']==['seed'] and s['singleton']==['seed'] and s['min_rejected']==1
+          s=gate_summary([{'seed','blocked'},{'mean_words','labels'}])
+          assert s['universal']==[] and s['singleton']==[] and s['min_rejected']==2
+          assert iou_band(Fraction(1,2))=='GE_0.50'
+          assert iou_band(Fraction(49,100))=='0.40_TO_LT_0.50'
+          try:
+              gate_summary([set()])
+          except ValueError:
+              pass
+          else:
+              raise AssertionError('Retained candidate called a miss')
+          PY
+      - name: Replay baseline and trace aggregate failure evidence
+        run: |
+          umask 077
+          python -B -m verification.doclaynet_pilot.failure_trace "$RUNNER_TEMP/trace-data" --output "$RUNNER_TEMP/failure-trace.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-aggregate-failure-trace
+          path: ${{ runner.temp }}/failure-trace.json
+          if-no-files-found: error
+      - name: Remove ephemeral source
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/trace-data"
