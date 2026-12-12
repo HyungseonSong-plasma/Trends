@@ -1,0 +1,7 @@
+{
+  "revision": "REV-04E-05Q",
+  "scope": "Review-only source-containment reconciliation; no product promotion",
+  "rule": "O EXISTING_CONFLICT seed with exactly one conflict in all legacy/retained M candidates, target is in O queue, no competing seed. Existing target PROVISIONAL; same source identity, old literal label equal new label or old unnumbered; old nonempty full glyph map strict subset of new map, identical glyphs, added nonblank BODY evidence (not label only); reject duplicate refs, nonunique label part, bbox/glyph conflict with other O queue objects or competing proposed replacements, and M table links on prototype target. O context exclusions retained. Prefer seed only in separate review queue; baseline and all hypotheses intact. No reference input at runtime.",
+  "evaluation": "Replay exact O diagnostic and source pins, compare all O queue and simultaneous Q preferred queue on frozen 21 draft pages. Record all proposals including unreviewed, gains, losses, unmatched and source membership. Seven exposed PDFs/170 pages, no new papers; no tuning after run.",
+  "limits": "Containment does not prove complete mathematical expression or scientific fidelity. Independent adjudication pending; no default changes or merge."
+}
