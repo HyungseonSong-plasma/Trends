@@ -1,0 +1,30 @@
+{
+  "revision": "REV-04E-05Z-R1D2-REVIEW",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "7fe9b2be4b62f5c088bcdf7dc86537e337940daf",
+  "run_id": 48965896775,
+  "job_id": 150605495038,
+  "artifact_id": 16613520802,
+  "artifact_sha256": "402d4d42677552e9d4c6da8aac0afe0a976e728987047e179149cca7b534f733",
+  "summary": {
+    "benchmark_eligibility": "NOT_EVALUATED",
+    "detector_evaluation": "NOT_EVALUATED",
+    "holdout_access": false,
+    "independent_annotation_review": "NOT_EVALUATED",
+    "packet_coverage": "PASS",
+    "page_count": 30,
+    "plan_sha256": "cad267705ebd50b46f2842f3f245d2e2b1ae8f6a5eac08963684d998356d664e",
+    "region_count": 65,
+    "replay": "PASS",
+    "reviewed_pages": 0,
+    "reviewed_regions": 0,
+    "revision": "REV-04E-05Z-R1D2-REVIEW",
+    "source_evidence_sha256": "0e7f6028c9f629edf5bfe9dd8395e10d37ca434fc1a805eb12bffd02d3da1490"
+  },
+  "blockers": {
+    "independent_review": "No actual reviewer decisions. Raw pinned shard not accessible from interactive execution environment (DNS resolution failure for huggingface.co). CI intentionally does not upload raw page renders.",
+    "complete_corpus_overlap": "UNKNOWN",
+    "source_rights": "PENDING"
+  },
+  "next_action": "Run local blind phase and provide actual original renders or independently completed review; do not expose overlay until blind pass is frozen. No detector inference or benchmark adoption."
+}
