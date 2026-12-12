@@ -5,6 +5,7 @@ from reader.pdf_reader import PDFReader
 from reader.native_character_transport import capture_operands
 from reader.native_character_streams import capture_stream_operands
 from reader.native_character_mapping import capture_mapping
+from reader.native_character_correspondence import capture_correspondence
 
 
 class CharacterObservationService:
@@ -27,6 +28,10 @@ class CharacterObservationService:
     def read_declared_mapping(self,run_id,page_number):
         """Read declared Unicode mappings with source operand evidence; no glyph linkage."""
         return capture_mapping(self._read_source(run_id,page_number),page_number)
+
+    def read_correspondence(self,run_id,page_number):
+        """Conditional normalized source-code to native paint observation links."""
+        return capture_correspondence(self._read_source(run_id,page_number),page_number)
 
     def _read_source(self,run_id,page_number):
         if type(page_number) is not int or page_number<1:
