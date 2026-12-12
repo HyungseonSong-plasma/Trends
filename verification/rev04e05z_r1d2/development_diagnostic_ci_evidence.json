@@ -1,0 +1,80 @@
+{
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "946f400cb0bec136dcd2300976e9966b4fbeb92b",
+  "run_id": 48969454232,
+  "job_id": 150616681103,
+  "artifact_id": 16614313646,
+  "artifact_zip_sha256": "306bf6f3938d4b1b9716c131e5703965690376fe19aaead092062ec5b6d39308",
+  "summary": {
+    "candidate_reduction": 0.8481530170230326,
+    "classification_precision": "NOT_EVALUATED",
+    "config": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    },
+    "default_changed": false,
+    "diagnostic_status": "COMPLETE",
+    "equation_group_evaluation": "NOT_EVALUATED",
+    "evaluated_pages": 960,
+    "expansion_replay": "PASS",
+    "expansion_replay_components": {
+      "raster6_exact": true,
+      "raster6_sha256": "ced76b8265cc0da97d94ea149380b3a1b6720423e9439d1bf7d00bb414e0f76c",
+      "raw_exact": true,
+      "raw_sha256": "aebd3ec0ec344642c074adf98a8a7f72efa84b3ba3e8d368f5092475624279c3",
+      "stable_exact": true,
+      "stable_sha256": "f13bdeb126083fb1a1a4e8b06c512f4641ecb71c35a1d2cb9ac6277214f65380"
+    },
+    "expected_pages": 960,
+    "expected_regions": 1284,
+    "failures": [],
+    "formal_benchmark": "BLOCKED",
+    "holdout_access": false,
+    "independent_annotation_review": "PENDING",
+    "plan_sha256": "19048a9d485ee70961dc22dd1cd73d1ca1c466386990cfc5b0ffd670a5dd2cfb",
+    "results": {
+      "D3": {
+        "candidate_recall": 0.9890965732087228,
+        "candidates": 809374,
+        "covered": 1270,
+        "independent_hit_rate": 0.9890965732087228,
+        "intersection_area": 35.01330184499269,
+        "matched": 1270,
+        "pred_area": 600.5154218327025,
+        "prediction_area_coverage": 0.058305416600519945,
+        "ref_area": 35.14748496571867,
+        "reference_area_coverage": 0.9961822838573839,
+        "references": 1284,
+        "zero_annotation_page_candidates": 343191
+      },
+      "D4": {
+        "candidate_recall": 0.940809968847352,
+        "candidates": 122901,
+        "covered": 1208,
+        "independent_hit_rate": 0.940809968847352,
+        "intersection_area": 33.77469070720498,
+        "matched": 1208,
+        "pred_area": 112.57689087518918,
+        "prediction_area_coverage": 0.30001442076287244,
+        "ref_area": 35.14748496571867,
+        "reference_area_coverage": 0.960941892148111,
+        "references": 1284,
+        "zero_annotation_page_candidates": 23967
+      }
+    },
+    "revision": "REV-04E-05Z-R1D2-DIAGNOSTIC",
+    "rights_review": "PENDING",
+    "rule_tuning": false,
+    "scientific_accuracy": "NOT_EVALUATED",
+    "scope": "DEVELOPMENT_ONLY_SOURCE_ANNOTATION_AGREEMENT"
+  },
+  "limitations": [
+    "Development-only agreement with source Formula regions, not final precision, scientific accuracy or independent generalization.",
+    "Raw replay was exact on successful run; earlier byte mismatch cause not established."
+  ]
+}
