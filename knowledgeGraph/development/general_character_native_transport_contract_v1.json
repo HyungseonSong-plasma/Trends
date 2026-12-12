@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04G-G02-06C",
+  "baseline": "01a914f8809b9206151c6fa3c5373924e72fe58f",
+  "objective": "Qualify binary-safe transport of normalized text-show operands without historical pypdf in candidate. Do not implement a general PDF lexer or claim original operator positions. Use native MuPDF buffer serializer and strict bounded decoder of its restricted normalized text grammar.",
+  "scope": "Trusted authored one-page or multi-page fixture, one indirect Content Stream per selected page, simple text operators only, no Form traversal, no arrays of content streams. Preserve decoded source stream hash/xref, normalized bytes and normalized operator ordinal. Byte strings remain unsplit; font mapping is separate. Both native processing routes must agree on normalized bytes or candidate abstains.",
+  "gates": "Reject repair, parser cookie errors/incomplete, unknown tokens/operators, unsupported graphics/inline-image/form syntax, malformed operand lists, incomplete text state, missing font selection and source/normalized size limits. Exact authored string bytes including NUL and high bytes; no use of raw PDF lexer; compare against independent prior trusted fixture parser, source identity, replay, tamper and negative cases. Native low-level functions remain audit-only pending independent security review.",
+  "limitations": [
+    "Normalization can change syntax and omit information; original lexical offsets and general source occurrence completeness are NOT_EVALUATED.",
+    "Local native object accessor experiment on PyMuPDF 1.26.7: pdf_to_string returned ('A',5) for bytes A-NUL-B-80-E9; disqualified as binary-safe transport. Misinitialized PdfLexbuf default constructor caused subprocess SIGSEGV; this is API misuse, not evidence that valid initialized API crashes. Do not use these paths.",
+    "No new product code, no G02 closure, G01 frozen. Historical pypdf only in test oracle."
+  ],
+  "acceptance": "Candidate tests must pass and output per-fixture equality; preserve negative results. Re-run all 39 previous G02 tests and frozen G01/product regression."
+}
