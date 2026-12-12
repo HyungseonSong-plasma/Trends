@@ -1,0 +1,67 @@
+{
+  "revision": "REV-04E-05S1",
+  "baseline_commit": "2f7dbd08f1d7f7218c85df40649f974b86eb40f6",
+  "frozen_plan_commit": "6497de2a45f12aeda412915d4a5ab04e6bc0be65",
+  "verified_commit": "285a37c4929a55645dc938ea4f68b6ea66ff9e90",
+  "run_id": 48918763791,
+  "status": "SCOPED_DIAGNOSTIC_PASS",
+  "product_tests": 363,
+  "synthetic_matches": 42,
+  "legacy_corpus": {
+    "papers": 7,
+    "pages": 170,
+    "exact_aggregate": true
+  },
+  "trace": {
+    "missed": 15,
+    "unique_labels": 14,
+    "unnumbered": 1,
+    "alias_decisions_replayed": 15,
+    "draft_pages_replayed": 21,
+    "line_exclusions": {
+      "CONTEXT": 2,
+      "HORIZONTAL_WINDOW": 8,
+      "LEXICAL_OR_LABEL": 5,
+      "VERTICAL_WINDOW": 44
+    },
+    "separator_flags": {
+      "FIXED_RADIUS": 44,
+      "UPPER_LABEL_SEPARATOR": 4
+    },
+    "trace_statuses": {
+      "INTERVENING_OR_EXCLUDED_LINE": 4,
+      "NO_MATH_SEED": 8,
+      "PROPOSED": 2
+    }
+  },
+  "preferred_queue": "Q",
+  "q": {
+    "tp": 18,
+    "fp": 9,
+    "fn": 15
+  },
+  "r": {
+    "tp": 18,
+    "fp": 11,
+    "fn": 15
+  },
+  "artifacts": [
+    {
+      "id": 16592575917,
+      "name": "rev04e05s-corpus-report",
+      "digest": "sha256:0a1401f1dcc6d22d1d6ddf63efc1ccd0d451bf808dbbe5e02dea00fcf1530157"
+    }
+  ],
+  "first_run": {
+    "id": 48918656745,
+    "status": "FAIL",
+    "reason": "Synthetic test center 54 lay before the separator midpoint 55; corrected fixture and separated original grammars; no product algorithm changed."
+  },
+  "reader": "NOT_EVALUATED_THIS_REVISION",
+  "inspectors": "NOT_EVALUATED_THIS_REVISION",
+  "gate": "NOT_EVALUATED_THIS_REVISION; prior G5 BLOCKED",
+  "independent_review": "NOT_EVALUATED",
+  "product_changed": false,
+  "new_papers": false,
+  "next": "S2 bounded component reconstruction design and negative controls"
+}
