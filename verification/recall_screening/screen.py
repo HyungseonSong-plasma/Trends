@@ -58,7 +58,11 @@ def kept_mask(ms,c,n):
 
 def edges(refs,boxes):
     # Geometry belongs only to the evaluator, never to the screening predicate.
-    return tuple(tuple(j for _,j in sorted(((v,j) for j,b in enumerate(boxes) if (v:=iou(r['bbox'],b))>=.5),key=lambda x:(-x[0],x[1]))) for r in refs)
+    out=[]
+    for r in refs:
+        pairs=[(iou(r['bbox'],b),j) for j,b in enumerate(boxes)]
+        out.append(tuple(j for v,j in sorted(pairs,key=lambda x:(-x[0],x[1])) if v>=.5))
+    return tuple(out)
 
 def matching(es,mask):
     owners={};covered=0
