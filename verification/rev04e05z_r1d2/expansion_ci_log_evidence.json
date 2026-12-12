@@ -1,0 +1,71 @@
+{
+  "revision": "REV-04E-05Z-R1D2-EXPANSION",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "1b9a4831a4c02788ea417e8911c612e1c3468214",
+  "run_id": 48967645693,
+  "job_id": 150610982510,
+  "artifact_id": 16613957319,
+  "artifact_sha256": "3fcbdb3d0816ce3e368bc0c5834d1bc1e80223325aeeb321cd53fe72b09dea75",
+  "summary": {
+    "all_rows": {
+      "distinct_arxiv_ids": 246,
+      "distinct_source_names": 246,
+      "formula_pages": 398,
+      "no_formula_annotation_pages": 566,
+      "pages": 964,
+      "source_formula_regions": 1284
+    },
+    "benchmark_eligibility": "NOT_EVALUATED",
+    "complete_corpus_overlap": "UNKNOWN",
+    "coordinate_failure_reasons": {
+      "NO_NATIVE_TEXT": 1,
+      "RASTER_ALIGNMENT_FAILED": 3,
+      "ROTATED_PDF": 1
+    },
+    "coordinate_feasible": {
+      "distinct_arxiv_ids": 246,
+      "distinct_source_names": 246,
+      "formula_pages": 398,
+      "no_formula_annotation_pages": 562,
+      "pages": 960,
+      "source_formula_regions": 1284
+    },
+    "detector_evaluation": "NOT_EVALUATED",
+    "discovery_reproduced": true,
+    "equation_group_evaluation": "NOT_EVALUATED",
+    "expression_evaluation": "NOT_EVALUATED",
+    "grouping_regression": "PASS",
+    "holdout_access": false,
+    "independent_annotation_review": "PENDING",
+    "known_corpus_documents": 13,
+    "machine_learning": "DEFERRED",
+    "pilot_replay": "PASS",
+    "plan_sha256": "6e527c727a2c59d539d9da90917b3b015ed47add270e0c5c6abcc03465c82b7f",
+    "pool_exclusion_reasons": {
+      "NO_NATIVE_TEXT": 1,
+      "RASTER_ALIGNMENT_FAILED": 3,
+      "ROTATED_PDF": 1
+    },
+    "provisional_pool": {
+      "distinct_arxiv_ids": 246,
+      "distinct_source_names": 246,
+      "formula_pages": 398,
+      "no_formula_annotation_pages": 562,
+      "pages": 960,
+      "source_formula_regions": 1284
+    },
+    "revision": "REV-04E-05Z-R1D2-EXPANSION",
+    "rights_review": "PENDING",
+    "shard_verified": true,
+    "source": {
+      "bytes": 367918557,
+      "class_id": 3,
+      "commit": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+      "dataset": "docling-project/DocLayNet-v1.2",
+      "license": "CDLA-Permissive-1.0 per dataset card; underlying PDF rights pending review",
+      "path": "data/train-00024-of-00072.parquet",
+      "sha256": "5983b6f81f81e98a309c0dd1e9af05058dac657aa9d6585f48057df92814c61e"
+    }
+  },
+  "interpretation": "960 coordinate-feasible pages form a provisional pool only. Four excluded pages have no Formula annotation; five reason occurrences across four pages. No known-manifest overlap or duplicate exclusion in this scope. Rights, complete corpus overlap and independent review unresolved. Not detector performance."
+}
