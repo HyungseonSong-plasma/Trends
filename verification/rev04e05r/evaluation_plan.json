@@ -1,0 +1,7 @@
+{
+  "revision": "REV-04E-05R",
+  "scope": "Alias-only detached label recognition, review-only additive queue; no geometry tuning",
+  "rule": "Recognize U+2217 only in the trailing star position of a whole-line ASCII numbered label, optional ASCII letter; canonical label uses ASCII star, retain original literal text, glyph references and geometry. Existing O and Q decisions unchanged. For new alias labels only, use O geometry, marker, lexical and context predicates with both label alphabets recognized as separators and excluded from body. Compare against all existing formed O proposals, legacy and retained M candidates; any conflict abstains from additive queue. Competing alias proposals abstain. No replacement in this revision; no global Unicode normalization or body mutation.",
+  "evaluation": "Seven pinned exposed PDFs, 170 pages, 21 draft pages and 33 equations. Exact Q diagnostic replay and source pins, original Q queue unchanged, evaluate additive alias candidates and label recognition separately; inspect four known starred references, report all proposals and unreviewed cases. No post-run tuning.",
+  "limits": "Alias rule is based on exposed failures; no independent adjudication or generalization. Geometry still fixed; source recognition not complete equation detection. No new papers, default change or merge."
+}

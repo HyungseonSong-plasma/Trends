@@ -1,0 +1,2 @@
+# REV-04E-05R Unicode label recognition
+Isolate U+2217 alias recognition from geometric changes. Preserve Q baseline and original literal glyphs. New alias seeds use unchanged O distances and context, with alias labels recognized as boundaries. Only disjoint seeds join a separate additive review queue; no replacement. Freeze rule and lexical cases before implementation. Exposed draft diagnostics only.
