@@ -1,0 +1,1232 @@
+{
+  "annotation_changed": false,
+  "annotation_sha256": "6b08337b7b602c626d1a9b3019ad74c0d545a6f7c7fe1d242f4be1eb4d15ceb0",
+  "audit_summary": [
+    {
+      "D3_best_iou": 0.3518463204810184,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.29765656994589246,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 9,
+        "extended": true,
+        "labels": 1,
+        "lines": 24,
+        "strict": true,
+        "within_column": true,
+        "words": 26
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9658470118372076,
+        "inside_glyph_bbox_iou": 0.9658470118372076,
+        "raw_inside_nonspace": 109,
+        "retained_inside_nonspace": 109,
+        "vector_paths_intersecting": 0
+      },
+      "label": "11",
+      "member_line_count": 44,
+      "minimal_gate_removals": [],
+      "page": 9,
+      "paper": "P013",
+      "reference_bbox": [
+        111,
+        92,
+        490,
+        198
+      ],
+      "reference_id": "P013-p9-01",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.441236698335365,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.2535545512899952,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 1,
+        "extended": true,
+        "labels": 1,
+        "lines": 4,
+        "strict": true,
+        "within_column": true,
+        "words": 16
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8985388471215355,
+        "inside_glyph_bbox_iou": 0.8985388471215355,
+        "raw_inside_nonspace": 52,
+        "retained_inside_nonspace": 52,
+        "vector_paths_intersecting": 0
+      },
+      "label": "13",
+      "member_line_count": 3,
+      "minimal_gate_removals": [],
+      "page": 9,
+      "paper": "P013",
+      "reference_bbox": [
+        118,
+        484,
+        490,
+        518
+      ],
+      "reference_id": "P013-p9-03",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.7955258474744882,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.052074713152507814,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.7955258474744882,
+        "inside_glyph_bbox_iou": 0.7314876018473405,
+        "raw_inside_nonspace": 47,
+        "retained_inside_nonspace": 47,
+        "vector_paths_intersecting": 0
+      },
+      "label": "15",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 9,
+      "paper": "P013",
+      "reference_bbox": [
+        100,
+        588,
+        490,
+        606
+      ],
+      "reference_id": "P013-p9-05",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.841087579138332,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.057805896004206964,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 5
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.841087579138332,
+        "inside_glyph_bbox_iou": 0.7733793491890683,
+        "raw_inside_nonspace": 38,
+        "retained_inside_nonspace": 38,
+        "vector_paths_intersecting": 0
+      },
+      "label": "16",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 9,
+      "paper": "P013",
+      "reference_bbox": [
+        118,
+        643,
+        490,
+        660
+      ],
+      "reference_id": "P013-p9-06",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.8933599036566843,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.05981094344414334,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8933599036566843,
+        "inside_glyph_bbox_iou": 0.8214440942845482,
+        "raw_inside_nonspace": 31,
+        "retained_inside_nonspace": 31,
+        "vector_paths_intersecting": 0
+      },
+      "label": "17",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 9,
+      "paper": "P013",
+      "reference_bbox": [
+        108,
+        662,
+        490,
+        678
+      ],
+      "reference_id": "P013-p9-07",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.7076841270532717,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.02698888787970499,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 1,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8963793907883135,
+        "inside_glyph_bbox_iou": 0.8635760053450495,
+        "raw_inside_nonspace": 47,
+        "retained_inside_nonspace": 47,
+        "vector_paths_intersecting": 0
+      },
+      "label": "18",
+      "member_line_count": 3,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 16,
+      "paper": "P013",
+      "reference_bbox": [
+        103,
+        726,
+        490,
+        761
+      ],
+      "reference_id": "P013-p16-01",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.6169208748520612,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.47974134936624285,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": false,
+        "labels": 0,
+        "lines": 2,
+        "strict": false,
+        "within_column": true,
+        "words": 4
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8909912919632489,
+        "inside_glyph_bbox_iou": 0.8909912919632489,
+        "raw_inside_nonspace": 42,
+        "retained_inside_nonspace": 42,
+        "vector_paths_intersecting": 1
+      },
+      "label": null,
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 3,
+      "paper": "P014",
+      "reference_bbox": [
+        505,
+        428,
+        848,
+        461
+      ],
+      "reference_id": "P014-p3-03",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.8428197177598029,
+      "D3_qualifying_candidates": 1,
+      "D4_best_iou": 0.03957311987332528,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8428197177598029,
+        "inside_glyph_bbox_iou": 0.8042832344825713,
+        "raw_inside_nonspace": 23,
+        "retained_inside_nonspace": 23,
+        "vector_paths_intersecting": 0
+      },
+      "label": "4",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 4,
+      "paper": "P014",
+      "reference_bbox": [
+        505,
+        297,
+        894,
+        314
+      ],
+      "reference_id": "P014-p4-01",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.804964361243021,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.03737455597047647,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.804964361243021,
+        "inside_glyph_bbox_iou": 0.7595976520628663,
+        "raw_inside_nonspace": 30,
+        "retained_inside_nonspace": 30,
+        "vector_paths_intersecting": 0
+      },
+      "label": "6",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 4,
+      "paper": "P014",
+      "reference_bbox": [
+        505,
+        818,
+        894,
+        836
+      ],
+      "reference_id": "P014-p4-03",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.9050006959998164,
+      "D3_qualifying_candidates": 6,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 3,
+        "strict": false,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9050006959998164,
+        "inside_glyph_bbox_iou": 0.8636434802721883,
+        "raw_inside_nonspace": 21,
+        "retained_inside_nonspace": 21,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 3,
+      "minimal_gate_removals": [
+        [
+          "seed"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        111,
+        327,
+        131
+      ],
+      "reference_id": "P014-p5-01",
+      "single_gate_match_recovery": [
+        "seed"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.9526322593689486,
+      "D3_qualifying_candidates": 8,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 3,
+        "strict": false,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9526322593689486,
+        "inside_glyph_bbox_iou": 0.9090983504626208,
+        "raw_inside_nonspace": 21,
+        "retained_inside_nonspace": 21,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 3,
+      "minimal_gate_removals": [
+        [
+          "seed"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        131,
+        327,
+        150
+      ],
+      "reference_id": "P014-p5-02",
+      "single_gate_match_recovery": [
+        "seed"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.9515811993550224,
+      "D3_qualifying_candidates": 3,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 3,
+        "strict": false,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9515811993550224,
+        "inside_glyph_bbox_iou": 0.9515811993550224,
+        "raw_inside_nonspace": 12,
+        "retained_inside_nonspace": 12,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 3,
+      "minimal_gate_removals": [
+        [
+          "seed"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        150,
+        248,
+        168
+      ],
+      "reference_id": "P014-p5-03",
+      "single_gate_match_recovery": [
+        "seed"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.9254562780927055,
+      "D3_qualifying_candidates": 8,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 2,
+        "strict": false,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9254562780927055,
+        "inside_glyph_bbox_iou": 0.9066713902629971,
+        "raw_inside_nonspace": 13,
+        "retained_inside_nonspace": 13,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "seed"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        168,
+        253,
+        187
+      ],
+      "reference_id": "P014-p5-04",
+      "single_gate_match_recovery": [
+        "seed"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.836587994584063,
+      "D3_qualifying_candidates": 1,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 2,
+        "strict": false,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.836587994584063,
+        "inside_glyph_bbox_iou": 0.836587994584063,
+        "raw_inside_nonspace": 10,
+        "retained_inside_nonspace": 10,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "seed"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        187,
+        247,
+        206
+      ],
+      "reference_id": "P014-p5-05",
+      "single_gate_match_recovery": [
+        "seed"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.8359668634710264,
+      "D3_qualifying_candidates": 1,
+      "D4_best_iou": 0.4414524388954517,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 2
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8359668634710264,
+        "inside_glyph_bbox_iou": 0.7888569899461109,
+        "raw_inside_nonspace": 18,
+        "retained_inside_nonspace": 18,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        431,
+        252,
+        448
+      ],
+      "reference_id": "P014-p5-07",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.7981693895136246,
+      "D3_qualifying_candidates": 1,
+      "D4_best_iou": 0.3058436181745812,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 2
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.7981693895136246,
+        "inside_glyph_bbox_iou": 0.7981693895136246,
+        "raw_inside_nonspace": 23,
+        "retained_inside_nonspace": 23,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 5,
+      "paper": "P014",
+      "reference_bbox": [
+        96,
+        449,
+        304,
+        466
+      ],
+      "reference_id": "P014-p5-08",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.8438689288705399,
+      "D3_qualifying_candidates": 1,
+      "D4_best_iou": 0,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.8438689288705399,
+        "inside_glyph_bbox_iou": 0.7963138695245889,
+        "raw_inside_nonspace": 30,
+        "retained_inside_nonspace": 30,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 13,
+      "paper": "P014",
+      "reference_bbox": [
+        505,
+        864,
+        755,
+        881
+      ],
+      "reference_id": "P014-p13-01",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.3488304607288654,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.018634646350469165,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 4
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.3488304607288654,
+        "inside_glyph_bbox_iou": 0.9465575103348141,
+        "raw_inside_nonspace": 9,
+        "retained_inside_nonspace": 9,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [],
+      "page": 4,
+      "paper": "P015",
+      "reference_bbox": [
+        435,
+        857,
+        531,
+        870
+      ],
+      "reference_id": "P015-p4-11",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.25529380867530016,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.01475446287886958,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 3
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.25529380867530016,
+        "inside_glyph_bbox_iou": 0.9395068177709427,
+        "raw_inside_nonspace": 8,
+        "retained_inside_nonspace": 8,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [],
+      "page": 4,
+      "paper": "P015",
+      "reference_bbox": [
+        789,
+        857,
+        865,
+        870
+      ],
+      "reference_id": "P015-p4-12",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.3980468575076831,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.03608673728546673,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": false,
+        "labels": 0,
+        "lines": 3,
+        "strict": false,
+        "within_column": true,
+        "words": 1
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.2578232044479928,
+        "inside_glyph_bbox_iou": 0.9562760561147359,
+        "raw_inside_nonspace": 17,
+        "retained_inside_nonspace": 17,
+        "vector_paths_intersecting": 1
+      },
+      "label": null,
+      "member_line_count": 4,
+      "minimal_gate_removals": [],
+      "page": 4,
+      "paper": "P015",
+      "reference_bbox": [
+        427,
+        873,
+        531,
+        902
+      ],
+      "reference_id": "P015-p4-13",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.3254696328452696,
+      "D3_qualifying_candidates": 0,
+      "D4_best_iou": 0.03871856823579439,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 1,
+        "strict": true,
+        "within_column": true,
+        "words": 4
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.3254696328452696,
+        "inside_glyph_bbox_iou": 0.9278430938513669,
+        "raw_inside_nonspace": 13,
+        "retained_inside_nonspace": 13,
+        "vector_paths_intersecting": 0
+      },
+      "label": null,
+      "member_line_count": 1,
+      "minimal_gate_removals": [],
+      "page": 4,
+      "paper": "P015",
+      "reference_bbox": [
+        743,
+        878,
+        847,
+        893
+      ],
+      "reference_id": "P015-p4-14",
+      "single_gate_match_recovery": [],
+      "stage": "GENERATION"
+    },
+    {
+      "D3_best_iou": 0.7392972658971431,
+      "D3_qualifying_candidates": 9,
+      "D4_best_iou": 0.48615377949595506,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 0,
+        "extended": true,
+        "labels": 0,
+        "lines": 7,
+        "strict": true,
+        "within_column": true,
+        "words": 11
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.5138128346611966,
+        "inside_glyph_bbox_iou": 0.872931921740957,
+        "raw_inside_nonspace": 73,
+        "retained_inside_nonspace": 73,
+        "vector_paths_intersecting": 6
+      },
+      "label": null,
+      "member_line_count": 8,
+      "minimal_gate_removals": [
+        [
+          "mean_words"
+        ]
+      ],
+      "page": 16,
+      "paper": "P015",
+      "reference_bbox": [
+        277,
+        711,
+        736,
+        760
+      ],
+      "reference_id": "P015-p16-11",
+      "single_gate_match_recovery": [
+        "mean_words"
+      ],
+      "stage": "SCREENING"
+    },
+    {
+      "D3_best_iou": 0.9193150261243618,
+      "D3_qualifying_candidates": 2,
+      "D4_best_iou": 0.265927831321913,
+      "D4_qualifying_candidates": 0,
+      "best_D3_features": {
+        "blocked": 2,
+        "extended": true,
+        "labels": 1,
+        "lines": 2,
+        "strict": true,
+        "within_column": true,
+        "words": 0
+      },
+      "geometry": {
+        "full_member_line_bbox_iou": 0.9193150261243618,
+        "inside_glyph_bbox_iou": 0.7428508080648883,
+        "raw_inside_nonspace": 34,
+        "retained_inside_nonspace": 34,
+        "vector_paths_intersecting": 0
+      },
+      "label": "66",
+      "member_line_count": 2,
+      "minimal_gate_removals": [
+        [
+          "blocked"
+        ]
+      ],
+      "page": 18,
+      "paper": "P015",
+      "reference_bbox": [
+        331,
+        233,
+        931,
+        253
+      ],
+      "reference_id": "P015-p18-01",
+      "single_gate_match_recovery": [
+        "blocked"
+      ],
+      "stage": "SCREENING"
+    }
+  ],
+  "audited": 23,
+  "counterfactuals": {
+    "blocked": {
+      "lost_previously_matched": [],
+      "recovered": [
+        "P015-p18-01"
+      ]
+    },
+    "gutter": {
+      "lost_previously_matched": [],
+      "recovered": []
+    },
+    "labels": {
+      "lost_previously_matched": [],
+      "recovered": []
+    },
+    "max_lines": {
+      "lost_previously_matched": [],
+      "recovered": []
+    },
+    "mean_words": {
+      "lost_previously_matched": [],
+      "recovered": [
+        "P013-p16-01",
+        "P013-p9-05",
+        "P013-p9-06",
+        "P013-p9-07",
+        "P014-p13-01",
+        "P014-p3-03",
+        "P014-p4-01",
+        "P014-p4-03",
+        "P014-p5-07",
+        "P014-p5-08",
+        "P015-p16-11"
+      ]
+    },
+    "seed": {
+      "lost_previously_matched": [],
+      "recovered": [
+        "P014-p5-01",
+        "P014-p5-02",
+        "P014-p5-03",
+        "P014-p5-04",
+        "P014-p5-05"
+      ]
+    }
+  },
+  "default_changed": false,
+  "elapsed_seconds": 80.99577089600001,
+  "holdout": "NOT_EVALUATED",
+  "machine_learning": "DEFERRED",
+  "minimal_removal_counts": {
+    "blocked": 1,
+    "mean_words": 11,
+    "seed": 5
+  },
+  "pages": 69,
+  "plan_sha256": "010eded532f862f58af3fcd40d9411f720bba4fc276994a5a0dfd4538eabc7a1",
+  "references": 172,
+  "replay": true,
+  "results": {
+    "D3": {
+      "candidates": 173269,
+      "matched": 166,
+      "references": 172
+    },
+    "D4": {
+      "candidates": 24715,
+      "matched": 149,
+      "references": 172
+    },
+    "blocked": {
+      "candidates": 24895,
+      "matched": 150,
+      "references": 172
+    },
+    "gutter": {
+      "candidates": 24715,
+      "matched": 149,
+      "references": 172
+    },
+    "labels": {
+      "candidates": 28053,
+      "matched": 149,
+      "references": 172
+    },
+    "max_lines": {
+      "candidates": 24715,
+      "matched": 149,
+      "references": 172
+    },
+    "mean_words": {
+      "candidates": 50696,
+      "matched": 160,
+      "references": 172
+    },
+    "seed": {
+      "candidates": 52103,
+      "matched": 154,
+      "references": 172
+    }
+  },
+  "revision": "REV-04E-05Z-R1A",
+  "rule_tuning": false,
+  "scope": "EXPOSED_G1_READ_ONLY_DIAGNOSTIC",
+  "unmatched": {
+    "D3": [
+      "P013-p9-01",
+      "P013-p9-03",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "D4": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "blocked": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "gutter": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "labels": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "max_lines": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "mean_words": [
+      "P013-p9-01",
+      "P013-p9-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "seed": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ]
+  },
+  "verified_commit": "78e4d5ed73f7a3816da33d4e0cce4833f50facbd",
+  "run_id": 48962551712,
+  "artifacts": [
+    {
+      "id": 16612135406,
+      "name": "failure-audit-evidence",
+      "digest": "sha256:d63c50294fca4c110d6a031c9b8902bc76aa1971367a2904e9f7dad4971c5eaa"
+    }
+  ],
+  "synthetic_tests": 63,
+  "status": "ROOT_CAUSE_AUDIT_PASS_EXPOSED_DRAFT_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "prior_run": {
+    "id": 48962300344,
+    "conclusion": "success",
+    "diagnostic_correction": "Initial vector intersection omitted zero-width/height path boxes; closed intersection fixed and tested, all frozen detection and gate counts unchanged."
+  },
+  "limitations": [
+    "Glyph centers within draft rectangles are reference-conditioned geometric proxies, not gold glyph membership or independent completeness. No claim that raw glyphs or Unicode are semantically correct.",
+    "All 23 historical misses audited; screening gate counterfactuals are causal for the frozen candidate pool, not new recommended algorithms. Individual gate relaxations do not establish simultaneous or future performance.",
+    "P015 four definition expressions may be embedded rather than display; retained in immutable G1, future annotation version needed. Vector path intersection is not stroke classification. Blocked gate cause established, underlying context reason not disambiguated.",
+    "Public benchmark metadata/rights preflight only; archive bytes and coordinate transforms not verified. No new detector, ML, holdout, or product changes."
+  ]
+}

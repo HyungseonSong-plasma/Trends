@@ -1,0 +1,3 @@
+# R1A failure audit
+
+Run `python -B -m verification.failure_audit.runner local_corpus --output /tmp/failure-audit.json` with exact G1 PDFs. Replays frozen D3/D4 on 69 pages and 172 draft reference objects. All 23 misses audited. D3 geometry diagnostics are reference-conditioned (not detection or gold glyph truth); D4 independently removes one gate to identify the actual rejected candidates. 11 mean_words, 5 seed, 1 blocked; no prior matches lost. Six D3 misses retain 208/208 nonspace glyphs whose centers lie inside frozen draft boxes. Full source membership, exact gate sets and per-reference traces in CI artifact. Vector boxes include degenerate strokes. No tuning, reference edits, final holdout, or runtime changes. Public benchmark preflight is metadata-only.
