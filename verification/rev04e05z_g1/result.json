@@ -1,0 +1,178 @@
+{
+  "annotation_sha256": "6b08337b7b602c626d1a9b3019ad74c0d545a6f7c7fe1d242f4be1eb4d15ceb0",
+  "candidate_reduction": 0.857360520346975,
+  "classification": "NOT_EVALUATED",
+  "config": {
+    "blocked": "not_all_blocked",
+    "gutter": "all",
+    "id": 869,
+    "labels": "at_most_one",
+    "max_lines": 24,
+    "mean_words": 1,
+    "seed": "strict_or_label"
+  },
+  "default_changed": false,
+  "development": {
+    "D3_candidates": 67546,
+    "D3_matched": 69,
+    "D4_candidates": 6068,
+    "D4_matched": 69,
+    "references": 69
+  },
+  "evaluation_seconds": 1.6049529189999419,
+  "final_holdout": "NOT_EVALUATED",
+  "generation_seconds": 50.667501451999996,
+  "label_counts": {
+    "D3": {
+      "numbered_matched": 147,
+      "numbered_references": 149,
+      "unnumbered_matched": 19,
+      "unnumbered_references": 23
+    },
+    "D4": {
+      "numbered_matched": 140,
+      "numbered_references": 149,
+      "unnumbered_matched": 9,
+      "unnumbered_references": 23
+    }
+  },
+  "machine_learning": "DEFERRED",
+  "manifest_sha256": "671f100612b5652d39a6040b4660d033a80d10d53d4dc5f3092629abcd7c5666",
+  "pages": 69,
+  "paper_counts": {
+    "P013": {
+      "D3": {
+        "candidate_recall": 0.8888888888888888,
+        "candidates": 37028,
+        "covered": 16,
+        "independent_coverage": 0.8888888888888888,
+        "matched": 16,
+        "references": 18
+      },
+      "D4": {
+        "candidate_recall": 0.6666666666666666,
+        "candidates": 1402,
+        "covered": 12,
+        "independent_coverage": 0.6666666666666666,
+        "matched": 12,
+        "references": 18
+      }
+    },
+    "P014": {
+      "D3": {
+        "candidate_recall": 1,
+        "candidates": 51044,
+        "covered": 20,
+        "independent_coverage": 1,
+        "matched": 20,
+        "references": 20
+      },
+      "D4": {
+        "candidate_recall": 0.45,
+        "candidates": 139,
+        "covered": 9,
+        "independent_coverage": 0.45,
+        "matched": 9,
+        "references": 20
+      }
+    },
+    "P015": {
+      "D3": {
+        "candidate_recall": 0.9701492537313433,
+        "candidates": 85197,
+        "covered": 130,
+        "independent_coverage": 0.9701492537313433,
+        "matched": 130,
+        "references": 134
+      },
+      "D4": {
+        "candidate_recall": 0.9552238805970149,
+        "candidates": 23174,
+        "covered": 128,
+        "independent_coverage": 0.9552238805970149,
+        "matched": 128,
+        "references": 134
+      }
+    }
+  },
+  "plan_sha256": "90f9f38a2d146eada82d7cf6e55d9ee4fdc79054ac5a089f5002d0f072057cbb",
+  "preparation_seconds": 11.360741813000004,
+  "references": 172,
+  "results": {
+    "D3": {
+      "candidate_recall": 0.9651162790697675,
+      "candidates": 173269,
+      "covered": 166,
+      "independent_coverage": 0.9651162790697675,
+      "matched": 166,
+      "references": 172
+    },
+    "D4": {
+      "candidate_recall": 0.8662790697674418,
+      "candidates": 24715,
+      "covered": 149,
+      "independent_coverage": 0.8662790697674418,
+      "matched": 149,
+      "references": 172
+    }
+  },
+  "review_status": "NOT_EVALUATED",
+  "revision": "REV-04E-05Z-G1",
+  "rule_tuning": false,
+  "scope": "DRAFT_OUT_OF_DEVELOPMENT",
+  "screening_seconds": 0.15580916100002895,
+  "unmatched": {
+    "D3": [
+      "P013-p9-01",
+      "P013-p9-03",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ],
+    "D4": [
+      "P013-p16-01",
+      "P013-p9-01",
+      "P013-p9-03",
+      "P013-p9-05",
+      "P013-p9-06",
+      "P013-p9-07",
+      "P014-p13-01",
+      "P014-p3-03",
+      "P014-p4-01",
+      "P014-p4-03",
+      "P014-p5-01",
+      "P014-p5-02",
+      "P014-p5-03",
+      "P014-p5-04",
+      "P014-p5-05",
+      "P014-p5-07",
+      "P014-p5-08",
+      "P015-p16-11",
+      "P015-p18-01",
+      "P015-p4-11",
+      "P015-p4-12",
+      "P015-p4-13",
+      "P015-p4-14"
+    ]
+  },
+  "zero_reference_pages": 41,
+  "verified_commit": "2729fe9dac0b4a33379c5c2f9e966eee70fc7f9b",
+  "run_id": 48960391319,
+  "artifacts": [
+    {
+      "id": 16611320325,
+      "name": "generalization-check-evidence",
+      "digest": "sha256:d704d9603316f60dc470af63c2f3b04ae95df65afc9e7588d05793f18b0f2d88"
+    }
+  ],
+  "synthetic_tests": 57,
+  "status": "FROZEN_OUT_OF_DEVELOPMENT_EVALUATION_PASS_TARGET_NOT_MET",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "limitations": [
+    "172 source-only draft display groups on all 69 pages, frozen before detector inference; P015 annotation assisted by native glyph geometry and visual overlay checks. Boundaries, grouping and completeness not independently adjudicated.",
+    "D3 line-only coverage and D4 screening coverage use IoU>=0.5 one-to-one matching, not final extraction, nonoverlap, transcription or semantic correctness. D4 candidate reduction is not final precision.",
+    "This is the first recorded out-of-development check on these three PDFs; results are now exposed. If used for rule optimization, reclassify as development and use a fresh check set. P008/P009 remain untouched.",
+    "No ML, no product runtime/default change, no independent scientific acceptance."
+  ]
+}
