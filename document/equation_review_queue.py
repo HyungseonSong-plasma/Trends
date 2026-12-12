@@ -114,7 +114,7 @@ def review_object(report,key):
         obj=report.baseline.decisions[key.index].proposal
         if obj is None:raise ValueError('Missing review proposal')
         return obj
-    return _object(report.baseline.baseline.baseline,key)
+    return _object(report.baseline.baseline.baseline.baseline,key)
 
 def inspect_equation_review_queue(document,raw_pages,configuration,evidence):
     return select_review_queue(inspect_multiline_components(document,raw_pages,configuration,evidence))
