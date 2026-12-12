@@ -45,7 +45,7 @@ def duplicate_groups(records):
 
 
 def verify_grouping_examples(plan, visual):
-    for case in plan["grouping_regressions"]:
+    for case in plan["evaluation_policy"]["grouping_regressions"]:
         row = next(r for r in visual["pages"] if r["row_index"] == case["row_index"])
         need(row["source_count"] == case["source_regions"], "Source region count drift")
         need(row["visual_count"] == case["visual_groups"], "Visual grouping count drift")
