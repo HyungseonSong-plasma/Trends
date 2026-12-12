@@ -16,65 +16,7 @@ PLAN=ROOT/'rev04e05s3'/'evaluation_plan.json'
 S2=ROOT/'rev04e05s2'/'result.json'
 Q=ROOT/'rev04e05q'/'result.json'
 
-def membership(old,new):
-    if _identity(old)!=_identity(new):return {'relation':'SOURCE_MISMATCH'}
-    a,b=_glyph_map(old),_glyph_map(new)
-    if a is None or b is None:return {'relation':'DUPLICATE_GLYPHS'}
-    shared=a.keys()&b.keys();lost=a.keys()-b.keys();added=b.keys()-a.keys()
-    drift={k for k in shared if a[k]!=b[k]}
-    relation=('GLYPH_MISMATCH' if drift else 'GEOMETRY_ONLY' if not shared and _overlap(old.bbox,new.bbox)
-        else 'DISJOINT' if not shared else 'EQUAL_MEMBERSHIP' if not lost and not added
-        else 'STRICT_SUBSET' if not lost else 'NEW_IS_SUBSET' if not added else 'PARTIAL_OVERLAP')
-    return {'relation':relation,'old_count':len(a),'new_count':len(b),'shared_count':len(shared),
-        'lost_refs':tuple(sorted(lost)),'added_refs':tuple(sorted(added)),'mismatched_refs':tuple(sorted(drift)),
-        'bbox_overlap':_overlap(old.bbox,new.bbox)}
-
-def preference(new,owners,competing=False):
-    # Each owner contains the actual source object, queue membership and table evidence.
-    targets=[o for o in owners if o['preferred']]
-    if competing:return 'COMPETING_SEED'
-    if len(targets)!=1:return 'NONUNIQUE_TARGET'
-    if any(o['table'] for o in owners):return 'TABLE_CONTEXT'
-    if new.status!='REVIEW_ONLY' or any(o['object'].status not in ('PROVISIONAL','REVIEW_ONLY') or
-            (o['key'].kind!='label-seed' and o['object'].status!='PROVISIONAL') or
-            any(getattr(p,'mapping','MATCH_NONWHITESPACE')!='MATCH_NONWHITESPACE' for p in o['object'].parts)
-            for o in owners):return 'TARGET_STATUS'
-    if not new.label or any(o['object'].label not in (None,new.label) for o in owners):return 'LABEL_MISMATCH'
-    labels=[p for p in new.parts if p.role=='LABEL']
-    literal=_PATTERN.fullmatch(labels[0].text.strip()) if len(labels)==1 else None
-    if not literal or literal[1].replace('∗','*')!=new.label:return 'INVALID_LABEL_PART'
-    if any(o['membership']['relation']!='STRICT_SUBSET' for o in owners):return 'UNSAFE_SOURCE_RELATION'
-    prior={g.ref for o in owners for p in o['object'].parts for g in p.glyphs}
-    body={g.ref for p in new.parts if p.role=='BODY' for g in p.glyphs if g.text.strip()}
-    if not body-prior:return 'NO_ADDED_BODY'
-    return 'PREFERRED_REVIEW'
-
-def inspect(report):
-    q=report.baseline.baseline;m=q.baseline.baseline.baseline
-    keys=[QueueKey('legacy',i) for i in range(len(m.legacy))]+[QueueKey('prototype',i) for i in range(len(m.prototype.candidates))]
-    keys += [QueueKey('label-seed',i) for i,d in enumerate(q.baseline.decisions) if d.proposal is not None]
-    output=[]
-    for i,d in enumerate(report.decisions):
-        new=d.proposal
-        if new is None:continue
-        owners=[]
-        for k in keys:
-            old=_object(q.baseline,k)
-            if not _conflict(new,old):continue
-            table=k.kind=='prototype' and bool(m.decisions[k.index].links)
-            owners.append({'key':k,'object':old,'preferred':k in q.preferred,'table':table,'membership':membership(old,new)})
-        status=preference(new,owners,bool(d.competing_labels) or d.disposition=='COMPETING_SEEDS')
-        # Retain all source conflicts, including inactive hypotheses.
-        output.append({'index':i,'page':d.page,'label':d.label,'s2_disposition':d.disposition,'status':status,
-            'targets':tuple(o['key'] for o in owners if o['preferred']),
-            'owners':[{**{k:v for k,v in o.items() if k!='object'},'label':o['object'].label,
-                'status':o['object'].status} for o in owners]})
-    accepted=[r for r in output if r['status']=='PREFERRED_REVIEW']
-    for row in accepted:
-        if any(other is not row and (set(row['targets'])&set(other['targets']) or
-                _conflict(report.decisions[row['index']].proposal,report.decisions[other['index']].proposal))
-                for other in accepted):row['status']='COMPETING_TRIAL'
-    return output
+from document.equation_review_queue import membership,preference,inspect
 
 def serializable_trace(row):
     return {**row,'targets':[asdict(k) for k in row['targets']],
