@@ -68,7 +68,7 @@ def _neighborhood(label,labels,lines,blocked,gutter,label_pattern=_LABEL):
         return 'INTERVENING_OR_EXCLUDED_LINE',refs,()
     return 'PROPOSED',refs,group
 
-def _page(document,raw,record,sha,tables,label_pattern=_LABEL,alias_only=False):
+def _page(document,raw,record,sha,tables,label_pattern=_LABEL,alias_only=False,*,neighborhood=_neighborhood):
     if raw.geometry.rotation!=0:return ()
     x0,y0,x1,y1=raw.geometry.cropbox
     lines=tuple(_lines(record['detail'],x1-x0,y1-y0));labels=tuple(l for l in lines if label_pattern.fullmatch(l.text.strip()))
@@ -91,7 +91,7 @@ def _page(document,raw,record,sha,tables,label_pattern=_LABEL,alias_only=False):
         value=label_pattern.fullmatch(label.text.strip())[1].replace('∗','*')
         if label.ref in blocked:
             out.append(SeedDecision(raw.number,label.ref,value,'CONTEXT_BLOCKED',()));continue
-        status,near,group=_neighborhood(label,labels,lines,blocked,gutter,label_pattern)
+        status,near,group=neighborhood(label,labels,lines,blocked,gutter,label_pattern)
         p=None
         if group:
             parts=tuple(EquationLinePart(l.ref,'LABEL' if l is label else 'BODY',l.text,l.glyphs,l.bbox,
