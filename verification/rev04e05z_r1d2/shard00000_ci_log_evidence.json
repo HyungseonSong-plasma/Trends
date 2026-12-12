@@ -1,0 +1,209 @@
+{
+  "revision": "REV-04E-05Z-R1D2",
+  "kind": "branch_ci_log_evidence",
+  "run_id": 48964984380,
+  "job_id": 150602595305,
+  "artifact_id": 16612398618,
+  "head_sha": "c894c83941fc3f79af5483766762fc2a0b371903",
+  "tests_passed": 75,
+  "summary": {
+    "category_counts": {
+      "financial_reports": 964
+    },
+    "class_counts": {
+      "1": 155,
+      "2": 20,
+      "4": 752,
+      "5": 786,
+      "6": 567,
+      "7": 516,
+      "8": 2257,
+      "9": 760,
+      "10": 6255,
+      "11": 30
+    },
+    "default_changed": false,
+    "detector_evaluation": "NOT_EVALUATED",
+    "elapsed_seconds": 3.3614440529999996,
+    "final_holdout": "NOT_EVALUATED",
+    "machine_learning": "DEFERRED",
+    "plan_sha256": "ba2803a5640a5cbbd896889e8ff2601d8dc87c17909ce82fb6cfb6973e845331",
+    "ready_formula_pages": 0,
+    "ready_formula_regions": 0,
+    "ready_pages": 16,
+    "ready_zero_formula_pages": 16,
+    "reasons": {},
+    "revision": "REV-04E-05Z-R1D2",
+    "row_counts": {
+      "formula_rows": 0,
+      "rows": 964,
+      "selected_negative": 16,
+      "unique_formula_pages": 0,
+      "unique_pages": 964
+    },
+    "sample_count": 16,
+    "scope": "OFFICIAL_TRAIN_ACQUISITION_PILOT",
+    "shard_verified": true,
+    "source": {
+      "bytes": 519150134,
+      "card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2/blob/main/README.md",
+      "class_id": 3,
+      "commit": "6dace8e750c2f2dcd734dcf5936cc6ee1f890128",
+      "dataset": "docling-project/DocLayNet-v1.2",
+      "license": "CDLA-Permissive-1.0 per dataset card; underlying PDF source rights separately respected; no raw redistribution",
+      "path": "data/train-00000-of-00072.parquet",
+      "sha256": "5aa0eb1e70b586e70c47cc9116c9c6a233a51bac142b47d738a92b507b83a675"
+    },
+    "test_inference": false
+  },
+  "pins": [
+    {
+      "annotation_sha256": "97ec636d8d503035359329ad3fcd20c17b89890c118b1a5041774fe3fef68d1d",
+      "formula_annotations": 0,
+      "image_sha256": "45fe55cdf77591903cdd0670947d0dfa74b0ffa26062683042d792da750c5126",
+      "pdf_sha256": "77975a4bc0548dc7e144e52aa681037454c425d4f9e9329dddf58df7c6fcfe37",
+      "ready": true,
+      "reasons": [],
+      "row_index": 0
+    },
+    {
+      "annotation_sha256": "86c6bdc1721c2fac3ef037a25cefc9cb18c0f83f1f1b298179422f2c8ab2db7c",
+      "formula_annotations": 0,
+      "image_sha256": "76918045b7bc522a0b4cdb69ca9ddacbb3c56c0f62bad5d46ae2dd0ddd2b853e",
+      "pdf_sha256": "08423d7fb5a261fbab45e3ab5784ff7ca5d65bcd64e4c6c603ae32927dd9db2e",
+      "ready": true,
+      "reasons": [],
+      "row_index": 1
+    },
+    {
+      "annotation_sha256": "e1afe3d59a033a9e0d88437b8b24b5a1814422f6666abd65f5bfd6e02342a9b3",
+      "formula_annotations": 0,
+      "image_sha256": "618d50d5f2ccd24ccfa3b29d91253f384d2d10ac3e1af9d2d271b35455f11cf2",
+      "pdf_sha256": "80e0317ab45bb04a635a64866094b3cb9ade6053d35e3d5699e1c55164cdf3b3",
+      "ready": true,
+      "reasons": [],
+      "row_index": 2
+    },
+    {
+      "annotation_sha256": "1d2d5022d8ccb522546fb4967ac6a1679462d15c6302316e8de879a22aeb1cbd",
+      "formula_annotations": 0,
+      "image_sha256": "6c9018e59bb7c01057b81d600f649934f1b96b213c93ae105d4e9c9ee2885e0f",
+      "pdf_sha256": "839ee63ad4ed3da350a6a24c1fac662234a68d67253f83ddefa8730b520f85fe",
+      "ready": true,
+      "reasons": [],
+      "row_index": 3
+    },
+    {
+      "annotation_sha256": "5e8ded731f5cfea97db541521463e8aa5571822e9ab17d45ee3f99e5cd18b1f6",
+      "formula_annotations": 0,
+      "image_sha256": "5291f74b766850dde6874463e08384c01b103a9b9351e2777a1ced16e19f8396",
+      "pdf_sha256": "385b8b21d07715711d3462975ec7db254c001f5fdce90534ec87eeeacf806100",
+      "ready": true,
+      "reasons": [],
+      "row_index": 4
+    },
+    {
+      "annotation_sha256": "f2c8a701c3df4623d6c588c629cc20e393360f1a8aa67702d0f8f970974aae49",
+      "formula_annotations": 0,
+      "image_sha256": "3869bc53dfaa42cf8ba531b243f8df72b386ba237c47b373b0ed96a2a9c06ac3",
+      "pdf_sha256": "c2cdee1b433e822d3764b66dd45e66277ae86b7801a34928421d5617e300235c",
+      "ready": true,
+      "reasons": [],
+      "row_index": 5
+    },
+    {
+      "annotation_sha256": "a287cde82ea124c58342b7068b4c93770db1822d9170197ae63ead87ad957c44",
+      "formula_annotations": 0,
+      "image_sha256": "eb075166e4783b5ef5ffa6b9aefc05d42cf9fbe9db8be4d35caa552bd27d1677",
+      "pdf_sha256": "075a0c8916f297d5b97eb83d4e5b7fe631b3badb1a49213975526bc79ef85524",
+      "ready": true,
+      "reasons": [],
+      "row_index": 6
+    },
+    {
+      "annotation_sha256": "1ea599e5d61bff850f8316fd0016d3d49295f9956ef7bc47f7e48236122a3465",
+      "formula_annotations": 0,
+      "image_sha256": "8dee225880a4093cfb0913ab05f6b10f274c44a067e825eb9592060bdbec4281",
+      "pdf_sha256": "d91af41703afa9915978d0441fe0917bc55766754cdc021aa8b7ddbd42e6d9e9",
+      "ready": true,
+      "reasons": [],
+      "row_index": 7
+    },
+    {
+      "annotation_sha256": "ff932c780759f2c8a8c9d7c427f5b77b5a2c389cd6ea173d783d900ff96c5d61",
+      "formula_annotations": 0,
+      "image_sha256": "6c091ca6e7f67aeb458625690d6178048ba9501c34290192ad3ac19697542d3e",
+      "pdf_sha256": "ce10fa8754427fdbe891c8a928ffc054716c9c94b13921ee7b184c21cb1b935c",
+      "ready": true,
+      "reasons": [],
+      "row_index": 8
+    },
+    {
+      "annotation_sha256": "b7db1768529474c18e2b6f0bfb3fd79c10b8489f7cae9ceb4323637827be25dd",
+      "formula_annotations": 0,
+      "image_sha256": "0f7b0f1474ef8664c1e6fd5360263e18d74d707c39e3814c2632d6a68200b882",
+      "pdf_sha256": "828d8cdf5c083df5623524037e88951f4e3eb0ec162bfe7064eedc047ba81c5d",
+      "ready": true,
+      "reasons": [],
+      "row_index": 9
+    },
+    {
+      "annotation_sha256": "69d87a68c6a6d0493465f389cebc54a9bc570c0a5d5b2086e1976845472c44ff",
+      "formula_annotations": 0,
+      "image_sha256": "5ce8df5d0977b43f05ff309e8689e5491c0b8decb9507971ddf50d35590becfc",
+      "pdf_sha256": "d330b233c89f10cdd216d71327181562738e73ec298c20cebb49716779ca9226",
+      "ready": true,
+      "reasons": [],
+      "row_index": 10
+    },
+    {
+      "annotation_sha256": "a51dc0b714d37ff9c31ee88c01474ae39d8ff09ce21804aee5b35b55058cebb7",
+      "formula_annotations": 0,
+      "image_sha256": "5b5ffefe53f2c3f7294963e62eb5d12e50d2e60bdcf237ccd903f3f516dd2404",
+      "pdf_sha256": "a1bb1430899e41f830a3614953a3e49c6eccbe7203b81f547fb39b9d2e033a8f",
+      "ready": true,
+      "reasons": [],
+      "row_index": 11
+    },
+    {
+      "annotation_sha256": "3601cab1881b5fe106374a967ddf19e74b9f3973beae7b8a3971c240965cf181",
+      "formula_annotations": 0,
+      "image_sha256": "1d31692a6ce8e88f5474880e9e47859f2d7c764c4af353b639201b81f3113b6e",
+      "pdf_sha256": "21b78faef937a7f70b539df45c406aa423ad6fc27744b1c43a2b4a0dab5f00c8",
+      "ready": true,
+      "reasons": [],
+      "row_index": 12
+    },
+    {
+      "annotation_sha256": "d4395bc5ba87b8d68aedeeabf3401def5af62bb9df6aae9d12d05ece91460ece",
+      "formula_annotations": 0,
+      "image_sha256": "c9d33863035b3a12a177095d942f85d0aba294f23d8da4b813b9c8e11b67dc27",
+      "pdf_sha256": "5914b4cbfb4c2913902e129c380d4d9a11054302096c1cf0830901403d9d2e96",
+      "ready": true,
+      "reasons": [],
+      "row_index": 13
+    },
+    {
+      "annotation_sha256": "7c7c8c261439f37e1be2a4892a68bb6641bdb9301edae5f98d0e3db359fa51e2",
+      "formula_annotations": 0,
+      "image_sha256": "e9d6cbd46b1da9b3becd140f8cd8b5e86e10e7c8450a036e03c0809c3fc301c9",
+      "pdf_sha256": "4581e3da8f946d46754f9649ac2ea3db4b1a9320f63ced3f7c90bd7c9f6df996",
+      "ready": true,
+      "reasons": [],
+      "row_index": 14
+    },
+    {
+      "annotation_sha256": "4b71769a34efe77311254d2e1dfb3fed24752c40d6149094ab223cb20e0dac06",
+      "formula_annotations": 0,
+      "image_sha256": "dfe1685f0d8315a370a27098f7338061d22037d75604d9fb19ccf84fd0e6088a",
+      "pdf_sha256": "71289ec4c5bd945f22b6bc02b6cf395aa65a79d123de01d623d8fe60946f2c5c",
+      "ready": true,
+      "reasons": [],
+      "row_index": 15
+    }
+  ],
+  "scientific_localization_status": "BLOCKED_NO_FORMULA_OR_SCIENTIFIC_ROWS",
+  "corpus_overlap": "NOT_EVALUATED",
+  "rights_review": "PENDING",
+  "note": "Ready in original report denotes coordinate-feasibility checks only, not annotation correctness or benchmark eligibility. Zero Formula annotation does not establish absence of inline equations."
+}
