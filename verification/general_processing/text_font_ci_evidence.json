@@ -1,0 +1,100 @@
+{
+  "revision": "REV-04G-02",
+  "run_id": 48979556092,
+  "head_sha": "b022f3c4e3a08480812eeedf1f2b2d4010bc2128",
+  "audit_job_id": 150648885499,
+  "regression_job_id": 150648885644,
+  "report": {
+    "arbitrary_fonts": "NOT_EVALUATED",
+    "cases": [
+      {
+        "case": "WINANSI",
+        "checks": {
+          "canonical_serialization": true,
+          "cmap_evidence": true,
+          "descriptor_absent": true,
+          "deterministic_font_snapshot": true,
+          "encoding": true,
+          "exact_unicode": true,
+          "font_span_fields": true,
+          "native_snapshot_fidelity": true,
+          "page_identity": true,
+          "resource_identity": true,
+          "source_identity": true
+        },
+        "cmap_status": "ABSENT_OR_NULL",
+        "expected_codepoints": [
+          "0041",
+          "20AC",
+          "00E9"
+        ],
+        "font_resource_count": 1,
+        "native_character_records": 3,
+        "observed_codepoints": [
+          "0041",
+          "20AC",
+          "00E9"
+        ],
+        "source_code_hex": "4180E9",
+        "span_count": 1,
+        "status": "PASS"
+      },
+      {
+        "case": "TOUNICODE",
+        "checks": {
+          "canonical_serialization": true,
+          "cmap_evidence": true,
+          "descriptor_absent": true,
+          "deterministic_font_snapshot": true,
+          "encoding": true,
+          "exact_unicode": true,
+          "font_span_fields": true,
+          "native_snapshot_fidelity": true,
+          "page_identity": true,
+          "resource_identity": true,
+          "source_identity": true
+        },
+        "cmap_status": "OBSERVED",
+        "expected_codepoints": [
+          "03B1",
+          "0066",
+          "0069",
+          "1D6FC",
+          "0065",
+          "0301"
+        ],
+        "font_resource_count": 1,
+        "native_character_records": 6,
+        "observed_codepoints": [
+          "03B1",
+          "0066",
+          "0069",
+          "1D6FC",
+          "0065",
+          "0301"
+        ],
+        "source_code_hex": "41424344",
+        "span_count": 1,
+        "status": "PASS"
+      }
+    ],
+    "cmap_sha256": "6dd6e21040d594671101824d9d0bbf9e49a666c1a2766665f146fe10813a72a0",
+    "engine_version": "1.26.7",
+    "fixture_sha256": "27dab73fd1c5c68f3a98afba18694cac11353d09fa0e7b848fc4b56abcdf88e5",
+    "general_acceptance": "BLOCKED",
+    "physical_glyph_identity": "NOT_EVALUATED",
+    "revision": "REV-04G-02",
+    "runtime_changed": false,
+    "scope": "AUTHORED_SIMPLE_TYPE1_ONLY",
+    "status": "PASS"
+  },
+  "regression_log": [
+    "2026-12-12T13:25:30.3398904Z Ran 13 tests in 0.073s",
+    "2026-12-12T13:25:30.3399337Z OK",
+    "2026-12-12T13:25:30.4090813Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+    "2026-12-12T13:25:33.0325084Z Ran 372 tests in 2.135s",
+    "2026-12-12T13:25:33.0329359Z OK"
+  ],
+  "disposition": "PARKED_PENDING_G01_COMPLETION",
+  "general_acceptance": "BLOCKED"
+}
