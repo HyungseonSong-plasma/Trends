@@ -1,0 +1,860 @@
+{
+  "revision": "REV-04E-05Z-R1D2-REVIEW",
+  "stage": "B_PRELIMINARY",
+  "pass_a_commit": "bdb21c88f5a8ae85257f302514e66a413490b495",
+  "source_artifact_id": 16613520802,
+  "blind_transfer_run": 48966372756,
+  "reviewer": "ChatGPT GPT-6.2 visual review",
+  "method": "Viewed all 30 unmarked rasters before reading original box coordinates; compared per-page formula labels and approximate locations against source boxes; visually inspected overlays on two discrepant pages. No detector output used.",
+  "summary": {
+    "pages_visually_reviewed": 30,
+    "visual_regions": 64,
+    "source_regions": 65,
+    "pages_same_group_count": 28,
+    "pages_grouping_variant": 2,
+    "source_regions_coarse_one_to_one_agreement": 59,
+    "source_regions_grouping_variant": 6,
+    "visual_groups_in_grouping_variants": 5,
+    "obvious_missing_display_content_observed": 0,
+    "formal_exact_boundary_adjudications": 0
+  },
+  "pages": [
+    {
+      "row_index": 0,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 1,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 2,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 3,
+      "visual_count": 9,
+      "source_count": 9,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            16
+          ],
+          "visual_labels": [
+            "58"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            17
+          ],
+          "visual_labels": [
+            "59"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            14
+          ],
+          "visual_labels": [
+            "60"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            15
+          ],
+          "visual_labels": [
+            "61"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            13
+          ],
+          "visual_labels": [
+            "62"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            11
+          ],
+          "visual_labels": [
+            "63"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            12
+          ],
+          "visual_labels": [
+            "64"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "65"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "66"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 4,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            11
+          ],
+          "visual_labels": [
+            "8a"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "8b"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "9"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 5,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 6,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 7,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 8,
+      "visual_count": 1,
+      "source_count": 1,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            5
+          ],
+          "visual_labels": [
+            "13"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 9,
+      "visual_count": 4,
+      "source_count": 4,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "6"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "7"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "8"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            11
+          ],
+          "visual_labels": [
+            "9"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 10,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "52"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "53"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "54"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 11,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 12,
+      "visual_count": 4,
+      "source_count": 4,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            2
+          ],
+          "visual_labels": [
+            "13"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            3
+          ],
+          "visual_labels": [
+            "14"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            4
+          ],
+          "visual_labels": [
+            "15"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            5
+          ],
+          "visual_labels": [
+            "16"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 13,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 14,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 15,
+      "visual_count": 0,
+      "source_count": 0,
+      "review": "NO_DISPLAY_FORMULA_OBSERVED",
+      "mapping": [],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 17,
+      "visual_count": 2,
+      "source_count": 2,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            5
+          ],
+          "visual_labels": [
+            "18"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "19"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 21,
+      "visual_count": 1,
+      "source_count": 1,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "6"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 24,
+      "visual_count": 2,
+      "source_count": 2,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "452"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "453"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 27,
+      "visual_count": 9,
+      "source_count": 9,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            14
+          ],
+          "visual_labels": [
+            "15"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            13
+          ],
+          "visual_labels": [
+            "16a"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            12
+          ],
+          "visual_labels": [
+            "16b"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            11
+          ],
+          "visual_labels": [
+            "16c"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "17a"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "17b"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "17c"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "18"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "19"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 31,
+      "visual_count": 1,
+      "source_count": 1,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "1"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 32,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "44"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "45"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "46"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 33,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "Jacobian matrix"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "three variation lines"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "six map lines"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 37,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            5
+          ],
+          "visual_labels": [
+            "7"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            6
+          ],
+          "visual_labels": [
+            "8"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "9"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 40,
+      "visual_count": 6,
+      "source_count": 6,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            7
+          ],
+          "visual_labels": [
+            "unnumbered free energy"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "43"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "44"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "45"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            11
+          ],
+          "visual_labels": [
+            "46"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            12
+          ],
+          "visual_labels": [
+            "47"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 42,
+      "visual_count": 1,
+      "source_count": 1,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            5
+          ],
+          "visual_labels": [
+            "5"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 43,
+      "visual_count": 3,
+      "source_count": 1,
+      "review": "GROUPING_VARIANT",
+      "mapping": [
+        {
+          "source_indices": [
+            3
+          ],
+          "visual_labels": [
+            "15",
+            "16",
+            "17"
+          ],
+          "assessment": "MERGED_DISTINCT_NUMBERED_EQUATIONS",
+          "overlay_inspected": true
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 44,
+      "visual_count": 1,
+      "source_count": 1,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            4
+          ],
+          "visual_labels": [
+            "1"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 48,
+      "visual_count": 3,
+      "source_count": 3,
+      "review": "VISUAL_LOCATION_AGREEMENT",
+      "mapping": [
+        {
+          "source_indices": [
+            10
+          ],
+          "visual_labels": [
+            "6"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            9
+          ],
+          "visual_labels": [
+            "7"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        },
+        {
+          "source_indices": [
+            8
+          ],
+          "visual_labels": [
+            "8"
+          ],
+          "assessment": "COARSE_LOCATION_AGREEMENT_NOT_BOUNDARY_ADJUDICATION"
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    },
+    {
+      "row_index": 49,
+      "visual_count": 2,
+      "source_count": 5,
+      "review": "GROUPING_VARIANT",
+      "mapping": [
+        {
+          "source_indices": [
+            7,
+            8,
+            9
+          ],
+          "visual_labels": [
+            "3.1"
+          ],
+          "assessment": "SPLIT_SINGLE_NUMBERED_GROUP",
+          "overlay_inspected": true
+        },
+        {
+          "source_indices": [
+            10,
+            11
+          ],
+          "visual_labels": [
+            "3.2"
+          ],
+          "assessment": "SPLIT_SINGLE_NUMBERED_GROUP",
+          "overlay_inspected": true
+        }
+      ],
+      "missing_display_content": "NONE_OBSERVED"
+    }
+  ],
+  "limitations": [
+    "No fully blinded independent human reviewer; prior aggregate and selection metadata known.",
+    "Coarse visual agreement is not exact boundary acceptance or measured recall. No per-box precision claim.",
+    "No definitive absence of missing or false annotations; no inline evaluation.",
+    "Grouping differs from numbered equation identity in source; define region-vs-equation matching policy prospectively before scoring.",
+    "Full corpus overlap and per-paper rights pending."
+  ],
+  "independent_human_review": "NOT_EVALUATED",
+  "benchmark_eligibility": "NOT_EVALUATED",
+  "detector_evaluation": "NOT_EVALUATED",
+  "holdout_access": false
+}
