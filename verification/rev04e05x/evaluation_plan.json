@@ -1,0 +1,148 @@
+{
+  "revision": "REV-04E-05X",
+  "baseline": "4f5362b03ee2d9d5c312249e2e546acb5b52416d",
+  "scope": "Development-only ensemble search over W train safe-additive Pareto representatives; no product promotion",
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "pool": [
+    {
+      "family": "label",
+      "horizontal_gap": 4,
+      "id": 582,
+      "radius": 4,
+      "seed_marker": "strict",
+      "vertical_gap": 0.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 0
+    },
+    {
+      "family": "bottom_up",
+      "horizontal_gap": 4,
+      "id": 1738,
+      "radius": 4,
+      "seed_marker": "strict",
+      "vertical_gap": 0.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 2
+    },
+    {
+      "family": "bottom_up",
+      "horizontal_gap": 4,
+      "id": 1880,
+      "radius": 4,
+      "seed_marker": "strict",
+      "vertical_gap": 1.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 1
+    },
+    {
+      "family": "hybrid",
+      "horizontal_gap": 2,
+      "id": 2594,
+      "radius": 2,
+      "seed_marker": "strict",
+      "vertical_gap": 0.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 1
+    },
+    {
+      "family": "hybrid",
+      "horizontal_gap": 2,
+      "id": 2744,
+      "radius": 4,
+      "seed_marker": "strict",
+      "vertical_gap": 1.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 1
+    },
+    {
+      "family": "hybrid",
+      "horizontal_gap": 4,
+      "id": 2884,
+      "radius": 2,
+      "seed_marker": "strict",
+      "vertical_gap": 0.5,
+      "vertical_overlap": 0.25,
+      "word_limit": 2
+    },
+    {
+      "epsilon": 2,
+      "family": "dbscan",
+      "id": 3712,
+      "label_tolerance": 1,
+      "metric": "gap_l1",
+      "min_samples": 2,
+      "seed_marker": "strict",
+      "word_limit": 1
+    },
+    {
+      "family": "hierarchical",
+      "id": 3928,
+      "label_tolerance": 1,
+      "linkage": "single",
+      "metric": "gap_l1",
+      "seed_marker": "strict",
+      "threshold": 4,
+      "word_limit": 1
+    },
+    {
+      "axis_policy": "largest",
+      "family": "xy_cut",
+      "id": 4609,
+      "label_tolerance": 2,
+      "seed_marker": "strict",
+      "word_limit": 0,
+      "x_gap": 4,
+      "y_gap": 2
+    },
+    {
+      "axis_policy": "largest",
+      "family": "xy_cut",
+      "id": 4612,
+      "label_tolerance": 1,
+      "seed_marker": "strict",
+      "word_limit": 1,
+      "x_gap": 4,
+      "y_gap": 2
+    },
+    {
+      "family": "math_structure",
+      "horizontal_gap": 3,
+      "id": 4669,
+      "label_tolerance": 2,
+      "relation_profile": "baseline",
+      "script_ratio": 0.65,
+      "seed_policy": "relation",
+      "vertical_gap": 0.5,
+      "word_limit": 1
+    }
+  ],
+  "expected_trials": 6959,
+  "expected_by_size": {
+    "1": 11,
+    "2": 600,
+    "3": 2196,
+    "4": 4152
+  },
+  "max_members": 4,
+  "selection": [
+    "One configuration per algorithm family. Pool derived only from W train safe-additive fronts, including negative math_structure as control. All 32 W shortlisted individual results replay on both splits.",
+    "Singleton uses exact support, abstain conflict and one vote. For 2–4 members: support exact or containment80; min distinct family votes 1..members; conflict policies abstain, vote_dominance, containment_dominance.",
+    "Containment80 support is directional: existing complete candidate may receive a vote from a same-label exact strict subset with at least 80% membership coverage, never synthesize union. Count each family once. This is algorithm agreement, not statistical independence.",
+    "Conflict by positive bbox overlap or shared source glyph. All candidates must be independently safe additions against every protected S4 hypothesis. Validate native line membership, glyph set, bbox, context and label uniqueness. Select conflict-free candidates only. Abstain on unresolved ties. No source reconstruction or replacement.",
+    "Train Pareto objectives maximize TP and minimize FP, with zero lost reference IDs; choose one representative per TP/FP vector, tie fewer members then canonical ID. Check split only after selection. Preserve every trial, selected candidate provenance, all individual replay metrics and measured timings. No true holdout."
+  ],
+  "acceptance": [
+    "Exact trial counts, deterministic enumeration and selection, no fake extra votes from same family, exact vs directional containment, label mismatch, protected collision, tie abstention, transitive conflict, native membership and no input mutation tests.",
+    "Cache each individual proposal once per page. Replay frozen W representatives exactly (metrics/work/recovered/lost), S4 baseline unchanged. All applicable prospective CI before merge. Owner waiver independent review; no scientific or G5 acceptance."
+  ]
+}
