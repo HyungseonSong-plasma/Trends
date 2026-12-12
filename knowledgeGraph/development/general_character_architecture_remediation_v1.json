@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04G-G02-06F-R2",
+  "baseline": "ea572b865b7be4f73a7e8e4de4997ab0658ea1e9",
+  "problem": "R1 transport 51/69, full 0/69; 72049 unsupported simple encoding operands, 53 subtype operands. Current normalized token whitelist and fixed fixture CMap headers are architectural bottlenecks.",
+  "decision": "Separate syntax parsing, font-declared mapping and native observations. Correct existing simple font mapping precedence: explicit ToUnicode independent of simple Encoding; support Type1/MMType1/TrueType/Type3 explicit one-byte maps; use typed native Font Encoding/Differences objects and strict native glyph-name lookup for explicit known differences without ToUnicode, no inferred built-in font mapping; preserve unknown. Broaden existing declarative CMap parser for comments, whitespace, multiple entry layout and bounded simple codespace subsets; reject unsupported grammar and ambiguous codespaces. No pypdf runtime dependency.",
+  "candidate": "Qualify pikepdf 10.18.4/qpdf typed parser separately, verification only, pinned authored and existing 69-page corpus. Unfiltered parse_content_stream and raw bytes(String), inline image typed instruction; no production dependency or automatic switch. Compare qualified root/stream instruction evidence and exact bytes; record warnings, parse failures and Form limitations. No source lexical identity claim from coalesced parse. Future replacement only after independent correctness, security and three-OS qualification. Native PyMuPDF pdf_load_encoding wrapper returned None and local isolated Python process exited with segmentation fault; disqualified.",
+  "acceptance": "Keep existing evaluator and 69/69 gate unchanged, 75 previous and 4 R1 controls, platform checks. New independent simple Font ToUnicode and Differences tests; no unknown glyph fallback. Real-corpus diagnostic candidate separate from acceptance. Preserve all failed reports. Main unchanged.",
+  "references": [
+    "https://pdf-issues.pdfa.org/32000-2-2020/clause09.html",
+    "https://pikepdf.readthedocs.io/en/stable/api/filters.html",
+    "https://pypi.org/project/pikepdf/10.18.4/"
+  ]
+}
