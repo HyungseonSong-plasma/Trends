@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04E-05S2",
+  "baseline_commit": "8604ea161901e124ef0b83bc2b2276e2ad4e5f80",
+  "scope": "Opt-in bounded component reconstruction; synthetic controls then exposed corpus diagnostic",
+  "rule": "Seed using existing direct label band and lexical gates, preserve horizontal/gutter/label separators. Traverse original edges within radius; outside it allow only vertically aligned body-to-body links (>=0.5 smaller width overlap, vertical gap <= one label height, no intervening native line in overlap strip, compact lexical fragments). Hard bound center distance <4 label heights and at most 24 body lines. Require marker and actual extension outside old 1.6h radius; reject omitted intersecting lines, competing labels and existing source conflicts. No global window enlargement, no reference geometry at runtime. Q and R preserved; additive disjoint review candidates only, all conflicts retained as diagnostics.",
+  "acceptance": [
+    "All 12 fixed synthetic cases match exact dispositions and body references",
+    "Existing 42 synthetic cases and all 7 legacy corpus aggregate hashes match",
+    "Replay Q and R baseline; compare exposed draft additive queue, no default promotion",
+    "Record exact source references, no body text in diagnostic; no independent acceptance"
+  ],
+  "limits": "No holdout, no unnumbered reconstruction, no replacement of Q candidates; no scientific completeness claim."
+}
