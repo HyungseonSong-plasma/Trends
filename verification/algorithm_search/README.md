@@ -16,3 +16,9 @@ The frozen U registry enumerates 3,456 graph and 432 density configurations. Eac
 `python -B -m verification.algorithm_search.exhaustive local_corpus --revision V --workers 2 --output /tmp/layout-search.json`
 
 V adds 432 deterministic agglomerative configurations (single, complete and size-weighted average linkage) and 324 recursive line-projection XY-cut configurations. All 4,644 combinations use the same prepared source features and train/check split; T and U representative results replay. Distances are line-height-normalized dissimilarities, not necessarily mathematical metrics. XY-cut partitions eligible body lines rather than page pixels. Both share conservative label attachment and context/glyph constraints. The work counter differs by algorithm and is not a cross-family CPU measure. No scientific/holdout acceptance or runtime promotion.
+
+## Native mathematical relations (W)
+
+`python -B -m verification.algorithm_search.exhaustive local_corpus --revision W --workers 2 --output /tmp/math-structure-search.json`
+
+W adds 360 serialized parameter settings, coarse native glyph roles, source coordinates/origin and typed line-relation hypotheses. The baseline profile retains 48 redundant vertical-gap settings; the frozen search is not claimed to be behaviorally unique. The selected structural candidate adds no matched equations and eight false positives. Do not adopt it. Source-reference traces record hypotheses, not correct mathematical parses. Fraction detection requires a dedicated native bar run; vector drawings, within-line parsing, delimiter type matching and AST construction are not implemented. No true holdout or scientific acceptance.
