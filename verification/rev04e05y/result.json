@@ -1,0 +1,221 @@
+{
+  "approval": "NOT_EVALUATED",
+  "baseline": {
+    "fn": 14,
+    "fp": 8,
+    "tp": 19
+  },
+  "cache_seconds": 0.5208774229999875,
+  "default_changed": false,
+  "ensemble_replayed": [
+    6,
+    37,
+    1080
+  ],
+  "fixed_replayed": [
+    6,
+    37,
+    1080
+  ],
+  "holdout": "NOT_EVALUATED",
+  "individual_replayed": [
+    582,
+    656,
+    906,
+    1053,
+    1734,
+    1736,
+    1738,
+    1774,
+    1880,
+    1958,
+    2058,
+    2594,
+    2744,
+    2822,
+    2870,
+    2884,
+    2890,
+    3110,
+    3446,
+    3568,
+    3676,
+    3712,
+    3904,
+    3913,
+    3916,
+    3928,
+    4552,
+    4561,
+    4609,
+    4612,
+    4669,
+    4957
+  ],
+  "machine_learning": "DEFERRED",
+  "parse_count": 7,
+  "plan_sha256": "18bcdb14277155b7070f808523c5721d4ea74e45a086b657fb639f98054e5eea",
+  "pool_candidate_counts": {
+    "6": 3,
+    "37": 6,
+    "1080": 8
+  },
+  "preparation_seconds": 20.575994689000005,
+  "prepared_pages": 21,
+  "revision": "REV-04E-05Y",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 0.9001275399999997,
+  "shortlist": [
+    {
+      "exposed_check": {
+        "config": {
+          "id": 560,
+          "label_support": "all",
+          "max_body_lines": 24,
+          "max_mean_words": null,
+          "min_strict_fraction": 0,
+          "route": {
+            "id": "labels2_broad",
+            "no": 6,
+            "test": "labels2",
+            "yes": 1080
+          }
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "recovered": [],
+        "route_counts": {
+          "6": 5,
+          "1080": 1
+        },
+        "split": "exposed_check"
+      },
+      "train": {
+        "config": {
+          "id": 560,
+          "label_support": "all",
+          "max_body_lines": 24,
+          "max_mean_words": null,
+          "min_strict_fraction": 0,
+          "route": {
+            "id": "labels2_broad",
+            "no": 6,
+            "test": "labels2",
+            "yes": 1080
+          }
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 8,
+          "fp": 10,
+          "precision": 0.6875,
+          "recall": 0.7333333333333333,
+          "tp": 22
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P001-p8-02",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "route_counts": {
+          "6": 10,
+          "1080": 5
+        },
+        "split": "train"
+      }
+    },
+    {
+      "exposed_check": {
+        "config": {
+          "id": 263,
+          "label_support": "label",
+          "max_body_lines": 24,
+          "max_mean_words": null,
+          "min_strict_fraction": 0,
+          "route": {
+            "id": "fixed1080",
+            "no": 1080,
+            "test": "always",
+            "yes": 1080
+          }
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 1,
+          "fp": 0,
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "tp": 2
+        },
+        "recovered": [],
+        "route_counts": {
+          "1080": 6
+        },
+        "split": "exposed_check"
+      },
+      "train": {
+        "config": {
+          "id": 263,
+          "label_support": "label",
+          "max_body_lines": 24,
+          "max_mean_words": null,
+          "min_strict_fraction": 0,
+          "route": {
+            "id": "fixed1080",
+            "no": 1080,
+            "test": "always",
+            "yes": 1080
+          }
+        },
+        "lost": [],
+        "metrics": {
+          "fn": 9,
+          "fp": 8,
+          "precision": 0.7241379310344828,
+          "recall": 0.7,
+          "tp": 21
+        },
+        "recovered": [
+          "P001-p12-03",
+          "P001-p12-04",
+          "P004-p8-02",
+          "P004-p8-03"
+        ],
+        "route_counts": {
+          "1080": 15
+        },
+        "split": "train"
+      }
+    }
+  ],
+  "train_unique_behaviors": 40,
+  "trial_count": 972,
+  "verified_commit": "3536b3e4b371c5082c05ce3ad407d2d463886fbb",
+  "run_id": 48953008923,
+  "artifacts": [
+    {
+      "id": 16607453922,
+      "name": "adaptive-search-evidence",
+      "digest": "sha256:61b9d1d95c2c55455c513628d9d507ae89c8c52efeae99fa37cf9d74e0c28110"
+    }
+  ],
+  "synthetic_tests": {
+    "algorithm": 25,
+    "ensemble": 6,
+    "adaptive": 6
+  },
+  "status": "RULE_SEARCH_PASS_EXPOSED_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "limitations": [
+    "Nine page routing policies and four gates evaluated on previously exposed train pages. 972 serialized settings collapse to 40 observed train selection behaviors. Only eight X1080 additions, six X37 additions and three X6 additions in all 21 reference pages; no new candidates generated by Y.",
+    "No actual lazy runtime routing measured: experiment precomputes all frozen members for reproducible comparison. No ML, no product adoption, no independent holdout or scientific validity."
+  ]
+}

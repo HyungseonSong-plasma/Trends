@@ -1,0 +1,106 @@
+{
+  "revision": "REV-04E-05Y",
+  "baseline": "93b346f7d0f1005db72b249a692152a1149e210a",
+  "scope": "Rule-based adaptive routing and candidate screening; machine learning deferred by owner. Development only.",
+  "train": [
+    "P001",
+    "P002",
+    "P004",
+    "P005",
+    "P007"
+  ],
+  "exposed_check": [
+    "P003",
+    "P006"
+  ],
+  "routes": [
+    {
+      "id": "fixed6",
+      "yes": 6,
+      "no": 6,
+      "test": "always"
+    },
+    {
+      "id": "fixed37",
+      "yes": 37,
+      "no": 37,
+      "test": "always"
+    },
+    {
+      "id": "fixed1080",
+      "yes": 1080,
+      "no": 1080,
+      "test": "always"
+    },
+    {
+      "id": "gutter_broad",
+      "yes": 1080,
+      "no": 6,
+      "test": "gutter"
+    },
+    {
+      "id": "gutter_narrow",
+      "yes": 6,
+      "no": 1080,
+      "test": "gutter"
+    },
+    {
+      "id": "labels2_broad",
+      "yes": 1080,
+      "no": 6,
+      "test": "labels2"
+    },
+    {
+      "id": "labels2_narrow",
+      "yes": 6,
+      "no": 1080,
+      "test": "labels2"
+    },
+    {
+      "id": "markers4_broad",
+      "yes": 1080,
+      "no": 6,
+      "test": "markers4"
+    },
+    {
+      "id": "markers4_narrow",
+      "yes": 6,
+      "no": 1080,
+      "test": "markers4"
+    }
+  ],
+  "gates": {
+    "label_support": [
+      "all",
+      "label",
+      "agreement2",
+      "label_or_agreement2"
+    ],
+    "max_mean_words": [
+      1,
+      2,
+      null
+    ],
+    "min_strict_fraction": [
+      0,
+      0.25,
+      0.5
+    ],
+    "max_body_lines": [
+      4,
+      8,
+      24
+    ]
+  },
+  "expected_trials": 972,
+  "selection": [
+    "Route on source layout only: gutter presence, >=2 eligible detached labels, >=4 unblocked nondetached strict-marker lines; choose frozen X6 or X1080. Fixed X6/X37/X1080 controls.",
+    "Screen only prevalidated conflict-free additions; no candidate synthesis or S4 replacement. Exact support count across all 11 frozen pool settings, one per family; no independence claim. Body excludes detached labels. Candidate label means a native label line or suffix; mean nonfunction words, strict-marker line fraction and body length computed from cached source.",
+    "Replay all 32 W and three X comparator results, plus unfiltered fixed controls. Evaluate all 972 on train. Pareto maximize TP/minimize FP, exclude lost references; choose representative by fewer nontrivial gates then fixed route then ID. Check split only after selection. No true holdout, no machine learning, no reference features.",
+    "Preserve source pins, per-rule metrics, routing and rejected-candidate traces, timings, actual candidate count and behavior duplicate count. Keep product runtime/default and DevPolicy unchanged."
+  ],
+  "acceptance": [
+    "Exact enumeration, routing direction and boundary tests, family vote dedup, candidate filter boundaries, no reference input to selection, protected source guard; all applicable prospective checks before merge.",
+    "No claims of generalization/scientific accuracy or independent acceptance. Owner waives independent human review; machine learning explicitly deferred."
+  ]
+}
