@@ -1,0 +1,819 @@
+{
+  "annotation_sha256": "c9ee47a1176af6787e145c2606ac31860d9dae45af59e63a36420216106d9f9d",
+  "baseline": {
+    "candidates": 67546,
+    "config": {
+      "blocked": "all",
+      "gutter": "all",
+      "id": 804,
+      "labels": "all",
+      "max_lines": 24,
+      "mean_words": null,
+      "seed": "all"
+    },
+    "covered": 69,
+    "matched": 69,
+    "paper_counts": {
+      "P001": {
+        "candidates": 16922,
+        "covered": 8,
+        "matched": 8,
+        "references": 8
+      },
+      "P002": {
+        "candidates": 6492,
+        "covered": 0,
+        "matched": 0,
+        "references": 0
+      },
+      "P003": {
+        "candidates": 1476,
+        "covered": 2,
+        "matched": 2,
+        "references": 2
+      },
+      "P004": {
+        "candidates": 3300,
+        "covered": 4,
+        "matched": 4,
+        "references": 4
+      },
+      "P005": {
+        "candidates": 1788,
+        "covered": 1,
+        "matched": 1,
+        "references": 1
+      },
+      "P006": {
+        "candidates": 612,
+        "covered": 1,
+        "matched": 1,
+        "references": 1
+      },
+      "P007": {
+        "candidates": 10951,
+        "covered": 17,
+        "matched": 17,
+        "references": 17
+      },
+      "P010": {
+        "candidates": 5472,
+        "covered": 17,
+        "matched": 17,
+        "references": 17
+      },
+      "P011": {
+        "candidates": 7416,
+        "covered": 10,
+        "matched": 10,
+        "references": 10
+      },
+      "P012": {
+        "candidates": 13117,
+        "covered": 9,
+        "matched": 9,
+        "references": 9
+      }
+    },
+    "references": 69,
+    "unmatched": []
+  },
+  "classification": "NOT_EVALUATED",
+  "default_changed": false,
+  "front": [
+    {
+      "candidates": 6068,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "all",
+        "id": 869,
+        "labels": "at_most_one",
+        "max_lines": 24,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 69,
+      "matched": 69,
+      "references": 69,
+      "unmatched": []
+    },
+    {
+      "candidates": 4779,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 871,
+        "labels": "at_most_one",
+        "max_lines": 24,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 68,
+      "matched": 68,
+      "references": 69,
+      "unmatched": [
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 3814,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "all",
+        "id": 677,
+        "labels": "at_most_one",
+        "max_lines": 12,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 67,
+      "matched": 67,
+      "references": 69,
+      "unmatched": [
+        "P011-p9-01",
+        "P012-p5-01"
+      ]
+    },
+    {
+      "candidates": 3167,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 679,
+        "labels": "at_most_one",
+        "max_lines": 12,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 66,
+      "matched": 66,
+      "references": 69,
+      "unmatched": [
+        "P011-p9-01",
+        "P012-p5-01",
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 2455,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "all",
+        "id": 725,
+        "labels": "at_most_one",
+        "max_lines": 12,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 65,
+      "matched": 65,
+      "references": 69,
+      "unmatched": [
+        "P001-p4-02",
+        "P005-p9-02",
+        "P011-p9-01",
+        "P012-p5-01"
+      ]
+    },
+    {
+      "candidates": 2147,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 727,
+        "labels": "at_most_one",
+        "max_lines": 12,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 64,
+      "matched": 64,
+      "references": 69,
+      "unmatched": [
+        "P001-p4-02",
+        "P005-p9-02",
+        "P011-p9-01",
+        "P012-p5-01",
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 1547,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "all",
+        "id": 533,
+        "labels": "at_most_one",
+        "max_lines": 8,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 63,
+      "matched": 63,
+      "references": 69,
+      "unmatched": [
+        "P001-p4-02",
+        "P005-p9-02",
+        "P011-p15-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01"
+      ]
+    },
+    {
+      "candidates": 1382,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 535,
+        "labels": "at_most_one",
+        "max_lines": 8,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 62,
+      "matched": 62,
+      "references": 69,
+      "unmatched": [
+        "P001-p4-02",
+        "P005-p9-02",
+        "P011-p15-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 1013,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 294,
+        "labels": "all",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 57,
+      "matched": 57,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P007-p6-04",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 982,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 295,
+        "labels": "at_most_one",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 56,
+      "matched": 56,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P007-p6-04",
+        "P007-p6-08",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03"
+      ]
+    },
+    {
+      "candidates": 593,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 342,
+        "labels": "all",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 54,
+      "matched": 54,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p4-02",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P007-p6-04",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03",
+        "P012-p8-02"
+      ]
+    },
+    {
+      "candidates": 562,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 343,
+        "labels": "at_most_one",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 53,
+      "matched": 53,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p4-02",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P007-p6-04",
+        "P007-p6-08",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03",
+        "P012-p8-02"
+      ]
+    },
+    {
+      "candidates": 534,
+      "config": {
+        "blocked": "none_blocked",
+        "gutter": "within_column",
+        "id": 346,
+        "labels": "all",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 47,
+      "matched": 47,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p4-02",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P007-p6-04",
+        "P010-p3-04",
+        "P010-p4-06",
+        "P010-p4-07",
+        "P011-p15-01",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-03",
+        "P012-p8-04"
+      ]
+    },
+    {
+      "candidates": 503,
+      "config": {
+        "blocked": "none_blocked",
+        "gutter": "within_column",
+        "id": 347,
+        "labels": "at_most_one",
+        "max_lines": 4,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 46,
+      "matched": 46,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p4-02",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P007-p6-04",
+        "P007-p6-08",
+        "P010-p3-04",
+        "P010-p4-06",
+        "P010-p4-07",
+        "P011-p15-01",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p22-01",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P012-p5-01",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-03",
+        "P012-p8-04"
+      ]
+    },
+    {
+      "candidates": 404,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 103,
+        "labels": "at_most_one",
+        "max_lines": 2,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 34,
+      "matched": 34,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p4-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-01",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P004-p8-04",
+        "P007-p2-09",
+        "P007-p2-10",
+        "P007-p2-12",
+        "P007-p6-04",
+        "P007-p6-06",
+        "P007-p6-07",
+        "P007-p6-08",
+        "P010-p3-04",
+        "P010-p3-07",
+        "P010-p3-09",
+        "P010-p4-07",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p15-04",
+        "P011-p15-05",
+        "P011-p22-01",
+        "P011-p22-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P011-p9-03",
+        "P012-p5-01",
+        "P012-p5-02",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-04"
+      ]
+    },
+    {
+      "candidates": 384,
+      "config": {
+        "blocked": "none_blocked",
+        "gutter": "within_column",
+        "id": 107,
+        "labels": "at_most_one",
+        "max_lines": 2,
+        "mean_words": 1,
+        "seed": "strict_or_label"
+      },
+      "covered": 31,
+      "matched": 31,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p4-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-01",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P004-p8-04",
+        "P007-p2-09",
+        "P007-p2-10",
+        "P007-p2-12",
+        "P007-p6-04",
+        "P007-p6-06",
+        "P007-p6-07",
+        "P007-p6-08",
+        "P010-p3-04",
+        "P010-p3-07",
+        "P010-p3-09",
+        "P010-p4-06",
+        "P010-p4-07",
+        "P011-p15-01",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p15-04",
+        "P011-p15-05",
+        "P011-p22-01",
+        "P011-p22-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P011-p9-03",
+        "P012-p5-01",
+        "P012-p5-02",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-03",
+        "P012-p8-04"
+      ]
+    },
+    {
+      "candidates": 215,
+      "config": {
+        "blocked": "not_all_blocked",
+        "gutter": "within_column",
+        "id": 151,
+        "labels": "at_most_one",
+        "max_lines": 2,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 29,
+      "matched": 29,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p4-02",
+        "P001-p4-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-01",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P006-p34-01",
+        "P007-p2-01",
+        "P007-p2-09",
+        "P007-p2-10",
+        "P007-p2-12",
+        "P007-p6-04",
+        "P007-p6-06",
+        "P007-p6-07",
+        "P007-p6-08",
+        "P010-p3-04",
+        "P010-p3-07",
+        "P010-p3-09",
+        "P010-p4-07",
+        "P011-p15-01",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p15-04",
+        "P011-p15-05",
+        "P011-p22-01",
+        "P011-p22-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P011-p9-03",
+        "P012-p5-01",
+        "P012-p5-02",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-04"
+      ]
+    },
+    {
+      "candidates": 206,
+      "config": {
+        "blocked": "none_blocked",
+        "gutter": "within_column",
+        "id": 155,
+        "labels": "at_most_one",
+        "max_lines": 2,
+        "mean_words": 1,
+        "seed": "label"
+      },
+      "covered": 27,
+      "matched": 27,
+      "references": 69,
+      "unmatched": [
+        "P001-p12-03",
+        "P001-p12-04",
+        "P001-p4-02",
+        "P001-p4-03",
+        "P001-p8-01",
+        "P001-p8-02",
+        "P004-p8-01",
+        "P004-p8-02",
+        "P004-p8-03",
+        "P004-p8-04",
+        "P005-p9-02",
+        "P006-p34-01",
+        "P007-p2-01",
+        "P007-p2-09",
+        "P007-p2-10",
+        "P007-p2-12",
+        "P007-p6-04",
+        "P007-p6-06",
+        "P007-p6-07",
+        "P007-p6-08",
+        "P010-p3-04",
+        "P010-p3-07",
+        "P010-p3-09",
+        "P010-p4-06",
+        "P010-p4-07",
+        "P011-p15-01",
+        "P011-p15-02",
+        "P011-p15-03",
+        "P011-p15-04",
+        "P011-p15-05",
+        "P011-p22-01",
+        "P011-p22-02",
+        "P011-p9-01",
+        "P011-p9-02",
+        "P011-p9-03",
+        "P012-p5-01",
+        "P012-p5-02",
+        "P012-p5-03",
+        "P012-p8-01",
+        "P012-p8-02",
+        "P012-p8-03",
+        "P012-p8-04"
+      ]
+    }
+  ],
+  "full_recall_settings": 48,
+  "holdout": "NOT_EVALUATED",
+  "individual_replayed": [
+    582,
+    656,
+    906,
+    1053,
+    1734,
+    1736,
+    1738,
+    1774,
+    1880,
+    1958,
+    2058,
+    2594,
+    2744,
+    2822,
+    2870,
+    2884,
+    2890,
+    3110,
+    3446,
+    3568,
+    3676,
+    3712,
+    3904,
+    3913,
+    3916,
+    3928,
+    4552,
+    4561,
+    4609,
+    4612,
+    4669,
+    4957
+  ],
+  "machine_learning": "DEFERRED",
+  "pages": 33,
+  "plan_sha256": "0983085c46acf3be4aa45209d880ebc511ce7d161b9284fb0200e475dc0537f6",
+  "preparation_seconds": 40.86851703099998,
+  "reduction": 0.9101649246439464,
+  "references": 69,
+  "revision": "REV-04E-05Z-D4",
+  "scope": "DEVELOPMENT_DRAFT_ONLY",
+  "search_seconds": 0.5280389140000068,
+  "selected": {
+    "candidates": 6068,
+    "config": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    },
+    "covered": 69,
+    "matched": 69,
+    "paper_counts": {
+      "P001": {
+        "candidates": 1180,
+        "covered": 8,
+        "matched": 8,
+        "references": 8
+      },
+      "P002": {
+        "candidates": 106,
+        "covered": 0,
+        "matched": 0,
+        "references": 0
+      },
+      "P003": {
+        "candidates": 5,
+        "covered": 2,
+        "matched": 2,
+        "references": 2
+      },
+      "P004": {
+        "candidates": 413,
+        "covered": 4,
+        "matched": 4,
+        "references": 4
+      },
+      "P005": {
+        "candidates": 7,
+        "covered": 1,
+        "matched": 1,
+        "references": 1
+      },
+      "P006": {
+        "candidates": 4,
+        "covered": 1,
+        "matched": 1,
+        "references": 1
+      },
+      "P007": {
+        "candidates": 366,
+        "covered": 17,
+        "matched": 17,
+        "references": 17
+      },
+      "P010": {
+        "candidates": 795,
+        "covered": 17,
+        "matched": 17,
+        "references": 17
+      },
+      "P011": {
+        "candidates": 1477,
+        "covered": 10,
+        "matched": 10,
+        "references": 10
+      },
+      "P012": {
+        "candidates": 1715,
+        "covered": 9,
+        "matched": 9,
+        "references": 9
+      }
+    },
+    "references": 69,
+    "unmatched": []
+  },
+  "trial_count": 960,
+  "verified_commit": "dd757ae7f8f68deda0890f9a388e414838971db1",
+  "run_id": 48958280379,
+  "artifacts": [
+    {
+      "id": 16610187266,
+      "name": "recall-screening-evidence",
+      "digest": "sha256:e35faf4e8fe5df05231cbe8ee64056edb4548d758ae1321f36e56e5d69b47554"
+    }
+  ],
+  "synthetic_tests": 53,
+  "status": "RECALL_PRESERVING_SCREENING_PASS_EXPOSED_DRAFT_ONLY",
+  "independent_review": "NOT_EVALUATED_OWNER_WAIVER",
+  "prior_failed_run": {
+    "id": 48958219166,
+    "reason": "Python prohibits assignment expression in comprehension iterable; replaced with explicit loop without changing predicate or match semantics."
+  },
+  "limitations": [
+    "Candidate reduction optimized on all exposed draft references, not independent generalization. 100% matching is candidate coverage at IoU>=0.5, not final classification, nonoverlap, transcription or semantic accuracy.",
+    "6068 overlapping candidates remain; candidate reduction is not final precision. Cross-gutter or partly blocked hypotheses retained because strict constraints reduce observed coverage.",
+    "No ML, holdout access or product changes. D4 branch based on D3 evidence head; merge only after D3 is integrated."
+  ]
+}

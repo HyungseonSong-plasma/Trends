@@ -1,0 +1,52 @@
+{
+  "revision": "REV-04E-05Z-D4",
+  "baseline": "c6cd0d3ffc9007922b9e0c2400ece279de32aeaa",
+  "baseline_tree": "0add04c46a42bb0079203e3c06667fbe4f227b34",
+  "scope": "Development-only rule screening of D3 line-window hypotheses; preserve 69/69 one-to-one candidate matches. No final classification or ownership assignment.",
+  "reference_pins": "D3 frozen 33 pages/69 draft equations; no annotation edits or holdout access",
+  "expected_unfiltered": 67546,
+  "space": {
+    "max_lines": [
+      2,
+      4,
+      8,
+      12,
+      24
+    ],
+    "seed": [
+      "all",
+      "extended_or_label",
+      "strict_or_label",
+      "label"
+    ],
+    "mean_words": [
+      1,
+      2,
+      4,
+      null
+    ],
+    "blocked": [
+      "all",
+      "not_all_blocked",
+      "none_blocked"
+    ],
+    "gutter": [
+      "all",
+      "within_column"
+    ],
+    "labels": [
+      "all",
+      "at_most_one"
+    ]
+  },
+  "expected_trials": 960,
+  "method": [
+    "Generate D3 exact line-only windows (full page and columns, 1..24) with identical glyph geometry and deduplication. Do not regenerate raw/band/glyph candidates for screening. Assert unfiltered count and 69/69 coverage against D3.",
+    "Compute reference-free features from native member lines and geometry. Mean words over all member lines; seed tests count native markers or label. Blocked/gutter/labels gates are optional screening criteria, not ownership or final classification.",
+    "Cache candidate features and IoU>=0.5 edges separately. Evaluate every serialized configuration, counting kept candidates and exact maximum-cardinality matching, independently covered refs, per-paper counts. Use source-independent rule evaluation; no reference identities or IoU in filtering.",
+    "Select minimum candidate count among 69/69 one-to-one matching, tie fewer nontrivial gates then canonical ID. Also report Pareto matched-count versus kept-count for all settings. Report candidate reduction, unmatched IDs and representative source-native traces. All results exposed, no production promotion. No ML or holdout."
+  ],
+  "acceptance": [
+    "Deterministic enumeration, full unfiltered baseline replay, gate boundaries, exact matching equivalence to frozen matcher, no source mutation, retained membership proof. All prior and new tests pass, all applicable prospective workflows before merge. Independent review waived by owner; no scientific/G5 acceptance."
+  ]
+}
