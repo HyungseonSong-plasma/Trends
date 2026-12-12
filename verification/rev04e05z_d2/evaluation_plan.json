@@ -1,0 +1,26 @@
+{
+  "revision": "REV-04E-05Z-D2",
+  "baseline": "3090fd236462eb0373a92e467797e8bf11faa4e6",
+  "scope": "Development-only re-search all W detector settings on 69 frozen draft reference groups; additive improvement over Y263 and Y560; no holdout or ML",
+  "registry": "verification/rev04e05w/evaluation_plan.json",
+  "expected_detectors": 5004,
+  "anchors": [
+    263,
+    560
+  ],
+  "gates": [
+    "all",
+    "native_label"
+  ],
+  "expected_trials": 20016,
+  "selection": [
+    "Reconstruct S4 and frozen Y263/Y560 from identical source features; verify both D1 metrics and recovered IDs exactly on old/new and combined data. All ten development papers only; P008/P009 untouched.",
+    "Generate each of 5004 detector settings once per evaluated page, independently of reference data. Apply original additions and native source verification, reject any proposal conflicting with an anchor candidate; optional native label gate. Preserve all S4 hypotheses and anchor candidates, no replacement or synthesis. Evaluate all 4 variants per detector.",
+    "Exclude any trial losing an anchor matched reference ID, report per-corpus TP/FP/FN separately and Pareto TP max/FP min per anchor and global. Tie canonical detector ID, all before native_label. Include unchanged anchor comparators; report whether strictly dominates each anchor, no automatic adoption.",
+    "Trace every retained addition with native line and glyph references. For each Y560 missed reference report max IoU of baseline, raw detector, and independently safe and anchor-safe candidates across all settings; count hits by source and stage, not causal proof. Store full trial data and traces, not article text."
+  ],
+  "acceptance": [
+    "Frozen data hashes, exact historical W/X/Y/D1 anchor replay, source-safe candidate membership, same-column/context and conflict checks, all 5004 distinct serialized settings (48 inactive duplicates acknowledged), 20016 settings, deterministic results. Tests for anchor protection, label gate, dominance, diagnostic stages.",
+    "No change to runtime or default, no independent scientific or holdout acceptance. Owner waives independent review for development integration, all applicable prospective CI before merge."
+  ]
+}
