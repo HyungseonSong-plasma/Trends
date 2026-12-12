@@ -1,0 +1,61 @@
+{
+  "revision": "REV-04E-05Z-G1",
+  "status": "CANDIDATES_REGISTERED_PENDING_SOURCE_AND_REFERENCE_FREEZE",
+  "baseline": "dce66fd75668535d07e80d7a0cdc8440260e5276",
+  "baseline_tree": "71a6af1106f935c6f5290c6a622772ea177e1ebd",
+  "scope": "First out-of-development candidate localization evaluation before D5 classification. Three new papers, selected by topic diversity from previously proposed candidates; no prior detector evaluation in recorded corpus. Not an independently adjudicated holdout until annotation and exposure controls are satisfied.",
+  "candidates": [
+    {
+      "id": "P013",
+      "arxiv": "2102.03319",
+      "title": "Electron power absorption dynamics in a low pressure radio frequency driven capacitively coupled discharge in oxygen",
+      "url": "https://arxiv.org/pdf/2102.03319",
+      "role": "generalization_check",
+      "sha256": null,
+      "pages": null
+    },
+    {
+      "id": "P014",
+      "arxiv": "2110.14494v2",
+      "title": "A comparison of particle and fluid models for positive streamer discharges in air",
+      "url": "https://arxiv.org/pdf/2110.14494v2",
+      "role": "generalization_check",
+      "sha256": null,
+      "pages": null
+    },
+    {
+      "id": "P015",
+      "arxiv": "1904.13092v1",
+      "title": "An asymptotic preserving well-balanced scheme for the isothermal fluid equations in low-temperature plasma applications",
+      "url": "https://arxiv.org/pdf/1904.13092v1",
+      "role": "generalization_check",
+      "sha256": null,
+      "pages": null
+    }
+  ],
+  "controls": {
+    "D3": "exact full-page and column line windows 1..24, no raw/band/glyph",
+    "D4": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    },
+    "development": {
+      "references": 69,
+      "D3_candidates": 67546,
+      "D4_candidates": 6068,
+      "D3_matched": 69,
+      "D4_matched": 69
+    }
+  },
+  "protocol": [
+    "Before any detector execution acquire exact PDFs, record version, byte count, SHA-256 and page count; freeze all-page displayed equation visual annotations (including unnumbered and zero-equation pages), geometry, review status, and exclusions. Do not use detector proposals for annotation. If independent adjudication unavailable label DRAFT_OUT_OF_DEVELOPMENT, not independent scientific validation.",
+    "Evaluate fixed D3 and D4 without tuning, same IoU>=0.5 maximum-cardinality matching; report per-paper and pooled coverage, one-to-one recall, unmatched IDs, candidate count, reduction and generation/screening time. Report reference completeness and review limitations; do not compute final precision from unclassified overlapping hypotheses.",
+    "No changes to frozen rules or thresholds after evaluation begins. If used for optimization afterward, relabel these papers exposed development and reserve new holdout. P008/P009 remain untouched. No ML or product default change. D5 deferred until first G1 report."
+  ],
+  "approval": "NOT_EVALUATED"
+}
