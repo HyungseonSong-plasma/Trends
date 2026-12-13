@@ -1,0 +1,31 @@
+{
+  "plan": "b24bb51033e6cf2de4c9506dd1f58d7468b2ea36",
+  "implementation": "a90915585cdb44ce00845a7e9a42106b323f0f27",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX62",
+  "baseline": "a659c4944166286ccdb80a393de80f8afe6e4bec",
+  "totals": {
+    "normalized": 32,
+    "new_positive_anchors": 28,
+    "negative_control_printed_anchors_recovered": 4,
+    "positive_anchor_before": 8,
+    "positive_anchor_after": 36,
+    "positive_total": 36,
+    "negative_slots_with_anchor_before": 4,
+    "negative_slots_with_anchor_after": 8,
+    "negative_total": 12
+  },
+  "audit_sha256": "992ef80ab186847bd859641f3cab06eee8b3b62c3c868a5059a1b4aba41b3c92",
+  "archive": {
+    "sha256": "41d22137998a8027cc9b2cf493ab127aa0a4d2b3b65750f619344d162caec5b1",
+    "bytes": 7342,
+    "file_id": "file_0000000083c88209b38155f426f6f22d",
+    "archive": "trends_r1d46_fix62_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Restricted Type1, simple explicit one-byte bfchar CMap, replacement trace and raw ASCII fallback; no universal normalization. Unique resource and embedded FreeType index/name corroboration. Exploratory inspection preceded plan; fontTools Type1 exploratory read failed, switched to FreeType. No font bytes exported. Negative printed operator mentions are not equation proposals."
+}
