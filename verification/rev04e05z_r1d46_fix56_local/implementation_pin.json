@@ -1,0 +1,14 @@
+{
+  "benchmark_pin": "6622f96a74754f21ec39dcb972a3e2d5889aeb87",
+  "files": {
+    "verification/differential_grammar.py": "fe1d2cc870390bc8370be339244f9fbabcf0293acb5396f3fc674096b18bb308",
+    "verification/differential_benchmark_matrix.py": "fbf89a68d1d2300ecb16eefe2729b9eba8d98b3a3f950f2db49c57355bafedff",
+    "verification/test_differential_grammar.py": "69678ae79d8dc0b9306fea981346cdca139a21723cf2e28ea76cdb8394c296b9"
+  },
+  "targeted_tests": {
+    "passed": 12,
+    "total": 12
+  },
+  "inference": "NOT_RUN",
+  "scope": "Same-author synthetic development; no real paper accuracy or admission. New route requires differential and abstains otherwise, including valid differential-free or split-native-line examples."
+}
