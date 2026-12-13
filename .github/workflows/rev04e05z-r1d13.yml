@@ -61,8 +61,8 @@ jobs:
         run: |
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16664517624/zip" > "$RUNNER_TEMP/source-evidence.zip"
           echo "c2a4fd9783772ed331ece6aa7a2308aaa1e1bc7a46436ce6e5893c54f883c351  $RUNNER_TEMP/source-evidence.zip" | sha256sum -c -
-      - name: Construct reference review manifest and fail-closed gate
-        run: python -B -m verification.doclaynet_reference.runner "$RUNNER_TEMP/source-evidence.zip" --output-dir "$RUNNER_TEMP/reference-review"
+      - name: Reconcile source rows and construct fail-closed reference gate
+        run: python -B -m verification.doclaynet_reference.runner "$RUNNER_TEMP/source-evidence.zip" --source-root "$RUNNER_TEMP/reference-source-replay" --output-dir "$RUNNER_TEMP/reference-review"
       - uses: actions/upload-artifact@v4
         with:
           name: doclaynet-reference-review
