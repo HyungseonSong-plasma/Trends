@@ -1,0 +1,49 @@
+{
+  "plan": "907a959ea417fc783f0e3a3f099f74b630909c60",
+  "implementation": "6d9d08c1bd0f80b6f218e2c842ec519298e8d95b",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX26",
+  "baseline": "ef11da23ce387e12a9348de9939c8b5e51c5535a",
+  "totals": {
+    "anchors": 87,
+    "with_operand_evidence": 58,
+    "missing": 29,
+    "missing_all_baseline_covered": true,
+    "SQUARE_ROOT": {
+      "total": 36,
+      "missing": 21
+    },
+    "SUM": {
+      "total": 35,
+      "missing": 8
+    },
+    "INTEGRAL": {
+      "total": 16,
+      "missing": 0
+    },
+    "local_REVIEW_PROPOSAL": 9,
+    "local_ABSTAIN_NO_OPERAND": 18,
+    "local_ABSTAIN_NO_NEIGHBOR": 2,
+    "root_bar_status": {
+      "ABSTAIN_NO_OPERAND": 10,
+      "ABSTAIN_BLOCKED": 8,
+      "ABSTAIN_COVERAGE": 1
+    }
+  },
+  "archive": {
+    "sha256": "f9d25a94408b85e154aab996d36dde647994939b8c46ee8fe44573682be5e267",
+    "matrix_sha256": "08033cb3d3ee5a19c06084a1f958eb7fb9138f455bf46cdc63a7ad46268a039e",
+    "bytes": 13821,
+    "library_file_id": "file_0000000090f882099cf934fe6318b2d7",
+    "archive": "trends_r1d46_fix26_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Missing gate evidence is not mathematical failure; nine missing roots have non-radicand right-prefix proposals. No change in evidence coverage."
+}
