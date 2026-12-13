@@ -1,0 +1,10 @@
+{
+  "baseline": "2621f32389e04616e5b2335eb9ab5f42e97669a5",
+  "pins": {
+    "FIX20": "a02cf880574d2e1e715f3de34c678b274b4994cc8804f3d93f1988b48073fcf2",
+    "FIX21": "06a154c2f796ea3a4042b096ef43c685dcbba7072388f1107555c56e2c981db6",
+    "FIX22": "473795f2a7773ee0ca421f67f21f7334eb74d2b939aee022d3a84741051cb18b",
+    "FIX03": "960a3ba802075a487ae381fb2c1a4706e7287867c847b5cab8845f77bfdfd512"
+  },
+  "protocol": "FIX23: exact checkpoint replay of 316 page identities and all 53 unique region fragments/1140 supports, independently verify whole-token geometry, component graph connectivity and support route provenance; compare support candidate IDs to FIX03 packed factor summary and FIX04 fusion identity. Report graph HORIZONTAL/UPPER/LOWER, multiple script parents, strict membership supersets; no fresh extraction or packed tree reconstruction, factor summary is not slot proof. FIX24: build separate review conflict overlay on existing typed nodes and region fragments, preserve original graph exactly, same anchor same slot alternative, shared source glyphs or cross-anchor claims (old right prefix observational), same-anchor distinct typed role overlap, no forced choices; enumerate exact maximal compatible subsets on components <=16, otherwise explicit cap. Keep region root exact corroboration links, no duplicate same-membership region as exclusive semantic claim: separate competing provenance hypotheses, not actual accepted trees. FIX25: coverage and abstention by anchor and route (old right/radicand versus region; unchanged 8 review-only additions), report evidence-only eligibility versus mathematical accuracy separately, gate remains BLOCKED. All inputs pinned, tests before run, independent subset and pair oracle, no default/main/holdout changes. User progress metric three planned revision deliverables equal weight; do not estimate total project completion without scoped denominator."
+}
