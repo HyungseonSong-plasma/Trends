@@ -1,0 +1,89 @@
+{
+  "revision": "R1D43-FIX02-RECURSIVE-SCOPE",
+  "execution_commit": "f9b17a6929ecdd62bd1ceb733354a9d7015c24f2",
+  "plan_commit": "ea00fd004ad23f1fdaecc9691d82084a1f3439f2",
+  "plan_sha256": "ff67e91bccfd30db8d4d78e1a2027b506176417ecd44cfe1111b0e2f511d57ed",
+  "ci": {
+    "run": 49112679500,
+    "status": "PASS",
+    "tests": 334
+  },
+  "source_archive": {
+    "id": 16675880899,
+    "sha256": "c70e3ff76740e0d48175ffeeab15c8749ecacac4e614aaf6202ae1705810afa0"
+  },
+  "prior_retained_cohort": {
+    "records": 756,
+    "raw_leaves": 34528,
+    "path_leaves": 11,
+    "status": "PINNED_UNCHANGED",
+    "sha256": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7"
+  },
+  "operator_cohort": {
+    "pages": 30,
+    "windows": 87,
+    "raw_leaves": 2662,
+    "path_leaves": 62,
+    "projected_edges": 1918,
+    "baseline_structured_alternatives": 60,
+    "operator_occurrences": {
+      "root": 62,
+      "integral": 25,
+      "sum": 48
+    },
+    "native_nested_script_alternatives": 47,
+    "native_nested_edges": 47,
+    "distinct_native_script_memberships": 13,
+    "prior_root_alternatives": 8,
+    "distinct_prior_root_memberships": 2,
+    "native_extent_abstentions": 10,
+    "operand_fragment_occurrences": 56,
+    "differential_component_occurrences": 20,
+    "component_status": {
+      "bounded_fragment_only": 42,
+      "differential_evidence_only": 12,
+      "prior_scope_retained": 8,
+      "root_unresolved": 54,
+      "unresolved": 19
+    }
+  },
+  "nested_example": {
+    "paper": "P001",
+    "page": 11,
+    "outer_base": "R:49:1:0:0",
+    "outer_upper": [
+      "R:49:1:1:0",
+      "nested_script"
+    ],
+    "inner_base": "R:49:1:2:0",
+    "inner_upper": [
+      "R:49:1:3:0"
+    ],
+    "status": "NATIVE_NESTED_SCRIPT_HYPOTHESIS"
+  },
+  "fraction_extent_audit": {
+    "occurrences": 11,
+    "possible_same_native_line_adjacent_omissions": 0,
+    "scope": "Same-native-line adjacent audit only; separate-line omissions remain untested; not extent validation"
+  },
+  "source_partition": "EXACT_PER_ALTERNATIVE",
+  "graph_bundle_replay": "EXACT",
+  "deterministic_scope_replay": 87,
+  "selection": "NONE",
+  "evidence": {
+    "report_sha256": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "bytes": 2677994,
+    "location": "Local canonical JSON, graph and source reference IDs; no raw PDF or raw source text."
+  },
+  "limitations": "756 earlier candidates preserved by pinned hash and roster check, not reparsed this revision. 87 source windows overlap: 47 native nested alternatives correspond to 13 distinct page-local leaf memberships, 8 root alternatives to 2 distinct memberships. These are hypotheses, not accuracy or equation counts. Root scope alternatives are imported from earlier ordered R1D33 evidence, not newly inferred. Integral/sum fragments remain evidence only, no complete scope inferred. Native recursion limited to same-line mutually matched Unicode-agreeing source observations, one attachment route at each base, bounded depth, no arbitrary jumping. No independent review, no exhaustive forest, no nested fraction reconstruction, no full fixed triage/fusion matrix. Fraction extent audit does not cover other native lines. Existing baseline alternatives retained separately, no joint selection or semantic AST; root and nested alternatives are not asserted jointly compatible. No PDF decoding reimplementation or product change.",
+  "next": "R1D44: globally consistent bounded Parse Forest composition/selection with explicit scope completeness and ambiguity, plus independent structural review of distinct native-script and root hypotheses; complete full fixed-profile corpus fusion before adoption.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
