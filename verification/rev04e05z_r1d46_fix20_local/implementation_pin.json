@@ -1,0 +1,10 @@
+{
+  "plan": "4c84e90e237bae6147d3055709c3407e7ba2ac8b",
+  "files": {
+    "verification/region_operator_components.py": "4578418637083510e0b1b4a2566abf73d3ae9ff3d31ecded069ff1c10c851347",
+    "verification/region_operator_matrix.py": "5d095bb1707c87f41212e161ee7b594a937fa67cae7d5e5f755a5a6c83384b1c",
+    "verification/test_region_operator_components.py": "ff27dd927fe51ddbc4a1369201efd72eb556a671dcff58d675e59223fa320124"
+  },
+  "tests": 9,
+  "corpus": "NOT_YET_RUN"
+}
