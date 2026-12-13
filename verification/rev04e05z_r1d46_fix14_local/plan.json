@@ -1,0 +1,5 @@
+{
+  "baseline": "e222c708d5ccf4787d387005be03a54d8d9540e2",
+  "pin": "b145799d7f7a31fd8c1ea16c8ec4c9290b9702942dde2b1935a8fa4df7a9e186",
+  "protocol": "Verify FIX10-13 matrix SHA256 and page lineage; re-extract all 30 operator pages and require FIX07 bundle digest. Audit each FIX13 frontier edge against exact prior seed, reached script tokens, geometry and token source. Classify seed vs script frontier, root vs nonroot, same vs cross line, explicit relation/delimiter/ordinary math/other boundary, exact prior claims including observational right prefixes. Reconcile one old ownership overlap, distinguish same-anchor corroboration from cross-anchor competition. No new edges, raw text export or scope selection. Audit on exposed development corpus; exploratory observation of frontier already used to formulate plan. Synthetic tests and deterministic output."
+}
