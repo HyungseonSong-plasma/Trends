@@ -1,0 +1,72 @@
+{
+  "revision": "R1D34-OPERATOR-CONNECTION-GRAPH",
+  "execution_commit": "1486868ce7cb27e9327f2057876c041c3b9710c4",
+  "plan_sha256": "568a048a916ca2431175b2e205dcffbe6626f7a7e4741cc6b548580016954ac1",
+  "ci": {
+    "run": 49102837648,
+    "status": "PASS",
+    "tests": 267
+  },
+  "source_archive": {
+    "id": 16670824978,
+    "sha256": "8ea429f4d7db2d74d7cb5e32503520b18489f56fa4e58447e534ec35ef15341b"
+  },
+  "scope": "SOURCE_ONLY_GRAPH_EVIDENCE",
+  "source_replay": "EXACT",
+  "inventory_pages_replayed": 316,
+  "operator_pages": 30,
+  "totals": {
+    "anchors": 87,
+    "prior_unresolved": 85,
+    "prior_resolved": 2,
+    "node_occurrences": 2662,
+    "edge_occurrences": 3848,
+    "edge_BOUND_LOWER": 135,
+    "edge_BOUND_UPPER": 54,
+    "edge_NATIVE_SUCCESSOR": 1844,
+    "edge_NEAREST_HORIZONTAL": 1319,
+    "edge_PRIOR_SCOPE": 128,
+    "edge_SUBSCRIPT": 293,
+    "edge_SUPERSCRIPT": 75
+  },
+  "by_family": {
+    "INTEGRAL": {
+      "anchors": 16,
+      "DIFFERENTIAL_EVIDENCE": 14,
+      "PREFIX_DIFFERENTIAL_EVIDENCE": 14,
+      "NO_EXPLICIT_DIFFERENTIAL_EVIDENCE": 2,
+      "prior_unresolved": 16
+    },
+    "SUM": {
+      "anchors": 35,
+      "NATIVE_OPERAND_NEIGHBOR": 17,
+      "NO_NATIVE_OPERAND_NEIGHBOR": 18,
+      "prior_unresolved": 35
+    },
+    "ROOT": {
+      "anchors": 36,
+      "BAR_COVERAGE_OR_CONTIGUITY": 7,
+      "NO_ANCHORED_BAR": 14,
+      "NO_RIGHT_RUN": 9,
+      "PRIOR_SCOPE_EVIDENCE": 4,
+      "PRIOR_SCOPE_RETAINED": 2,
+      "prior_resolved": 2,
+      "prior_unresolved": 34
+    }
+  },
+  "evidence": {
+    "report_sha256": "8c5ec73a607ac5228587ef654e4e712bb29b409295c7d4c83f84f5d5e621770c",
+    "bytes": 984738,
+    "location": "User-delivered local JSON, geometry and source refs only; no raw article text or PDF."
+  },
+  "limitations": "Graph evidence only, no new accepted scopes. 14 prefix differential indications are not verified differential semantics; native successor is relative to bounded source window and may skip omitted glyphs; proximity is not semantic ownership. Repeated nodes/edges across windows are occurrences, not unique corpus glyphs. Root rejection categories are diagnostic, not verified causal ground truth. Mixed native runs and encoding unresolved. No structural gold, integrated nested expression or full corpus fixed triage replay. No product change.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
