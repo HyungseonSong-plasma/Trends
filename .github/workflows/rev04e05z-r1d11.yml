@@ -1,0 +1,63 @@
+name: REV-04E-05Z-R1D11 Cross-engine audit
+on:
+  push:
+    branches: [rev04e05z-r1d11-cross-engine-audit]
+    paths:
+      - 'verification/doclaynet_cross_engine/**'
+      - 'verification/rev04e05z_r1d11/**'
+      - '.github/workflows/rev04e05z-r1d11.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen plan and isolation
+        run: |
+          git diff --exit-code c1647611f016a78f73f08eb8925d7cc6109f3611 HEAD -- verification/rev04e05z_r1d11/cross_engine_plan.json
+          git diff --exit-code 65c4d00d307e1c4a3fb11cc3e0a107f529e31083 HEAD -- . ':!verification/doclaynet_cross_engine' ':!verification/rev04e05z_r1d11' ':!.github/workflows/rev04e05z-r1d11.yml'
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
+          python -m pip freeze > "$RUNNER_TEMP/cross-engine-environment.txt"
+      - name: Regression and new alignment tests
+        run: |
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_alignment.test_alignment -v
+          python -B -m unittest verification.doclaynet_characters.test_characters -v
+          python -B -m unittest verification.doclaynet_context.test_context -v
+          python -B -m unittest verification.doclaynet_sequence.test_sequence -v
+          python -B -m unittest verification.doclaynet_order.test_order -v
+          python -B -m unittest verification.doclaynet_bag.test_bag -v
+          python -B -m unittest verification.doclaynet_fusion.test_fusion -v
+          python -B -m unittest verification.doclaynet_cross_engine.test_cross_engine -v
+      - name: Replay pinned shards and compare parser evidence
+        run: python -B -m verification.doclaynet_cross_engine.runner "$RUNNER_TEMP/cross-engine-audit" --output "$RUNNER_TEMP/cross-engine-evidence.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-cross-engine-evidence
+          path: |
+            ${{ runner.temp }}/cross-engine-evidence.json
+            ${{ runner.temp }}/cross-engine-environment.txt
+          if-no-files-found: error
