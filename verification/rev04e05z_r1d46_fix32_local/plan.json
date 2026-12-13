@@ -1,0 +1,9 @@
+{
+  "baseline": "56d20334c6448dca86d10383f810fb9c77c10ae7",
+  "pins": {
+    "FIX31": "b08abccaf77079140cd1f3687cb322513f959539307b2e82df1447a625e53c99",
+    "FIX27": "86be2cd3645ad7ea743283964bc4d45ee5e66864dd305112864e2609d822998e"
+  },
+  "exploratory_disclosure": "Inspected all eleven missing roots before defining route: eight blocked by spacing macron U+00AF, two lack joined vector, one coverage insufficient. This is exposed development corpus, not blind validation.",
+  "protocol": "FIX32 replay all 36 roots, exact FIX31 output and 13 PDF pins; audit missing roots and FIX27 packed tree evidence. FIX33 separate accent-layout route on exact joined bars and blocked native runs only, allow U+00AF as typed ACCENT_MARK paired to immediate singleton alphanumeric base, both mutual Unicode agreement, finite geometry, same native line, size ratio >=.78 and baseline delta <=.12 min size (existing peer criteria), mark horizontal bbox wholly inside base bbox and mark origin within base bbox. Require all other run tokens eligible and whole, exact native adjacency, preserve FIX31 corridor, gap and >=.85 coverage using base/group bounds; no skip or global relaxation. Use existing recursive_scope.attach for consecutive script alternatives on the run, no selected semantic tree. Record other lines as competing evidence even if blocked, no fraction expansion unless actual prior typed fraction enclosed and evidenced (audit only this revision). FIX34 compare old/new membership and ownership page-scoped against FIX24 typed/region nodes and FIX31 root claims; no automatic selection. All 87 coverage counts, distinct new anchors and unconflicted subset; no reference labels, new candidates, main/default/holdout changes. Synthetic positive and negative tests and exact input hashes."
+}
