@@ -1,0 +1,94 @@
+{
+  "revision": "R1D24-LOCAL-PROPOSAL-RECOVERY",
+  "execution_commit": "dbec2d2503027d0a649d047598138a353971edcc",
+  "source_archive": {
+    "id": 16668320331,
+    "sha256": "9c03da2c2a1a0d2b682d539a177ca4259b070306abb0b1c209f8bbee51cffc16"
+  },
+  "baseline_evidence_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "ci": {
+    "R1D23": {
+      "run": 49094200868,
+      "tests": 222,
+      "status": "PASS"
+    },
+    "R1D24": {
+      "run": 49094390951,
+      "tests": 225,
+      "status": "PASS"
+    }
+  },
+  "audit": {
+    "plan_sha256": "b99dd7cb5d4fba36f454e7d3f0cbb4e8f28322c52b001535bd210b24f8569ddd",
+    "report_sha256": "471ace0735643a25813f06f0e14c2662ac211b0a0b9282b4fec21bc37ea1b62a",
+    "partition": {
+      "GENERATION_GEOMETRY_MISS": 6,
+      "SCREENING_LOSS": 2,
+      "MATCHING_COMPETITION": 0
+    },
+    "native_glyph_envelope_iou_range": [
+      0.8377723807677336,
+      0.9658470118372076
+    ],
+    "screening_rejected_by": "mean_words"
+  },
+  "recovery": {
+    "plan_sha256": "cf07c17fc4b224a4fe5f48da88a5a786c860a0893ed94dffd513f91275623b8d",
+    "report_sha256": "6b32e02f6da07c43a28b09ee1ff7c2c1c8c42f24e999a7c688a780b72c6635c9",
+    "exact_committed_code_replay": true,
+    "pages": [
+      {
+        "paper": "P013",
+        "page": 9,
+        "annotations": 7,
+        "before_matched": 4,
+        "after_matched": 7,
+        "before_candidates": 323,
+        "after_candidates": 2745
+      },
+      {
+        "paper": "P014",
+        "page": 13,
+        "annotations": 1,
+        "before_matched": 0,
+        "after_matched": 1,
+        "before_candidates": 409,
+        "after_candidates": 1775
+      },
+      {
+        "paper": "P015",
+        "page": 4,
+        "annotations": 14,
+        "before_matched": 10,
+        "after_matched": 14,
+        "before_candidates": 553,
+        "after_candidates": 1978
+      }
+    ],
+    "total": {
+      "annotations": 22,
+      "before_matched": 14,
+      "after_matched": 22,
+      "before_candidates": 1285,
+      "after_candidates": 6498,
+      "lost": 0,
+      "recovered": 8,
+      "unique_additions": {
+        "STRICT_WORD_RESCUE": 24,
+        "HALF_COLUMN": 4018,
+        "GLYPH_SUFFIX": 1171
+      }
+    }
+  },
+  "scope": "EXPOSED_FAILURE_PAGES_ONLY",
+  "full_corpus_revalidation": "NOT_EVALUATED",
+  "classification": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "default_changed": false,
+  "limitations": "Candidate cost increased substantially. Exact prior stage replay and committed-code results confirmed; no independent reference, final detector precision or generalization claim. Full matrix regression and candidate screening/classification required before adoption."
+}
