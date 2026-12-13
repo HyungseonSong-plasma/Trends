@@ -1,0 +1,59 @@
+{
+  "revision": "R1D44-FIX03-ROLE-REFINEMENT",
+  "execution_commit": "3a82698f25e576b73f6b5cdbdc8f943d6ab6e94a",
+  "plan_commit": "ca52fb475f46562707fb0d63d897e66d5f23a59d",
+  "plan_sha256": "512da5875f2a31c116138f101b0c83daa47b51b85cc3ccb32217227801fd1f7a",
+  "ci": {
+    "run": 49141166973,
+    "status": "PASS",
+    "tests": 356
+  },
+  "source_archive": {
+    "id": 16687262819,
+    "sha256": "66604fe54c3f4a19c406cffe57836911629205faf15ed136821234c652c40bde"
+  },
+  "totals": {
+    "records": 843,
+    "source_leaves": 37263,
+    "original_alternatives": 1267,
+    "relations": 63,
+    "COMPETING_ATTACHMENT": 46,
+    "OVERLAY_ROLE_HYPOTHESIS": 8,
+    "OVERLAY_SCOPE_UNRESOLVED": 8,
+    "PARTIAL_PREFIX_SUPPORT": 1,
+    "new_hypotheses": 8,
+    "records_with_new": 8,
+    "overlay_leaf_occurrences": 8,
+    "expanded_COMPLETE": 843,
+    "expanded_combination_sum": 1258,
+    "source_pages_replayed": 3
+  },
+  "distinct_relation_pairs": {
+    "COMPETING_ATTACHMENT": 12,
+    "OVERLAY_ROLE_HYPOTHESIS": 2,
+    "OVERLAY_SCOPE_UNRESOLVED": 2,
+    "PARTIAL_PREFIX_SUPPORT": 1
+  },
+  "distinct_role_topologies": 2,
+  "evidence": {
+    "report_sha256": "53eb2cead28a45756625398db74b62df7726cf67d57f774202ed0083c7bde43c",
+    "bytes": 790650,
+    "location": "Local canonical JSON; source IDs and alternative tree metadata only."
+  },
+  "prior_forest": "EXACT_RESTORED_AND_PRESERVED",
+  "source_partition": "EXACT_PER_ALTERNATIVE",
+  "deterministic_replay": 843,
+  "selection": "NONE",
+  "scope_completeness": "UNKNOWN",
+  "limitations": "Eight new role alternatives represent two distinct source-local topologies on P015p11/p13. Separating overlaid macron into overlay_observations is a layout hypothesis; no semantic mark function or radical extent established. Eight remaining overlay pairs cannot be merged without skipping significant non-mark glyphs; 46 direct-vs-nested competitors retained. One ordered prefix is typed as partial support, not selected or removed. No conflict is declared mathematically resolved. All original alternatives retained; prior packed choice factors remain pinned; expanded factors represent 1258 maximal disjoint choices over supplied roots, not equation count. Source replay on three conflict pages only; all 843 typed forests restored and validated; independent structural review, completeness, full corpus fusion and semantic validation not performed. Existing semantic admission remains blocked; no product change.",
+  "next": "R1D44-FIX04: source-grounded review packet for the 17 distinct pairs and two overlay alternatives; include exact source crops locally, prior alternatives, explicit scope and mark role checks, and versioned independent review inputs. Establish reviewed layout admission; do not fabricate independent review. In parallel subsequent R1D45 may implement synthetic-only semantic interpreter under existing admission gate. Full fixed-profile corpus fusion still required before adoption.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
