@@ -1,0 +1,15 @@
+{
+  "revision": "R1D44-FIX03-ROLE-REFINEMENT",
+  "baseline": "46c24e5feb56e6d4391696a70621e5de77782b8d",
+  "inputs": {
+    "audit": "edf00081fa38aca72a7cdabb7743c5d47844c2923aea2905e029773300839735",
+    "packed": "0e2d34fbb1e77dee4b78d1d92c7612092f3aece4277a58a30a8bdc28c41b322f",
+    "composition": "e787d9706cc639859f2ef08dfb7c2399d3cd20f17d06d59468ad3763bb8cad83",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "side": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "843 frozen records; re-extract only 3 conflict pages, exact prior bundle and 63 audit rows. Preserve all prior alternatives, packed choices and source ownership.",
+  "rules": "Typed hypothesis relationships: PARTIAL_PREFIX_SUPPORT (ordered prefix is compatible evidence, not equivalent tree), COMPETING_ATTACHMENT (retain both), OVERLAY_ROLE_HYPOTHESIS or OVERLAY_SCOPE_UNRESOLVED. For source-confirmed OVERLAID_MARK_ORDER_AMBIGUITY only, create root alternative with separate unresolved overlay_observations slot owning the exact macron leaves. Require existing nested child explicit linear order, supported_script geometry, full API agreement, same native significant line contiguous after excluding exactly observed mark IDs (which must be in same line and inside root scope); original scope order after excluding those marks must contain the entire child as contiguous sequence. Do not skip any other glyph or assume mark function, radical extent, or semantic order; preserve original operator and all other slots. Validate original and augmented forests, root ownership exact, prior topology and provenance retained. Add role alternative only, no automatic selection. Factor expanded roots separately (prior base factors unchanged). No arbitrary threshold changes or independent truth claim. Prior conflict labels not removed, typed relationships are supplemental.",
+  "validation": "All 843 typed original forests restored and checked; prior audit and base factor replay on 9 conflict records; repeat refinement twice, new alternatives validated by original ownership contract. Synthetic overlay, intervening non-mark, wrong order, unverified evidence, prefix and competitor, no selection; CI. No AST, product/default changes, holdout or full matrix."
+}
