@@ -1,0 +1,37 @@
+{
+  "plan": "512e5e4868e5919b9ec11ad7c00d627f0087bd79",
+  "implementation": "024ad6525b1be08d9c301b7fe3f4ac68fb42a58d",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX30",
+  "baseline": "1e158a1cb70212380a45031417284e82b8764714",
+  "totals": {
+    "roots": 36,
+    "options": 25,
+    "anchors_with_options": 25,
+    "cross_line_options": 13,
+    "competing_line_options": 4
+  },
+  "verification": {
+    "new_tests": 11,
+    "passed": 11,
+    "ordered_whole_native_membership": "PASS",
+    "permutation": "PASS"
+  },
+  "archive": {
+    "sha256": "8417185760bb876a5523afa38860e7da928b1d818b6bd440397fc55fee3658e0",
+    "matrix_sha256": "fd8c03d90806d8918044ae7131ef8e670287f346e96934281ce092e1788bb24a",
+    "bytes": 31759,
+    "library_file_id": "file_00000000e14c820980136417dcf6f3aa",
+    "roundtrip": "BYTE_IDENTICAL",
+    "archive": "trends_r1d46_fix30_evidence.zip",
+    "upload": "PASS"
+  },
+  "limitations": "Single native line alternatives, no merging disconnected lines; vector and source-supported fragments only, not accepted scope."
+}
