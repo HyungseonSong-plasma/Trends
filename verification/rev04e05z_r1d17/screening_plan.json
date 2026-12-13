@@ -1,0 +1,26 @@
+{
+  "revision": "REV-04E-05Z-R1D17",
+  "baseline": "363d235f41df84a4d490e77378dc52ce5f127e15",
+  "prior": {
+    "id": 16664448912,
+    "run": 49088089645,
+    "sha256": "7ce02669299eef9398aaf3869343f6a2127646473c3c7a06cf709877ef695181",
+    "member": "draft-localization.json",
+    "revision": "REV-04E-05Z-R1D16"
+  },
+  "scope": "All 60 exposed development pages, 84 unadjudicated source regions; exact pinned source and candidate artifacts from R1D16. No new parameters, selection, product change or accepted benchmark.",
+  "protocol": {
+    "replay": "Reacquire exact two pinned training shards, verify PDF hashes and source row identity. Use frozen R1D14 source_page, D3 generate and D4 passes. Compare every candidate ID, geometry, native membership, stage to archived candidates; compare per-region R1D16 results exactly.",
+    "screening": "For each of 53453 candidates record failed predicates under frozen D4; aggregate joint failure signatures. For each of 84 annotations count IoU>=0.5 candidates by failed predicate set; for seven D4 losses report all blockers and minimal failure sets. Fixed single-gate removal diagnostics across all 60 pages, with unchanged remaining predicates, report candidate counts and independent coverage and one-to-one matching. Do not select a new rule.",
+    "generation": "For D3 miss report best candidate IoU and reference/candidate area coverage separately; diagnostic native glyph-center inventory and envelope IoU for glyphs inside annotation, not a new detector.",
+    "guard": "No raw PDF or text in report; source review separate. No precision, F1, approved recall or false-positive claims; independent review and rights pending."
+  },
+  "expected": {
+    "pages": 60,
+    "regions": 84,
+    "D3": 53453,
+    "D4": 13229,
+    "D3_covered": 83,
+    "D4_covered": 76
+  }
+}
