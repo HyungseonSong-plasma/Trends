@@ -1,0 +1,48 @@
+{
+  "revision": "FIX12",
+  "baseline": "fb86081a555cfbc74d195b254401c5acceb5945c",
+  "plan": "37a338eca7030f6255abf391e11b0f1a84aab023",
+  "implementation": "64df2e7a99e98e14244aba9a0fd894cfdb0b8a53",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "anchors": 87,
+    "edges": 1069,
+    "cross_line_edges": 84,
+    "cross_line_script_edges": 55,
+    "anchors_with_edges": 87,
+    "anchors_with_cross_line": 38,
+    "ambiguous_script_child_observations": 0,
+    "anchors_with_script": 71
+  },
+  "roles": {
+    "BASELINE": 718,
+    "SUPERSCRIPT": 90,
+    "SUBSCRIPT": 261
+  },
+  "routes": {
+    "SAME_NATIVE_LINE": 985,
+    "CROSS_NATIVE_LINE": 84
+  },
+  "verification": {
+    "new_tests": 9,
+    "passed": 9,
+    "edge_geometry_and_membership": "PASS",
+    "permutation": "PASS",
+    "full_regression": "NOT_RERUN_THIS_REVISION"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix12_evidence.zip",
+    "sha256": "e0fce375cd70f91b5445dc4718e03c5cd52af71e24c4682ae8d6498a1ff037ba",
+    "bytes": 109447,
+    "matrix_sha256": "d243f851eb202071d10436aabfdf06e0a61ed7e9513fb1f079409876d80bcb06",
+    "library_upload": "PASS",
+    "roundtrip": "PENDING"
+  },
+  "limitations": "Neighborhood-level geometry observations; repeated source glyphs may occur across anchor neighborhoods; no operator-specific operand scope or semantic correctness asserted.",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "default_changed": false,
+  "main_changed": false
+}
