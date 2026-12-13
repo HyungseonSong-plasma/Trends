@@ -1,0 +1,12 @@
+{
+  "plan": "315310b8c14d0ed2ac60432954fea15780e02123",
+  "files": {
+    "verification/residual_operator_review.py": "005e36edd572bc35d2d0eef3ba0608799b7963705247437da56812ba0c6f747d",
+    "verification/reference_input_gate.py": "635ddbf5dad3228c66f91bb23aa68f2a163afaa3187fa0642fd2a48b2116a55e",
+    "verification/test_residual_operator_review.py": "cb6e8461240cad70765d9a3164c0dc23fbf798d27dc335c27bcdba033d325fd7",
+    "verification/residual_operator_matrix.py": "0cf4f46c33dd117599626a2d9d2815b3b300d4da366bab7ef0a3c65623a46918"
+  },
+  "tests": 16,
+  "new_route_corpus": "NOT_YET_RUN",
+  "limitations": "No trusted reference authorization configured, synthetic positive control only. Exploratory failure inspection disclosed in plan."
+}
