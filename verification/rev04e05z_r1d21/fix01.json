@@ -1,0 +1,14 @@
+{
+  "revision": "REV-04E-05Z-R1D21-FIX01",
+  "failed_commit": "e6ab8c914c0f4dbbdd3bbd182d2eec8b0dc36be5",
+  "failed_run": 49090277776,
+  "failed_shard": "data/train-00030-of-00072.parquet",
+  "completed_shards": 30,
+  "error": "HTTP 429 during metadata range read; no completed artifact",
+  "policy": {
+    "scope": "Transport and checkpoint reliability only; frozen fresh_plan.json, selected corpus policy, detector profiles and all gates unchanged.",
+    "retry": "Only retry HTTP 429, 500, 502, 503, 504 and transient transport errors. Sequential request pacing; honor Retry-After and recognized remaining/reset headers where available; finite retry and total delay limits; fail closed if server requests a delay beyond budget. No parallel requests, endpoint rotation or bypass.",
+    "checkpoint": "Persist each fully scanned shard metadata record list, exact pinned shard spec and canonical digest, with complete=false until all 72 are scanned. Upload partial checkpoints separately, never as completed evidence. Optional explicit prior checkpoint artifact, exact SHA and per-shard validation before reuse. No inference on partial inventory.",
+    "full_download": "Retry whole file only for transient transport failures with partial temporary file removed; preserve exact byte and SHA256 validation; no retry for integrity mismatches."
+  }
+}
