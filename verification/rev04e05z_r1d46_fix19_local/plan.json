@@ -1,0 +1,6 @@
+{
+  "baseline": "ed8461fc8b2182bcfa17ecbed72dce8141a158e6",
+  "pin": "f392dc8e042ad75f02d1b43f8f209446f0102e87d4fe58c28ca662a38050ab82",
+  "implementation": "b2027943c6cc308f7fd9ff419067d85f4bba340f",
+  "protocol": "Verify original 137 nodes, 26 edges, 50 evidence observations, page and candidate roster, preserve exact prior ledger digest; compare any additional proposals and resource conflicts; maintain product gate and no semantic selection. Full local regression after three stages."
+}
