@@ -1,0 +1,20 @@
+{
+  "revision": "R1D46-INTEGRATED-MATRIX",
+  "baseline": "46cf72b813b9beee0203a79d73567b3a343cf1d0",
+  "inputs": {
+    "original": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+    "recovery": "9e72d0c22ef6e82297e6f0bf23c0b06927badd9f02c098cc1439d575998c5307",
+    "triage": "5d485af471f7d4bda81e06d7474208f0d6b15197f78d24c38c7b660a08204cc7",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "13 existing development/regression papers, A5/B5/C3, 316 pages, 102 draft annotated (241 regions), 214 unannotated; exclude P008/P009. Staged resumable matrix; partial results explicit.",
+  "profile": {
+    "id": 27,
+    "gate": "math_or_label",
+    "iou": 0.9,
+    "glyph_jaccard": 0.5,
+    "ranking": "evidence"
+  },
+  "rules": "Reproduce exact R1D22/26 pool and frozen R1D27 profile on every page. Annotated masks and suppression links must equal frozen R1D27; no references used during generation/triage. Keep exact candidate IDs/boxes/memberships. Stage 1 checkpoint per page stores retained roster and draft metrics only after selection. Stage 2 re-extract pinned R1D42 graph, fuse each retained candidate, run R1D43-FIX01 parser with original source geometry; explicit all-source partition and semantic blocked. Record counts and per-candidate digest/diagnostics, not raw text. R1D44+ alternative composition and operator-specific windows are separate subsequent integration gates, do not claim full end-to-end from base parser alone. Do not use draft matches to choose candidates for fusion. If a page errors or budget exhausted leave unprocessed or explicit failure; do not silently skip. Atomic hash-bound checkpoints; merge exact page identity; source-only runtime and counts, no precision claims. Report stages separately, no real AST, no product changes.",
+  "validation": "Unit tests checkpoint/hash, mask and annotation semantics; CI full regressions; real local bounded page batches. No new PDFs or independent review."
+}
