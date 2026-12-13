@@ -1,0 +1,10 @@
+{
+  "revision": "R1D35-OPERATOR-COMPONENTS",
+  "baseline": "6006da66b1e5c60268071ae949d4a9ade43687c4",
+  "connection_sha256": "8c5ec73a607ac5228587ef654e4e712bb29b409295c7d4c83f84f5d5e621770c",
+  "scope_sha256": "39a65cd30cb702d3176ac2ec718ef725c0a7695432fc196b49ce896f7fc7d7d5",
+  "operator_sha256": "2e7a1673ea16fdb19f9eeaf402db0c7e11d5a267de94d3ec7dc71856ff85eb8e",
+  "scope": "All 87 original anchors; replay R1D34 exact. Existing held 13 papers only. Source windows are not accepted equations.",
+  "protocol": "Compare graph native successor against full-page native successor so omitted glyphs cannot silently bridge. Prefix differential: verify exact adjacency operator-d-variable-body start on full page; classify only differential component, not total integrand. Sum and prefix integral operand: candidate immediate native successor (after bound refs), or unique nearest horizontal edge if no native candidate; conflicting candidates retained, no forced choice. Traverse only full-page immediate native successors present in window, stop at relation, top-level comma/semicolon, second large operator, unmatched delimiter, omitted glyph, or native-line end. Emit bounded fragment and stop reason, not complete operand unless explicit balanced opening group immediately after anchor. Preserve root prior scope evidence; on overlapping root layouts, classify strict subset vs partial overlap vs equality of glyph membership; do not infer nesting from overlap alone. Keep original identities, all glyphs and prior hypotheses; no semantic AST or new accepted equations.",
+  "validation": "All 87 anchors and 316 inventory pages replayed; synthetic full-page omitted successor, differential, typed delimiter, competing adjacency, nested ownership tests. Report component evidence separately from complete scope. No raw article text export, independent structure validation, new PDFs, holdout or default changes."
+}
