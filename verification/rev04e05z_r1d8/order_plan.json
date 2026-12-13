@@ -1,0 +1,22 @@
+{
+  "revision": "REV-04E-05Z-R1D8",
+  "baseline": "89d63278252a92b1ad3521508bef9b4fc5561905",
+  "prior": {
+    "run": 49068495361,
+    "artifact": 16657136311,
+    "digest": "sha256:daff988323edf7602b617b66e4f641ea6f653f831cd5469a3b036a9e4c6f4801",
+    "gaps": 1019,
+    "order_or_line_mismatch": 762,
+    "formula_cells": 3056,
+    "formula_matched": 1011
+  },
+  "scope": "Same two SHA-256 pinned training shards and same 100 sample selection; include five crop diagnostic pages, never replace blocked pages. No detector, holdout, runtime or product changes.",
+  "protocol": {
+    "anchors": "R1D6 exact text-only anchors with frozen provenance; R1D7 recovery remains unchanged.",
+    "classification": "Partition all gaps into same-line forward, same-line reversed/overlapping, cross-line forward same block adjacent, cross-line forward same block nonadjacent, cross-block forward, cross-line reversed. Count by category and sample role. Independently report span-boundary transitions and source-vs-native anchor order inversions.",
+    "candidate": "For forward adjacent lines within one native block, concatenate only suffix after left anchor and prefix before right anchor. Require exact normalized text, nonempty cell texts, complete glyph boundaries, and no single cell spanning two lines. Report candidate cells and collisions against existing R1D6 anchors and other proposals; do not promote or modify R1D7 assignments.",
+    "metrics": "Candidate-only geometry diagnostics with fixed crop-relative COCO XYWH, separate from baseline. No coordinate-based matching. Report candidate denominators, IoU and containment; no optimization or acceptance.",
+    "replay": "Assert R1D7 aggregate counts, 1019 total gaps, 762 order/line mismatch, 1011 formula matches. Preserve explicit unclassified or blocked outcomes."
+  },
+  "acceptance": "Diagnostic only; independent annotation review, identity replay and rights remain pending."
+}
