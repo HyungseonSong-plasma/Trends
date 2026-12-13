@@ -1,0 +1,15 @@
+{
+  "result_commit": "67a76d9d4164bb8ced409c949a40bd551edaa972",
+  "FIX29": {
+    "sha256": "4df887c3e56a16d93c2af3c6967a3b885da13f76c4b094b7ef3f2486323a9708",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "FIX30": {
+    "sha256": "8417185760bb876a5523afa38860e7da928b1d818b6bd440397fc55fee3658e0",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "FIX31": {
+    "sha256": "757bb819f3c4623897313e15b037b54dadc88be65785c0ad9464d1503c244fb3",
+    "roundtrip": "BYTE_IDENTICAL"
+  }
+}
