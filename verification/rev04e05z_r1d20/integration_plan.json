@@ -1,0 +1,19 @@
+{
+  "revision": "REV-04E-05Z-R1D20",
+  "baseline": "35ca9a34666d370118238f1d409c277d62083fb3",
+  "scope": "Integrate frozen R1D18 and R1D19 selected profiles on same 60 exposed development pages, 84 unadjudicated source annotations. If R1D19 has no full-recovery selection, do not substitute a profile; integration blocked.",
+  "screening_pin": {
+    "id": 16666025396,
+    "run": 49088602850,
+    "sha256": "25788dc5870152b64126d73cd9144014f0890563e4d83684fe0a79179856daf3",
+    "member": "additive-screening.json",
+    "revision": "REV-04E-05Z-R1D18"
+  },
+  "band_pin_policy": "Record exact successful R1D19 archive SHA in separate immutable pin after plan freeze. Do not change selection.",
+  "protocol": {
+    "source": "Use exact R1D16 candidate/source archives and R1D17 audit archive; replay native PDF identity, all D3 candidate records and audit page traces. Verify selected settings are in frozen spaces and equal deterministic selection from respective archived trial results.",
+    "fusion": "Union of existing D4, R1D18 additional D3 proposals and all newly generated R1D19 selected vertical-band proposals. Preserve D4 and selected R1D18 exact candidate identities; preserve native glyph and line provenance. Band proposals remain explicitly unclassified, never silently treated as accepted equations. No reference data passed into proposal generation.",
+    "evaluation": "Replay R1D18 and R1D19 selected stage aggregate counts and matched IDs; compare integrated one-to-one matching and independent coverage at fixed IoU>=0.5, require all 84 matched and no baseline match loss for full-recovery target. Report candidate totals, added counts, annotated-negative counts, proposal area fractions by channel and maximum IoU traces. No tuning or accepted precision/recall.",
+    "guard": "Independent geometry/semantic reference and rights pending; no runtime or default change; no holdout; fresh corpus required. No source text or PDF export."
+  }
+}
