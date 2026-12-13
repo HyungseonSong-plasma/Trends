@@ -1,0 +1,88 @@
+{
+  "revision": "R1D33-OPERATOR-SCOPE",
+  "execution_commit": "746c36a26134d3cd5a922deee16f006266a7a95e",
+  "plan_sha256": "932eae6103adb5e50ca8a7003978f1698899008b5cf8cd62d77f0dba55858cba",
+  "ci": {
+    "run": 49102281651,
+    "status": "PASS",
+    "tests": 262
+  },
+  "source_archive": {
+    "id": 16670794220,
+    "sha256": "acaddb1325bd45436e36495593160102206d4bbaac7e54bfef391ea6aa4d0e61"
+  },
+  "scope": "SOURCE_ONLY_WINDOWS_NOT_DETECTOR_CANDIDATES",
+  "inventory_replay": "EXACT",
+  "inventory_pages": 316,
+  "operator_pages": 30,
+  "prior_windows_replayed": 7,
+  "totals": {
+    "anchors": 87,
+    "scope_options": 6,
+    "partial_layouts": 2,
+    "NO_SCOPE_EVIDENCE": 81,
+    "CROSS_OPERATOR_OWNERSHIP_CONFLICT": 4,
+    "SCOPE_HYPOTHESIS": 2
+  },
+  "by_family": {
+    "ROOT": {
+      "anchors": 36,
+      "partial_layouts": 2,
+      "NO_SCOPE_EVIDENCE": 30,
+      "CROSS_OPERATOR_OWNERSHIP_CONFLICT": 4,
+      "SCOPE_HYPOTHESIS": 2,
+      "scope_options": 6
+    },
+    "INTEGRAL": {
+      "anchors": 16,
+      "NO_SCOPE_EVIDENCE": 16,
+      "partial_layouts": 0,
+      "scope_options": 0
+    },
+    "SUM": {
+      "anchors": 35,
+      "NO_SCOPE_EVIDENCE": 35,
+      "partial_layouts": 0,
+      "scope_options": 0
+    }
+  },
+  "right_run_diagnostic": {
+    "ROOT": {
+      "empty": 9,
+      "nonempty": 27
+    },
+    "INTEGRAL": {
+      "empty": 0,
+      "nonempty": 16
+    },
+    "SUM": {
+      "empty": 5,
+      "nonempty": 30
+    }
+  },
+  "successful_hypothesis_pages": [
+    [
+      "P015",
+      11
+    ],
+    [
+      "P015",
+      13
+    ]
+  ],
+  "evidence": {
+    "report_sha256": "39a65cd30cb702d3176ac2ec718ef725c0a7695432fc196b49ce896f7fc7d7d5",
+    "bytes": 554250,
+    "location": "User-delivered local JSON; no raw PDF or source text"
+  },
+  "limitations": "No structural gold; the two layouts are unverified hypotheses, not correct ASTs. 81 no evidence and four cross-operator conflicts remain. All integral right runs are nonempty but fail explicit scope rules; 30/35 sum right runs nonempty; native structure boundaries and nested ownership require further investigation. Rules use source-only windows, no candidate localization claims. Prior fractions unchanged, integrated nested fractions and operators not implemented. No full corpus fixed triage replay.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
