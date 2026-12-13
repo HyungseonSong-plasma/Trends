@@ -1,0 +1,11 @@
+{
+  "plan": "dfdbdec5288e08feab659150a898ee08179fd142",
+  "files": {
+    "verification/rendering_hypotheses.py": "4b57b8e7be8c9a18c8e282bfad7fb2fca57da4282bbd9ac791a21596c874ca44",
+    "verification/rendering_matrix.py": "7b77657fc462a4abe1c3dfad0a86a69aabb9a111edf865b22a7ddba9e982ed7d",
+    "verification/test_rendering_hypotheses.py": "90ef3afd7e6c9591d75ca58a017bc1b5d841a0eba301496868c649a93af1f915"
+  },
+  "targeted_tests": 12,
+  "corpus": "NOT_YET_RUN",
+  "limitations": "Stroke pairing is renderer agreement, not independent human truth or explicit paint provenance. Prior source membership projection uses existing rules, not independent full parsing."
+}
