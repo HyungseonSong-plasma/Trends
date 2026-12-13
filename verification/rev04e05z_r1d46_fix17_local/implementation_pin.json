@@ -1,0 +1,12 @@
+{
+  "files": {
+    "cross_line_audit.py": "634d95fed3cdae2d1fdae6f6319610c4e0052df37da338129b4f07b8f21ca721",
+    "cross_line_transition.py": "d809cf7054ddbd825b13e79ab0ba53d89966927454cd38646813297a6ef053a9",
+    "transition_comparison.py": "b8409c5173b090aceb73a6de00ec6f5eab289db7a863aa41216147fc25c1b789",
+    "cross_line_matrix.py": "b131d64a8facbafa43ba39d6743358061bfe8f6f312cd4570a2ac8b1f0a1c3cf",
+    "test_cross_line_transition.py": "b6871f3556e424ab50a76c21fb77b0bbc3e4f8182a873883bc8739cf3493d639"
+  },
+  "targeted_tests": 7,
+  "corpus": "NOT_YET_RUN",
+  "note": "Pinned stored source-token evidence replay, not fresh PDF extraction."
+}
