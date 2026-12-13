@@ -1,0 +1,101 @@
+{
+  "revision": "R1D46-INTEGRATED-MATRIX",
+  "status": "PARTIAL_CHECKPOINTED",
+  "execution_commit": "4ecfd717eef6944f5cfc7d3befb9aa5855d07a18",
+  "plan_commit": "4f2c20a4ea21b6ad4a33c4447fcd98e08352012b",
+  "plan_sha256": "40899a84ea0ac95e233e15b9f3031105ea5fa91a25254d2b9a8201986c54b92c",
+  "ci": {
+    "run": 49144112563,
+    "status": "PASS",
+    "tests": 370
+  },
+  "source_archive": {
+    "id": 16688464274,
+    "sha256": "fbe095db988747614f045ae5d5187b7e8f84b79bbb370af24783dea73709ee55"
+  },
+  "context": "f147d1e11b0a93579a2cc07f1fbef45294018a9e75577195c846d6993e8c6980",
+  "totals": {
+    "target_pages": 316,
+    "triage_pages": 72,
+    "layout_pages": 72,
+    "pending_pages": 244,
+    "annotated_pages": 8,
+    "unannotated_pages": 64,
+    "draft_references": 6,
+    "draft_matched": 6,
+    "pool": 28109,
+    "retained": 8624,
+    "gated_out": 4661,
+    "suppressed": 14824,
+    "layout_raw_leaves": 554663,
+    "layout_path_leaves": 2288,
+    "layout_source_leaves": 556951,
+    "layout_structured_leaves": 31358,
+    "layout_residual_leaves": 525593,
+    "layout_scripts": 12227,
+    "layout_fractions": 812,
+    "layout_layout_nodes": 13039,
+    "layout_nested_edges": 578,
+    "layout_with_layout": 4606,
+    "layout_with_nesting": 235,
+    "layout_projected_edges": 387246,
+    "layout_boundary_edges": 33150,
+    "layout_rollbacks": 0,
+    "layout_ast_blocked": 8624
+  },
+  "groups": {
+    "A": {
+      "papers": 5,
+      "target_pages": 106,
+      "completed": 9,
+      "pending": 97,
+      "processed": "P001 p1-9",
+      "retained": 1919,
+      "draft_matched": 5,
+      "draft_references": 5
+    },
+    "B": {
+      "papers": 5,
+      "target_pages": 104,
+      "completed": 19,
+      "pending": 85,
+      "processed": "P002 p1-19",
+      "retained": 4257,
+      "draft_matched": 0,
+      "draft_references": 0
+    },
+    "C": {
+      "papers": 3,
+      "target_pages": 106,
+      "completed": 44,
+      "pending": 62,
+      "processed": "P006 p1-44",
+      "retained": 2448,
+      "draft_matched": 1,
+      "draft_references": 1
+    }
+  },
+  "evidence": {
+    "report_sha256": "5b59706f946893fc3462f0a672fe733450582baa07653e4a23c83ced7284ae2b",
+    "report_bytes": 96048,
+    "checkpoint_archive_sha256": "99d64f98cacc434a3a6a0504f51c075f8653b8997b4988e28f8848bff4c55358",
+    "checkpoint_archive_bytes": 2115861,
+    "members": 145,
+    "local_only": true
+  },
+  "source_replay": "EXACT_R1D22_R1D26_POOL_AND_R1D42_GRAPH_ON_72_PAGES",
+  "triage_replay": "EXACT_FROZEN_PROFILE_MASK_LINKS_ON_8_ANNOTATED_PAGES; FIXED_PROFILE_ON_64_UNANNOTATED_PAGES",
+  "layout_partition": "EXACT_PER_CANDIDATE",
+  "limitations": "Execution budget bounded the run to 72 of 316 pages, not a completed matrix. Only initial portions of P001/P002/P006 were processed, no generalization claim. Initial short command timeout left completed checkpoints, later bounded invocations validated and reused them; no observed algorithm exception in the completed batches. Per-page time budget checked between pages, not a hard per-page deadline. Source counts include repeated candidate memberships, not physical glyph counts. 6/6 draft matches are a diagnostic on eight annotated pages (including zero-reference pages), not 241/241 or precision. Base fusion/recursive parser only; R1D44 packed forest and operator-window integration still pending. No independent structure/semantic review, no real AST, no product changes or holdout access.",
+  "next": "Resume same context and checkpoint archive for remaining 244 pages, preserve plan and profile. Complete 316 fixed-profile/graph/base-layout replay and 241 draft matches before further integration. Then add explicit R1D44 packed and operator-window stages, independently reviewed semantic admission remains blocked.",
+  "triage_complete": false,
+  "base_layout_complete": false,
+  "packed_forest_integration": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "independent_review": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "default_changed": false
+}
