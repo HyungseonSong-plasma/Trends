@@ -1,0 +1,13 @@
+{
+  "revision": "R1D43-FIX02-RECURSIVE-SCOPE",
+  "baseline": "b117a8cd4ec001b7bff3f49f64f12007e737b779",
+  "inputs": {
+    "side": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7",
+    "scope": "39a65cd30cb702d3176ac2ec718ef725c0a7695432fc196b49ce896f7fc7d7d5",
+    "components": "a3f1c604372c86bf1e0121c8bc91d5ffb4bccf37c7ab632313b65ff0afa59764",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "Preserve all 756 FIX01 results unchanged, verify their pinned roster. Add separate 87 operator windows on 30 pages (2662 raw occurrences), exact page graph and evidence bundle replay, original window IDs and raw leaf membership. Distinct cohorts; no localization expansion.",
+  "rules": "Generic native line recursive script hypothesis: follow full native significant successor order only, same native line; first displaced smaller glyph adjacent to alphanumeric/closing base, subsequent same-level glyphs compatible baseline/size/gap; recurse on eligible nested child, stop at return to base level, unsupported token, or window boundary; reject incomplete window ending and ambiguous API links. Size <=.78 base, shift .12.. .9 base, gap -.4.. .4 base; same-level baseline tolerance .12 min size, size ratio >=.78, gap -.4.. .4 min size. Only emit new alternatives containing nested script; preserve original projected graph parse separately. No global selection. Legacy root scope from R1D33 imported as independently provenance-labelled ordered hypothesis only where layout is present, not newly inferred or accepted; integral/sum operand/differential fragments from R1D35 preserve evidence only, exact roster and references. Candidate-local layout forest alternatives conserve source leaves, no forced combining conflicting scopes. Audit fraction side extent via full native adjacent significant glyphs on same line and geometry near rule, no scope expansion; report as possible omissions, no correctness claim. No independent structure truth or AST.",
+  "validation": "Synthetic recursive nesting, boundary, ambiguous mapping, root/fragment ownership and no selection; exact prior bundle/graph and roster, deterministic repeat each operator record; audit 11 fraction occurrences, preserve 756 earlier records by pinned digest. Full 316 fusion matrix remains deferred. No new PDFs, no holdout, no product changes."
+}
