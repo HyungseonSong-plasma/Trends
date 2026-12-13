@@ -1,0 +1,15 @@
+{
+  "revision": "R1D34-OPERATOR-CONNECTION-GRAPH",
+  "baseline": "8a3562a417113f803a84e6c86f8227dd62538733",
+  "prior_sha256": "39a65cd30cb702d3176ac2ec718ef725c0a7695432fc196b49ce896f7fc7d7d5",
+  "operator_sha256": "2e7a1673ea16fdb19f9eeaf402db0c7e11d5a267de94d3ec7dc71856ff85eb8e",
+  "scope": "All 87 native anchors on 30 held pages; exact R1D33 replay across 316 inventory pages. No new PDFs, no holdout.",
+  "diagnosis": "Observed mathematical italic d and prefix differential notation, unparenthesized summands, mixed native runs and potentially broken character encoding. Do not infer corrections for arbitrary font encoding.",
+  "rules": "Build typed directed native adjacency graph on each exact source window: immediate successive nonspace glyph in original native line, horizontal nearest baseline-compatible glyph (retain ties), existing unique script evidence, existing bound options, prior explicit scope evidence. Use exact refs; no raw text export. Recognize ASCII d and Unicode mathematical styled single d via NFKC restricted to U+1D400..U+1D7FF; no arbitrary normalization. Prefix differential evidence only if immediately following integral in same native line, followed by single alphabetic source glyph, followed by at least one significant glyph; suffix differential from R1D33 right run with styled d allowed. Record prefix/suffix possibilities separately, not semantic scope. For sum record immediate native-line successor after excluding all bound-option refs; no unparenthesized semantic extent claim. For root record vector anchor rejection stages (geometry, available right run, coverage) and preserve existing scope results. All 85 unresolved anchors partitioned by family and evidence, no forced semantic resolution.",
+  "geometry": {
+    "baseline_ratio": 0.25,
+    "gap_height": 0.65,
+    "tie_tolerance": 0.05
+  },
+  "acceptance": "Exact prior scope replay; every node from original glyph roster, valid edges, deterministic IDs, no scope downgrade or invented glyph, all 87 anchor records. Synthetic controls styled d, prefix/suffix, horizontal ties, no cross-column long edge, no fake differential. Distinguish graph evidence from complete structure; no semantic AST, no product defaults."
+}
