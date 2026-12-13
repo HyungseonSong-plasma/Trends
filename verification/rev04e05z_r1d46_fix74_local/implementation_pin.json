@@ -1,0 +1,16 @@
+{
+  "challenge": "7dea98e2b4fcac6ca0b3d4206fdfcef9af65773a",
+  "files": {
+    "source/verification/composite_scope_layout.py": "b70dbd3bc0605e26bbed79e7d0d0091a6af2b7450439e55130bd7315069e2c89",
+    "source/verification/composite_scope_matrix.py": "c81708c99bda8c52fd66a5ba614afb4ab3b4589df6428f86d743af32d9d21aa5",
+    "source/verification/test_composite_scope_layout.py": "47262935ea75814d17d3775b1da385b313d88e99b45921179c24ba32b66e8908",
+    "quality_ibr_fix74_76/scorer.py": "20380ff9368925d2f2e831b0b38df092e053e381637b8d8a89bb77f605094d64",
+    "quality_ibr_fix74_76/test_scorer.py": "673ac42df15bdde0af9a08d97fd80b218b448739fa4733de9c133110ffb6dec2"
+  },
+  "targeted_tests": {
+    "algorithm": 7,
+    "quality": 9
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Scoped IBR-inspired role scorer, no target import, literal unique-character alignment, not official IBR evaluation, same-author gold unverified. Parent nested root only if exact verified ink join and whole bounded operand; no promotion of semantic scope."
+}
