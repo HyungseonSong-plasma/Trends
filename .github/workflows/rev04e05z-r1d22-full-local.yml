@@ -64,3 +64,12 @@ jobs:
           python -B -m unittest verification.doclaynet_fresh.test_fresh -v
           python -B -m unittest verification.doclaynet_fresh.test_transport -v
           python -B -m unittest verification.test_local_corpus_review verification.test_full_local_corpus -v
+      - name: Package exact source for local-only PDF execution
+        run: |
+          git archive --format=zip --output="$RUNNER_TEMP/trends-source.zip" HEAD
+          sha256sum "$RUNNER_TEMP/trends-source.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trends-local-execution-source
+          path: ${{ runner.temp }}/trends-source.zip
+          if-no-files-found: error
