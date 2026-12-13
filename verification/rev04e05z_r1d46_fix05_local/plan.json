@@ -1,0 +1,14 @@
+{
+  "revision": "R1D46-FIX05-ANCHOR-TRACE",
+  "baseline": "3b229fc2c0cc7f8493553b81f61d63e187974e8a",
+  "inputs": {
+    "coverage": "10f8185395801b6cc5af71fe18627328f307d85eddd169e52690b612d97bf6f5",
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "original": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+    "recovery": "9e72d0c22ef6e82297e6f0bf23c0b06927badd9f02c098cc1439d575998c5307",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8"
+  },
+  "protocol": "Select all eight uncovered anchors directly from verified FIX04 page checkpoints, no reference coordinates. For their six pages replay source lines, D3/D4/integrated and R1D26 pool hashes, fixed triage mask and suppression links, exact ordered retained candidates. Track exact source membership through each stage, separate generation/screening/gate/suppression and mixed causes. Audit existing pinned scope records for all anchors, report prior inferred/unknown scope not mathematical correctness. No candidate modification, threshold tuning, semantic admission, external acquisition, holdout, main merge or default change.",
+  "acceptance": "All eight anchor traces, exact stage digests and retained rosters on target pages; account for every loss path and direct representative. Reconcile existing scope records to all 87 distinct anchors; explicit unresolved status; unit controls on stage attribution. Preserve prior archives."
+}
