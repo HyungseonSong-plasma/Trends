@@ -1,0 +1,92 @@
+{
+  "revision": "R1D27-CANDIDATE-TRIAGE",
+  "execution_commit": "a607178d037108670505d335a7f1dd9678b7f6e3",
+  "initial_ci_failure": {
+    "run": 49097820593,
+    "cause": "Incorrect sibling manifest paths; two tests failed",
+    "fix": "Correct plan path; no algorithm or profile change"
+  },
+  "ci": {
+    "run": 49097902753,
+    "status": "PASS",
+    "tests": 235
+  },
+  "source_archive": {
+    "id": 16669451386,
+    "sha256": "380103906d2e6a2cfd2608d13d0795d8637b4045b3a507fccd2cd6eb529b8a7f"
+  },
+  "plan_sha256": "8c0e67a3a08af7a0ea6c1d1d1a983e427c24d573743f6de2d332cb9d89c3d620",
+  "scope": {
+    "papers": 13,
+    "annotated_pages": 102,
+    "annotations": 241,
+    "unannotated_pages_not_evaluated": 214,
+    "groups": [
+      60,
+      17,
+      25
+    ]
+  },
+  "execution": "Exact R1D26 and R1D22 candidate replay on all 102 annotated development pages. Twelve bounded local matrix batches; no PDF download or article text export.",
+  "profiles": 38,
+  "full_coverage_profiles": 14,
+  "baseline_candidates": 76728,
+  "selected": {
+    "config": {
+      "gate": "math_or_label",
+      "glyph_jaccard": 0.5,
+      "id": 27,
+      "iou": 0.9,
+      "ranking": "evidence"
+    },
+    "covered": 241,
+    "matched": 241,
+    "retained": 19928,
+    "gated_out": 9528,
+    "suppressed": 47272,
+    "lost": []
+  },
+  "most_aggressive": {
+    "config": {
+      "gate": "math_or_label",
+      "glyph_jaccard": 0.5,
+      "id": 3,
+      "iou": 0.65,
+      "ranking": "evidence"
+    },
+    "retained": 10460,
+    "matched": 240,
+    "lost": [
+      "P015-p4-13"
+    ]
+  },
+  "categories": {
+    "NO_EXPLICIT_MATH_SIGNAL": 4002,
+    "OTHER_MATH_SIGNAL": 7509,
+    "RELATION_OPERATOR_OR_LABEL": 65217
+  },
+  "zero_reference_pages": {
+    "pages": 58,
+    "baseline_candidates": 19598,
+    "retained": 4399
+  },
+  "reduction": 0.7402773433427171,
+  "evidence": {
+    "context_sha256": "f6b3db5e4caf73f3c45c63198aeb0cadffeaca7743471e25208a68d4af17e868",
+    "page_evidence_sha256": "fb9ddef32790209934add20b8ca2faea3cb83bf62b526e9fc25a4f1cafb8713e",
+    "summary_sha256": "853d4cdb63d22fa7b903437fa087f97e5531199fe29a67a17c0b9df4ef66dd40",
+    "zip_sha256": "5d485af471f7d4bda81e06d7474208f0d6b15197f78d24c38c7b660a08204cc7",
+    "zip_bytes": 5617808,
+    "zip_members": 104,
+    "location": "User-delivered local evidence ZIP; per-page candidate IDs, retained masks, representative links for all profiles, no source PDFs or raw text."
+  },
+  "complete": true,
+  "classification": "REVIEW_PRIORITY_ONLY",
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "full_corpus_fixed_profile_replay": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "limits": "Selected on exposed annotated pages; retained queue is not final equation set. Candidate counts are not false-positive counts. Source glyph membership and direct suppression provenance are reversible via original candidate reconstruction; semantic classification and structural reconstruction remain pending."
+}
