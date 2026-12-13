@@ -1,0 +1,11 @@
+{
+  "generator_sha256": "2d6b782a9e9351e5c1526f951f70ecce5bd8d08c20587a6d913a34c0778a550b",
+  "pdf_sha256": "d8dd893a74bf07467a5813a2ba31801c105b5aa71b6371ae5dd238b3c557991d",
+  "truth_sha256": "47474a6230ee7dc4c8ac73a37ec3754721226014729a059ef134178389079a7d",
+  "pages": 32,
+  "positive": 24,
+  "negative": 8,
+  "fonts": 2,
+  "variants": 4,
+  "inference": "NOT_RUN"
+}
