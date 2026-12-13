@@ -1,0 +1,97 @@
+{
+  "revision": "FIX46",
+  "baseline": "567e16d76652dfb1dd9f14090ea8bff9a9e6e0dc",
+  "plan": "abb11395928d7b3625ae85faa6e6b77472807e83",
+  "implementation": "f31790b3d02a708a76bfee9e2884eac81427bd91",
+  "totals": {
+    "pages": 316,
+    "fresh_pages": 5,
+    "pdfs": 13,
+    "baseline_candidates": 40486,
+    "anchors": 87,
+    "operand_evidence": 76,
+    "root_evidence": 33,
+    "sum_evidence": 27,
+    "integral_evidence": 16,
+    "remaining_missing": 11,
+    "root_extent_abstentions": 3,
+    "new_anchors": 0,
+    "relation_resource_states": 4,
+    "explicit_gid_mappings": 0,
+    "reference_roles_known": 0,
+    "potential_roles": 205
+  },
+  "verification": {
+    "local_tests": 606,
+    "passed": 606,
+    "new_tests": 11,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      72
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 70,
+    "matrix_repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "root_analysis": {
+      "done": 3,
+      "total": 3
+    },
+    "root_extent": {
+      "done": 0,
+      "total": 3
+    },
+    "relation_state": {
+      "done": 4,
+      "total": 4
+    },
+    "relation_explicit_mapping": {
+      "done": 0,
+      "total": 4
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix46_evidence.zip",
+    "sha256": "77bcb84f59034201f711c583aa5c0af2cd44c67e7396d20d5a93998330a68895",
+    "matrix_sha256": "0d893fea822d715ef79294b9eb48cf6cbf75f288eb7d8ade2f8fd01427684671",
+    "bytes": 25187,
+    "library_file_id": "file_000000003cf88209942650bf7f4f41aa",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "prior_archives": {
+    "FIX44": "17f5bc01530b7e4a7063b7c931ee7fea47d06f58145f19f5b39f0e3ca0aa8f1f",
+    "FIX45": "56c776bae7235c64cf2dc0eee0a054b608fbbf76c78b895dde838c462e9abdd3"
+  },
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "limitations": "Joint runner with three stage views, exploratory source and contour inspection before pin. Strict paired stroke rule, no eligible extent and native run branch not exercised by corpus; synthetic checks cover top-stroke/joins and no-extent, not complete positive native scope integration. Cmap corroboration only, not explicit PDF glyph mapping. No candidate or product changes. GitHub pins and results only, source and logs retained in Library. No font bytes exported. Reference accuracy and CI not evaluated.",
+  "next": "FIX47-49: investigate actual painted bar absent from drawing inventory using source content stream paint operators and renderer parity, including images/forms/inline rules and clipped or combined shapes. Develop a source-bound alternative for rendered extent only after evidence of paint provenance, test both positive and negative scope integration; otherwise retain abstention. Prioritize a bounded reference review workflow and measure independently supported structural fidelity, rather than continually increasing evidence coverage or relaxing thresholds."
+}
