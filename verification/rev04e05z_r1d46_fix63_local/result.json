@@ -1,0 +1,38 @@
+{
+  "plan": "b24bb51033e6cf2de4c9506dd1f58d7468b2ea36",
+  "implementation": "a90915585cdb44ce00845a7e9a42106b323f0f27",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX63",
+  "baseline": "3a7026a2420b4f8ea4d53e5d478b108c46d51391",
+  "totals": {
+    "positive_anchors": 36,
+    "proposal_anchors": 2,
+    "exact_operand_topology": 2,
+    "exact_all_role_topology": 0,
+    "negative_proposal_anchors": 0,
+    "root_bar_not_unique_positive": 12,
+    "roots_near_horizontal_bar": 12,
+    "roots_old_vertical_gate_pass": 0,
+    "integral_terminal_empty": 12,
+    "integral_terminal_baseline_size": 3,
+    "integral_terminal_token": 1,
+    "sum_script_ambiguous": 2,
+    "sum_baseline_band": 2,
+    "sum_bound_ambiguous": 2,
+    "sum_review": 2
+  },
+  "geometry_audit_sha256": "8da791c467b1b2f948d65e5b8d25961628d659eb5ceabfec3bb6161db312746e",
+  "tex_predictions_sha256": "24d032e3666fdaa62ebb199f03825974ef65b4dc9c17ba3e02b8b11d2f3eef8f",
+  "archive": {
+    "sha256": "9b726201b35f10424b0bf28bbc4875a420027da9e7ad14c8cdbdab00cd99b8a4",
+    "bytes": 39010,
+    "file_id": "file_0000000098788209adb18e9cf1088bb5",
+    "archive": "trends_r1d46_fix63_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "New review uses source-backed normalization, not original Unicode agreement. Existing route and original record payloads unchanged. Two sums omit lower bound. Root geometry diagnostic post-result; near horizontal line, not proven semantic scope. No threshold relaxation or new geometry rules."
+}
