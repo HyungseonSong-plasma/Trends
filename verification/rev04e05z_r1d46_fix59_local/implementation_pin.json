@@ -1,0 +1,11 @@
+{
+  "benchmark": "5403462754fe868832c9f44309640ddce2e876a8",
+  "files": {
+    "verification/integral_route_v2.py": "64dad5e4124fc641e2d2f45ebda1dcaa6f1372fb105f193e74b071806debfd4d",
+    "verification/tex_route_matrix.py": "124755cc491f33f397ccfbe7b9d1ec068e07e8e3b35bc5d1923ac8226725ce7e",
+    "verification/test_integral_route_v2.py": "fa59de07a784fe71d1b38fa0481138ac1be4c7708cea5a6bccd58f6514d15129"
+  },
+  "targeted_tests": 8,
+  "inference": "NOT_RUN",
+  "limitations": "Existing fallback preserved. Tight gap zero-to-.65H permitted only on terminal whole tokens with source order; merged xdt rejected. Implicit-one separate opt-in on TeX only. Missing or ambiguous reference glyph matches are scored as failures."
+}
