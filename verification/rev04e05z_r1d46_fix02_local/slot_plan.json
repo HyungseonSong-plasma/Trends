@@ -1,0 +1,12 @@
+{
+  "revision": "R1D46-FIX02-SLOT-GROUPS",
+  "baseline": "7efab7e32f1737937bef85f449a873fdcaffc4cc",
+  "inputs": {
+    "rollback": "1339aa7436913100ce2566dfb3a97434e1568bc0d0823d8232bcc55df3194d9a",
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3"
+  },
+  "scope": "371 rollback records from FIX01 exact graph and forest, 58 distinct lost anchors; 4426 nonrollback controls on same nine pages via pinned candidate roster and replayed no-op dispatch. Other 307 pages unchanged. No new PDF extraction.",
+  "rules": "For each lost SCRIPT_LAYOUT base/slot with new UNORDERED_SCRIPT_SEEDS diagnostic, partition all augmented slot targets into weak components of existing directed HORIZONTAL edges. A component with exact directed chain yields one ordered group; otherwise retain individual singleton attachment hypotheses and explicit unresolved component topology. No arbitrary order, no new spatial relations. Include competing incoming attachments as separate unselected hypotheses with evidence IDs. Local group tree owns base plus ordered direct target leaves, not complete recursive subtree; preserve omitted targets and competing incoming edges explicitly, scope UNKNOWN. For each group create alternative with unchanged disjoint original baseline roots (never replace/share their leaves); keep all prior FIX01 alternatives byte-identical, deduplicate exact root topology, validate against unchanged augmented graph; preserve source leaves once with residual. Record group topology, full evidence, novel vs existing, coverage of original and added attachment edges, remaining ambiguity. No full-slot union, no AST admission. Bound 64 groups per affected slot; incomplete explicit if hit. Controls dispatch unchanged and do not gain hypotheses. Report prior attempt losses vs final preserved baseline, not structural accuracy.",
+  "validation": "Frozen archive SHA and per-page checkpoints; reconstruct typed forest; exact replay twice; verify all 371 and 58 anchors, all 4797 candidate identities against original nine-page checkpoints, 4426 no-op controls using prior rollback roster. Synthetic disconnected chains, branch/cycle, competing ownership, conservation, exact baseline and no-op. CI and local checkpointed replay. No real review, holdout or default changes."
+}
