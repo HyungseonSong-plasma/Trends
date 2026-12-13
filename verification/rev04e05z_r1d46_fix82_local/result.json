@@ -1,0 +1,112 @@
+{
+  "plan": "ed097cace3d02d37b0de4956cc88eaa26f08e474",
+  "implementation": "40301e1474fcb147df1aa94700288c9c1ea6069c",
+  "archive": {
+    "name": "trends_r1d46_fix80_82_evidence.zip",
+    "sha256": "d6d484a0aa249f6763d0f2acba874dd66c344d530bbde1273437820105dd1b63",
+    "bytes": 263497,
+    "file_id": "file_000000000abc820983a5fc7aa9d562f1",
+    "library_file_id": "libfile_3b4cb9d7f4808191b6fb5d63c57244e5",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "b189e413b8a994e2a63e0e4bf53ebaafe96b17dec33abec36bc96da40e6636f8"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX82",
+  "baseline": "00730d14861c04de57a05304292f18bb3b6d5716",
+  "totals": {
+    "legacy": {
+      "original": "24/24",
+      "expanded": "64/64",
+      "old_tex_any": "32/36",
+      "new_tex_any": "12/16",
+      "mode": "PINNED_CACHE_NO_ELIGIBLE_EMPTY_SUM"
+    },
+    "challenge": {
+      "positive": 10,
+      "negative": 4,
+      "unknown": 2,
+      "any_exact": 10,
+      "unique_exact": 10,
+      "operator_exact": 12,
+      "operator_total": 12,
+      "roles_exact": 26,
+      "roles_total": 26,
+      "negative_fp": 0
+    },
+    "variants": {
+      "positive": 4,
+      "negative": 2,
+      "unknown": 2,
+      "before_joint": 3,
+      "new_joint": 4,
+      "new_unique": 4,
+      "before_operator": 4,
+      "new_operator": 6,
+      "operators": 6,
+      "before_role": 6,
+      "new_role": 10,
+      "roles": 10,
+      "negative_fp": 0
+    },
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 731,
+    "algorithm_passed": 731,
+    "quality_tests": 32,
+    "quality_passed": 32,
+    "total_tests": 763,
+    "total_passed": 763,
+    "new_tests": 12,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      197
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_files_byte_identical": 981,
+    "prior_target_python": 115,
+    "prior_quality_python": 7,
+    "prior_nonempty_anchors_preserved": 148,
+    "fresh_pdf_cohorts": 3,
+    "repeat": "BYTE_IDENTICAL",
+    "new_ci": "NOT_EVALUATED",
+    "post_inference_test_pins": {
+      "source/verification/test_display_ink_height.py": "4c71e27c2e291a22272f4ad462e7fd518f1809396f9aaaa172d3c90c60886179",
+      "quality_ibr_fix80_82/test_score.py": "e9765c7c0c7fbbf869ff4d9155737beace0b7f769462118ff42108314dab3255"
+    }
+  },
+  "metrics_sha256": "3ecdbf5da5889e539f8a62c128f939c09d32f536db2f52e7babbe67a2ea1faaf",
+  "integrity_sha256": "3fdbc48f7eba8c4552461d7a273c2eaf350637c497a9bb8cfefd6b6ee6cdf677",
+  "scores": {
+    "challenge": "902d203f3b55fcb4f00cec3f8595dc91be713a28b4fa21a47d4d9aaa526aeabb",
+    "variants": "c1c596d2b144714c7655dfdbdba062605bc83eae4d80500f0cf4ccec19a6879a"
+  },
+  "completion": {
+    "revision_goals": {
+      "done": 2,
+      "total": 3,
+      "partial": "FIX80"
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "Existing failure exposed before design; inference code pinned before run, six plus six tests authored after inference. Ink-height proxy retains exact token corridor, may change eligible bar/geometry bounds, not general verified threshold. Child parent-dependent, not independent corroboration. No additional deeper nesting cohort. Four old cohorts cached only; check PDF/prediction hashes and no eligible empty sum, not fresh regression inference. Two recent TeX sets fully rerun twice and graph PDF generated/replayed twice. No real-paper accuracy, official IBR evaluation, CI, code coverage, holdout, product changes or semantic admission. GitHub pins/results; executable archive Library.",
+  "next": "FIX83-85: broaden predeclared PDF graph cases with independently varied font/size/translation, actual TeX repeated symbols and nested layouts, negative relation/duplicate controls and ambiguous graphs; add source-bound multi-depth hierarchy review and separate graph/role metrics. Obtain IBR research in accessible textual form if available; no claim official reference readiness. Avoid overfitting to already solved examples, preserve frozen cohorts and no holdout/default promotion."
+}
