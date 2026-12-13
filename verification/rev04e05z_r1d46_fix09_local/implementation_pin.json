@@ -1,0 +1,11 @@
+{
+  "plan_commit": "89c86c42c9acd53797bd8c51bcab73978adcd767",
+  "sha256": {
+    "verification/operator_ownership.py": "2523b07d5a421c90ad662f9348372ddf36844afeb84b7f5d66bdd7ccf3c135a0",
+    "verification/operator_ownership_matrix.py": "932f1bb9d0d53cb2ec2158bdea7e967151289d4a036c202788ef7e9e85106005",
+    "verification/test_operator_ownership.py": "55a5dde8e48782958d8a24e46c642fdcf2c465203adcd85c90427251d18903c0"
+  },
+  "targeted_tests": 45,
+  "new_tests": 10,
+  "corpus": "NOT_YET_RUN"
+}
