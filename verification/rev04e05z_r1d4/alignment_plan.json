@@ -1,0 +1,50 @@
+{
+  "revision": "REV-04E-05Z-R1D4",
+  "baseline": "8e2db35aec8acec64a6196649e6d5eaa9f1a8a54",
+  "prior_evidence": {
+    "run": 49066553512,
+    "artifact": 16656985149,
+    "digest": "sha256:9c7fd324f6987b5cc1bdfb7dcbf8c36f976cf436dd8f83a08d66ec79b7bc4ab5",
+    "invalid_rows": 39,
+    "blocked_samples": 7,
+    "diagnostic_samples": 93
+  },
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "revision": "0daf93102e2efce76c3e11a274a5e0d0969391d3"
+  },
+  "shards": [
+    {
+      "path": "data/train-00000-of-00072.parquet",
+      "bytes": 519150134,
+      "sha256": "5aa0eb1e70b586e70c47cc9116c9c6a233a51bac142b47d738a92b507b83a675",
+      "expected_invalid_rows": 34
+    },
+    {
+      "path": "data/train-00020-of-00072.parquet",
+      "bytes": 366553286,
+      "sha256": "7a9b80727c192a14338a8af08f7b9589e51c5f53f87c3842473d593b1ce47027",
+      "expected_invalid_rows": 5
+    }
+  ],
+  "protocol": {
+    "sample": "Replay exact R1D3 selection: first 40 original shard rows and first 30 each unique valid scientific formula-positive and negative pages. Do not replace blocked pages. Diagnose all invalid rows separately.",
+    "geometry": "Compare raw polygon envelopes and declared xywh, report alternative xyxy and area consistency without changing any coordinate. Classify evidence, not unverified causal hypotheses.",
+    "anchors": "Replay original unique-word containment, separately verify unique text cells using native PyMuPDF words and compare source cell rectangles under fixed hypotheses; report each hypothesis separately, no optimization, acceptance or holdout inference.",
+    "tolerance_px": 0.001,
+    "area_relative_tolerance": 0.001,
+    "coordinate_hypotheses": [
+      "coco_xywh",
+      "coco_xyxy",
+      "pdf_xywh",
+      "pdf_xyxy"
+    ],
+    "scope": "train only; no ML, detector, product changes, clamping, or redistribution of raw PDFs/text"
+  },
+  "rights": {
+    "declared": "CDLA-Permissive-1.0",
+    "card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2/blob/0daf93102e2efce76c3e11a274a5e0d0969391d3/README.md",
+    "license": "https://cdla.io/permissive-1-0/",
+    "assessment": "Dataset-level license permits use subject to terms; original document rights and redistribution not independently cleared. Temporary research acquisition only."
+  }
+}
