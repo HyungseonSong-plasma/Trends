@@ -249,7 +249,8 @@ def run(root):
                 statuses[entry["status"]]+=1
                 causes.update(entry["blocked_causes"])
                 diagnostic.update(entry.get("recovery",{}))
-                accumulate(bag_totals,target+":"+entry["status"],entry.get("bag_metrics",{}))
+                cohort=("CROP_DIAGNOSTIC" if entry["blocked_causes"]==["NONZERO_CROP_ORIGIN"] else entry["status"])
+                accumulate(bag_totals,target+":"+cohort,entry.get("bag_metrics",{}))
                 for kind,values in entry.get("order_metrics",{}).items():
                     order_totals.setdefault(target+":"+kind,Counter()).update(values)
                 for kind,values in entry.get("candidate_metrics",{}).items():
