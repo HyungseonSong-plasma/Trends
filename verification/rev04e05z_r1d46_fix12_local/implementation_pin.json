@@ -1,0 +1,9 @@
+{
+  "plan": "37a338eca7030f6255abf391e11b0f1a84aab023",
+  "files": {
+    "multiline_attachments.py": "d0df52ba11af823a8890458c4680e4ab63d943a6408dc6a663cb372506a8193e",
+    "multiline_attachments_matrix.py": "4acdb7d9176878b7f28f9294987f111e37bbbdd8c2cace8ebb12337d48c2ed5d",
+    "test_multiline_attachments.py": "e5af90573742259d0c8fb6d952eb77808808fbf2ee0eec459e658b3150392dd1"
+  },
+  "tests": 9
+}
