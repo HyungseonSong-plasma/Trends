@@ -1,0 +1,31 @@
+{
+  "revision": "FIX17",
+  "baseline": "9f195b695c36aa15754e0e61113b3db49cebb07f",
+  "implementation": "b2027943c6cc308f7fd9ff419067d85f4bba340f",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "anchors": 87,
+    "nonroot": 51,
+    "anchor_native_successor": 31,
+    "anchor_cross_geometry": 1,
+    "right_seeds": 43,
+    "tails": 43,
+    "tail_cross_geometry": 1,
+    "tail_prior_edges": 0,
+    "tails_suffix_accounted": 0,
+    "tails_with_candidates": 1,
+    "tail_native_successor": 1
+  },
+  "reasons": {
+    "TARGET_BOUNDARY": 1,
+    "NONRECIPROCAL": 1,
+    "NO_PRIOR_BASELINE_EDGE": 1,
+    "NATIVE_SUCCESSOR": 1
+  },
+  "matrix_sha256": "4e3cadce5247cdc4aa5106c922889f3db3e1a50945729466da069735b7b2991c",
+  "verification": "Pinned source evidence and page lineage, independently enumerated geometry roster, permutation; no new PDF extraction",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED"
+}
