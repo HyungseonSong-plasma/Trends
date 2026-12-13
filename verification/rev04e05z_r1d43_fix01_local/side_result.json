@@ -1,0 +1,82 @@
+{
+  "revision": "R1D43-FIX01-SIDE-ORDER",
+  "execution_commit": "ba879f52d8f9e68025eaf42c8fe35b3fb538f61f",
+  "plan_commit": "a0ac3d1c11d39144927e429f8710ac3bc466b688",
+  "plan_sha256": "84d72f731beb0abdd17fbd2ca2ef32b8112bb75bd8787fcade797a8b005bcf3a",
+  "ci": {
+    "run": 49110215445,
+    "status": "PASS",
+    "tests": 330
+  },
+  "source_archive": {
+    "id": 16674901027,
+    "sha256": "698ed7b41305af9b11b34fe026c688d9bb214ebc1c7c24bae938dc379f2fe968",
+    "base_execution_commit": "bc22fd756098c4916b13e40c1389b3ee5714b004",
+    "local_update": "Only verification/side_order_pilot.py changed to cache page bundle digest, verified git blob 30eb181f1063173c5734544ce92a6039550c5d86 against committed update."
+  },
+  "local_initial_timeout": {
+    "cause": "Repeated bundle digest serialization per candidate",
+    "fix": "Compute once per page; same validation and parser rules."
+  },
+  "totals": {
+    "records": 756,
+    "raw_leaves": 34528,
+    "path_leaves": 11,
+    "source_leaves": 34539,
+    "layout_nodes": 598,
+    "scripts": 587,
+    "fractions": 11,
+    "nested_edges": 36,
+    "structured_leaves": 1399,
+    "residual_leaves": 33140,
+    "with_layout": 309,
+    "with_nesting": 11,
+    "added_evidence": 34,
+    "retained_added_evidence": 34,
+    "augmented_records": 11,
+    "rollbacks": 0,
+    "relations_used": 1017,
+    "relations_unresolved": 22090,
+    "unresolved_diagnostics": 34,
+    "unordered_script_seeds": 34
+  },
+  "before": {
+    "scripts": 553,
+    "fractions": 0,
+    "nested_edges": 0,
+    "structured_leaves": 1310,
+    "unresolved_diagnostics": 45
+  },
+  "distinct_rule_hypotheses": [
+    [
+      "P015",
+      4,
+      "fraction:P:1"
+    ],
+    [
+      "P015",
+      4,
+      "fraction:P:3"
+    ]
+  ],
+  "evidence": {
+    "report_sha256": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7",
+    "bytes": 26987550,
+    "location": "Local canonical JSON, reference IDs and relations; no raw PDF or source text."
+  },
+  "prior_replay": "EXACT",
+  "source_partition": "EXACT",
+  "prior_layout_membership_loss": 0,
+  "limitations": "11 fraction occurrences from two distinct physical rules, 36 nested edges are repeated candidate incidences, not independently verified equations. Added rule is conditional on native same-line adjacency, small size, local gap and agreement of two backend APIs; numeric cutoff .12 chosen after diagnosing the two exposed rules, not independently generalized. Only existing rule-side membership considered; second rule has a lower glyph in a separate line not included in its original side seed roster, so extent remains unverified. No real nested script-in-script or nested fraction claim. 34 unordered script-seed diagnostics remain. Prior node membership guard is not a semantic guarantee. No full fixed triage/fusion matrix or independent reference review. No new PDFs, holdout or product change.",
+  "fraction_extent": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false,
+  "next": "R1D43-FIX02: build general recursive scope evidence with operator-window cohort and native multi-line/side extent audit; include actual nested superscript sample P001p11; avoid tuning on two rules alone."
+}
