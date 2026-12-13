@@ -45,6 +45,12 @@ class RecursiveLayoutTests(unittest.TestCase):
         out=parse(fixture(3,[("UPPER",0,1),("ABOVE_RULE","P:0",0),("BELOW_RULE","P:0",2)],True))
         self.assertEqual(out["counts"]["fractions"],0)
         self.assertEqual(out["counts"]["scripts"],1)
+    def test_nested_report_serialization(self):
+        import json
+        out=parse(fixture(2,[("UPPER",0,1)]))
+        report={"pages":({"records":(out,)},)}
+        decoded=json.loads(canonical(report))
+        self.assertEqual(decoded["pages"][0]["records"][0]["forest"]["selected_alternative_id"],None)
     def test_duplicate_source(self):
         r=fixture(1,[])
         r["layout_universe"]*=2
