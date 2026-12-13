@@ -1,0 +1,26 @@
+{
+  "baseline": "ee8caf6179f9cc87531f66783796d6c4f62e10da",
+  "implementation": "37cbb5631a5bef9cb38c3fc1b07d1ba03ce3eeb6",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "totals": {
+    "sum_exact": 2,
+    "sum_positive": 8,
+    "sum_ink_review": 4,
+    "integral_exact": 6,
+    "integral_positive": 16,
+    "implicit_one_exact": 2,
+    "implicit_one_total": 4,
+    "tight_integral_exact": 0,
+    "tight_integral_total": 4,
+    "retained_incomplete_prior_sum": 2
+  },
+  "archive": {
+    "name": "trends_r1d46_fix66_evidence.zip",
+    "sha256": "a9ea6853b98c8c3b71de202fdbd0ce2004e8f0ad7e9a14593e0a6bf4b70f753f",
+    "bytes": 15539,
+    "file_id": "file_000000006890820993c82284eaa44fc8",
+    "roundtrip": "BYTE_IDENTICAL",
+    "stage_sha256": "65977874b01fa3d4b8392e7ca00b73c634498e864613c68c5251c270198abfe3"
+  },
+  "limitations": "Retain old nonempty proposals, including two incomplete sum cases. Size mismatch and merged operand/differential token unresolved. No rule change after inference. No semantic selection or real-paper evaluation."
+}
