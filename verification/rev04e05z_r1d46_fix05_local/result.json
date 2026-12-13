@@ -1,0 +1,77 @@
+{
+  "revision": "R1D46-FIX05-ANCHOR-TRACE",
+  "status": "COMPLETE_TARGETED_STAGE_REPLAY_AND_PRIOR_SCOPE_LEDGER",
+  "baseline": "3b229fc2c0cc7f8493553b81f61d63e187974e8a",
+  "plan_commit": "b6425ec473935a3b307b22f81495a14325485b71",
+  "tests": {
+    "local_targeted": 33,
+    "status": "PASS",
+    "full_ci": "NOT_EVALUATED"
+  },
+  "replay": {
+    "pdfs": 5,
+    "pages": 6,
+    "anchors": 8,
+    "D3_anchor_observations": 1519,
+    "D4": 0,
+    "integrated": 0,
+    "R1D26": 0,
+    "triage": 0,
+    "source_present": 8,
+    "all_target_page_stage_hashes_and_retained_rosters": "EXACT",
+    "dispositions": {
+      "SCREENING": 8
+    },
+    "D4_failure_observations": {
+      "mean_words": 1519,
+      "blocked": 282,
+      "labels": 261,
+      "seed": 14
+    },
+    "D4_mean_words_only": 976,
+    "additive_failure_observations": {
+      "mean_words": 1446,
+      "max_lines": 1440,
+      "labels": 261
+    },
+    "count_note": "Anchor-candidate observations, not unique candidates; gate failures can overlap."
+  },
+  "scope": {
+    "distinct_anchors": 87,
+    "covered": 79,
+    "scope_records": 135,
+    "record_status_counts": {
+      "ROOT_UNRESOLVED": 54,
+      "BOUNDED_FRAGMENT_ONLY": 42,
+      "UNRESOLVED": 19,
+      "DIFFERENTIAL_EVIDENCE_ONLY": 12,
+      "PRIOR_SCOPE_RETAINED": 8
+    },
+    "covered_distinct_anchors_with_prior_scope_retained": 2,
+    "scope_accuracy": "NOT_EVALUATED",
+    "note": "Reconciled historical scope records; no new operand scope inference."
+  },
+  "artifacts": {
+    "evidence_zip": {
+      "name": "trends_r1d46_fix05_evidence.zip",
+      "sha256": "acc927d98736992898752cbdce40cf509cf72f48fab01b40fa3e99379635556c",
+      "bytes": 68582,
+      "library_roundtrip": "BYTE_IDENTICAL",
+      "contents": "exact new local audit source, tests, logs, full trace JSON and integrity manifest"
+    },
+    "trace": {
+      "name": "trends_r1d46_fix05_anchor_trace.json",
+      "sha256": "c5517392f4c110c5ca415751cee3c3657112140138674b815aaab357f60e7e31",
+      "bytes": 153745
+    },
+    "source_sha256": "9b7df0f9b48c235eedf238e8cdd9cf3c760a2fd2537f3e381d3a06c6e885cff9",
+    "test_source_sha256": "8bde4cfe91c1a72b478891e7dde04bdd8affdd43f26431705edc98c335dc5d9b"
+  },
+  "storage": "Exact local audit source and tests preserved in private Library archive, GitHub records plan and result only. Original checkpoints not modified.",
+  "default_changed": false,
+  "main_changed": false,
+  "semantic_ast": "BLOCKED",
+  "operator_scope_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next": "Propose FIX06 source-only bounded operator-local glyph proposals with explicit prose separation, operand boundaries and abstention; frozen existing pool retained, controls and negative cases before real evaluation. Do not globally relax mean_words or use gold reference coordinates."
+}
