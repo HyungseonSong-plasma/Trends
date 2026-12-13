@@ -1,0 +1,44 @@
+{
+  "plan": "8bc276995572e808846b4d311af39603582f0d33",
+  "challenge_pin": "7dea98e2b4fcac6ca0b3d4206fdfcef9af65773a",
+  "implementation_pin": "989903e265d1460db38c47a12af228545bf39ecb",
+  "archive": {
+    "name": "trends_r1d46_fix74_76_evidence.zip",
+    "sha256": "af618eac53c37e26067907b2b982ae2a7f7f757d4d675b660f224ff1967d02f5",
+    "bytes": 124448,
+    "file_id": "file_000000000920820987a8babe092e2e59",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "0db24c70998d6ab733a106b49ad03d8d61391c7aaac7077757de0542a6a58c7d"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr_evaluation": "NOT_EVALUATED_NO_VERIFIED_REFERENCES",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX74",
+  "baseline": "031533823d7d5c5c0bd6cbed19abd40381a7c0c3",
+  "research_application_sha256": "acef8475192affd2503d85f2ec98f7951123b02d6e92477213bb28f0a0102a7d",
+  "research_access": {
+    "IBR01_06": "TEXT_READ_DRAFT",
+    "IBR04_06_ZIP": "BLOCKED_RAW_BYTES",
+    "IBR07_09_ZIP": "BLOCKED",
+    "IBR10_12_ZIP": "BLOCKED"
+  },
+  "challenge": {
+    "pages": 8,
+    "slots": 16,
+    "positive_slots": 10,
+    "operator_refs": 12,
+    "role_refs": 26,
+    "negative_slots": 4,
+    "unknown_slots": 2,
+    "groups": 8,
+    "taxonomy_present": 11,
+    "taxonomy_total": 18,
+    "verified_reference_cases": 0,
+    "pdf_sha256": "f2edacab326b3042d43138c88281ffa5889bb8d0481f20e039cd9b8511117c2c",
+    "truth_sha256": "bd12b3b2387ff02fc516c449004988a394f94995b4b1857da9ea6bc9d0b93d37"
+  },
+  "limitations": "Source author and parser author same; no independent second review. Layer status unverified; coverage inventory not empirical cell coverage. Research byte hashes unavailable; only read textual specs. Latest IBR07-12 ZIP contents inaccessible; not applied."
+}
