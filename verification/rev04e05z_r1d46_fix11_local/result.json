@@ -1,0 +1,40 @@
+{
+  "revision": "FIX11",
+  "baseline": "6e3f47a00e71eecf1925ab7fa8b472379ec5dc5f",
+  "plan": "ee8e5ef7bd30a8162bedf6a046bb35999741dc0f",
+  "implementation": "41ee59bd54f9d41dfed8fc52d8742b9b5040c3be",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "anchor_pages": 30,
+    "anchors": 87,
+    "tokens": 3376,
+    "cross_line_tokens": 2800,
+    "multi_line_anchors": 87,
+    "prior_cross_line": 32,
+    "prefix_outside": 0,
+    "endpoint_outside": 0,
+    "native_successor_present": 53
+  },
+  "verification": {
+    "new_tests": 7,
+    "passed": 7,
+    "independent_membership": "PASS",
+    "determinism": "PASS",
+    "pdf_and_bundle_pins": "PASS",
+    "full_regression": "NOT_RERUN_THIS_REVISION"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix11_evidence.zip",
+    "sha256": "c818d5cfcc24160733cc3f68ef14be11f0d0803344031acb39838441a8c2e708",
+    "bytes": 229521,
+    "matrix_sha256": "2d79f34a2caa8c719f688ac1f050fbaf9b8ae4582ecec411a54aee0e7e54ea99",
+    "library_upload": "PASS",
+    "roundtrip": "PENDING_VISIBILITY"
+  },
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "default_changed": false,
+  "main_changed": false
+}
