@@ -1,0 +1,9 @@
+{
+  "revision": "R1D46-FIX10-OPERAND-ENDPOINTS",
+  "baseline": "8ab9a70236fd4c96a07e3a623c651e7ee33c5863",
+  "pins": {
+    "fix09": "33225d22cafdabeb7ae0f1c2c6807941d71f9bb26d03e2ce4e38494bda1d94b4",
+    "fix09_archive": "1764ef655db98fcb8c455dab84af3c60c9612411815175f3afdf53d8e8706fc6"
+  },
+  "protocol": "All 316 page records and PDF hashes checked; re-extract pages with non-root anchors, require FIX07 source-bundle digest and FIX06 exact prefix replay. Use immediate native-line token run or prior FIX06 nearest cross-line seed only; no arbitrary skip of nonspace glyph, no crossing line, no competing operators or unverified glyph. Require each token to stay within prior 0.65H vertical band and 0.65H gap, monotonic x; extend bounded explicit-endpoint search to 12H and 64 glyphs (engineering caps, not learned). Preserve prefix evidence; only add a typed hypothesis for an immediate balanced explicit delimiter group (sum/product) with operand or for integral a literal d plus single alphabetic variable after nonempty operand body, outside balanced delimiters; allow d+variable joined native token as separate lexical hypothesis route, never interpret ordinary multi-letter prose beyond fixed functions; stop at top-level relation, mismatched delimiters, blocker, gap, cap. Preserve multiple endpoints, never select. Integrate FIX10 typed options via FIX09 graph, verify old origins/edges and old subgraph unchanged, independent source membership and endpoint validation. No new equation candidates, scope correctness, semantic acceptance, holdout, or product change. Tests before corpus execution."
+}
