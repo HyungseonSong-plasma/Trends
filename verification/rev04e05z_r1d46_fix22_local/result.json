@@ -1,0 +1,90 @@
+{
+  "plan": "4c84e90e237bae6147d3055709c3407e7ba2ac8b",
+  "implementation": "d5a612cf8879a2932d98820e9cff87820d51551b",
+  "semantic_ast": "BLOCKED",
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX22",
+  "baseline": "a68738713d4cc766ed28e4926e15c99f031130fb",
+  "status": "COMPLETE_DEVELOPMENT_REGION_COMPARISON",
+  "input_matrix": "06a154c2f796ea3a4042b096ef43c685dcbba7072388f1107555c56e2c981db6",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "anchors": 87,
+    "unique_fragments": 53,
+    "anchors_with_fragments": 42,
+    "competing_anchors": 5,
+    "fragments_with_other_old_claims": 4,
+    "fragments_with_other_region_claims": 0,
+    "without_prior": 0,
+    "anchors_without_prior": 0,
+    "strict_extended_superset_anchors": 5,
+    "base_EQUAL": 31,
+    "base_SUPERSET": 12,
+    "base_SUBSET": 10,
+    "extended_EQUAL": 27,
+    "extended_SUBSET": 15,
+    "extended_INCOMPARABLE": 6,
+    "extended_SUPERSET": 5
+  },
+  "families": {
+    "SUM": 34,
+    "INTEGRAL": 14,
+    "SQUARE_ROOT": 5
+  },
+  "extended_supersets": {
+    "paper": "P006",
+    "page": 41,
+    "anchors": 5,
+    "other_old_claim_conflicts": 0
+  },
+  "verification": {
+    "local_tests": 526,
+    "passed": 526,
+    "groups": 74,
+    "batches": [
+      231,
+      295
+    ],
+    "new_tests": 9,
+    "first_batch": "TIMEOUT_AFTER_38_COMPLETE_GROUPS",
+    "remaining_batch_exit": 0,
+    "original_source_files_byte_identical": 981,
+    "prior_overlay_files_byte_identical": 44,
+    "new_ci": "NOT_EVALUATED",
+    "source_replay": "30 operator pages only; all 316 roster checkpoints checked",
+    "support_lineage_and_permutation": "PASS"
+  },
+  "artifacts": {
+    "20": {
+      "archive": "trends_r1d46_fix20_evidence.zip",
+      "sha256": "06a25f77f31589a6123fa899b9563fabcf399fd64a4ac9b8bceddd25292329bf",
+      "bytes": 1093931,
+      "matrix_sha256": "a02cf880574d2e1e715f3de34c678b274b4994cc8804f3d93f1988b48073fcf2",
+      "library_file_id": "file_000000003bc08209be47ea9c6ff928aa",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "21": {
+      "archive": "trends_r1d46_fix21_evidence.zip",
+      "sha256": "72ac3faf9ef2755404ec86ab7ee1dfa2b01827eb82129f0ef068004fcdb9f918",
+      "bytes": 69589,
+      "matrix_sha256": "06a154c2f796ea3a4042b096ef43c685dcbba7072388f1107555c56e2c981db6",
+      "library_file_id": "file_0000000026588209a0f250fc3683be32",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "22": {
+      "archive": "trends_r1d46_fix22_evidence.zip",
+      "sha256": "5f7019c6429e045b48a2c91a5d94b1e29269990424e0c47b9d013c9e0513ed00",
+      "bytes": 90608,
+      "matrix_sha256": "473795f2a7773ee0ca421f67f21f7334eb74d2b939aee022d3a84741051cb18b",
+      "library_file_id": "file_000000003068820999b136aef416df9c",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "All five strict extended-union supersets are on one exposed development page P006 p41. Extended union is an evidence-membership comparator, not a valid combined tree. Four region alternatives overlap other old anchor claims. Eight baseline-uncovered anchors excluded from region route; their review-only coverage retained. No change to original candidate roster, old structure ledger, scientific acceptance or product defaults. GitHub records plan/pins/results, exact executable overlays private Library.",
+  "next": "FIX23 audit region alternatives and all 5 strict supersets against native geometry and old packed structure factors; FIX24 compare explicit bounded layout alternatives with source ownership constraints without selecting a semantic tree; FIX25 region/anchor route comparison, coverage and abstention gate. Prioritize evaluation of validity and failure types rather than repeated threshold relaxation."
+}
