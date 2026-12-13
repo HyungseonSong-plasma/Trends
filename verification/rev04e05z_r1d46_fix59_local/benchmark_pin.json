@@ -1,0 +1,12 @@
+{
+  "generator_sha256": "e8d4635ec9f52d9794a339e9ca5d49f9319fa708f045a6dc2389434d449941d0",
+  "pdf_sha256": "3a37e3df7a60a48d1ca240b61e07aa0cc0093ae5b64de84c8b54fa2ff8e115ab",
+  "truth_sha256": "3f4b08b10688ec752a4d44d7bb436e9d205d8e1b02ab7ec0436fc8ed02828474",
+  "pages": 24,
+  "slots": 48,
+  "positive": 36,
+  "negative_controls": 12,
+  "engine": "pdfLaTeX Latin Modern",
+  "variants": "10/14pt, text/display",
+  "disclosure": "Exploratory source extraction before pin revealed Latin Modern math extension glyphs mapped to letters. Inference not yet run. Preserve this benchmark and count mapping failures. No font bytes exported."
+}
