@@ -1,0 +1,22 @@
+{
+  "revision": "REV-04E-05Z-R1D9",
+  "baseline": "4a8b1fe5c9c9b37c42d0408cd89aebdc23a8d4c5",
+  "prior": {
+    "run": 49068708308,
+    "artifact": 16657351704,
+    "digest": "sha256:dd0b13c495217dd533d250bf5ac47141d17ff91cd694b0821a7ef97c2e9a1bfc",
+    "formula_matched": 1011,
+    "formula_cells": 3056,
+    "gaps": 1019,
+    "order_line_mismatch": 762
+  },
+  "scope": "Same two pinned training shards and 100 page selection; preserve all prior outcomes; no detector, holdout, product, or runtime changes.",
+  "protocol": {
+    "text": "Use existing NFKC whitespace-free normalization, count normalized codepoints with multiplicity; no geometry or reading order used in bag equality.",
+    "candidate": "Exact source region character multiset against one native line or consecutive 1-3 native text blocks, ignoring character order inside each candidate. Deduplicate identical glyph membership; require nonempty signature unique across source regions and exactly one native candidate. Reject every glyph overlap with any other region proposal, including ambiguous proposals. No character identity inferred from bag equality.",
+    "geometry": "After text-only matching, report region-vs-native envelope IoU, containment of native glyph centers, source and candidate denominators. Independently compute geometry-conditioned character bag overlap inside each annotated region using fixed crop-relative COCO XYWH; label as descriptive only, not independent validation.",
+    "exceptions": "Keep no-text and unsupported pages explicitly blocked. Never clamp or fit coordinates. Include five crop-origin pages only as separate diagnostic cohort.",
+    "replay": "Assert R1D8 gap counts and R1D7 formula counts. Compare aggregated counts only, not archived IDs.",
+    "acceptance": "No automatic benchmark adoption; independent visual/reference and rights review still required. No raw text/PDF in report."
+  }
+}
