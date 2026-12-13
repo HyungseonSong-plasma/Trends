@@ -1,0 +1,81 @@
+name: REV-04E-05Z-R1D21 Fresh corpus
+on:
+  push:
+    branches: [rev04e05z-r1d21-fresh-corpus]
+    paths:
+      - 'verification/doclaynet_fresh/**'
+      - 'verification/rev04e05z_r1d21/**'
+      - '.github/workflows/rev04e05z-r1d21.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen plan and isolation
+        run: |
+          git diff --exit-code 0093a61cd379a4c938597d33a882b13d56b06174 HEAD -- verification/rev04e05z_r1d21/fresh_plan.json
+          git diff --exit-code bd80c795a1f31f8f71091e5ebc5d6480f3571428 HEAD -- . ':!verification/doclaynet_fresh' ':!verification/rev04e05z_r1d21' ':!.github/workflows/rev04e05z-r1d21.yml'
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
+          python -m pip freeze > "$RUNNER_TEMP/cross-engine-environment.txt"
+      - name: Regression and new alignment tests
+        run: |
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_alignment.test_alignment -v
+          python -B -m unittest verification.doclaynet_characters.test_characters -v
+          python -B -m unittest verification.doclaynet_context.test_context -v
+          python -B -m unittest verification.doclaynet_sequence.test_sequence -v
+          python -B -m unittest verification.doclaynet_order.test_order -v
+          python -B -m unittest verification.doclaynet_bag.test_bag -v
+          python -B -m unittest verification.doclaynet_fusion.test_fusion -v
+          python -B -m unittest verification.doclaynet_cross_engine.test_cross_engine -v
+          python -B -m unittest verification.doclaynet_representation.test_representation -v
+          python -B -m unittest verification.doclaynet_reference.test_reference -v
+          python -B -m unittest verification.doclaynet_detector.test_detector -v
+          python -B -m unittest verification.doclaynet_review_packet.test_packet -v
+          python -B -m unittest verification.doclaynet_localization.test_localization -v
+          python -B -m unittest verification.doclaynet_screening_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_additive.test_additive -v
+          python -B -m unittest verification.doclaynet_bands.test_bands -v
+          python -B -m unittest verification.doclaynet_integrated.test_integrated -v
+          python -B -m unittest verification.doclaynet_fresh.test_fresh -v
+      - name: Download frozen integrated baseline and source review archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16666190833/zip" > "$RUNNER_TEMP/prior.zip"
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16664754644/zip" > "$RUNNER_TEMP/source.zip"
+          echo "6f9295e7b0b03f9a9284b7c9df02e7fb5ccbb13805cb4eb1d267cae7ffe60f48  $RUNNER_TEMP/prior.zip" | sha256sum -c -
+          echo "ea9dff5f833b5a23243e0524b813a12453b9521d58e1249f68ba95def0a5b066  $RUNNER_TEMP/source.zip" | sha256sum -c -
+      - name: Inventory all training shards and evaluate frozen detector on fresh documents
+        run: python -B -m verification.doclaynet_fresh.runner "$RUNNER_TEMP/prior.zip" "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/fresh-replay" --output-dir "$RUNNER_TEMP/fresh-evidence"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: doclaynet-fresh-corpus-evidence
+          path: ${{ runner.temp }}/fresh-evidence/
+          if-no-files-found: error
