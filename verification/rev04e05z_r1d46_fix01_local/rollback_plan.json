@@ -1,0 +1,13 @@
+{
+  "revision": "R1D46-FIX01-ROLLBACK",
+  "baseline": "aa2ec46b1188d5c8d5ad9751b2199f8d19dceed9",
+  "inputs": {
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "context": "f147d1e11b0a93579a2cc07f1fbef45294018a9e75577195c846d6993e8c6980",
+  "scope": "All candidates on nine rollback pages; replay exact R1D46 fusion and improve digests, identify all 371 rollbacks; other 307 pages pinned unchanged. No annotation input, no new PDF or holdout.",
+  "rules": "Reconstruct attempted parse from original fused edges plus exact old added_evidence. Classify lost nodes by absent vs changed membership, strict expansion/contraction vs overlap, compare named slot topology and new diagnostics. Preserve original accepted alternatives byte-identically; when rolled-back attempted structured alternative has distinct topology, validate it separately and append with explicit unique ID to a forest using augmented graph, requiring original graph relation subset and exact source universe. Retain original and attempt graph hashes and newly added relation provenance; no forced merge or selection; if no structured attempt, record abstention, not recovery. Report prior-node loss in attempt separately from preservation in final forest; count distinct page-local affected topology pairs, new structures, and source conservation. Do not change old improve, threshold, localization, AST gate or product defaults.",
+  "validation": "Synthetic lost-node expansion, missing-node conflicts, no novel alternative, graph identity/subset, exact per-alternative ownership and deterministic replay. All nine pages verify exact prior candidate roster, counts/digests, 371 rollbacks; checkpoint per page. CI plus local replay. No real accuracy or independent review."
+}
