@@ -1,0 +1,10 @@
+{
+  "plan": "90b823f83d199bc6f1e23b98ee82aa3d724e13de",
+  "files": {
+    "verification/residual_handoff.py": "1f75fa9eb95e0eb69560c3cb506e7a8be84096d77fe603106a2bac2a76ed3676",
+    "verification/residual_handoff_matrix.py": "835ef7b07660dd626a18605a994333ffaa478be1c9253d4989e461c7601aa1f1",
+    "verification/test_residual_handoff.py": "65523a9673518ac844c248766de13ae2304368ff3a3e3bbc395ce815bfe5f49f"
+  },
+  "tests": 5,
+  "corpus": "NOT_YET_RUN"
+}
