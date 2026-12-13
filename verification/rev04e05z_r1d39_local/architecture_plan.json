@@ -1,0 +1,16 @@
+{
+  "revision": "R1D39-ENGINE-CONTRACT",
+  "baseline": "e8696d1267bb7f9da2d363b0b69d8c3a141f914a",
+  "goal": "Introduce executable engine-neutral contracts, not another heuristic repair. Preserve existing extraction and default behavior.",
+  "scope": [
+    "Versioned Page IR with immutable source identity, explicit coordinate frame and capabilities, glyph/font/paint identities, unknown values and provenance",
+    "Typed spatial relation hypotheses and alternative groups",
+    "Recursive layout forest contract with ordered slots, unique glyph/paint ownership within each alternative, explicit residuals and ambiguity",
+    "Separate semantic AST contract and validation reports; no automatic semantic inference",
+    "One-way module dependency, no verification imports in new engine",
+    "Adapter interfaces, not implement MuPDF replacement yet"
+  ],
+  "validation": "Synthetic contract fixtures, invalid reference/frame/ownership/cycle/ordering tests, dependency isolation and complete existing regression. No new PDFs, no holdout, no product wiring. Design only plus executable interfaces; real adapter and parser not implemented.",
+  "decisions": "New math_engine package, standard library only, immutable dataclasses, canonical serialization explicit schema version; source IDs local to one snapshot, no false cross-engine equivalence. Unknown fields explicit; geometry and source identity separate from interpretation. No single confidence score. Alternatives may reuse source evidence across parses, not within an individual accepted layout. Preserve legacy R1D38 branch.",
+  "next": "R1D40 native Page IR adapters and existing-corpus inventory; R1D41 glyph evidence/encoding, R1D42 page graph, R1D43 recursive parser, R1D44 parse alternatives, R1D45 semantic conversion, R1D46 matrix, R1D47 independent review/generalization."
+}
