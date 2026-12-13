@@ -1,0 +1,94 @@
+{
+  "revision": "R1D42-SPATIAL-GRAPH",
+  "execution_commit": "34baee7ba7b25c9c9e517b1366a0e0e0302b9c23",
+  "plan_commit": "129135fd5275d91d8b4d15c8c6bd4d7aa5d56ac5",
+  "plan_sha256": "82e1218210c328a6e7ffc197f3ad85e19725d4483eaf3bb570a3304ea4aab234",
+  "ci": {
+    "run": 49107720073,
+    "status": "PASS",
+    "tests": 312
+  },
+  "source_archive": {
+    "id": 16673566840,
+    "sha256": "384af88579bddfe07b5633ea0acb7c4157c72b213a789b275426377688eb66da"
+  },
+  "matrix": {
+    "papers": 13,
+    "pages": 316,
+    "groups": {
+      "A": 106,
+      "B": 104,
+      "C": 106
+    },
+    "prior_bundle_exact_replay": 316,
+    "graph_repeat_sample": 5,
+    "context": "766834e842e60fc3a1843537bfe58fbf6cc57d8a5ececc2f1a56e2c007018c77",
+    "page_evidence_sha256": "777670e60b52abb3338a4f607925c3ffcd257733269ce0e4b90a22283919c04a"
+  },
+  "totals": {
+    "nodes": 1724551,
+    "node_TRACE": 808640,
+    "node_RAW": 883556,
+    "node_PATH": 31958,
+    "node_IMAGE": 397,
+    "active_nodes": 783949,
+    "active_TRACE": 781035,
+    "active_PATH": 2914,
+    "edges": 801174,
+    "HORIZONTAL": 753270,
+    "UPPER": 20660,
+    "LOWER": 20675,
+    "ABOVE_RULE": 3513,
+    "BELOW_RULE": 3056,
+    "candidates": 3592
+  },
+  "draft_comparison": {
+    "annotated_pages": 102,
+    "draft_references": 241,
+    "graph_candidates": 1576,
+    "graph_matched": 8,
+    "graph_unmatched": 233,
+    "legacy_candidates": 19928,
+    "legacy_matched": 241,
+    "legacy_source": "R1D27 recorded profile 27; no new rerun",
+    "groups": {
+      "A": {
+        "matched": 4,
+        "references": 181,
+        "candidates": 1245
+      },
+      "B": {
+        "matched": 1,
+        "references": 29,
+        "candidates": 146
+      },
+      "C": {
+        "matched": 3,
+        "references": 31,
+        "candidates": 185
+      }
+    }
+  },
+  "exploratory_posthoc": {
+    "scope": "Three previous failure pages P013p9, P014p13, P015p4; 22 draft regions. Recompute graph, choose highest-IoU candidate per region, compare candidate area to reference area, check active glyph center and anchor presence. No change to frozen algorithm.",
+    "best_candidate_smaller_or_equal": 20,
+    "best_candidate_larger": 2,
+    "covered_at_iou_0_5": 0,
+    "conclusion": "Fragmented/undersized proposals dominate this subset; size comparison is diagnostic, not proof of causal segmentation error. All 22 have active trace glyphs and explicit text anchor. Next: examine disconnected structure, token/line boundaries and adaptive grouping; retain legacy recall-first route."
+  },
+  "evidence": {
+    "report_sha256": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9",
+    "bytes": 212428,
+    "location": "Local counts/digests and unmatched draft region IDs only."
+  },
+  "limitations": "New graph fails localization replacement gate (8/241). No precision or semantic accuracy claim. Graph nodes are separate API observations, not unique physical glyphs. Raw observations inactive; graph retains link IDs through input, not necessarily complete font/paint metadata itself; full bundle remains separate. Inactive observations include whitespace, invalid geometry and hidden trace type; no independent visibility guarantee. Simple rule hypotheses not verified fractions. Local graph proposal grouping not a recursive parser. Frozen legacy comparison recorded baseline, not rerun. All 316 bundles exactly reproduced, graph repeated on 5 samples only. 214 unannotated pages not negative. No independent review, no product change.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
