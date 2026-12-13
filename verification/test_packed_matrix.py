@@ -19,6 +19,12 @@ class PackedMatrixTests(unittest.TestCase):
         self.assertEqual(out["factors"]["combination_count"],2)
         self.assertEqual(len(out["factors"]["components"]),1)
         self.assertEqual(out["selection"],"NONE")
+    def test_zero_candidate_merge(self):
+        from verification.packed_corpus_merge import count_page
+        row={"pdf_sha256":"a","base_candidate_evidence_sha256":"b","candidates":[],"counts":{}}
+        prior={"pdf_sha256":"a","retained_count":0,"layout":{"candidate_evidence_sha256":"b","counts":{}}}
+        self.assertEqual(count_page(row,prior)["candidates"],0)
+        with self.assertRaises(ValueError):count_page(row,{**prior,"retained_count":1})
     def test_empty_roots_and_delta(self):
         g,f=restore(fixture())
         out=pack_typed(g,f)
