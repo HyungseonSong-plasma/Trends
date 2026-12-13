@@ -1,0 +1,33 @@
+{
+  "plan": "017d1a54f5924caf68d1d4889d63d4e7ed004b54",
+  "implementation": "09e6437c4ebf4af50918aba5715a281c2ac4b6eb",
+  "archive": {
+    "name": "trends_r1d46_fix77_79_evidence.zip",
+    "sha256": "4e6a4a746d22138f1ad8994b768ae1989577b503d9631d219f485e05e02cf07f",
+    "bytes": 220224,
+    "file_id": "file_00000000c6a88211b3774dc3bcf2e059",
+    "library_file_id": "libfile_b8dd9700655481918fa767f1c92a07c2",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "49ce933ac9810b0ec718803bee5368bd02a2c42dbf436137866db06b50ace644"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr_evaluation": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX78",
+  "baseline": "cb111573b0e9d5256663b672492d83d0f6675d91",
+  "totals": {
+    "graph_unit_tests": 17,
+    "graph_unit_tests_passed": 17,
+    "abstract_fixture_controls": 12,
+    "controls_matching_expected": 12,
+    "unknown_controls": 1,
+    "tied_mapping_controls": 1,
+    "actual_product_M04_M05": "NOT_EVALUATED"
+  },
+  "policy": "Literal text/style, origin millipoints, 250 millipoint tolerance, maximum cardinality then minimum squared distance in candidate components of at most 12; ties abstain on relation matching; endpoints and direction and type exact; no edge-dependent alignment. Missing and duplicate counts retained; unknown/unsupported separate.",
+  "graph_scores_sha256": "291832379acd8076d26f053d0e0a2a6f268273d15fd78d930e525fd6fac6a26f",
+  "limitations": "Abstract same-author graph fixtures, source hashes are fixture identifiers, not real PDF provenance. Translation and scale both sides, not target metamorphic run. No actual spatial relation metrics, verified references, general glyph styles, region or bbox correspondence, or official IBR implementation."
+}
