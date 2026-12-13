@@ -1,0 +1,86 @@
+{
+  "revision": "R1D41-EVIDENCE-INTEGRATION",
+  "execution_commit": "2ac7e0dacf4cba441543e7679855fb120219b8be",
+  "plan_commit": "1d0f1f0789afe6292c822867a39df3879cd7018c",
+  "plan_sha256": "b23bda26bcd8a13c2746e58b9c4c911398a5f37be7de4a6d747fee733a668ce4",
+  "ci": {
+    "run": 49107060411,
+    "status": "PASS",
+    "tests": 307
+  },
+  "source_archive": {
+    "id": 16673491635,
+    "sha256": "943fe44f514d4036906e3933449d49fa75b9cd672644213efd1560e861d6f26d"
+  },
+  "matrix": {
+    "papers": 13,
+    "pages": 316,
+    "groups": {
+      "A": 106,
+      "B": 104,
+      "C": 106
+    },
+    "prior_page_ir_exact_replay": 316,
+    "new_bundle_repeat_sample": [
+      [
+        "P001",
+        1
+      ],
+      [
+        "P002",
+        1
+      ],
+      [
+        "P006",
+        1
+      ],
+      [
+        "P013",
+        9
+      ],
+      [
+        "P015",
+        4
+      ]
+    ],
+    "context": "4c58f7abecad64f60222b2455c41baf879c8297a86a1e935d789a5697d2d218d",
+    "page_evidence_sha256": "85b013b02facd244bee00a18f0d9ff68d2361bf90d32eb14320e0c97af928e57"
+  },
+  "totals": {
+    "trace": 808640,
+    "rawdict": 883556,
+    "trace_font_unique_exact": 2787,
+    "trace_font_unique_subset": 698883,
+    "trace_font_ambiguous": 106942,
+    "trace_font_unmatched": 28,
+    "trace_raw_mutual_unique": 766460,
+    "trace_raw_ambiguous": 12891,
+    "trace_raw_unmatched": 29289,
+    "raw_not_mutually_linked": 117096,
+    "raw_synthetic": 108615,
+    "unicode_agreement": 765602,
+    "unicode_disagreement": 858,
+    "paths": 31958,
+    "path_positive_area": 18528,
+    "path_degenerate_bounds": 13430,
+    "path_without_geometry": 0,
+    "prior_rejected_glyph_geometry_preserved_as_observations": 908
+  },
+  "evidence": {
+    "report_sha256": "4c2242f7fa701d9ba75938d3133ca30df12501afe125b06fb40bd713499751d2",
+    "bytes": 345910,
+    "location": "Local per-page digests and inventory counts only."
+  },
+  "limitations": "Unique name-based font resource candidates are inferred not verified font identities; denominator includes all trace observations, not just valid prior glyphs. Mutual unique spatial/font pairing uses a componentwise 0.05-point tolerance, not verified exact glyph equivalence. Both text streams are retained; Unicode disagreements are not corrected. All 13430 degenerate path bounds preserved in sidecar, not converted to positive-area PageIR objects or assumed visible mathematical rules. 908 excluded trace glyph geometries preserved as observations. Raw code/CMap decoding, effective visibility, rotations, semantic classification, real independent fidelity and full fixed triage replay remain unverified. Old PageIR exact replay on all 316 pages; new bundle repeated on five sampled pages plus CI synthetic fixture, not a full second matrix. Reader-side sidecar currently not engine-neutral contract, promote/bridge to math_engine before R1D42; no backend parsing reimplementation. No product changes.",
+  "extraction_fidelity": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false,
+  "next": "R1D42: engine-neutral observation bridge, spatial indexing, local typed relations and graph-based candidate generation compared against frozen legacy baseline."
+}
