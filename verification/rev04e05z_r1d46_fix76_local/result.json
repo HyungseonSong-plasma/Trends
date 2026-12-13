@@ -1,0 +1,89 @@
+{
+  "plan": "8bc276995572e808846b4d311af39603582f0d33",
+  "challenge_pin": "7dea98e2b4fcac6ca0b3d4206fdfcef9af65773a",
+  "implementation_pin": "989903e265d1460db38c47a12af228545bf39ecb",
+  "archive": {
+    "name": "trends_r1d46_fix74_76_evidence.zip",
+    "sha256": "af618eac53c37e26067907b2b982ae2a7f7f757d4d675b660f224ff1967d02f5",
+    "bytes": 124448,
+    "file_id": "file_000000000920820987a8babe092e2e59",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "0db24c70998d6ab733a106b49ad03d8d61391c7aaac7077757de0542a6a58c7d"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr_evaluation": "NOT_EVALUATED_NO_VERIFIED_REFERENCES",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX76",
+  "baseline": "0aadec9786116e88ef9410ba065cf0e98d31b3a1",
+  "totals": {
+    "challenge": {
+      "positive_slots": 10,
+      "negative_slots": 4,
+      "unknown_slots": 2,
+      "baseline": {
+        "joint_exact": 2,
+        "operator_exact": 3,
+        "role_exact": 5,
+        "family_all_variants_exact": 1
+      },
+      "new": {
+        "joint_any_exact": 7,
+        "joint_unique_exact": 7,
+        "operator_any_exact": 9,
+        "operator_unique_exact": 9,
+        "role_exact": 23,
+        "abstained_roles": 3,
+        "exact_options": 9,
+        "options": 9,
+        "operator_anchor_detected": 12,
+        "negative_fp": 0,
+        "family_all_variants_exact": 3
+      },
+      "operator_refs": 12,
+      "role_refs": 26,
+      "positive_families": 5
+    },
+    "prior_cohorts": {
+      "original": "24/24",
+      "expanded": "64/64",
+      "old_tex_any": "32/36",
+      "new_tex_any": "12/16",
+      "mode": "PINNED_FIX73_CACHE_NOT_FRESH_INFERENCE",
+      "eligible_empty_sums": 0
+    },
+    "real_prior_evidence": "76/87",
+    "real_prior_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests_passed": 715,
+    "algorithm_tests_total": 715,
+    "quality_tests_passed": 9,
+    "quality_tests_total": 9,
+    "total_tests": 724,
+    "new_tests": 16,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      181
+    ],
+    "base_files_unchanged": 981,
+    "previous_overlay_files_unchanged": 108,
+    "generator_repeat": "BYTE_IDENTICAL",
+    "predictions_repeat": "BYTE_IDENTICAL",
+    "score_repeat": "BYTE_IDENTICAL",
+    "quality_no_direct_product_import": true,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "score_sha256": "2a9d3ceaad0e17cdeeee09cf6d1349fe15d846a32c824cc5c3284a6fb45b253d",
+  "prediction_sha256": "59bb812b85ebf3b414d610175393739e88da3a5640d7d378bd44e958892a882f",
+  "integrity_sha256": "4f54a45161a22f816fa074df2f8b0a24311875c4f87275acad1f0f44e84f828d",
+  "limitations": "Scoped IBR-inspired pilot only, not full official research metric implementation, no verified reference. Source/target separation via distinct processes and no direct product import, not filesystem isolation or proof of independent authorship. Literal unique symbol alignment not full repeated-symbol support. No region detection, spatial graph, meaning or context. No mutation adequacy, holdout, new CI or real corpus rerun. Four old cohorts checked frozen PDF/truth/prediction/result hashes and no eligible SUM, no fresh inference. No global accuracy aggregate. IBR07-12 files identified but unreadable, explicitly not applied. GitHub records plans/pins/results, executable archive private Library.",
+  "next": "Recover IBR07-12 research text/authorized archives and bind exact revision before implementing further test methodology. Extend separate scorer to independent symbol instance and typed edge matching and per-layer verified reference statuses; add genuine reference/annotation and controlled positive/negative metamorphic family tests, do not treat authored pilot as official IBR. Improve fenced and nested root standalone scope with source-bound alternatives, evaluate frozen challenge and broaden unexposed development strata. No holdout/default promotion without authorization."
+}
