@@ -1,0 +1,112 @@
+{
+  "revision": "IBR-HANDOFF-R03",
+  "parent": "IBR-HANDOFF-R02",
+  "parent_commit": "be1058d503119c6b8e56d46e0ca25c5c06db9604",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_10_12_r01.zip",
+    "sha256": "eb3fd101641c522353a9fc2a7b70892c6e9d193bdd75c23b95c8582a49011d52",
+    "bytes": 419368,
+    "manifest_sha256": "0be9fba74b692b6001da395d490a03aec409436e395bf8ed75cb7f95fe0090ec",
+    "members": 26,
+    "verification": "ALL_MANIFEST_FILE_HASHES_PASS",
+    "includes_parent_zip": true,
+    "parent_sha256": "036770f88142b84e0975786d5c148b9caa82b64b6638b39020f366931243ab87"
+  },
+  "contract": {
+    "scope": "DEVELOPMENT_ONLY_PAGE_FORMULA_PRESENCE",
+    "request": "JSON array of opaque id, relative pdf, zero-based page_index; no labels or source TeX",
+    "prediction": "JSON array of id, status RETURNED|ABSTAINED|UNSUPPORTED|ERROR, present bool for RETURNED or null otherwise; absent row MISSING",
+    "scoring": "evaluator.py independent of product and reader; score_predictions.py gold.json predictions.json output.json; reject duplicate/unknown ID, invalid payload, nondevelopment role, unknown gold",
+    "run": "python -B run_benchmark.py trends_ibr_07_09_r01.zip new_run",
+    "tests": "python -B -m unittest -v test_evaluator",
+    "reader": "PyMuPDF 1.26.7",
+    "isolation": "temporary subprocess cwd, NOT a security sandbox"
+  },
+  "cohort": {
+    "pages": 48,
+    "source_cases": 12,
+    "variants_per_source": 4,
+    "positive": 40,
+    "negative": 8,
+    "role": "DEVELOPMENT",
+    "gold": "same-author page presence only"
+  },
+  "results": {
+    "unicode_cue": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 12,
+      "tn": 8,
+      "exact": 0.75,
+      "precision": 1,
+      "recall": 0.7,
+      "f1": 0.8235294117647058,
+      "fpr": 0,
+      "coverage": 1,
+      "all_variants_correct": 9,
+      "failed_sources": [
+        "C04",
+        "C05",
+        "C08"
+      ]
+    },
+    "math_font": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "tn": 8,
+      "exact": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "fpr": 0,
+      "coverage": 1,
+      "all_variants_correct": 12
+    },
+    "always_positive": {
+      "tp": 40,
+      "fp": 8,
+      "fn": 0,
+      "tn": 0,
+      "exact": 0.8333333333333334,
+      "precision": 0.8333333333333334,
+      "recall": 1,
+      "f1": 0.9090909090909091,
+      "fpr": 1,
+      "coverage": 1,
+      "all_variants_correct": 10
+    }
+  },
+  "verification": {
+    "unit_tests_passed": 16,
+    "unit_tests_total": 16,
+    "repeat": "ALL_RUN_OUTPUT_FILES_BYTE_IDENTICAL",
+    "external_json_score": "PARITY_PASS",
+    "pre_run_hashes": "PASS"
+  },
+  "observations": [
+    "Always-positive control beats Unicode cue in accuracy and F1 despite 100% FPR; do not use aggregate metrics alone.",
+    "Math-font perfect on narrow TeX sample; not a generalized algorithm.",
+    "No prediction disagreement across 24 engine pairs or 24 size pairs for each method; consistency can coexist with incorrectness."
+  ],
+  "blocked": {
+    "IBR12": "No independently controlled holdout, native PDF verified gold, real algorithm adapter, overlap audit",
+    "IBR02": "Full source-level regression audit outstanding",
+    "real_trends": "NOT_EVALUATED",
+    "localization": "NOT_EVALUATED",
+    "structure": "NOT_EVALUATED",
+    "meaning": "NOT_EVALUATED"
+  },
+  "completion": {
+    "draft_or_pilot_deliverables": 10,
+    "total": 12,
+    "note": "Not full research verification or product readiness"
+  },
+  "next": [
+    "Connect actual Trends candidate using the adapter contract; no gold access",
+    "Build reviewed geometry and notation references and mixed-page negative controls",
+    "Establish independent custody, source-group leakage audit, and report blind results only after freeze"
+  ],
+  "no_product_or_ci_change": true
+}
