@@ -1,0 +1,19 @@
+{
+  "baseline": "bbf5e8263e9a70182bc08d95db0cafd8fbb8037e",
+  "plan": "a0bcb7e4121ec7beaa05f605ae144a560f531e52",
+  "implementation": "37cbb5631a5bef9cb38c3fc1b07d1ba03ce3eeb6",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "positive_roots": 12,
+  "root_exact": 12,
+  "negative_empty_roots": 4,
+  "negative_root_proposals": 0,
+  "archive": {
+    "name": "trends_r1d46_fix65_evidence.zip",
+    "sha256": "c3050714acfbd1850b3f141a1c1a765f95d4152bfb76518382b768058b8390fd",
+    "bytes": 8990,
+    "file_id": "file_00000000ceb08209b010790d5dee6fa3",
+    "roundtrip": "BYTE_IDENTICAL",
+    "stage_sha256": "1c1ccd44f5cd3b024d9aee471961c23b2dc8aeea769eee77852d66a18589025a"
+  },
+  "limitations": "Upright unit CTM embedded Type1 unhinted design bbox; not clipping/paint proof. Exact vector join hypothesis, bounded whole token parser. Exposed source inspected before implementation. Joint stage runner. No real-paper accuracy or product change."
+}
