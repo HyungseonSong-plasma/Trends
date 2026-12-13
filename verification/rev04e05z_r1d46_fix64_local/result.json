@@ -1,0 +1,101 @@
+{
+  "plan": "b24bb51033e6cf2de4c9506dd1f58d7468b2ea36",
+  "implementation": "a90915585cdb44ce00845a7e9a42106b323f0f27",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX64",
+  "baseline": "347f16bfbf22a1a465b99c82d0e8b94532612c0a",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "negative_controls": 8,
+      "exact": 24,
+      "fp_anchors": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "negative_controls": 40,
+      "exact": 64,
+      "fp_anchors": 0
+    },
+    "tex": {
+      "positive": 36,
+      "negative_controls": 12,
+      "anchor_detected": 36,
+      "mapping_complete": 36,
+      "proposal_anchors": 2,
+      "exact_operand": 2,
+      "exact_all_roles": 0,
+      "fp_proposal_anchors": 0,
+      "negative_slots_with_printed_anchors": 8
+    },
+    "evaluated_slots": 184,
+    "real_anchors_prior": 87,
+    "prior_real_operand_evidence": 76,
+    "prior_real_provisional": 78,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205
+  },
+  "score_sha256": {
+    "original": "89d0720752e32c830a59fb7e740827cabcfffe5e5c8e577a7ae98dd88fde29eb",
+    "expanded": "6867ea16fe86f69f7aa0ef55404839eaed019a00dd817698efe17b171a1773ef",
+    "tex": "989bca26c5d62e86cacc051caaef13fe86a22092b831ca68dbfc22e27a0bb336"
+  },
+  "verification": {
+    "local_tests": 673,
+    "passed": 673,
+    "new_tests": 8,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      139
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 93,
+    "repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "original_records_and_source_preserved": true,
+    "legacy_score_files_byte_identical": 2,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "integrity_sha256": "5593391ec34096b69c85b2de094d534b27098f08674e565d5fa3362e23b89153",
+  "artifacts": {
+    "62": {
+      "sha256": "41d22137998a8027cc9b2cf493ab127aa0a4d2b3b65750f619344d162caec5b1",
+      "bytes": 7342,
+      "file_id": "file_0000000083c88209b38155f426f6f22d",
+      "archive": "trends_r1d46_fix62_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "63": {
+      "sha256": "9b726201b35f10424b0bf28bbc4875a420027da9e7ad14c8cdbdab00cd99b8a4",
+      "bytes": 39010,
+      "file_id": "file_0000000098788209adb18e9cf1088bb5",
+      "archive": "trends_r1d46_fix63_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "64": {
+      "sha256": "007ffe0157c7b19db03afe7612ee708be9b673b28655e9053911fa6c9c68e362",
+      "bytes": 23769,
+      "file_id": "file_000000003dc8820983b6493527d9759b",
+      "archive": "trends_r1d46_fix64_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "All synthetic development benchmarks. Current score uses shared normalized anchor roster across routes; original anchor 8/36 taken from frozen FIX61, not old route field of new score. Proposal anchor precision 2/2 not full-role accuracy (0/2). Eight negative cases contain actual printed operators and were not proposed. No independent labels or real-paper evaluation. No product/default/main changes. GitHub plans/pins/results, executable overlay private Library.",
+  "next": "FIX65-67: source-backed TeX root stroke join and actual origin convention; compare near tip and raw/vector evidence across all roots and controls, use bounded whole membership and role topology, preserve old successful cases. Audit sum bounds and integral axis/line placement separately; no tuning on truth or automatic product admission. Freeze route before inference and evaluate three unchanged benchmarks."
+}
