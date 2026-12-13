@@ -1,0 +1,8 @@
+{
+  "previous": "cf5d0577098a291b85b4418ae149a8e1ccffc6aa",
+  "issue": "New route replaced non-integral empty result status with NOT_INTEGRAL instead of preserving prior reason. No membership changed.",
+  "correction": "Use legacy fallback for every non-integral, including empty options. Keep terminal route diagnostic separately.",
+  "file": "verification/integral_route_v2.py",
+  "sha256": "073b463514ee6b175eb29d4476f4dcf545e33c2b41e27124d81c05180b3678e2",
+  "targeted_tests": 8
+}
