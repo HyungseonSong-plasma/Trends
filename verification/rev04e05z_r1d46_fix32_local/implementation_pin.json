@@ -1,0 +1,11 @@
+{
+  "plan": "e2ec8449ef775f240d9fdc2625fea0f5494a1b1b",
+  "files": {
+    "verification/root_accent_layout.py": "2bc3f31ba2e6ee78fd7e8802b4c5114b87504845f5bec4f6036fc814bfa26e2f",
+    "verification/root_accent_matrix.py": "68648453b126c0d3229a283621ea937eb123adfd450c3cfa9197df92ce423307",
+    "verification/test_root_accent_layout.py": "673e77d5f0d287f79abee0aa1725f90f592c82ec686d27bf703837926f51da7b"
+  },
+  "tests": 10,
+  "corpus_new_route": "NOT_YET_RUN",
+  "note": "Two positive fixture cases initially failed because synthetic script geometry lay outside unchanged corridor; adjusted synthetic geometry only, not algorithm. Prior exploratory blocker inspection disclosed."
+}
