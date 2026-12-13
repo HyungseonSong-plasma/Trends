@@ -1,0 +1,124 @@
+{
+  "revision": "R1D22-FULL-FIX03-MATRIX",
+  "execution_commit": "743445b84541ac150f0d3ba64d29572e0e60ef07",
+  "execution": "Local existing-library PDF bytes, independent 5/5/3 process matrix, 11 bounded batches including first seed-import batch, no external PDF acquisition or raw PDF export.",
+  "regression": {
+    "run": 49093249925,
+    "status": "PASS",
+    "tests": 220,
+    "code_artifact_id": 16667706086,
+    "code_artifact_sha256": "cecc85f22f814fd98d1aefb3d7b0418dc3ce22c272e62f9e2dc2274e975bf5f2"
+  },
+  "scope": {
+    "papers": 13,
+    "pages": 316,
+    "annotated_pages": 102,
+    "unannotated_pages": 214,
+    "draft_equations": 241,
+    "seeded_pages": 6,
+    "holdout_access": false,
+    "complete": true
+  },
+  "groups": [
+    {
+      "id": "A",
+      "pages": 106,
+      "annotations": 181,
+      "D3": 175,
+      "D4": 169,
+      "integrated": 174
+    },
+    {
+      "id": "B",
+      "pages": 104,
+      "annotations": 29,
+      "D3": 29,
+      "D4": 29,
+      "integrated": 29
+    },
+    {
+      "id": "C",
+      "pages": 106,
+      "annotations": 31,
+      "D3": 31,
+      "D4": 20,
+      "integrated": 30
+    }
+  ],
+  "totals": {
+    "D3": {
+      "candidates": 540404,
+      "annotated_candidates": 240815,
+      "covered": 235,
+      "matched": 235
+    },
+    "D4": {
+      "candidates": 53509,
+      "annotated_candidates": 30783,
+      "covered": 218,
+      "matched": 218
+    },
+    "INTEGRATED": {
+      "candidates": 89465,
+      "annotated_candidates": 46693,
+      "covered": 233,
+      "matched": 233
+    }
+  },
+  "unmatched": [
+    {
+      "paper": "P013",
+      "page": 9,
+      "ids": [
+        "P013-p9-01",
+        "P013-p9-03",
+        "P013-p9-06"
+      ],
+      "D3_unmatched": [
+        "P013-p9-01",
+        "P013-p9-03"
+      ]
+    },
+    {
+      "paper": "P014",
+      "page": 13,
+      "ids": [
+        "P014-p13-01"
+      ],
+      "D3_unmatched": []
+    },
+    {
+      "paper": "P015",
+      "page": 4,
+      "ids": [
+        "P015-p4-11",
+        "P015-p4-12",
+        "P015-p4-13",
+        "P015-p4-14"
+      ],
+      "D3_unmatched": [
+        "P015-p4-11",
+        "P015-p4-12",
+        "P015-p4-13",
+        "P015-p4-14"
+      ]
+    }
+  ],
+  "evidence": {
+    "context_sha256": "2aa5ea18b3701bc9944898f9cf3c60934884413d4f6e15db723a74c41c6eb580",
+    "matrix_sha256": "f188d5e8646424363f5ea97acf1c5e5d7a404998622528fe0db1d4d6ec2c1f58",
+    "page_evidence_sha256": "83cee098e5c243f3972ea8aa0275bcbb0d47a332b8c1ee54d298d3fdcdba49fe",
+    "summary_sha256": "c0294255a076d2bc55ceeb7fd4748adab1f80f4c38637bbe1c9ae9314ecb9601",
+    "local_evidence_zip_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+    "zip_bytes": 247090,
+    "zip_members": 318,
+    "checkpoint_pages": 316,
+    "archive_location": "User-delivered local evidence ZIP, not GitHub artifact; no PDF or extracted text."
+  },
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "limitations": "Draft geometry on exposed pages only. Unannotated pages not negative labels. CI synthetic regression distinct from local corpus run. No final precision, recall or semantic validation claim."
+}
