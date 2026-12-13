@@ -1,0 +1,9 @@
+{
+  "files": {
+    "verification/region_admission.py": "3c1e72df0bb0404feab83f8f2fd063a7626fd9e7d4e35393a22be1dd4e32418f",
+    "verification/region_admission_matrix.py": "654fed122a5e229e37f255d30a6a980a3f4c84e99910d0a76315b351003b2ebb",
+    "verification/test_region_admission.py": "76a0bac3b3210decdd229ae4dc8d844fcf8de2c4d341efe4439a0231b33a594b"
+  },
+  "tests": 8,
+  "corpus": "NOT_YET_RUN"
+}
