@@ -1,0 +1,44 @@
+{
+  "plan": "ed097cace3d02d37b0de4956cc88eaa26f08e474",
+  "implementation": "40301e1474fcb147df1aa94700288c9c1ea6069c",
+  "archive": {
+    "name": "trends_r1d46_fix80_82_evidence.zip",
+    "sha256": "d6d484a0aa249f6763d0f2acba874dd66c344d530bbde1273437820105dd1b63",
+    "bytes": 263497,
+    "file_id": "file_000000000abc820983a5fc7aa9d562f1",
+    "library_file_id": "libfile_3b4cb9d7f4808191b6fb5d63c57244e5",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "b189e413b8a994e2a63e0e4bf53ebaafe96b17dec33abec36bc96da40e6636f8"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX81",
+  "baseline": "046ffc382752fa59debb8d9b5f5d171df36ab1e9",
+  "totals": {
+    "pages": 12,
+    "positive_symbol_pages": 10,
+    "blank_pages": 2,
+    "families": 6,
+    "all_variants_exact": 6,
+    "symbols": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0
+    },
+    "relations": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0
+    },
+    "scored_pages": 12
+  },
+  "pdf_sha256": "65c29022e656a4bfdc4392ef856069e71752ffbc6d455fb18f224695c36c3155",
+  "truth_sha256": "784532e76fce4264b51607940424713f928756760c8faab90c83fcae113d1dd1",
+  "prediction_sha256": "fe9a9d1be27aa1f42b39e7d4abb2343507f80b0760cc96286e5c6fd8b33638c7",
+  "score_sha256": "7b1a7cee28a0403dc539fd5833a6042d2a370e48dfdd0055034e23cc8d0f7bb4",
+  "limitations": "Hand-positioned ReportLab source origins, authored primitive typed relations, two co-varying fonts/sizes/translations; not independent human truth, no product spatial graph metrics or scientific meaning. Single expression per page, only one combined script page visually inspected. .25pt matching tolerance inherited. Blank denominators undefined. PDF-only adapter uses existing multiline geometry on individual glyphs. Separate scorer consumes JSON."
+}
