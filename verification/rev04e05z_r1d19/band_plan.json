@@ -1,0 +1,34 @@
+{
+  "revision": "REV-04E-05Z-R1D19",
+  "baseline": "22894b3a4eb256b1fa6338d8bb9a26637a2eea68",
+  "dependency": "R1D18 screening result not required; generation experiment uses frozen R1D14/R1D15/R1D17 evidence. R1D18 integration deferred.",
+  "scope": "Same 60 exposed development pages and 84 unadjudicated source annotations. Preserve every D3 candidate; no product changes, no holdout.",
+  "protocol": {
+    "generation": "Reference-free vertical interval sweep over native lines in existing full-page/column line_groups. Merge intervals if vertical gap <= median positive native glyph height times fixed scale. Enumerate consecutive 1..8 merged bands; no arbitrary 24-line cap for these bands. Deduplicate exact native glyph membership and bbox via Pool.add_lines. No raw text or source annotation inside generation.",
+    "space": {
+      "gap_scales": [
+        0,
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "max_bands": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    "expected_trials": 20,
+    "replay": "Verify exact archived candidate records and R1D17 per-page screening audit using pinned source shard and PDF digests. Preserve D3 count 53453 and matched identities for 83 reachable regions.",
+    "evaluation": "IoU>=0.5 independent overlap and maximum-cardinality matching, record added candidate counts, negative-page candidate counts, matched and lost identities. Full coverage target 84. Minimum total candidates then negative candidates then trial index if all 84 matched, no baseline lost. Otherwise no selected profile. Report all trials. No claim of approved recall.",
+    "limitations": "Vertical bands may merge neighboring paragraphs or columns; added hypotheses are not final classified equations. Diagnostic selection on exposed drafts only; no precision/F1. Independent reference and rights pending."
+  },
+  "audit_pin": {
+    "id": 16664978913,
+    "sha256": "1ab2bb2cd4b72847bdd687cdb5a8832cd4d81be7bb4f6a4e474131af20def93f",
+    "member": "screening-audit.json",
+    "revision": "REV-04E-05Z-R1D17"
+  }
+}
