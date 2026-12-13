@@ -5,8 +5,9 @@ import unicodedata
 from collections import Counter,defaultdict,deque
 from pathlib import Path,PurePosixPath
 
-from verification.doclaynet_audit.runner import inventory,RangeReader,resolve,rows,require,bounds_diagnostics,pdf_audit
-from verification.doclaynet_acquisition.runner import download
+from verification.doclaynet_audit.runner import inventory,resolve,rows,require,bounds_diagnostics,pdf_audit
+from .transport import Transport,PacedRangeReader,verified_download
+from .checkpoint import checkpoint_entry,persist,restore,status as checkpoint_status
 from verification.doclaynet_reference.runner import canonical,digest,page_id
 from verification.doclaynet_localization.runner import PLAN as LOCAL_PLAN,load_archive
 from verification.doclaynet_review_packet.runner import normalized_box
@@ -100,21 +101,35 @@ def select(eligible,specs,policy):
     return selected,chosen,counts
 
 
-def scan(plan):
+def scan(plan,checkpoint_root,transport,resume=None):
     import pyarrow.parquet as pq
-    specs=inventory(plan["source"])
+    specs=transport.call(lambda:inventory(plan["source"]))
     budget=[plan["inventory"]["range_budget_bytes"]]
+    checkpoint_root.mkdir(parents=True,exist_ok=False)
+    plan_sha=digest(PLAN.read_bytes())
+    restored,entries=[],[]
+    checkpoint_status(checkpoint_root,plan["source"],plan_sha,entries)
+    if resume is not None:
+        restored,entries=restore(*resume,specs,plan["source"],plan_sha,budget,checkpoint_root)
     records=[]
     scans=[]
-    for spec in specs:
-        with RangeReader(resolve(plan["source"],spec),spec["bytes"],budget) as stream:
-            parquet=pq.ParquetFile(stream)
-            current=[metadata_record(spec,i,r) for i,r in enumerate(rows(parquet,plan["inventory"]["columns"]))]
-            require(len(current)==parquet.metadata.num_rows,"Metadata row count mismatch")
+    for i,spec in enumerate(specs):
+        if i<len(restored):
+            current=restored[i]["records"]
+            resumed=True
+        else:
+            before=budget[0]
+            with PacedRangeReader(resolve(plan["source"],spec),spec["bytes"],budget,transport) as stream:
+                parquet=pq.ParquetFile(stream)
+                current=[metadata_record(spec,j,r) for j,r in enumerate(rows(parquet,plan["inventory"]["columns"]))]
+                require(len(current)==parquet.metadata.num_rows,"Metadata row count mismatch")
+            persist(checkpoint_root,i,checkpoint_entry(spec,current,before-budget[0]),entries,plan["source"],plan_sha)
+            resumed=False
         records.extend(current)
         counts=Counter(r["document_category"] for r in current)
         scans.append({**spec,"rows":len(current),"categories":dict(counts)})
-        print(json.dumps({"scanned_shards":len(scans),"path":spec["path"],"rows":len(current)},sort_keys=True),flush=True)
+        print(json.dumps({"scanned_shards":len(scans),"path":spec["path"],"rows":len(current),"resumed":resumed},sort_keys=True),flush=True)
+    checkpoint_status(checkpoint_root,plan["source"],plan_sha,entries,complete=True)
     require(len(scans)==72,"Incomplete training inventory")
     policy=plan["selection"]
     excluded={specs[i]["path"] for i in policy["excluded_shard_indices"]}
@@ -141,7 +156,7 @@ def source_regions(row,record):
             for i,(cat,box) in enumerate(zip(row["category_id"],row["bboxes"],strict=True)) if cat==3]
 
 
-def acquire(plan,report,specs,root,prior_digests):
+def acquire(plan,report,specs,root,prior_digests,transport):
     import pyarrow.parquet as pq
     wanted={(r["shard"],r["row"]):r for r in report["roster"]}
     seen=set()
@@ -152,7 +167,7 @@ def acquire(plan,report,specs,root,prior_digests):
             continue
         path=root/Path(spec["path"]).name
         require(spec["bytes"]<=plan["selection"]["max_shard_bytes"],"Shard size limit")
-        count=download(resolve(plan["source"],spec),path,spec["sha256"],spec["bytes"])
+        count=verified_download(transport,resolve(plan["source"],spec),path,spec["sha256"],spec["bytes"])
         require(count==spec["bytes"],"Full shard byte count mismatch")
         pins.append({**spec,"bytes_verified":count})
         for idx,row in enumerate(rows(pq.ParquetFile(path),["metadata","category_id","bboxes","segmentation","pdf_cells","pdf"])):
@@ -216,7 +231,7 @@ def evaluate_page(page,refs,controls):
             "lost_D4_matched_ids":sorted(d4-integrated),"gained_D4_matched_ids":sorted(integrated-d4)}
 
 
-def run(prior_archive,source_archive,root,out):
+def run(prior_archive,source_archive,root,out,checkpoint_root,resume=None):
     plan=json.loads(PLAN.read_text())
     prior=load_archive(prior_archive,plan["prior"])
     local=json.loads(LOCAL_PLAN.read_text())
@@ -229,7 +244,8 @@ def run(prior_archive,source_archive,root,out):
     require(len(prior_digests)==60,"Prior PDF roster drift")
     root.mkdir(parents=True,exist_ok=False)
     out.mkdir(parents=True,exist_ok=False)
-    inv,specs,records=scan(plan)
+    transport=Transport()
+    inv,specs,records=scan(plan,checkpoint_root,transport,resume)
     (out/"training-metadata-inventory.json").write_bytes(canonical(records))
     require(digest((out/"training-metadata-inventory.json").read_bytes())==inv["full_inventory_sha256"],"Inventory persistence mismatch")
     del records
@@ -238,7 +254,7 @@ def run(prior_archive,source_archive,root,out):
     print(json.dumps({"metadata_rows":inv["metadata_rows"],"scientific_eligible_rows":inv["scientific_eligible_rows"],
                       "selected_counts":inv["selected_counts"],"selected_document_groups":inv["selected_document_groups"],
                       "roster_sha256":roster_digest},sort_keys=True),flush=True)
-    pages,pins=acquire(plan,inv,specs,root,prior_digests)
+    pages,pins=acquire(plan,inv,specs,root,prior_digests,transport)
     totals=defaultdict(Counter)
     roles=defaultdict(lambda:defaultdict(Counter))
     documents=defaultdict(lambda:defaultdict(Counter))
@@ -298,8 +314,13 @@ def main():
     for name in ("prior_archive","source_archive","temporary_root"):
         p.add_argument(name,type=Path)
     p.add_argument("--output-dir",type=Path,required=True)
+    p.add_argument("--checkpoint-dir",type=Path,required=True)
+    p.add_argument("--resume-checkpoint",type=Path)
+    p.add_argument("--resume-sha256")
     a=p.parse_args()
-    run(a.prior_archive,a.source_archive,a.temporary_root,a.output_dir)
+    require(bool(a.resume_checkpoint)==bool(a.resume_sha256),"Resume archive and SHA must be supplied together")
+    resume=(a.resume_checkpoint,a.resume_sha256) if a.resume_checkpoint else None
+    run(a.prior_archive,a.source_archive,a.temporary_root,a.output_dir,a.checkpoint_dir,resume)
 
 
 if __name__=="__main__":
