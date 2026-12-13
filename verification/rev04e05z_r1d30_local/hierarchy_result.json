@@ -1,0 +1,48 @@
+{
+  "revision": "R1D30-FRACTION-HIERARCHY",
+  "execution_commit": "305058be5ca4d318009c2e14b7eaea5a9a814a9c",
+  "plan_sha256": "89ebeaf577e3f43e08018bae666ff77cc1219908f7d1b294a2af87513e634ecc",
+  "ci": {
+    "run": 49100232813,
+    "status": "PASS",
+    "tests": 248
+  },
+  "source_archive": {
+    "id": 16670661716,
+    "sha256": "4a2f67859069d87e10d517314f93db098bb88e89bc56a98e1dc6dae3770a5903"
+  },
+  "scope": "EXPOSED_THREE_PAGE_PILOT",
+  "totals": {
+    "graphs": 756,
+    "glyph_occurrences": 34528,
+    "original_side_alternatives": 264,
+    "expanded_unique_side_options": 86,
+    "script_expanded_side_options": 1,
+    "fraction_occurrences": 11,
+    "preferred_sides": 11,
+    "preferred_numerators": 10,
+    "preferred_denominators": 1,
+    "ambiguous_fractions": 11,
+    "preferred_fraction_layouts": 0,
+    "unassigned_glyph_occurrences": 34528,
+    "unique_associated_bars": 2,
+    "unique_bars_with_preferred_layout": 0
+  },
+  "evidence": {
+    "report_sha256": "582608e244917440bb77e11e246a0655bec8553a979896e35963959a64b32a67",
+    "bytes": 623313,
+    "location": "User-delivered local JSON; no raw text or PDF."
+  },
+  "source_replay": "EXACT",
+  "structure_target": "NOT_MET_ON_REAL_PILOT",
+  "diagnosis": "All 11 occurrences select only one side under strict Pareto dominance. Ten occurrences of first vector bar have competing denominator base/script segments; second bar has competing numerator segments. Exact-membership dedup and unique script expansion insufficient; need composite same-side layout grouping with evidence, not forced score selection. Counts repeat across candidate regions; preferred sides not validated correct.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "full_corpus_fixed_triage_replay": "NOT_EVALUATED",
+  "raw_pdf_export": false,
+  "external_acquisition": false,
+  "default_changed": false
+}
