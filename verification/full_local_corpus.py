@@ -18,7 +18,7 @@ from verification.doclaynet_bands.runner import new_candidates,evaluate
 from verification.doclaynet_integrated.runner import combine,area_summary
 from verification.doclaynet_fresh.runner import PLAN as FRESH_PLAN
 
-PLAN=Path(__file__).resolve().parents[1]/"rev04e05z_r1d22_full/full_corpus_plan.json"
+PLAN=Path(__file__).resolve().parent/"rev04e05z_r1d22_full/full_corpus_plan.json"
 
 
 def eligible_papers(plan):
@@ -35,7 +35,7 @@ def eligible_papers(plan):
 
 
 def references(plan):
-    base=PLAN.parents[1]
+    base=PLAN.parent.parent
     old,old_pages=inputs()
     d1=json.loads((base/"rev04e05z_d1/manifest.json").read_text())
     dp=json.loads((base/"rev04e05z_d1/reference_draft.json").read_text())["pages"]
