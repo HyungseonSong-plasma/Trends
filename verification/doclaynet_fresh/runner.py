@@ -131,7 +131,7 @@ def scan(plan):
             "selected_document_groups":len({r["document_key"] for r in roster}),
             "selection_complete":all(counts[r]==policy["target_each"] for r in ("positive","negative")),
             "roster":roster,"full_inventory_sha256":digest(canonical(records))}
-    return report,specs
+    return report,specs,records
 
 
 def source_regions(row,record):
@@ -229,7 +229,10 @@ def run(prior_archive,source_archive,root,out):
     require(len(prior_digests)==60,"Prior PDF roster drift")
     root.mkdir(parents=True,exist_ok=False)
     out.mkdir(parents=True,exist_ok=False)
-    inv,specs=scan(plan)
+    inv,specs,records=scan(plan)
+    (out/"training-metadata-inventory.json").write_bytes(canonical(records))
+    require(digest((out/"training-metadata-inventory.json").read_bytes())==inv["full_inventory_sha256"],"Inventory persistence mismatch")
+    del records
     roster_digest=digest(canonical(inv["roster"]))
     (out/"inventory-and-frozen-roster.json").write_text(json.dumps({**inv,"roster_sha256":roster_digest},sort_keys=True,allow_nan=False)+"\n")
     print(json.dumps({"metadata_rows":inv["metadata_rows"],"scientific_eligible_rows":inv["scientific_eligible_rows"],
