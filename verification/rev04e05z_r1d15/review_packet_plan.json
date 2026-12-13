@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04E-05Z-R1D15",
+  "baseline": "be8a2a013b200ed107c7f0aff69aeaaa5a1599ff",
+  "dependency_status": "R1D14 candidate generation in progress at plan freeze; this source-only review preparation does not depend on or approve its output.",
+  "reference_artifact": {
+    "run_id": 49087284770,
+    "artifact_id": 16664638407,
+    "sha256": "65aee1b146ee56cbd5ce7f1ae6623117135c1a62de4f2da7116270ef2dbd3620",
+    "manifest_sha256": "864824ef90b0bbf7f29c14042a1c3d1631c9a0c154376375df04804ec5dec4b5"
+  },
+  "scope": "60 scientific development pages, 84 source formula regions, 30 positive and 30 negative; preserve exact roster and 39 quarantined rows. No detector outputs in review packet. No scoring, tuning, independent-review claim or adoption.",
+  "protocol": {
+    "source": "Verify manifest ZIP and canonical digest, exact pinned training shard hashes, row/page/PDF identity, original annotations and valid source bounds. Require single-page PDF, zero rotation/crop origin, and PDF dimensions consistent with source metadata. No corrections or substitutions.",
+    "review_packet": "Each page carries source locator, PDF SHA256, visible frame and COCO canvas dimensions, original formula-region XYWH and deterministic top-left 0..1000 XYXY coordinates. Include negative pages, blank review template bound to original manifest, and full-page missing/spurious-region review instructions. No candidate geometry, algorithm metrics, raw PDF or source text.",
+    "local_visualization": "Optional reviewer-local rendering of supplied matching PDF, plain view plus source-annotation overlay. Require explicit local rights acknowledgement; verify PDF SHA and frame, never upload generated images. Reviewers inspect original before overlay. No rendered source images in CI artifacts.",
+    "gate": "All review decisions stay NOT_EVALUATED; rights and independent review pending. Geometry and semantic reference BLOCKED."
+  }
+}
