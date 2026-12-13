@@ -1,0 +1,6 @@
+{
+  "baseline": "e15400aa900cb74c600f74b06f39f5910315bba9",
+  "pin": "4e3cadce5247cdc4aa5106c922889f3db3e1a50945729466da069735b7b2991c",
+  "implementation": "b2027943c6cc308f7fd9ff419067d85f4bba340f",
+  "protocol": "Execute the pre-pinned FIX18 route without changes after FIX17 audit. Only previously verified reciprocal cross-line baseline edge whose sole veto is native successor, with complete native suffix accounted for by agreed script paths rooted at the tail; no ambiguity, cap or previously admitted alternative. Preserve explicit abstention. All 51 nonroot anchors and 43 existing right-prefix tails; no product/default/holdout changes."
+}
