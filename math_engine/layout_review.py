@@ -46,6 +46,7 @@ def validate_comparison(blind_manifest,blind,manifest,response):
     require(rows.keys()==roster(blind_manifest).keys(),"Comparison case roster drift")
     for k,a in answers.items():
         c=rows[k]
+        require(c["blind_case_sha256"]==digest(roster(blind_manifest)[k]),"Blind case binding drift")
         require(set(a["checks"])==set(CHECKS),"Incomplete dimensional review")
         for name,check in a["checks"].items():
             require(check["status"] in STATUS,"Invalid check status")
@@ -55,7 +56,7 @@ def validate_comparison(blind_manifest,blind,manifest,response):
                 require(bool(check["evidence_ids"]) and bool(check["notes"].strip()),"Assessment requires evidence and rationale")
         require(a["decision"] in ("PREFER_HYPOTHESIS","REJECT_ALL","UNKNOWN","NOT_EVALUATED"),"Invalid decision")
         if a["decision"]=="PREFER_HYPOTHESIS":
-            require(a["hypothesis_id"] in c["hypothesis_ids"] and a["checks"]["attachment"]["status"]=="PASS" and a["checks"]["scope"]["status"]=="PASS" and a["checks"]["ambiguity"]["status"]=="PASS","Preference without required review")
+            require(a["hypothesis_id"] in c["hypothesis_ids"] and a["checks"]["extraction"]["status"]=="PASS" and a["checks"]["attachment"]["status"]=="PASS" and a["checks"]["overlay_role"]["status"] in ("PASS","NOT_APPLICABLE") and a["checks"]["scope"]["status"]=="PASS" and a["checks"]["ambiguity"]["status"]=="PASS","Preference without required review")
         else:
             require(a["hypothesis_id"] is None,"Unselected decision has hypothesis")
         require(isinstance(a["notes"],str) and (a["decision"] in ("UNKNOWN","NOT_EVALUATED") or bool(a["notes"].strip())),"Missing decision rationale")
