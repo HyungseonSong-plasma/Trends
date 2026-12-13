@@ -1,0 +1,37 @@
+{
+  "plan": "512e5e4868e5919b9ec11ad7c00d627f0087bd79",
+  "implementation": "024ad6525b1be08d9c301b7fe3f4ac68fb42a58d",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX29",
+  "baseline": "bec27adb318151026b3eac7e62e53ac69af3d44b",
+  "totals": {
+    "pdfs": 13,
+    "root_pages": 17,
+    "roots": 36,
+    "joined_bars": 34,
+    "run_status": {
+      "BLOCKED_TOKEN": 11,
+      "INSUFFICIENT_COVERAGE": 1,
+      "PARTIAL_TOKEN": 3,
+      "REVIEW_FRAGMENT": 25
+    }
+  },
+  "verification": "Exact FIX07 source/vector hashes, FIX08 old root replay, FIX28 reference roster and FIX26 missing roster",
+  "archive": {
+    "sha256": "4df887c3e56a16d93c2af3c6967a3b885da13f76c4b094b7ef3f2486323a9708",
+    "matrix_sha256": "1c7a87db7156065211d3252992d3707784a492924ad390455c854e6d4c3035fc",
+    "bytes": 29700,
+    "library_file_id": "file_0000000074148209942a112a3c1faa12",
+    "roundtrip": "PENDING_VISIBILITY",
+    "archive": "trends_r1d46_fix29_evidence.zip",
+    "upload": "PASS"
+  },
+  "limitations": "Root pages only freshly extracted; all 316 identities checked. No reference labels."
+}
