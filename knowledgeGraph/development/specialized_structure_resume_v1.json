@@ -1,0 +1,28 @@
+{
+  "revision": "REV-04H-01",
+  "baseline": "98d000a517dfd36979fa7904604d1ca8d0886e8b",
+  "prior_experiment": "faa7d5c43fd45831c41479dc7ea58348a2d4ebfa",
+  "reused_blobs": {
+    "verification/native_primitives/spatial_graph.py": "ca9717fe5d0c05a8313ad2b15991c36da49d490b",
+    "verification/native_primitives/structure_hypotheses.py": "f927da9f281e2c0d4f99b2995f852867aa310b4a",
+    "verification/native_primitives/equation_labels.py": "04e03ce23197bae65610da25e0755fbf09d77e2d",
+    "verification/native_primitives/test_spatial_graph.py": "da2dcfcc1d7fe3fb52adecb37ba97796592ae82a",
+    "verification/native_primitives/test_structure_hypotheses.py": "863dac2f82d1b7fbe07ec1c0745ee979109eeb2d",
+    "verification/native_primitives/test_equation_labels.py": "4c358fa69770f05b20deada76b5e93b42b219fdb"
+  },
+  "decision": "Resume specialized processing after scoped general processing closure. Reuse existing R1C-01/02/03 without tuning, no duplicate detector algorithm.",
+  "scope": "Exposed G1 diagnostic only: full-page primitive-to-relation-to-composite/label hypotheses; evaluate against 172 existing draft equation boxes after inference. Six prior generation misses must be reported individually, 208 usable glyph records preserved. No new corpus, no holdout, no semantic or detector acceptance.",
+  "inputs": [
+    "Exact pinned PDFs and PyMuPDF 1.26.7",
+    "reference_draft.json SHA256 6b08337b7b602c626d1a9b3019ad74c0d545a6f7c7fe1d242f4be1eb4d15ceb0",
+    "R1B source inventory and prior failure audit"
+  ],
+  "checks": [
+    "Exact source and page inventory; replay graph, structure and label generation from independently opened pages.",
+    "Report per-reference glyph coverage by run node, internally contained versus boundary-crossing relation/hypothesis counts, label lexical matches where draft label available, and six prior misses. Full-page inference has no reference input.",
+    "All source references resolve, no silent drops of primitive support, 69 pages/172 draft boxes/6 historical misses, 208 historical usable glyphs.",
+    "Resource/time and counts reported; retain unsupported items and absence of hypotheses. No PASS from merely overlapping a box; no final equation region recall, precision or AST correctness claim."
+  ],
+  "limits": "Draft boxes are approximate and not independently adjudicated. Geometry relations and lexical labels are hypotheses, not semantic truth. No production change, Main merge, new extraction engine or model training.",
+  "next": "Use diagnostics to choose a bounded structure/region ownership problem, then define independent semantic oracle before AST integration."
+}
