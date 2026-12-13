@@ -1,0 +1,14 @@
+{
+  "plan": "a0bcb7e4121ec7beaa05f605ae144a560f531e52",
+  "files": {
+    "verification/ink_axis_layout.py": "ba3ac2760636dcf831f26506e6ef1c1fce108ea2a6b70074da69c3fc2a54575d",
+    "verification/ink_axis_matrix.py": "c115c2f980563b01254d429a09c0d319d4a4f72744b274033b5256b4dad60e46",
+    "verification/test_ink_axis_layout.py": "ecc146f15ec574b743afa1a14a4da151270501330d730bc30d38ca42af4b9db4"
+  },
+  "targeted_tests": {
+    "passed": 11,
+    "total": 11
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Upright unit CTM Type1 only, unhinted outline bbox, no verified painted/clipped ink. Existing successful proposals preserved including incomplete ones. Exploratory source geometry used before pin."
+}
