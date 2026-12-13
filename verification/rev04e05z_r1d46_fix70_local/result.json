@@ -1,0 +1,89 @@
+{
+  "plan_pin": "8735db82dfd7398ca691678e9b2e23a0b073d20e",
+  "archive": {
+    "name": "trends_r1d46_fix68_70_evidence.zip",
+    "sha256": "8b73f016b5720ce1a05c9a4a7af5af831483eeb61bce19bed43609bb978a784e",
+    "bytes": 70007,
+    "file_id": "file_0000000080488209ae373bcc5a1e9b8b",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "main_changed": false,
+  "default_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "revision": "FIX70",
+  "baseline": "ad54487c2d8119f156b3a2ec1ad67310b600811a",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "exact": 24,
+      "negative": 8,
+      "negative_fp": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "exact": 64,
+      "negative": 40,
+      "negative_fp": 0
+    },
+    "tex": {
+      "positive": 36,
+      "negative": 12,
+      "anchor_detected": 36,
+      "proposal_anchors": 28,
+      "operand_topology": 28,
+      "any_full_tree": 28,
+      "unique_full_tree": 26,
+      "exact_options": 28,
+      "options": 30,
+      "negative_fp": 0,
+      "root_exact": 12,
+      "sum_any_exact": 4,
+      "sum_unique_exact": 2,
+      "integral_exact": 12
+    },
+    "evaluated_slots": 184,
+    "prior_nonempty_anchors_preserved": 110,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205,
+    "prior_real_evidence": 76,
+    "prior_real_provisional": 78,
+    "prior_real_anchors": 87
+  },
+  "verification": {
+    "tests_passed": 698,
+    "tests_total": 698,
+    "new_tests": 14,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      164
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_files_byte_identical": 981,
+    "prior_archived_python_byte_identical": 99,
+    "repeat": "BYTE_IDENTICAL",
+    "metric_gate": "PASS",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "metric_sha256": "9d614864fc5e7ce5897c994c3f3bdce6c325e4beaceecad34e6200a1b94ac42a",
+  "integrity_sha256": "b03bb7b1968f2f89899fc9145dfac74773b79079555291bad47775dd18f2df08",
+  "score_sha256": {
+    "original": "89d0720752e32c830a59fb7e740827cabcfffe5e5c8e577a7ae98dd88fde29eb",
+    "expanded": "6867ea16fe86f69f7aa0ef55404839eaed019a00dd817698efe17b171a1773ef",
+    "tex": "8d6830329e899c533081aaac8bdb5eef961c9be5412285ec4ea39a24a8c2724a"
+  },
+  "limitations": "Joint three-stage runner and one shared archive. Any-alternative metric distinct from unique result; no automatic semantic selection. 4 tight integral and 4 sum cases still lack complete structure. Sum fallback based on proxy scale rejected altered corridor membership; no new split-token route. Metric guard validates selected case metrics and aggregates, not ground truth. Prior source inspected before design. No real-paper rerun, independent reference, holdout, new CI or code coverage; main/default unchanged. GitHub results/pins and executable source in Library archive.",
+  "next": "FIX71-73: investigate merged differential tokens with independent source paint/font/lexical provenance; retain abstention if no explicit boundary; analyze side/display limit placements and complete membership without modifying corridor by proxy; independently prefreeze more realistic TeX styles and decoys, compare unique vs any-alternative and validate metrics, no real holdout/default promotion."
+}
