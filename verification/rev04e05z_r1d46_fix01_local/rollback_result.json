@@ -1,0 +1,84 @@
+{
+  "revision": "R1D46-FIX01-ROLLBACK",
+  "status": "COMPLETE_TARGETED_REPLAY",
+  "execution_commit": "fe510905c93f0ee29d0f259e9e0c4daa63ea7f0a",
+  "plan_commit": "c0f05522e3fa6943d706abc94b3dc64254f63e0a",
+  "plan_sha256": "9faf9d90dfa97d2a36913ba6643a930199585abbb94826db62f67b890aa15526",
+  "ci": {
+    "run": 49146743546,
+    "status": "PASS",
+    "tests": 374
+  },
+  "source_archive": {
+    "id": 16689788506,
+    "sha256": "031308e309ddc22bf3f6880174b8c8a52960a0fdc20b2228552f506f998813fb"
+  },
+  "context": "fd4ed678c36ea388123982ffc9721c408b1a35a66bf50c6e952912215c16ec95",
+  "totals": {
+    "pages_replayed": 9,
+    "other_pages_pinned": 307,
+    "candidates_replayed": 4797,
+    "rollbacks": 371,
+    "ATTEMPT_RETAINED": 358,
+    "NO_DISTINCT_STRUCTURED_ATTEMPT": 13,
+    "new_alternatives": 358,
+    "distinct_new_alternative_topologies": 181,
+    "source_leaves": 39119,
+    "prior_nodes": 2635,
+    "attempt_nodes": 1829,
+    "prior_structured_leaves": 6008,
+    "attempt_structured_leaves": 4447,
+    "lost_ABSENT": 1105,
+    "lost_SCRIPT_LAYOUT": 1105,
+    "distinct_changed_node_pairs": 58,
+    "added_relations": 1416,
+    "attempt_diag_COMPETING_ATTACHMENT": 964,
+    "attempt_diag_UNORDERED_SCRIPT_SEEDS": 1242,
+    "attempt_diag_UNRESOLVED_FRACTION_SIDE": 870,
+    "equal_membership_topology_changes": 0
+  },
+  "root_cause": {
+    "method": "Posthoc comparison of old and augmented diagnostics and added relation endpoints on every lost node",
+    "lost_with_same_base_new_unordered_slot_and_added_relation": 1105,
+    "lost_with_prior_unordered_diagnostic": 0,
+    "distinct_page_anchors": 58,
+    "lost_by_paper": {
+      "P001": 24,
+      "P011": 30,
+      "P015": 1051
+    },
+    "new_diagnostics": {
+      "UNORDERED_SCRIPT_SEEDS": 1105,
+      "COMPETING_ATTACHMENT": 30
+    },
+    "attempt_structured_leaf_comparison": {
+      "greater": 68,
+      "less": 253,
+      "equal": 50
+    },
+    "interpretation": "New seed at the same base/slot triggers chain rejection of the slot. No membership expansion, contraction or overlap change among lost nodes. This is a structural parser evidence-management defect, not a PDF extraction defect. The new variant retains attempts without replacing original, not a fix to ordering inference."
+  },
+  "evidence": {
+    "summary_sha256": "bd0745020092c79039beee0d602a64d5ac679eda89ed029ef4740d4edd2d0330",
+    "summary_bytes": 5849,
+    "root_cause_sha256": "e6d87ffb5f203c02561c17ac3c14416ea432cf8530d7f71c77a3f2b791d9a94e",
+    "archive_sha256": "1339aa7436913100ce2566dfb3a97434e1568bc0d0823d8232bcc55df3194d9a",
+    "archive_bytes": 3136287,
+    "members": 11,
+    "zip_integrity": "PASS",
+    "local_only": true
+  },
+  "prior_replay": "EXACT_4797_CANDIDATES",
+  "source_partition": "EXACT_PER_ALTERNATIVE",
+  "baseline_alternatives": "UNCHANGED",
+  "selection": "NONE",
+  "limitations": "All 371 rollback occurrences and 4797 candidates on nine pages reproduced; other 307 pages pinned not rerun. Original alternatives preserved, alternative graph contains original and added relations. 358 additional partial alternatives, 181 distinct page-local root-topology combinations, not validated equations. 13 no distinct structured attempt. The attempted parse loses 1105 nodes and typically decreases coverage (253/371); retaining it does not resolve the unordered slot or establish mathematical correctness. The root-cause cross-tab is a posthoc local diagnostic, not independent adjudication. No original matrix changes, no all-corpus packed integration, no real AST, no independent review or holdout.",
+  "next": "R1D46-FIX02: local slot-level competing seed model with ordered subgroup alternatives, preserve original and avoid all-or-nothing chain rejection. Verify against all 58 distinct affected source anchors, all 371 replayed candidate occurrences, and unchanged candidate cohort controls. Then perform full corpus scope and packed forest integration.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "independent_review": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "default_changed": false
+}
