@@ -1,0 +1,10 @@
+{
+  "plan": "abb11395928d7b3625ae85faa6e6b77472807e83",
+  "files": {
+    "verification/outline_topology_review.py": "38eecc077fc259526a4218058b2a2c06191fbee9f8391f3ae9b50b441849b0c0",
+    "verification/outline_topology_matrix.py": "53b1ea0e103eac806e5183b9c739e7a89b5f2dad765258dd03332eba966d7044",
+    "verification/test_outline_topology_review.py": "7fc417d71e1c8bd75730273ea1f644f7aeb3de20556b52630ccfb2a06626a0a3"
+  },
+  "tests": 11,
+  "disclosure": "Exploratory inspection of all seven target source records and three root contours before implementation pin. No blind validation; final joint matrix not yet run. Cmap match for simple symbolic TrueType is corroboration only, not explicit PDF mapping proof."
+}
