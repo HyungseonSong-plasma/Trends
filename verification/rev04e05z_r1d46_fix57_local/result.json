@@ -1,0 +1,40 @@
+{
+  "plan": "96012e2af181d51a4607b516cda9e9efaf185c2a",
+  "benchmark_pin": "6622f96a74754f21ec39dcb972a3e2d5889aeb87",
+  "implementation": "551b957250d77d6d495997963749afe416fef59d",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX57",
+  "baseline": "4b48fd3b7009db9f8f45806d5457f85aba2b09d5",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "baseline_exact": 20,
+      "grouped_only_exact": 24
+    },
+    "expanded": {
+      "positive": 64,
+      "baseline_exact": 56,
+      "grouped_only_exact": 40,
+      "baseline_integral_exact": 16,
+      "grouped_integral_exact": 0,
+      "integral_total": 24
+    }
+  },
+  "prediction_sha256": {
+    "original": "a5897d1e58b7105884245c83d476ab213215ac8ea55faeeacca33631fc67ab05",
+    "expanded": "fac56be3707028c96d17063067a664f889dc54ad7ce08cbd17c170de70a80c17"
+  },
+  "targeted_tests": 12,
+  "archive": {
+    "sha256": "7b0a48c9c911b54bf24825584c0b199dee787e058e0e103a0519623a033f2ba5",
+    "bytes": 30740,
+    "library_file_id": "file_00000000fd6c8209bccca968f5d12bdf",
+    "archive": "trends_r1d46_fix57_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Grouped-only policy incorrectly abstains on split d/t tokens; all expanded positive integrals split. No changes after inference. First score invocation omitted predictions argument (IndexError), corrected invocation only. No source/threshold/truth modification."
+}
