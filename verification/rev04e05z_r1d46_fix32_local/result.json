@@ -1,0 +1,34 @@
+{
+  "plan": "e2ec8449ef775f240d9fdc2625fea0f5494a1b1b",
+  "implementation": "7cca02bb7020287ec66b010cdffea97b38accfbd",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint pinned runner; FIX32 and FIX33 matrices are derived stage views of same replay, not separate full corpus runs.",
+  "revision": "FIX32",
+  "baseline": "56d20334c6448dca86d10383f810fb9c77c10ae7",
+  "totals": {
+    "pdfs": 13,
+    "root_pages": 17,
+    "roots": 36,
+    "missing": 11,
+    "MACRON_BLOCKER": 8,
+    "NO_JOINED_BAR": 2,
+    "INSUFFICIENT_COVERAGE": 1,
+    "packed_fraction_enclosures": 0
+  },
+  "archive": {
+    "sha256": "e2e85977fca8d0222843a4750450f4b7949de0f74a30982415ed0cee3e779f57",
+    "matrix_sha256": "dcf4d9389a669b97dd4be8d32876b63af670b195f360aa9e7a11f77920b47ab1",
+    "bytes": 32462,
+    "library_file_id": "file_0000000087548209b48f72593ca94515",
+    "archive": "trends_r1d46_fix32_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Exploratory blocker inspection before new route design on exposed development corpus. No reference labels. Fraction audit uses representative FIX27 stored packed records only."
+}
