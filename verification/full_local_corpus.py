@@ -106,8 +106,21 @@ def source_document(path,opaque_id,count):
 
 
 def proposals(page,controls):
-    qs=candidates(page,controls["D4"])
-    fs,_=replay_features(page,qs,controls["D4"])
+    # Generate once. Pool keys already carry sorted, unique native glyph references.
+    from verification.recall_screening.screen import generate,passes
+    from verification.reference_review import normalize
+    pool,keys,fs=generate(page)
+    require(len(keys)==len(fs),"Candidate feature count mismatch")
+    qs=[]
+    for i,(key,f) in enumerate(zip(keys,fs,strict=True)):
+        refs,box=key
+        line_refs=[page.lines[j].ref for j in pool.items[key]["lines"]]
+        normal=normalize(box,page.width,page.height)
+        kept=all(passes(f,k,v) for k,v in controls["D4"].items() if k!="id")
+        qs.append({"candidate_id":digest(canonical([page.paper,i,normal,line_refs])),
+                   "bbox_1000":normal,"line_refs":line_refs,"glyph_refs":list(refs),
+                   "stages":["D3","D4"] if kept else ["D3"]})
+    require(len({q["candidate_id"] for q in qs})==len(qs),"Duplicate candidate ID")
     existing={canonical([q["bbox_1000"],sorted(q["glyph_refs"])]) for q in qs}
     bands=new_candidates(page,controls["band"],existing)
     fused=combine(qs,fs,controls["D4"],controls["additive"],bands)
