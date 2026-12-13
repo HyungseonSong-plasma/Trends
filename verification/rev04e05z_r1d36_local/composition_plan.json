@@ -1,0 +1,13 @@
+{
+  "revision": "R1D36-COMPOSITION",
+  "baseline": "5b87164cb640e9bf2ef460a849bdb1f77e305b0f",
+  "inputs": {
+    "structure": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+    "grouping": "1821f51397c4556c34c5396fe37d600f3eb1b657f06b746545c954b4c10d421b",
+    "scope": "39a65cd30cb702d3176ac2ec718ef725c0a7695432fc196b49ce896f7fc7d7d5",
+    "components": "a3f1c604372c86bf1e0121c8bc91d5ffb4bccf37c7ab632313b65ff0afa59764"
+  },
+  "scope": "756 retained candidate graphs and 87 operator source windows, separate cohorts, no cross-window merging. Input reports exact hash pinning and identity linkage; no PDF acquisition or holdout. Composition tests operate on immutable prior evidence, not fresh PDF extraction.",
+  "contract": "Normalize unique script hypotheses, unverified delimiter pairs, composite fractions, previous explicit operator layouts, and partial differential/operand evidence to typed regions. Only unique source-owned layout hypotheses eligible for composition; delimiter pairs and incomplete operand/differential fragments retained as evidence only. Regions have exact glyph membership and explicit disjoint slots. Parent-child nesting allowed only for strict subset contained entirely in one declared slot; equal membership competing interpretations, partial overlap or subset spanning multiple slots are conflicts. Mark all conflicting participants unresolved; never force an interpretation. Re-evaluate containment after conflict removal. Each source glyph appears exactly once as leaf in composed forest or residual; no glyph creation, no semantic AST. Composition is layout-only and not structure accuracy. Stable IDs and full provenance.",
+  "validation": "Synthetic nested script in fraction, crossing slot, equal regions, partial overlap, conflict abstention, residual conservation, evidence-only isolation, input mutation and exact deterministic replay. Report candidate/window counts, relations, conflicts, nested edges and fully accounted glyph occurrences. No independent gold, no product changes. Full corpus fixed triage still pending."
+}
