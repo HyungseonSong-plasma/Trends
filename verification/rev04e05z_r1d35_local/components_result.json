@@ -1,0 +1,78 @@
+{
+  "revision": "R1D35-OPERATOR-COMPONENTS",
+  "execution_commit": "d8e9441b733552cc1bb072e94a485be3c9467189",
+  "plan_sha256": "9e6b9498ec87d222a702a67861890ff1f07fa95d9fc2d3cf9d5a5ce119b64cdc",
+  "ci": {
+    "run": 49103309801,
+    "status": "PASS",
+    "tests": 273
+  },
+  "source_archive": {
+    "id": 16671358101,
+    "sha256": "caa30ae683cbf6644b46eb0a463342eb49430f64a9bf56a1006aa373affb1d02"
+  },
+  "scope": "SOURCE_ONLY_COMPONENT_EVIDENCE",
+  "source_replay": "EXACT",
+  "inventory_pages_replayed": 316,
+  "operator_pages": 30,
+  "totals": {
+    "anchors": 87,
+    "glyph_occurrences": 2662,
+    "BOUNDED_FRAGMENT_ONLY": 34,
+    "DIFFERENTIAL_EVIDENCE_ONLY": 6,
+    "PRIOR_SCOPE_RETAINED": 2,
+    "ROOT_UNRESOLVED": 34,
+    "UNRESOLVED": 11,
+    "nonempty_fragments": 34,
+    "omitted_native_edges": 0,
+    "root_overlap_PARTIAL_OVERLAP": 8,
+    "stop_EXPLICIT_SEPARATOR": 3,
+    "stop_NATIVE_LINE_END": 21,
+    "stop_NEXT_LARGE_OPERATOR": 8,
+    "stop_WINDOW_OMISSION": 9,
+    "verified_prefix_components": 14
+  },
+  "by_family": {
+    "INTEGRAL": {
+      "anchors": 16,
+      "BOUNDED_FRAGMENT_ONLY": 8,
+      "DIFFERENTIAL_EVIDENCE_ONLY": 6,
+      "UNRESOLVED": 2,
+      "verified_prefix_components": 14,
+      "nonempty_fragments": 8,
+      "stop_NATIVE_LINE_END": 2,
+      "stop_NEXT_LARGE_OPERATOR": 6,
+      "stop_WINDOW_OMISSION": 6
+    },
+    "SUM": {
+      "anchors": 35,
+      "BOUNDED_FRAGMENT_ONLY": 26,
+      "UNRESOLVED": 9,
+      "nonempty_fragments": 26,
+      "stop_EXPLICIT_SEPARATOR": 3,
+      "stop_NATIVE_LINE_END": 19,
+      "stop_NEXT_LARGE_OPERATOR": 2,
+      "stop_WINDOW_OMISSION": 3
+    },
+    "ROOT": {
+      "anchors": 36,
+      "PRIOR_SCOPE_RETAINED": 2,
+      "ROOT_UNRESOLVED": 34
+    }
+  },
+  "evidence": {
+    "report_sha256": "a3f1c604372c86bf1e0121c8bc91d5ffb4bccf37c7ab632313b65ff0afa59764",
+    "bytes": 120222,
+    "location": "User-delivered local JSON; no raw source text or PDF."
+  },
+  "limitations": "Full-page native adjacency means accepted _lines glyph roster, not semantic order or proof of extraction completeness. No observed skipped native edge in this pilot. No new full operand scopes: fragments can be truncated at window, line, or nested operator boundary. Eight root partial-overlap occurrences are repeated diagnostics, not eight distinct operators. Root vector extraction unchanged; no nested AST, independent structure gold, or full fixed triage matrix replay. Existing two root hypotheses retained. No product change.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
