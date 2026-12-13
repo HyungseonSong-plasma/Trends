@@ -1,0 +1,8 @@
+{
+  "revision": "R1D37-SCRIPT-COMPOSITION",
+  "baseline": "6273238dfc6854f5e81219a97af5079578de4c5c",
+  "prior_sha256": "823673e8dbc30ab9235d9bb3a8727ffcbba90350c44e1210191571165a37d83b",
+  "scope": "All 843 immutable R1D36 layout records; separate retained candidate and operator window cohorts. Replay original composition exactly, no PDF reextraction.",
+  "rules": "For each singleton base, merge exactly one SUPERSCRIPT and exactly one SUBSCRIPT with disjoint nonempty script memberships into a single SCRIPT_LAYOUT region with base, upper and lower slots. Retain both original region IDs and provenance. Multiple competing upper/lower regions or shared script glyphs: abstain. Never merge different bases or infer absent scripts. Apply original strict slot-containment and conflict rules unchanged to normalized regions. Preserve all source glyphs once, evidence-only records, original unresolved evidence and original region inventory. Report normalized counts and original-region representation separately, recoveries/losses by original ID, nested edges, fraction/root preservation, conflicts. No semantic AST or correctness claim.",
+  "validation": "Synthetic shared-base pair, competing scripts, overlapping scripts, different bases, nested merged script in fraction, exact replay and source conservation on all 843 records. No new PDFs, no holdout, no product changes."
+}
