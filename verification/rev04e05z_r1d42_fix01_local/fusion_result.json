@@ -1,0 +1,92 @@
+{
+  "revision": "R1D42-FIX01-EVIDENCE-FUSION",
+  "execution_commit": "cea8745cbe5f62ee03e2834a411906e48318283b",
+  "plan_commit": "ec5280a0b1d8d6f5eeed9a4b564fc9b65c5aa69c",
+  "plan_sha256": "9c46837e69d001fd498b207cbb0c84a9e14f72c147a09c256817edf40c379366",
+  "ci": {
+    "run": 49108886134,
+    "status": "PASS",
+    "tests": 316
+  },
+  "source_archive": {
+    "id": 16673114570,
+    "sha256": "43a0ab52767d22c70039266413af2852c3436276bf056cba7f779a83f09be5a4"
+  },
+  "pilot": {
+    "pages": [
+      [
+        "P013",
+        9
+      ],
+      [
+        "P014",
+        13
+      ],
+      [
+        "P015",
+        4
+      ]
+    ],
+    "legacy_candidates": 756,
+    "exact_candidate_roster": 756,
+    "legacy_raw_occurrences": 34528,
+    "exact_graph_replay": 3,
+    "draft_references": 22,
+    "graph_only_matched": 0,
+    "legacy_matched": 22,
+    "fusion_matched": 22,
+    "lost": 0
+  },
+  "totals": {
+    "boundary_edges": 1733,
+    "candidates": 756,
+    "components": 3752,
+    "connected_leaves": 26645,
+    "edge_ABOVE_RULE": 56,
+    "edge_BELOW_RULE": 26,
+    "edge_HORIZONTAL": 22166,
+    "edge_LOWER": 244,
+    "edge_UPPER": 581,
+    "excluded_paths": 115,
+    "incident_paths": 126,
+    "isolated_leaves": 7894,
+    "mapping_ACTIVE_MUTUAL": 30676,
+    "mapping_UNMATCHED": 3852,
+    "path_leaves": 11,
+    "projected_edges": 23073,
+    "raw_leaves": 34528,
+    "unicode_AGREE": 29770,
+    "unicode_DISAGREE": 906,
+    "with_edges": 742,
+    "with_rule_evidence": 11,
+    "with_script_edges": 309
+  },
+  "distinct_included_paths": 2,
+  "posthoc_matched_candidate_diagnostic": {
+    "scope": "22 matched legacy candidates, selected by same deterministic draft matching after fusion; not training or algorithm change",
+    "raw_leaves": 698,
+    "active_mutual": 609,
+    "unmatched": 89,
+    "projected_edges": 416,
+    "with_edges": 22,
+    "with_script": 12,
+    "with_rule": 1,
+    "unicode_disagree": 5
+  },
+  "evidence": {
+    "report_sha256": "6d3add49a903f5740ee255723968e8a06ff0bb62c13af826f4e14ab11b66a0b9",
+    "bytes": 7234330,
+    "location": "Local per-candidate raw reference IDs and graph edges, no raw PDF/text."
+  },
+  "limitations": "Localization preservation is by design on frozen roster, not new candidate detector performance. Only three pages verified; legacy candidate generation not rerun, stored R1D28 exact prior graph memberships and raw source refs checked. 742 candidates contain graph edges, not validated equations. 906 Unicode disagreements and 3852 unmatched raw occurrences (including spaces) remain; repeated candidate memberships inflate counts. Two physical paths generate 11 path occurrences. Boundary edges retained as evidence, not expanded. No recursive parser, independent structure gold, full fixed triage/fusion matrix or AST. Product unchanged.",
+  "next": "R1D43: recursive layout parser with fused raw-owned leaves and explicit unresolved evidence, begin on same frozen pilot; full 316-page fixed-profile matrix before adoption.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
