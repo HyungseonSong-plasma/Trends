@@ -1,0 +1,15 @@
+{
+  "plan": "ed097cace3d02d37b0de4956cc88eaa26f08e474",
+  "files": {
+    "quality_ibr_fix80_82/generate.py": "a6a051f13bb1d4bbb78b36ca5952db7a8b2b9908da4dfecf1c670d681863a7f1",
+    "quality_ibr_fix80_82/score.py": "e1ff263d9bea1129e5284ac6c64a7de6a1b41278b62cb4667acf096020bb1c02",
+    "source/verification/pdf_graph_pilot.py": "7dac64b69a59e767524dc87e18dfc16c00f76d7bd40efb83c737438ca308d4ef",
+    "source/verification/display_ink_height.py": "c63c236518674e6458f57609d5d1ce0af58028e143b907138a2bce5179324114",
+    "source/verification/display_ink_height_matrix.py": "6755b54dc4df842785fb8433dee3ddaecb813da6184958a30f7869b02114b7fe"
+  },
+  "pdf": "65c29022e656a4bfdc4392ef856069e71752ffbc6d455fb18f224695c36c3155",
+  "truth": "784532e76fce4264b51607940424713f928756760c8faab90c83fcae113d1dd1",
+  "pages": 12,
+  "inference": "NOT_RUN",
+  "limitations": "One primitive expression per page, two co-varying font/size/translation variants; source authored before inference. Reuses existing geometry, not product graph accuracy. Prior TeX failure already exposed; ink-height proxy and token corridor guard."
+}
