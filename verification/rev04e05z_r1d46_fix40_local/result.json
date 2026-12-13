@@ -1,0 +1,123 @@
+{
+  "plan": "90b823f83d199bc6f1e23b98ee82aa3d724e13de",
+  "implementation": "9c24d2043408fb1034092d70949b3eb06e636fed",
+  "pages_checked": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner; three derived stage views; 30 operator pages freshly extracted with prior source and vector pins.",
+  "revision": "FIX40",
+  "baseline": "9321664ee85f6beec07cfe4242f706d8e9710a01",
+  "totals": {
+    "anchors": 87,
+    "potential_roles": 205,
+    "source_pages": 30,
+    "glyph_observations": 78549,
+    "known_reference_roles": 0,
+    "accepted_artifacts": 0,
+    "operand_evidence": 76,
+    "missing": 11,
+    "root_evidence": 33,
+    "sum_evidence": 27,
+    "integral_evidence": 16
+  },
+  "roster_sha256": "9fd03f11864eab5e101e98d404447985a06ef898b6653690067da418869165b2",
+  "source_inventory_sha256": "18c1d883f6d6ca862dbba1f3fd52e0dd09e9d1c498dd84d223ca34ca7b265b39",
+  "handoff_sha256": "644f0b0e1fcc62a0b555ed0b4372374d1453ff8bea6329bac9560ac9851357ab",
+  "template_sha256": "bd588ae92a4192236c0e444679f33037e9950e4e5b75f502293eab0d727bd704",
+  "verification": {
+    "local_tests": 586,
+    "passed": 586,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      52
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_tests": 5,
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 64,
+    "roundtrips": 4,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "residual_audit": {
+      "done": 11,
+      "total": 11
+    },
+    "root_outline_extraction": {
+      "done": 3,
+      "total": 3
+    },
+    "verified_page_transforms": {
+      "done": 0,
+      "total": 3
+    },
+    "reference_template_roster": {
+      "done": 87,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "38": {
+      "sha256": "d85af4b976f2bccbe34e0b099e55874f3989a349f2feec66d5a0ef0dc1838a38",
+      "bytes": 8975,
+      "matrix_sha256": "25a1645f4b868e87de868ba39bb1cb4d7292da72e7d95b1cf1dadbaaf7f5bca9",
+      "library_file_id": "file_00000000c2b88209bc441e49918d1f65",
+      "archive": "trends_r1d46_fix38_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "39": {
+      "sha256": "2b6039be77d8ef0772c751daec5f2774ba6124239ff63c2d14701a1887d13691",
+      "bytes": 8898,
+      "matrix_sha256": "ef7546b7be56096a73bbff8cd8d577c2217841f246ce7e58089d0a372d534eff",
+      "library_file_id": "file_00000000c0888209b2e2524aa89a40e0",
+      "archive": "trends_r1d46_fix39_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "40": {
+      "sha256": "4c53a019c2ece174bfcb7305f15d28b2c25daea1f6d29cf2501a73d1317b03b6",
+      "bytes": 22900,
+      "matrix_sha256": "a3da046d8e036ab5dfd69783e4e95cbb9180cd2307d4e983fb9bb51d798479e4",
+      "library_file_id": "file_00000000ae008209a837093f120f7942",
+      "archive": "trends_r1d46_fix40_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "handoff": {
+      "archive": "trends_r1d46_fix40_reference_handoff.zip",
+      "sha256": "54fb2fd7cfa9adf52f3a66a28eea7f91bedc6ff79d620c061e22585689b0289e",
+      "bytes": 1929661,
+      "library_file_id": "file_00000000f5148209bc3ea2318841fe27",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Neutral handoff contains original source glyph observations and unannotated role template, no candidate predictions or raw PDF/font bytes. Cohort selection previously exposed; independent annotation not performed or established. No trusted manifest issued. No new structural evidence. GitHub records plan, pins and results only; private Library preserves executable overlays and handoff. No change to product or main.",
+  "next": "FIX41-43: source content-stream text matrix and font resource transform provenance feasibility on 3 residual roots; distinguish actual painted glyph and separate paths from geometry boxes, validate with synthetic transformed controls. Revisit U+003C blocker provenance (encoding and visual source, no global bypass). Keep neutral reference handoff separate and do not fabricate reference labels or authorize holdout."
+}
