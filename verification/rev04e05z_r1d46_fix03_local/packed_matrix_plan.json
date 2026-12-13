@@ -1,0 +1,15 @@
+{
+  "revision": "R1D46-FIX03-PACKED-MATRIX",
+  "baseline": "34c88543013189c74b4e55434c8734e8c572b026",
+  "inputs": {
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "rollback": "1339aa7436913100ce2566dfb3a97434e1568bc0d0823d8232bcc55df3194d9a",
+    "slots": "95f93126790ecc804952419cbbdc705a92646e51081066126b5b0cbf0c01eeff",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "role": "53eb2cead28a45756625398db74b62df7726cf67d57f774202ed0083c7bde43c"
+  },
+  "scope": "316 pages, 40486 fixed candidates, plus separate 87 frozen operator windows. Resumable partial batches; 371 rollback records integrate both FIX01 and FIX02 alternatives. No new PDF acquisition, no holdout.",
+  "rules": "Replay exact frozen source, graph, fusion and base layout digests per candidate. On affected candidates restore augmented graph and original/attempt alternatives from FIX01, validate FIX02 delta and append exact local alternatives. Use typed root topology hashing and existing conflict-component factors directly, without global Cartesian enumeration. Keep provenance of every input root, per-alternative root sets including nonmaximal choices, source partition; factor count is maximal disjoint combinations over supplied roots, not correctness. Verify original alternatives are disjoint and every root mapped to a component; local limits explicit. No selection or inferred reading order. Separately pack 87 frozen operator windows and append FIX03 overlay alternatives after validating hashes and ownership; preserve component evidence and unknown scopes. Do not conflate window cohort with localization cohort; native recursive scope is not rerun on all 40486. Per-page atomic checkpoints, input/source hash context, merge only checked pages. Report candidate count and factor completeness separately. No scientific accuracy, product defaults or semantic admission.",
+  "validation": "Synthetic typed packing, alternative preservation and nonmaximal roots, independent factors, incomplete status, no-root case; CI all prior tests. Real page batches and separate operator cohort exact restore; 316 target pages, 241 prior draft matches unchanged. Partial execution explicitly reported."
+}
