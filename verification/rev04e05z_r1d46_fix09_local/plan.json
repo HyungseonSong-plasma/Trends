@@ -1,0 +1,11 @@
+{
+  "revision": "R1D46-FIX09-OWNERSHIP-GRAPH",
+  "baseline": "02efc46730c219817418260841c242c2c7225681",
+  "inputs": {
+    "fix07": "32bdb66ab64646854919f24dce8c949de573a50c7d8063f02763040b7ebb3aa1",
+    "fix08": "b79bc60c67ff84b798ecfd6e282c1c54aae3a03ec8eb0fafa2890febb3af29f7",
+    "fix06": "c33a45e2f009bd47be63ea1b48f689eb21dbcda152aaa249fc2e9ebe837fad16"
+  },
+  "protocol": "Reconcile all 316 page identities and 87 source anchors; preserve every FIX07/08 option, deduplicate only identical anchor+role+ordered glyph membership+vector resource, retaining original provenance IDs and routes. Right prefix is observational (not claimed exclusive); report its overlaps separately. Typed choices of same anchor/role mutually exclusive; typed options in different roles or anchors with shared glyph or vector resource conflict. Never erase a claim or resolve by score. Build connected conflict components; for each enumerate exact maximal compatible subsets only on small components (<=16 vertices), otherwise explicit incomplete. Empty sets not inferred scope; no forced choice, semantic admission or new candidate. Independently pairwise oracle and exhaustive small component subset oracle; reconcile legacy 13 conflicts; test duplication, role collision, distinct resources, prefix and transitive conflicts, cap and permutation invariance. All previous artifacts preserved.",
+  "acceptance": "Exact source membership and old option IDs/routes retained; 316 pages, 87 anchors, 40486 base, 8 hypothetical additions unchanged; report option-level constraints, competing anchor/role/resource counts, components and abstention. No mathematical correctness or new PDF inference claimed."
+}
