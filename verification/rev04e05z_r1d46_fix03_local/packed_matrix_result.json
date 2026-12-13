@@ -1,0 +1,105 @@
+{
+  "revision": "R1D46-FIX03-PACKED-MATRIX",
+  "status": "COMPLETE_FIXED_CANDIDATE_PACKING_AND_FROZEN_OPERATOR_COHORT",
+  "execution_commit": "af326ad333152c7c4882ebaea45f18fb833937f5",
+  "merge_commit": "be94b2abe947eebe55b2cb2029f34937c7a64238",
+  "plan_commit": "7a5fd4a9f6958721d0698124cb50facdc5249a1b",
+  "plan_sha256": "00808031580bb2e5c87fa314f8b4186b12193c8cee0a35e5bb1fd9ab3cbd0e8d",
+  "ci": {
+    "run": 49148774944,
+    "status": "PASS",
+    "tests": 383
+  },
+  "source_archives": {
+    "execution": {
+      "id": 16690596729,
+      "sha256": "81864f411bc38590628ded5e3ebac02b6ecb7d5c691e9a24eff7c4a36cb469ac"
+    },
+    "merge": {
+      "id": 16689933977,
+      "sha256": "9abeea3e08fdae179a907caf8dbe91edd20318ceebd98fd1cc61d3a62e5e17f6"
+    }
+  },
+  "context": "51910160f3c0bdd956ffca55d3c7c491296f001646a292e435536df0120a4d90",
+  "totals": {
+    "pages": 316,
+    "candidates": 40486,
+    "source_leaves": 2211885,
+    "with_roots": 24003,
+    "original_alternatives": 65952,
+    "root_hypotheses": 72681,
+    "components": 71576,
+    "ambiguous_components": 1105,
+    "local_choices": 72681,
+    "known_combination_sum": 80022,
+    "multiple_combinations": 371,
+    "factor_COMPLETE": 40486,
+    "factor_INCOMPLETE": 0,
+    "search_states": 144257,
+    "rollback_integrated": 371,
+    "attempt_alternatives": 358,
+    "slot_alternatives": 1105,
+    "ast_blocked": 40486,
+    "zero_candidate_pages": 58,
+    "max_combinations_per_candidate": 4096
+  },
+  "groups": {
+    "A": {
+      "pages": 106,
+      "candidates": 19409,
+      "root_hypotheses": 38434,
+      "rollback_integrated": 341
+    },
+    "B": {
+      "pages": 104,
+      "candidates": 13367,
+      "root_hypotheses": 21670,
+      "rollback_integrated": 0
+    },
+    "C": {
+      "pages": 106,
+      "candidates": 7710,
+      "root_hypotheses": 12577,
+      "rollback_integrated": 30
+    }
+  },
+  "operator_cohort": {
+    "pages": 30,
+    "windows": 87,
+    "source_leaves": 2724,
+    "operator_component_occurrences": 135,
+    "native_nested_alternatives": 47,
+    "overlay_alternatives": 8,
+    "original_alternatives": 210,
+    "root_hypotheses": 194,
+    "components": 130,
+    "local_choices": 193,
+    "known_combination_sum": 949,
+    "ambiguous_components": 47,
+    "factor_COMPLETE": 87,
+    "factor_INCOMPLETE": 0,
+    "ast_blocked": 87,
+    "status": "PINNED_SCOPE_AND_ROLE_RESTORED_AND_PACKED_SEPARATELY"
+  },
+  "evidence": {
+    "report_sha256": "820bbe8b668049c22c0daa65bd7c2859ecda2b113bba4313411237f38cdf3c92",
+    "report_bytes": 116419,
+    "checkpoint_archive_sha256": "960a3ba802075a487ae381fb2c1a4706e7287867c847b5cab8845f77bfdfd512",
+    "checkpoint_archive_bytes": 6921256,
+    "members": 317,
+    "zip_integrity": "PASS",
+    "local_only": true
+  },
+  "execution_notes": "All 316 pages exact graph/fusion/base layout replay and typed packing. Final merge initially raised KeyError on empty-candidate page; added isolated Counter-based merge with explicit empty roster checks and regression test. Original execution module identical by cmp; original checkpoint context reproduced, no page recomputation. Final CI PASS.",
+  "limitations": "All fixed-roster candidates packed from supplied root hypotheses; factor COMPLETE means local search complete, not mathematically complete scope or correct parse. Empty root sets counted zero maximal combinations; original nonmaximal alternatives separately retained. Counts are repeated candidate observations, not distinct equations. Checkpoints contain candidate IDs, digests and metrics, not standalone full serialized packed trees; reconstruct from pinned inputs and execution source. No fresh whole-corpus native recursive scope pass; separate 87 pre-existing operator windows use pinned typed scope and role reports, not new operator extraction or complete integral/sum interpretation. No independent human review, actual AST, generalization, holdout or product changes. Prior 241 draft matches remain unchanged by fixed roster, not newly annotated.",
+  "next": "R1D46-FIX04: whole-corpus native recursive scope / operator coverage audit, identify uncovered operator anchors and root scopes without annotation tuning; measure actual parser time and evidence gaps, preserve pinned localization and packed choices. Independent structural review and real semantic admission remain blocked.",
+  "packed_complete": true,
+  "scope_completeness": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "independent_review": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "default_changed": false
+}
