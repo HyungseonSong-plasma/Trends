@@ -1,0 +1,8 @@
+{
+  "files": {
+    "peer_composition.py": "874b9b6743d80a169089b45d1a2e11442f4d7d8c86a1f215e362859eaa682bea",
+    "peer_composition_matrix.py": "175766ba602de87322c8afc0cdaf9189d29558353714c18cefb7717fbff6160b",
+    "test_peer_composition.py": "2b3aef84bfc4249291b285262f7c2f8552d4c378962c98a8ffd4e7b7359290c9"
+  },
+  "tests": 8
+}
