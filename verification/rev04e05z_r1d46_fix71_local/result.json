@@ -1,0 +1,28 @@
+{
+  "plan": "61558eb5d6a67bd03b729b5f2aa6cedbd8d78753",
+  "implementation": "baa971289ea59dd13666585e247615f50fec1bee",
+  "incremental_pin": "fb35e651e0e108695a6655b876eb291d0361e723",
+  "archive": {
+    "name": "trends_r1d46_fix71_73_evidence.zip",
+    "sha256": "136554527cfd17bdd1a127ead930ce35c682e4ec00e2aa672f424070bc739396",
+    "bytes": 176479,
+    "file_id": "file_0000000049d48209a8eb4588e639dceb",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "793a13971a5efdf8e542a3119cf0c35844be926f57034a1140c8b76b11df4355"
+  },
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX71",
+  "baseline": "59217b08d9f84c2e2d3435f3027bf2025a894433",
+  "totals": {
+    "old_tight_integrals": 4,
+    "audited": 4,
+    "explicit_xd_boundary": 0,
+    "new_split": 0
+  },
+  "stage_sha256": "6bf3b9d83e00f17edf875a1c3f2b2b1bbb5073639f9c235e57d76ad8ddc5a56c",
+  "limitations": "All four x/d same font resource and zero bbox gap; t font changes, no proof of lexical split. Source state audit only. Prior corpus failure inspected before design."
+}
