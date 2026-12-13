@@ -1,0 +1,30 @@
+{
+  "plan": "017d1a54f5924caf68d1d4889d63d4e7ed004b54",
+  "files": {
+    "quality_ibr_fix77_79/graph_evaluator.py": "9b9782cadab51caf35ba7c26e6fcdc77e0cbe9b844d62c7b887a9861dd9225e9",
+    "quality_ibr_fix77_79/test_graph_evaluator.py": "a147e9e40fc5d349a485a86b7ed418a03ab1f50a9b4d905616b329a39252a7e0",
+    "quality_ibr_fix77_79/graph_cases.py": "16cdb59dac4b6e09b67549a1e7d600a0f304501d4060c6e9f05ec5fe5a10dd43",
+    "quality_ibr_fix77_79/cases.json": "9b78f9f6a1975e90971f79b0a1cc23079ee8ab36e944cfdc5a68586221f58e63",
+    "source/verification/fenced_root_layout.py": "0cff5d2e17f1b7a6298ffe83ceedab8151ed525f9d21304c5cdebda03efc1179",
+    "source/verification/fenced_root_matrix.py": "da30b74f29f4ec89acd6dc424af4be01dd780fc77f19a7123542f3132a954d0a",
+    "source/verification/test_fenced_root_layout.py": "bcf8e0b3e1e5a1eb43075b25470f259135d2caebd7bccd4c4c02cf5c6c38d1d5",
+    "source/verification/fenced_root_incremental.py": "2dfa1c727d7af14a405a0758f3b69bdeb479d64444ddaec48ae922b62faa204e",
+    "quality_ibr_fix77_79/variant_generator.py": "a77dca3c0ad0b75db22e01b6e2315f1d9c7ed45eeff413e6bb7f497b696359c9"
+  },
+  "variant": {
+    "pdf": "f4e5982b9d4090e3726871505bc11b25cee4fdbed574a22ab68543782fda722f",
+    "truth": "fa01a779eb0a840e40122ae3b3c283cf1f612e3bf93bb2d2d35084a9b4467c20",
+    "positive": 4,
+    "negative": 2,
+    "unknown": 2,
+    "pages": 4,
+    "groups": 4,
+    "exposure": "same authored families, new sizes 12/15pt, not independent"
+  },
+  "tests": {
+    "graph": 17,
+    "root": 10
+  },
+  "inference": "NOT_RUN",
+  "graph_scope": "abstract fixtures; fixed coordinate origin tolerance; ambiguous optimal mapping abstains on relations, no official real reference"
+}
