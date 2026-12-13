@@ -194,14 +194,12 @@ def db_integrity(repo):
 
 def evaluate(root):
     need(pymupdf.VersionBind=="1.26.7","ENGINE_DRIFT")
-    controls={"G05":unit_control("test_G05_G08_coordinate_and_geometry"),
-              "G06":font_oracle(),
-              "G07":unit_control("test_G07_G09_G11_source_and_storage_roundtrip"),
-              "G08":unit_control("test_G05_G08_coordinate_and_geometry"),
-              "G09":unit_control("test_G07_G09_G11_source_and_storage_roundtrip"),
+    coordinates=unit_control("test_G05_G08_coordinate_and_geometry")
+    storage=unit_control("test_G07_G09_G11_source_and_storage_roundtrip")
+    controls={"G05":coordinates,"G06":font_oracle(),"G07":storage,
+              "G08":coordinates,"G09":storage,
               "G10":unit_control("test_G10_G12_integrity_and_fail_closed"),
-              "G11":unit_control("test_G07_G09_G11_source_and_storage_roundtrip"),
-              "G12":rejection_controls()}
+              "G11":storage,"G12":rejection_controls()}
     controls["G12"]["existing_integrity_rejection"]=controls["G10"]["status"]
     if controls["G10"]["status"]!="PASS":
         controls["G12"]["status"]="FAIL"
