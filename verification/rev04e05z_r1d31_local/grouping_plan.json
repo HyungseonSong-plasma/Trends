@@ -1,0 +1,14 @@
+{
+  "revision": "R1D31-NATIVE-SIDE-GROUPING",
+  "baseline": "d9f9ebcc2b76967959137ececf41b39de4728922",
+  "prior_report_sha256": "582608e244917440bb77e11e246a0655bec8553a979896e35963959a64b32a67",
+  "structure_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+  "vector_sha256": "60c1c4718c9ebb5b34a6c7156576ef6bc520e40b81a531f1ddd54c86c28a16df",
+  "diagnosis": "R1D30 compared fragments of the same native line as competing full sides. Inspection of two associated bar inventories shows native line IDs split by glyph sizes and baseline runs. A separate bar-only native line is not a full numerator.",
+  "protocol": "For each original vector hypothesis, union side seed glyphs by exact native line identity (first two source ref indices), never combine different native lines. Require symbol or digit in a line group; retain bar-only groups as excluded evidence. Require all group glyph centers on correct side, within bar span plus 0.25 local height, with horizontally contiguous envelope (max gap 0.65 median height). If exactly one eligible group per side and disjoint membership, create FRACTION_LAYOUT hypothesis. Preserve alternative groups, excluded reasons and unassigned glyphs. Use existing unique script relations only, no new semantic operator or script assumptions. Cross-fraction shared leaf ownership abstains. No arbitrary best-score selection.",
+  "validation": "Replay exact R1D30 and R1D29 records, all 756 graphs, 11 repeated vector fraction occurrences, two unique bars; verify glyph conservation, grouping membership and deterministic provenance. Synthetic positive, disjoint line, bar-only, wrong-side, gap and ownership cases. Actual structure correctness NOT_EVALUATED; local pilot only. No PDF acquisition, raw text export, holdout, or default changes.",
+  "geometry": {
+    "margin_height": 0.25,
+    "gap_height": 0.65
+  }
+}
