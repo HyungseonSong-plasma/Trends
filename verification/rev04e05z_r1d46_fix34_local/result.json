@@ -1,0 +1,110 @@
+{
+  "plan": "e2ec8449ef775f240d9fdc2625fea0f5494a1b1b",
+  "implementation": "7cca02bb7020287ec66b010cdffea97b38accfbd",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint pinned runner; FIX32 and FIX33 matrices are derived stage views of same replay, not separate full corpus runs.",
+  "revision": "FIX34",
+  "baseline": "f9ddfdef26098a4046af3b82a7504c3abf76642e",
+  "status": "COMPLETE_DEVELOPMENT_ACCENT_REVIEW",
+  "totals": {
+    "anchors": 87,
+    "roots": 36,
+    "prior_root_evidence": 25,
+    "new_root_anchors": 8,
+    "root_union": 33,
+    "missing_roots": 3,
+    "unconflicted_new": 6,
+    "competing_line_options": 2,
+    "cross_anchor_collision_observations": 0,
+    "same_anchor_collision_observations": 0,
+    "prior_operand_evidence": 68,
+    "union_operand_evidence": 76,
+    "remaining_missing": 11,
+    "prior_sum": 27,
+    "prior_integral": 16
+  },
+  "verification": {
+    "local_tests": 565,
+    "passed": 565,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      31
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_tests": 10,
+    "original_source_files_byte_identical": 981,
+    "archived_prior_python_files_byte_identical": 57,
+    "new_ci": "NOT_EVALUATED",
+    "source_replay": "17 root pages, 36 exact FIX31 root analyses",
+    "roundtrips": 3
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "missing_root_audit": {
+      "done": 11,
+      "total": 11
+    },
+    "root_evidence": {
+      "done": 33,
+      "total": 36
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "32": {
+      "sha256": "e2e85977fca8d0222843a4750450f4b7949de0f74a30982415ed0cee3e779f57",
+      "matrix_sha256": "dcf4d9389a669b97dd4be8d32876b63af670b195f360aa9e7a11f77920b47ab1",
+      "bytes": 32462,
+      "library_file_id": "file_0000000087548209b48f72593ca94515",
+      "archive": "trends_r1d46_fix32_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "33": {
+      "sha256": "04d6d7e9a870afaab94cd4ce39d43437da53c5458da68310ae6b2c702fc847bf",
+      "matrix_sha256": "7d2e36410ef0a216cd3260a07f14cb7353f597d87f1859e61e4bc0031173c169",
+      "bytes": 31429,
+      "library_file_id": "file_0000000080a48209b15c4d064a204b03",
+      "archive": "trends_r1d46_fix33_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "34": {
+      "sha256": "65fc0c0516ba6c125b5eb6e7b29ce45f85ea1dc67340d711ed36783911f54669",
+      "matrix_sha256": "686f43411dcc3e1c206e317ae6a05cd1f694b2c99e61d5e254ba942ddfd71a12",
+      "bytes": 46029,
+      "library_file_id": "file_0000000087b88209b1f34ecc6cec2b6d",
+      "archive": "trends_r1d46_fix34_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Review-only evidence. Six new alternatives unconflicted within FIX24 typed/region and FIX31 root/new claims; two have competing native line evidence. No general accuracy claim or reference labels; no new candidate roster or product adoption. Prior overlays check counts archived Python files only (57). Exact code and logs private Library, GitHub plan/pins/results. Remaining 3 roots: two lack joined vector bar, one insufficient coverage.",
+  "next": "FIX35-37 prioritize the 3 remaining root cases: audit original drawing path eligibility and glyph-encoded/multi-item overbar possibilities without inventing scope; distinguish glyph bbox vs ink extent, and explicitly abstain when no supporting extent. Audit remaining 8 sum anchors in parallel as a separate stage if root evidence insufficient. Freeze a reference-input validation gate before measuring accuracy, no holdout or default change."
+}
