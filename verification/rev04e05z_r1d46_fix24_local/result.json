@@ -1,0 +1,35 @@
+{
+  "plan": "99809cc68b59215d04f95b9c0815e7dc13574b64",
+  "implementation": "52518fcbb984665150dd41c1e549704b65855264",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX24",
+  "baseline": "5cc991ade254b0a6e3bc751e8b7a60b55020352e",
+  "totals": {
+    "old_nodes": 137,
+    "old_edges": 26,
+    "overlay_nodes": 132,
+    "overlay_edges": 67,
+    "new_edges": 41,
+    "components": 81,
+    "ambiguous_components": 26,
+    "incomplete_components": 0,
+    "choices": 120
+  },
+  "archive": {
+    "sha256": "865a386b75ac2a1ea3a991973ee52d59dfb6082887b5a4f5fada1e3576c54a21",
+    "matrix_sha256": "5d0306cbf0897bb80e36361b3b04e2e25aff9ddf3c46c6cc30e496651c5342e9",
+    "bytes": 34220,
+    "library_file_id": "file_000000002c148209a5fa5d7fcbe446f1",
+    "archive": "trends_r1d46_fix24_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "verification": "Independent subset oracle, old typed subgraph preservation, fragment permutation. Old 58 right-prefix nodes observational, preserved outside overlay.",
+  "limitations": "Same membership exact root corroboration represented as separate provenance choice, not selected semantic parse. Region claims are hypothetical."
+}
