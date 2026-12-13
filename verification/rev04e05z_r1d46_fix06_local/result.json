@@ -1,0 +1,88 @@
+{
+  "revision": "R1D46-FIX06-OPERATOR-LOCAL",
+  "status": "COMPLETE_FIXED_CORPUS_REVIEW_ONLY_ADDITIVE_PROPOSALS",
+  "baseline": "9d42ac2033fe471e39226aaf855cd24753afdfbb",
+  "plan_commit": "dcf7ec8e61ce55eacf92583a0d55580ce990cfe5",
+  "implementation_pin_commit": "9859bdb0965c66306ddd0b03c6df959db3c4a27b",
+  "totals": {
+    "pages": 316,
+    "papers": 13,
+    "baseline_candidates": 40486,
+    "anchors": 87,
+    "baseline_covered": 79,
+    "review_proposals": 58,
+    "abstained": 29,
+    "added_proposals": 7,
+    "hypothetical_candidates": 40493,
+    "hypothetical_covered": 86,
+    "hypothetical_uncovered": 1,
+    "added_glyphs": 20,
+    "added_proposals_with_existing_glyph_overlap": 0,
+    "proposal_routes": {
+      "SAME_NATIVE_LINE": 33,
+      "CROSS_NATIVE_LINE_NEAREST": 25
+    }
+  },
+  "operator_coverage": {
+    "SQUARE_ROOT": {
+      "baseline": 33,
+      "proposed": 35,
+      "total": 36
+    },
+    "INTEGRAL": {
+      "baseline": 15,
+      "proposed": 16,
+      "total": 16
+    },
+    "SUM": {
+      "baseline": 31,
+      "proposed": 35,
+      "total": 35
+    }
+  },
+  "uncovered": {
+    "paper": "P002",
+    "page": 9,
+    "anchor": "R:11:0:22:0",
+    "status": "ABSTAIN_NO_NEIGHBOR"
+  },
+  "verification": {
+    "local_unit_tests": 405,
+    "passed": 405,
+    "first_batch": 216,
+    "remaining_batch": 189,
+    "initial_run": "TIMEOUT after 33 suites; remaining 37 command groups completed together",
+    "original_source_files_byte_identical": 981,
+    "all_pdf_pins_and_anchor_rosters": "PASS",
+    "ordered_baseline_candidate_roster": "PASS",
+    "repeat_proposals": "PASS",
+    "separate_evidence_membership_check": "PASS",
+    "new_ci": "NOT_EVALUATED",
+    "runtime": {
+      "python": "3.13.5",
+      "pymupdf": "1.26.7",
+      "pdfminer_six": "20251230",
+      "pyarrow": "NOT_INSTALLED"
+    }
+  },
+  "artifacts": {
+    "archive": {
+      "name": "trends_r1d46_fix06_evidence.zip",
+      "sha256": "125ed8ce0f39e3e294a7b57fff45bc5a36d5973394f323bed0acc06c144cb7ba",
+      "bytes": 46237,
+      "members": 13,
+      "library_roundtrip": "BYTE_IDENTICAL"
+    },
+    "matrix_sha256": "c33a45e2f009bd47be63ea1b48f689eb21dbcda152aaa249fc2e9ebe837fad16",
+    "integrity_sha256": "fb30e0da17f279d88dde87ade2cce3d0716695631d321420d34d1f8d752760f3",
+    "manifest_sha256": "1a2abe700a549ad54b03edc28b387793967c40686741ed222460bda8b0765e71"
+  },
+  "limits": "Six added proposals contain two glyphs each and one contains eight. Exact operator and neighbor inclusion only; no complete operand, radical extent, equation detection accuracy or mathematical correctness asserted. 241 historical draft matches preserved by fixed roster, not reevaluated. 58 proposals are source-only diagnostic; only seven uncovered-anchor proposals enter the hypothetical additive roster, not the product. Full CI installation and semantic pilot not rerun. Implementation, runner, tests and checker preserved in private Library archive; GitHub stores plan, source pins and result. No raw PDF distribution.",
+  "semantic_ast": "BLOCKED",
+  "operand_scope_accuracy": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX07: source geometry and native order audit of P002 p9 isolated radical and all seven short proposals; develop conservative upper/lower/right slot alternatives and vector overbar linkage only after frozen controls, with explicit abstention and no forced full scope."
+}
