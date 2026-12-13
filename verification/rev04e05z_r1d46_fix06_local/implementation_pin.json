@@ -1,0 +1,13 @@
+{
+  "plan_commit": "dcf7ec8e61ce55eacf92583a0d55580ce990cfe5",
+  "sha256": {
+    "math_engine/operator_local.py": "610e0930eb0345dff03dbc981b0f41c35ce80a3b5c0672301653560852b2d64e",
+    "verification/operator_local_matrix.py": "0abd3e92a402e20b179a09f8ca9f6ef64052dd99bbf9a8bc985be6d72932f700",
+    "verification/test_operator_local.py": "be548600f4a0a014b773398c050fff819ef083ee59159367d794fd11a76a9afa"
+  },
+  "targeted_tests": {
+    "passed": 41,
+    "new": 10
+  },
+  "corpus_inference": "NOT_YET_RUN"
+}
