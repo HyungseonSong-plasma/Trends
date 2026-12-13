@@ -1,0 +1,11 @@
+{
+  "revision": "R1D42-FIX01-EVIDENCE-FUSION",
+  "baseline": "640d1a3acab1617bf2216dc3b0a82c20192a8eac",
+  "inputs": {
+    "legacy_structure": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "First integration pilot on all 756 frozen legacy candidates on P013p9 P014p13 P015p4 (22 draft references), not full 102-page candidate regeneration. Verify original candidate IDs, exact boxes and glyph membership digests; native source refs and R1D42 page graph and proposals replay exactly. No annotations during fusion.",
+  "rules": "Keep legacy candidate region and raw source membership immutable; bridge only mutual-unique trace/raw links, never use Unicode agreement to choose correspondence. Raw glyph remains canonical leaf; trace evidence is alias, not extra leaf. Preserve unmatched, ambiguous, inactive and disagreeing mappings. Project graph relations whose both trace endpoints map to candidate-owned raw leaves; no cross-candidate graph expansion. A path is eligible as additional layout evidence only if wholly inside legacy box and has at least one projected above and below edge; retain partially supported and external incident edges separately. No structural acceptance. Ordered layout parsing not yet performed. Preserve all legacy raw leaves once, including spaces. Evaluate same boxes and source ID before and after against same draft references after fusion. Record mapping coverage, projected and boundary evidence, paths, graph fragment components and zero loss. No product change.",
+  "validation": "Synthetic mutual unique, ambiguous/unmatched, boundary crossing, internal path, duplicate leaf and immutable roster checks; full CI plus real three-page pilot. Legacy 241/241 across 102 pages is recorded comparator only; full 316 fixed triage + fusion matrix deferred. No new PDFs/holdout/semantic AST or independent accuracy claim."
+}
