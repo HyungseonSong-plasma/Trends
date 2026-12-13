@@ -1,0 +1,9 @@
+{
+  "baseline": "28de3f239b6907b07a27a6a2fd6117fdfa1992e5",
+  "inputs": {
+    "fix10": "b3a77c6ea560a0236e4fe8a0263dcfd716084d5388dc52af79a98ce2a8f14823",
+    "fix11": "2d79f34a2caa8c719f688ac1f050fbaf9b8ae4582ecec411a54aee0e7e54ea99",
+    "fix12": "d243f851eb202071d10436aabfdf06e0a61ed7e9513fb1f079409876d80bcb06"
+  },
+  "protocol": "Reconcile 316 pages, 87 anchors, all FIX10 graph nodes and FIX11/12 digests. Per prior right/radicand/delimited/differential option separately, map exact seed glyphs to whole native tokens; abstain if incomplete or partial. Do not treat upper/lower as operand seed. Traverse only SUPERSCRIPT/SUBSCRIPT edges from seed token(s), retaining all simple paths, bounded depth 4, maximum 256 paths per seed (explicit incomplete, not a winner). Preserve baseline edges only as frontier diagnostics, never infer an operand endpoint by unrestricted peer expansion. Report reachable new glyphs, overlapping old typed resources and competing parents; no selected combined AST. Compare path enumerator with independent breadth-first oracle and prior seed source membership, synthetic tests for recursion, ambiguity, cap, cycles, baseline exclusion, partial-token seed and ownership conflicts. No change to original candidate roster, product, main, holdout or default."
+}
