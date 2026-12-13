@@ -1,0 +1,5 @@
+{
+  "baseline": "6e3f47a00e71eecf1925ab7fa8b472379ec5dc5f",
+  "pin": "b3a77c6ea560a0236e4fe8a0263dcfd716084d5388dc52af79a98ce2a8f14823",
+  "protocol": "Verify all 316 page identities and frozen PDF hashes; reextract all 30 operator pages and compare FIX07 source bundle digest. For each of 87 anchors record all native tokens intersecting bounded region (left 1H/right 12H, vertical +/-1.5H around bbox), whole token membership, agreement, bbox, median origin/size, native line and ordinal, token class, invalid-geometry count. Preserve blockers and line endpoints, no raw text export. Reconcile FIX06 prefixes and FIX10 run membership. Diagnose same/cross-line prefix, immediate successor, distinct nearby lines and baseline geometry; no semantic link or changed candidate. Synthetic boundary, blocker, ordering and invalid evidence tests, repeat deterministic audit, independent membership count. Frozen geometric window engineering cap not reference-tuned."
+}
