@@ -1,0 +1,12 @@
+{
+  "revision": "R1D44-FIX01-PACKED-FOREST",
+  "baseline": "9ff6fe1ff15c5df38a6bdbc237e3f57d84103a87",
+  "inputs": {
+    "side": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "composition": "e787d9706cc639859f2ef08dfb7c2399d3cd20f17d06d59468ad3763bb8cad83"
+  },
+  "scope": "843 pinned records; exact R1D44 replay; no PDF re-extraction. Separate cohorts.",
+  "rules": "Build conflict components over root hypotheses (any shared leaf incompatible as distinct roots). Independent components factor maximal disjoint sets without Cartesian materialization. Store local maximal choices and exact count product only if local search complete, otherwise UNKNOWN. Bound each component by 32 roots, 4096 states, 64 local choices; do not discard original alternatives. Verify old enumerated choices represented by base factors, and equality of count for complete prior searches. Ordered-slot substitution: strictly contained child replaces a contiguous sequence of direct LEAF items of a single existing slot only when child has explicit linear order consistent with slot order (SCRIPT_LAYOUT base then upper/lower if exactly one script slot; SEQUENCE_LAYOUT items only). Outer slot eligible only sequence items or root scope, fraction numerator/denominator, script upper/lower; never replace base/operator/rule. Recursively traverse outer tree; do not flatten existing nested children, infer missing scope or reorder. Preserve original alternatives; add one-step substitutions as provenance-backed hypotheses, not final selections. Bound substitutions at 64 per record; explicit incomplete status. Factor expanded hypothesis set separately, verify prior choices against original base factors. Validate every substitution topology and source partition using existing LayoutAlternative contract. Preserve unknown completeness and operator evidence. No ranking or semantic inference.",
+  "validation": "Synthetic independent binary components (2^20 without enumeration), conflicting components, bounded local search, order mismatch, cross-slot and valid nested substitution, exact replay and count equality. All 843 records deterministic, per-record original preservation, no default changes; independent structural accuracy not evaluated."
+}
