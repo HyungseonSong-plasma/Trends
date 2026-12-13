@@ -1,0 +1,41 @@
+{
+  "plan": "907a959ea417fc783f0e3a3f099f74b630909c60",
+  "implementation": "6d9d08c1bd0f80b6f218e2c842ec519298e8d95b",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX27",
+  "baseline": "40ef90f5c03d4314dacee16b43d3b08bbd90cb89",
+  "totals": {
+    "fresh_pdf_pages": 24,
+    "targets": 82,
+    "region_targets": 53,
+    "missing_targets": 29,
+    "unique_candidates": 63,
+    "packed_hash_matches": 63,
+    "rollback_integrated": 2,
+    "roots": 200,
+    "root_types": {
+      "SCRIPT_LAYOUT": 189,
+      "FRACTION_LAYOUT": 11
+    },
+    "operator_direct_scope_targets": 0,
+    "anchor_linked_targets": 0,
+    "enclosed_missing_targets": 1,
+    "other_fragment_overlap_region_targets": 24
+  },
+  "archive": {
+    "sha256": "2cd49c21a29c60ec31844e189fd30a9333bd7262eeff85522008ff1582dc2ac7",
+    "matrix_sha256": "86be2cd3645ad7ea743283964bc4d45ee5e66864dd305112864e2609d822998e",
+    "bytes": 56110,
+    "library_file_id": "file_00000000705082099b0805e115318c82",
+    "archive": "trends_r1d46_fix27_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Representative min candidate-ID selection, not all 1835 operator regions or all 810 support candidates. Exact replays of preexisting typed pack; no direct operator scope node in these samples. No scope accuracy conclusion."
+}
