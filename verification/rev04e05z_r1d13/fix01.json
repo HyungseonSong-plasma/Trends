@@ -1,0 +1,9 @@
+{
+  "revision": "REV-04E-05Z-R1D13-FIX01",
+  "failed_run": 49086772956,
+  "failed_commit": "44d2fcd182cd0b76d2f2051b3d6547080769c8b2",
+  "failure": "Page provenance mismatch",
+  "diagnosis": "Original predicate conflated zero-region pages with mismatched identity. Actual failing row not yet confirmed. Source verification is mandatory before accepting any zero-region sample.",
+  "changes": "Reacquire exact two previously pinned shards; verify all 100 archived row identities, PDF SHA256, region indices, counts, categories, cell counts, and quarantine membership. Preserve zero-region scientific negatives only when upstream source confirms no regions. Fail closed on mismatch, no sample replacement.",
+  "unchanged": "Frozen reference plan, original archived digest, independent approval requirement, rights gate, semantic block, holdout and runtime."
+}
