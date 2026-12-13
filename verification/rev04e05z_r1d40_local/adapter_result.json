@@ -1,0 +1,70 @@
+{
+  "revision": "R1D40-PAGE-IR-ADAPTER",
+  "execution_commit": "32e3a792d3f38f64ac6c72897b81b5013e2d63a7",
+  "frozen_plan_commit": "1d65def724b473b34af674f1c1c2b7dd46305f92",
+  "ci": {
+    "run": 49106407351,
+    "status": "PASS",
+    "tests": 302,
+    "initial_failure": {
+      "run": 49106335300,
+      "cause": "Zero-valued rejection counters absent from serialized inventory",
+      "fix": "Explicit initialization of all counters; no extraction-rule change"
+    }
+  },
+  "source_archive": {
+    "id": 16672901978,
+    "sha256": "9a3f8600c5fc2fa0c2f0434496c0c1cba64fbcf0bf481243c4c248b386ab147f"
+  },
+  "matrix": {
+    "papers": 13,
+    "pages": 316,
+    "groups": {
+      "A": 106,
+      "B": 104,
+      "C": 106
+    },
+    "exact_replayed_pages": 316,
+    "legacy_count_replayed_pages": 316,
+    "context": "66ec1ad079d3b70ac9dbb914576c0c502e6094dc40887071a6afd9279315c0de",
+    "page_evidence_sha256": "a0aab46558ec12cf156778e1d007e78b22c4067c289e90a48e6c9413c44e0474"
+  },
+  "totals": {
+    "legacy_native_glyphs": 881098,
+    "trace_glyph_occurrences": 808640,
+    "glyphs": 807732,
+    "rejected_glyph_geometry": 908,
+    "glyph_id_known": 807732,
+    "font_size_known": 807732,
+    "font_resources": 3054,
+    "font_link_known": 2787,
+    "font_link_no_exact_name": 796105,
+    "font_link_ambiguous": 8840,
+    "unicode_replacement": 896,
+    "pages_trace_count_differs": 300,
+    "drawing_occurrences": 31958,
+    "retained_drawings": 18528,
+    "rejected_drawing_geometry": 13430,
+    "unsupported_path_items": 0,
+    "image_occurrences": 397,
+    "retained_images": 397
+  },
+  "evidence": {
+    "report_sha256": "effd61a8d4a2aa52cd61c03f95c51234c31262fc0613d204bd34695ab2551eed",
+    "bytes": 276245,
+    "location": "Local per-page inventory and IR digests only; no raw PDF or source characters"
+  },
+  "backend": "PyMuPDF 1.26.7 public APIs; no PDF parsing, font decoding or rendering reimplementation",
+  "limitations": "Trace and rawdict counts differ on 300 pages; no claim of glyph equivalence or extraction completeness. Exact font-resource name association succeeds for only 2787 of 807732 retained observations; subset-prefix and resource ambiguity need audited reconciliation, not guesses. 13430 drawing paths excluded by positive-area bbox contract; a valid horizontal/vertical stroke may be degenerate in path bounds, so preserve native centerline geometry and stroke evidence in next contract revision. 908 degenerate/invalid glyph observations excluded and counted, not yet individually retained in PageIR. 896 replacement characters observed, not corrected. Raw character codes, glyph transforms, font program/CMap hashes and effective visibility unknown. Current snapshot hashes and counts not independent fidelity validation. Rotation not covered. No full layout graph or AST. No full fixed triage matrix replay. Product unchanged.",
+  "next": "R1D41 evidence integration: reconcile trace/rawdict/font resources using existing APIs, introduce explicit degenerate vector and unresolved source evidence support, no reimplementation of MuPDF decoding.",
+  "extraction_fidelity": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
