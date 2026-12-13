@@ -1,0 +1,47 @@
+{
+  "plan": "dfdbdec5288e08feab659150a898ee08179fd142",
+  "implementation": "fa80d52332ba00665daa4ecc198a5d0910f9b885",
+  "correction": "86bab4e96ceb89f8cbbbd30b22ef8ea60ee6e27b",
+  "pages_checked": 316,
+  "fresh_pages": 30,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner, three stage views. Initial replay and corrected replay each byte identical. Corrected type and option ID only, no membership or threshold change.",
+  "revision": "FIX47",
+  "baseline": "02e267be9a2f67ebfeb154645c8ae17dc450b65b",
+  "totals": {
+    "anchors": 87,
+    "mupdf_anchors": 41,
+    "poppler_anchors": 41,
+    "stable_anchors": 41,
+    "stable_strokes": 67,
+    "by_kind": {
+      "SQUARE_ROOT": 12,
+      "SUM": 17,
+      "INTEGRAL": 12
+    }
+  },
+  "renderers": {
+    "mupdf": "1.26.7",
+    "poppler": "25.06.0",
+    "dpi": [
+      432,
+      288
+    ]
+  },
+  "archive": {
+    "sha256": "d3e8e5f4e739b7716ea4dd8abd0920e64dfd45cad99ae234b66440d24ecc2bad",
+    "matrix_sha256": "f4c0b4e924e487870022ec1b1f87adc3baffc61f4e958d7afce13edea2469139",
+    "bytes": 26596,
+    "library_file_id": "file_00000000a2bc8209b2f6189a3e94d32b",
+    "archive": "trends_r1d46_fix47_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Horizontal raster run geometry only, no proven paint provenance, two renderers share source not independent mathematical truth. Exploratory thresholds not validated, no image or font bytes exported."
+}
