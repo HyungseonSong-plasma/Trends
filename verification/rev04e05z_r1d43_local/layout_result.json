@@ -1,0 +1,61 @@
+{
+  "revision": "R1D43-RECURSIVE-LAYOUT",
+  "execution_commit": "f407e9451b45bd8acc9f53c1ac7d77853dd20646",
+  "plan_commit": "65f69b08cbd952867d0685067fa86f12d90665a4",
+  "plan_sha256": "5738f25cbee8a33e15b9877be1a5dd60e0a878c031a831520fd3b3b85a5d0621",
+  "ci": {
+    "run": 49109421235,
+    "status": "PASS",
+    "tests": 324,
+    "initial_run": 49109323827,
+    "initial_local_failure": "Nested lists of typed records not handled by canonical serializer; all individual parser records had replayed before serialization.",
+    "fix": "Tuple containers for typed report and new serialization regression; no parser rule change."
+  },
+  "source_archive": {
+    "id": 16674426682,
+    "sha256": "ab4f42426fe01b9b4b0c64ee01ab0390598611727394e961b8c7358d53559e0f"
+  },
+  "totals": {
+    "records": 756,
+    "raw_leaves": 34528,
+    "path_leaves": 11,
+    "source_leaves": 34539,
+    "layout_nodes": 553,
+    "scripts": 553,
+    "fractions": 0,
+    "nested_edges": 0,
+    "structured_leaves": 1310,
+    "residual_leaves": 33229,
+    "with_layout": 309,
+    "relations_used": 877,
+    "relations_unresolved": 22196,
+    "unresolved_diagnostics": 45,
+    "unordered_script_seeds": 34,
+    "unresolved_fraction_side": 11
+  },
+  "posthoc": {
+    "candidate_with_direct_script_chain_potential": 0,
+    "rule_occurrences": 11,
+    "above_raw_seed_chain_missing": 11,
+    "below_raw_seed_chain_missing": 11,
+    "physical_rules": 2,
+    "interpretation": "Projected graph lacks direct two-level script connections in this cohort; rule seeds lack a single direct horizontal chain. Parser's strict side-order gate blocks fraction hypotheses, not proof that fractions absent. Need local baseline/side evidence expansion or explicitly partial orders, and operator source-window cohort."
+  },
+  "evidence": {
+    "report_sha256": "50e0bd1f3165d0d27eceb3a24addfb37bc49c16009a896d9bb75699dc432dd93",
+    "bytes": 26677111,
+    "location": "Local canonical JSON, source reference IDs, graph relations and layout alternatives only."
+  },
+  "source_partition": "EXACT",
+  "prior_replay": "HASH_PINNED_FUSION",
+  "limitations": "Synthetic nested scripts and fraction with script pass; actual three-page cohort produces zero nested edges and zero fraction layout hypotheses. 553 script nodes are provisional, repeated occurrences. Flat residual alternative plus conservative structured alternative is not exhaustive parse search. Graph has no full fraction-in-fraction, root, operator scope or delimiter relation types; no implementation or claim of those. SourceRefs use bundle digest as candidate-local observation namespace, not cross-adapter identity or verified PageIR graph. No semantic AST, independent gold, new PDF extraction, full fixed triage/fusion matrix or default changes. Unknown/unresolved evidence preserved. Next R1D43-FIX01: improve graph-supported ordering and recursively composable side/scope hypotheses on frozen evidence; do not force ordering by arbitrary ID or infer semantic meaning.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
