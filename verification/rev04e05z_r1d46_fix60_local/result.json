@@ -1,0 +1,39 @@
+{
+  "plan": "922e1354ed8d3a7359d33f8b9cab9b5544d57f01",
+  "benchmark_pin": "5403462754fe868832c9f44309640ddce2e876a8",
+  "implementation": "cf5d0577098a291b85b4418ae149a8e1ccffc6aa",
+  "correction": "8dec60b2a3f59f76fc9bf8f7579b2f06b6116ff1",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX60",
+  "baseline": "0be895de8d456e5a2694dd9bfe0adaf47a072d06",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "prior_fallback_exact": 24,
+      "final_exact": 24
+    },
+    "expanded": {
+      "positive": 64,
+      "prior_fallback_exact": 56,
+      "final_exact": 64,
+      "new_terminal_exact": 8
+    },
+    "legacy_successful_options_preserved": 80,
+    "legacy_negative_control_violations": 0,
+    "implicit_one_positive_fixture": "PASS",
+    "implicit_one_positive_tex_pdf": 0
+  },
+  "archive": {
+    "sha256": "1a3211a53e8a5501c131741f2c90f5ad5d97f5a8199ff15fee90bedabc91e98e",
+    "bytes": 37748,
+    "file_id": "file_00000000f49c820982b37fee5fa0d3c9",
+    "library_file_id": "libfile_07f05e1f6ef48191ba762cd3de6cedc7",
+    "archive": "trends_r1d46_fix60_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Fallback applies only after prior routes abstain. Nonintegral empty reason corrected after first run; final replay identical and membership unchanged. Implicit one opt-in only in TeX, no successful PDF instance. Whole merged xdt not split. No semantic approval."
+}
