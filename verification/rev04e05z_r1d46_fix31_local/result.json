@@ -1,0 +1,106 @@
+{
+  "plan": "512e5e4868e5919b9ec11ad7c00d627f0087bd79",
+  "implementation": "024ad6525b1be08d9c301b7fe3f4ac68fb42a58d",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX31",
+  "baseline": "61933dd92a0b59847fa775f836be09e5c9069120",
+  "status": "COMPLETE_DEVELOPMENT_ROOT_EVIDENCE_REPLAY",
+  "totals": {
+    "anchors": 87,
+    "roots": 36,
+    "prior_root_evidence": 15,
+    "new_route_root_evidence": 25,
+    "new_root_anchors": 10,
+    "root_union_evidence": 25,
+    "remaining_missing_roots": 11,
+    "distinct_new_memberships": 10,
+    "unconflicted_new_anchors": 10,
+    "unconflicted_route_anchors": 21,
+    "cross_root_conflicts": 0,
+    "competing_line_options": 4,
+    "prior_operand_evidence": 58,
+    "union_operand_evidence": 68,
+    "remaining_missing_operand": 19,
+    "prior_sum_evidence": 27,
+    "prior_integral_evidence": 16
+  },
+  "verification": {
+    "local_tests": 555,
+    "passed": 555,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      21
+    ],
+    "new_tests": 11,
+    "original_source_files_byte_identical": 981,
+    "prior_overlay_files_byte_identical": 55,
+    "independent_membership_accounting": "PASS",
+    "new_ci": "NOT_EVALUATED",
+    "source_replay": "17 root pages, exact old root evidence"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "root_audit": {
+      "done": 36,
+      "total": 36
+    },
+    "root_evidence": {
+      "done": 25,
+      "total": 36
+    },
+    "operand_evidence": {
+      "done": 68,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "29": {
+      "sha256": "4df887c3e56a16d93c2af3c6967a3b885da13f76c4b094b7ef3f2486323a9708",
+      "matrix_sha256": "1c7a87db7156065211d3252992d3707784a492924ad390455c854e6d4c3035fc",
+      "bytes": 29700,
+      "library_file_id": "file_0000000074148209942a112a3c1faa12",
+      "roundtrip": "PENDING_VISIBILITY",
+      "archive": "trends_r1d46_fix29_evidence.zip",
+      "upload": "PASS"
+    },
+    "30": {
+      "sha256": "8417185760bb876a5523afa38860e7da928b1d818b6bd440397fc55fee3658e0",
+      "matrix_sha256": "fd8c03d90806d8918044ae7131ef8e670287f346e96934281ce092e1788bb24a",
+      "bytes": 31759,
+      "library_file_id": "file_00000000e14c820980136417dcf6f3aa",
+      "roundtrip": "BYTE_IDENTICAL",
+      "archive": "trends_r1d46_fix30_evidence.zip",
+      "upload": "PASS"
+    },
+    "31": {
+      "sha256": "757bb819f3c4623897313e15b037b54dadc88be65785c0ad9464d1503c244fb3",
+      "matrix_sha256": "b08abccaf77079140cd1f3687cb322513f959539307b2e82df1447a625e53c99",
+      "bytes": 48114,
+      "library_file_id": "file_0000000038348209ae0056a6edf2b9db",
+      "roundtrip": "BYTE_IDENTICAL",
+      "archive": "trends_r1d46_fix31_evidence.zip",
+      "upload": "PASS"
+    }
+  },
+  "limitations": "Review-only union with frozen nonroot evidence. Unconflicted applies to root-specific ownership and competing line evidence, not all old typed roles or mathematical correctness. No true structural accuracy, no independent labels, no semantic tree selection, no new candidates, no holdout or product/default/main change. Three archives uploaded; FIX29 roundtrip pending visibility, FIX30 and FIX31 byte identical. GitHub plan, source pins and results; executable overlays private Library.",
+  "next": "FIX32-34: audit remaining 11 roots (missing join or blocked/partial/coverage), compare native script and fraction attachments to vector corridor with exact source identity, then compare typed alternatives against existing root and operator ownership ledger. Prioritize legitimate multi-line radicand structure and reference protocol validation, not relaxed thresholds or automatic admission."
+}
