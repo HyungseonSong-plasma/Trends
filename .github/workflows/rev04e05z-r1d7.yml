@@ -1,0 +1,56 @@
+name: REV-04E-05Z-R1D7 Sequence alignment
+on:
+  push:
+    branches: [rev04e05z-r1d7-sequence-alignment]
+    paths:
+      - 'verification/doclaynet_sequence/**'
+      - 'verification/rev04e05z_r1d7/**'
+      - '.github/workflows/rev04e05z-r1d7.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen plan and isolation
+        run: |
+          git diff --exit-code 423b406ccc84e566c4e664650dad3af206aba115 HEAD -- verification/rev04e05z_r1d7/sequence_plan.json
+          git diff --exit-code 2f72c3116f10ff355d9f52a3cc76ca26d0fe6f70 HEAD -- . ':!verification/doclaynet_sequence' ':!verification/rev04e05z_r1d7' ':!.github/workflows/rev04e05z-r1d7.yml'
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1
+      - name: Regression and new alignment tests
+        run: |
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_alignment.test_alignment -v
+          python -B -m unittest verification.doclaynet_characters.test_characters -v
+          python -B -m unittest verification.doclaynet_context.test_context -v
+          python -B -m unittest verification.doclaynet_sequence.test_sequence -v
+      - name: Replay pinned shards and audit anchor-bounded sequence recovery
+        run: python -B -m verification.doclaynet_sequence.runner "$RUNNER_TEMP/sequence-audit" --output "$RUNNER_TEMP/sequence-evidence.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-sequence-evidence
+          path: ${{ runner.temp }}/sequence-evidence.json
+          if-no-files-found: error
