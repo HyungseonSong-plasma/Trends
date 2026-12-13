@@ -1,0 +1,16 @@
+{
+  "previous": "fa80d52332ba00665daa4ecc198a5d0910f9b885",
+  "discovery": "First corpus and repeat were identical; integral fraction observation incorrectly inherited SUM_FRACTION_FRAGMENT from legacy helper. Output IDs also predated new route metadata.",
+  "correction": "Retype fraction node from actual anchor kind; recompute IDs from final review option payload including raster provenance. No pixel threshold or source membership policy change. Add integral kind and ID regression control.",
+  "files": {
+    "verification/rendering_hypotheses.py": "004f1d90dd28ee4dacec23bf0e250e66f78279f5867c12a7ec16ac681c3dd52e",
+    "verification/rendering_matrix.py": "7b77657fc462a4abe1c3dfad0a86a69aabb9a111edf865b22a7ddba9e982ed7d",
+    "verification/test_rendering_hypotheses.py": "1ca65875db6dfb8f38dcc954bb9380e7c6e03f23ec2c76b753523b8ff36fdb0d"
+  },
+  "targeted_tests": 13,
+  "first_matrix_sha256": [
+    "f4c0b4e924e487870022ec1b1f87adc3baffc61f4e958d7afce13edea2469139",
+    "e7d3148300146ce8fa0e114e42b9126977d852aa96e33c5298daa8b25baeb3ce",
+    "a5c3e187a17abb9fdf3c2475db4651ffa187bfae949e96aac99cc3820e3816cd"
+  ]
+}
