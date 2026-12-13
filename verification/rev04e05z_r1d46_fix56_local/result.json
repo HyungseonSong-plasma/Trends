@@ -1,0 +1,31 @@
+{
+  "plan": "96012e2af181d51a4607b516cda9e9efaf185c2a",
+  "benchmark_pin": "6622f96a74754f21ec39dcb972a3e2d5889aeb87",
+  "implementation": "551b957250d77d6d495997963749afe416fef59d",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX56",
+  "baseline": "11aa55f246c7f6a23cc5e3b1c72be38c9b177441",
+  "totals": {
+    "pages": 104,
+    "positive": 64,
+    "negative_abstention_controls": 40,
+    "positive_families": 8,
+    "negative_families": 5,
+    "variants_per_family": 8,
+    "positive_gold_roles": 120
+  },
+  "pdf_sha256": "4cc0678709dc511bb335a4ceaf2bb3cd120235adc06e17c922c15475a02b2283",
+  "truth_sha256": "5094c7302739218f432c99edbb0bff721da9092f2f073244e756020301a00d36",
+  "archive": {
+    "sha256": "ca649cb61555dc9bacc2b220061fbe5377e78cd78b62c90c44fe6af32b8877d8",
+    "bytes": 94655,
+    "library_file_id": "file_00000000eb8882099d0db31b77e7c6e1",
+    "archive": "trends_r1d46_fix56_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Original benchmark hashes unchanged. Hand-positioned ReportLab not actual TeX, tall radicals not implemented. Negative no-operand includes integral of implicit one, a legitimate mathematical expression; negative labels refer to explicit-operand contract, not general non-math. Word decoys not universal semantic negatives; additive scope authored. One sample per family visually inspected. Same-author development only."
+}
