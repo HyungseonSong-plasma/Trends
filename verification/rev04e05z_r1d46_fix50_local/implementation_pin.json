@@ -1,0 +1,12 @@
+{
+  "plan": "5faab42644c3b459467adda9250078d51d797e40",
+  "files": {
+    "verification/source_grammar.py": "9c14b7fdac3201de85f4907530af9fbd190357f218da2d7848616bf0f5d7d245",
+    "verification/source_grammar_matrix.py": "a6403c43d1a9eb09f24b4db4c00e22f6e51e4ae0c1bd6fd5f004a2cfda1d9eea",
+    "verification/reference_draft.py": "e7ad3734099a0fc764cc7b996a14498a94c80e63121f8d38b4e6354d163fb4f2",
+    "verification/test_source_grammar.py": "9fac103f1c9f450daefc653a16d5be61f1e282b52b7d6f760d8c7f2923fc5a60"
+  },
+  "tests": 16,
+  "corpus": "NOT_YET_RUN",
+  "limitations": "Source-only bounded prefix grammar, no recursive operator scope, 2D scripts or fraction layout reconstruction; neutral draft CLI requires baseline source and frozen handoff. No actual reference labels."
+}
