@@ -1,0 +1,45 @@
+{
+  "plan": "5faab42644c3b459467adda9250078d51d797e40",
+  "implementation": "3d0d0900d9856431c41353babbb31d5033bc7fa8",
+  "pages_checked": 316,
+  "fresh_pages": 0,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint stored source-token replay, separate stage matrices, no fresh PDF extraction.",
+  "revision": "FIX50",
+  "baseline": "36aa2bb96b13c3363ea0d1659d6abc641a4ae7d1",
+  "totals": {
+    "anchors": 87,
+    "with_options": 33,
+    "options": 76,
+    "ambiguous_anchors": 17,
+    "ABSTAIN_NO_PARSE": 54,
+    "by_kind": {
+      "INTEGRAL": 14,
+      "SQUARE_ROOT": 5,
+      "SUM": 14
+    },
+    "cross_line_routes": 0,
+    "stops": {
+      "END_OF_LINE": 42,
+      "GAP_BAND_OR_EXTENT": 13,
+      "UNSUPPORTED": 25,
+      "RELATION": 7
+    }
+  },
+  "archive": {
+    "sha256": "a9e531f3a8bd75793d3255f1825292188de14d0bf8792c8e19643d320496c9bd",
+    "matrix_sha256": "f5957e171b582ad9fa059292c27384087fc2101249335820935070a910294611",
+    "bytes": 36758,
+    "library_file_id": "file_0000000080a48209bb9566896c92736b",
+    "archive": "trends_r1d46_fix50_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Bounded prefix grammar only. Conventional precedence and implicit adjacency are hypotheses, not semantic truth. No 2D scripts/fraction grammar, nested operator scope, or complete radical extent."
+}
