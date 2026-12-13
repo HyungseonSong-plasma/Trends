@@ -1,0 +1,114 @@
+{
+  "plan": "61558eb5d6a67bd03b729b5f2aa6cedbd8d78753",
+  "implementation": "baa971289ea59dd13666585e247615f50fec1bee",
+  "incremental_pin": "fb35e651e0e108695a6655b876eb291d0361e723",
+  "archive": {
+    "name": "trends_r1d46_fix71_73_evidence.zip",
+    "sha256": "136554527cfd17bdd1a127ead930ce35c682e4ec00e2aa672f424070bc739396",
+    "bytes": 176479,
+    "file_id": "file_0000000049d48209a8eb4588e639dceb",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "793a13971a5efdf8e542a3119cf0c35844be926f57034a1140c8b76b11df4355"
+  },
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX73",
+  "baseline": "e48c05d40fa8780024c492c3e9a1efea6880e645",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "negative": 8,
+      "before": 24,
+      "any_exact": 24,
+      "unique_exact": 24,
+      "negative_fp": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "negative": 40,
+      "before": 64,
+      "any_exact": 64,
+      "unique_exact": 64,
+      "negative_fp": 0
+    },
+    "old_tex": {
+      "positive": 36,
+      "negative": 12,
+      "before": 28,
+      "any_exact": 32,
+      "unique_exact": 30,
+      "options": 34,
+      "negative_fp": 0
+    },
+    "new_tex": {
+      "positive": 16,
+      "negative": 8,
+      "before": 6,
+      "before_unique": 4,
+      "any_exact": 12,
+      "unique_exact": 10,
+      "options": 14,
+      "negative_fp": 0
+    },
+    "overall": {
+      "positive": 140,
+      "negative": 68,
+      "any_exact": 132,
+      "unique_exact": 128,
+      "negative_fp": 0,
+      "slots": 208
+    },
+    "prior_real_anchors": 87,
+    "prior_real_evidence": 76,
+    "prior_real_provisional": 78,
+    "reference_roles_known": 0,
+    "potential_roles": 205
+  },
+  "verification": {
+    "tests_passed": 708,
+    "tests_total": 708,
+    "new_tests": 10,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      174
+    ],
+    "batch_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 103,
+    "preserved_nonempty_anchor_records_all_four_cohorts": 122,
+    "repeat": "BYTE_IDENTICAL",
+    "metric_gate": "PASS",
+    "initial_full_replay_timeout": true,
+    "mode": {
+      "original": "FULL",
+      "expanded": "PINNED_FIX70_CACHE",
+      "old_tex": "PINNED_FIX70_CACHE_PLUS_12_DIAGNOSTIC_PAGES",
+      "new_tex": "FULL"
+    },
+    "new_ci": "NOT_EVALUATED"
+  },
+  "score_sha256": {
+    "original": "c22658734f2d4a82ea6ffa91d9384982cf83c8d38cb0758b3f91694c14b7bfe3",
+    "expanded": "aed2ecd60f57fc2b5d7e5f0d81ccc3ea6d666cf0990e00d6bd4d231929889f40",
+    "old_tex": "3e783f61c6996b82ff2c73660842e05deb95513e53ee75e139bd434194e2e8fc",
+    "new_tex": "2028f297d4c29cdf7cb1b958c87b8442f996a64a4e9f735b4a41954c4c476834"
+  },
+  "metric_sha256": "cec8d184e4c7a08ea933f49161940fd0717288656ea8a62fec66aa696be28c66",
+  "integrity_sha256": "e01d6c47c9fdce070dc1931e1f139d227e72cbecc366fe916d2711f3c9d5fc97",
+  "limitations": "Initial full replay and regression interrupted; completed remaining regression batches, cached expanded and prior TeX inference with hash pin and fresh applicable-page source identity. Four repeated outputs verified. New cohort same-author 11/13pt and different symbols; first page visual inspection only, not blind/representative, no full equation detection. All prior hypotheses preserved including incomplete ones. Merged differential remains blocked (8 across TeX cohorts). No real paper rerun, independent reference, CI or code coverage. GitHub pins/results and executable archive in private Library.",
+  "next": "FIX74-76: avoid further isolated threshold tuning on exposed synthetic examples. Build independently specified compositional TeX challenge with multi-character bounds, parentheses, multiple operators and source ambiguity controls; implement bounded competing scope hypotheses with exact source evidence and explicit ambiguity (not automatic word splitting), evaluate frozen four cohorts and separate challenge. Extend metric contract to per-role and joint exactness, no holdout or product promotion without authorization."
+}
