@@ -1,0 +1,49 @@
+{
+  "revision": "FIX14",
+  "baseline": "e222c708d5ccf4787d387005be03a54d8d9540e2",
+  "plan": "7094a9ecc726f570e4308407f0647d5c2896c649",
+  "implementation": "ed4cdd98ae65c95b5fb14f73841fd8f42514ca88",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "reextracted_pages": 30,
+    "seeds": 73,
+    "frontiers": 21,
+    "from_seed": 12,
+    "from_script": 9,
+    "cross_line": 1,
+    "root_frontiers": 5,
+    "overlaps": 1,
+    "same_anchor_overlaps": 1,
+    "anchors": 87
+  },
+  "classes": {
+    "CLOSE_DELIMITER": 3,
+    "OPERAND": 12,
+    "FUNCTION": 1,
+    "OPEN_DELIMITER": 4,
+    "SYMBOL": 1
+  },
+  "verification": {
+    "new_tests": 3,
+    "passed": 3,
+    "source_bundle_and_neighborhood_replay": "PASS",
+    "recursive_oracle": "PASS",
+    "permutation": "PASS",
+    "full_regression": "NOT_RERUN_THIS_REVISION"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix14_evidence.zip",
+    "bytes": 100963,
+    "sha256": "53fa3b7aabcf811b7eadbea003890782d1ec3b26a4e13537fad53ba9cd6e05c4",
+    "matrix_sha256": "77b0be821d5c6d9e523981073e83359af3743378ed32656b53a8fd523169e578",
+    "library_upload": "PASS",
+    "roundtrip": "PENDING"
+  },
+  "limitations": "Same-anchor overlap is shared evidence, not a resolved semantic role. Source-only audit, no structural truth. Development corpus exposed.",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "default_changed": false,
+  "main_changed": false
+}
