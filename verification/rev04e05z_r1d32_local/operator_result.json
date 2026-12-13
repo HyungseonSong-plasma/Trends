@@ -1,0 +1,83 @@
+{
+  "revision": "R1D32-OPERATOR-LAYOUT",
+  "execution_commit": "dd335244bc341f874c72b978c9b1d3930d75094c",
+  "plan_sha256": "69f54cf0cb2814b381cfecb7eb84214d14f1d8414c1550ecbdbd80958d82294a",
+  "ci": {
+    "run": 49101397097,
+    "status": "PASS",
+    "tests": 258
+  },
+  "source_archive": {
+    "id": 16670059656,
+    "sha256": "a9da64b676dc361bddee396c198804b785bb0b5e254bb4a99256e2304eab7fb8"
+  },
+  "scope": "EXPOSED_EXISTING_CORPUS_SOURCE_INVENTORY_AND_LAYOUT_PILOT",
+  "source_replay": "EXACT",
+  "inventory": {
+    "papers": 13,
+    "pages": 316,
+    "pages_with_supported_operators": 30,
+    "counts": {
+      "INTEGRAL": 16,
+      "SQUARE_ROOT": 36,
+      "SUM": 35
+    },
+    "total": 87
+  },
+  "prior_pilot": {
+    "graphs": 756,
+    "glyph_occurrences": 34528,
+    "unique_operator_refs": 0
+  },
+  "first_family_pages": {
+    "ROOT": [
+      "P001",
+      4
+    ],
+    "INTEGRAL": [
+      "P006",
+      6
+    ],
+    "SUM": [
+      "P006",
+      9
+    ]
+  },
+  "source_windows": {
+    "pages": 3,
+    "anchors": 7,
+    "anchor_counts": {
+      "INTEGRAL": 3,
+      "SQUARE_ROOT": 1,
+      "SUM": 3
+    },
+    "operator_occurrences": 9,
+    "counts": {
+      "INTEGRAL": 4,
+      "SQUARE_ROOT": 1,
+      "SUM": 4
+    },
+    "limit_evidence_occurrences": {
+      "lower_HYPOTHESIS": 6,
+      "lower_AMBIGUOUS": 2,
+      "upper_HYPOTHESIS": 2,
+      "upper_NO_EVIDENCE": 6
+    },
+    "root_NO_EVIDENCE": 1
+  },
+  "evidence": {
+    "report_sha256": "2e7a1673ea16fdb19f9eeaf402db0c7e11d5a267de94d3ec7dc71856ff85eb8e",
+    "bytes": 321306,
+    "location": "User-delivered local JSON, no source PDF or raw characters."
+  },
+  "limitations": "Source-only windows are not detector candidates. Exact Unicode identity is not semantic classification, coverage or correctness. Previous 756 graphs contain none of the supported operator codepoints. Root first window has no contiguous same-line neighbor; limit groups remain hypotheses. PRODUCT, multiple integrals and other roots absent from native inventory; not verified on real papers. Full operand scope, root overbar and semantic AST unresolved. MuPDF native glyph dependency explicit.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
