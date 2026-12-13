@@ -1,0 +1,11 @@
+{
+  "benchmark": "0343de74d977c4b8dd197f6a1c58956022a8943d",
+  "files": {
+    "verification/synthetic_2d_grammar.py": "4fb3d64278432ee9fd90f9049a8e70b9e18652c75f8c8ef42d0fa4f6c9c021d2",
+    "verification/synthetic_benchmark_matrix.py": "86ef93b2dc9b7ce48669b46b242091bd73c9af09982a65b3f59cd72ab80d711c",
+    "verification/test_synthetic_2d_grammar.py": "956e26014a62728ac468a21c1f26ad61b959102a69195bea970e87ca721762b9"
+  },
+  "tests": 10,
+  "inference": "NOT_YET_RUN",
+  "limitations": "Single local operator per generated positive page; restricted 2D grammar abstains on competing structures, no full equation detection or general math grammar. Existing FIX52 prefix compared as operand role only. Same author designed synthetic development cases and parser; not blind validation."
+}
