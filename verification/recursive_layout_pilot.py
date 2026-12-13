@@ -28,10 +28,10 @@ def run(prior):
             c.update("diagnostic_"+r["kind"] for r in out["unresolved"])
             rows.append(out)
         total.update(c)
-        pages.append({"paper":page["paper"],"page":page["page"],"pdf_sha256":page["pdf_sha256"],"counts":dict(c),"records":rows})
+        pages.append({"paper":page["paper"],"page":page["page"],"pdf_sha256":page["pdf_sha256"],"counts":dict(c),"records":tuple(rows)})
     require(total["records"]==756 and total["raw_leaves"]==34528 and total["path_leaves"]==11,"Pilot denominator drift")
     return {"revision":plan["revision"],"plan_sha256":sha256(PLAN.read_bytes()).hexdigest(),"prior_sha256":plan["prior_sha256"],
-        "totals":dict(total),"pages":pages,"source_partition":"EXACT","prior_replay":"HASH_PINNED_FUSION",
+        "totals":dict(total),"pages":tuple(pages),"source_partition":"EXACT","prior_replay":"HASH_PINNED_FUSION",
         "structure_accuracy":"NOT_EVALUATED","semantic_ast":"NOT_EVALUATED","adoption":"BLOCKED","full_matrix":"NOT_EVALUATED",
         "final_holdout":"NOT_EVALUATED","external_acquisition":False,"raw_pdf_export":False,"source_text_export":False,"default_changed":False}
 
