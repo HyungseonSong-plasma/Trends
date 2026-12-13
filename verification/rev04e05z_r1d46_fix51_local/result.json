@@ -1,0 +1,57 @@
+{
+  "plan": "5faab42644c3b459467adda9250078d51d797e40",
+  "implementation": "3d0d0900d9856431c41353babbb31d5033bc7fa8",
+  "pages_checked": 316,
+  "fresh_pages": 0,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint stored source-token replay, separate stage matrices, no fresh PDF extraction.",
+  "revision": "FIX51",
+  "baseline": "502cc15b01b16db8a445ac97f03cdec6e4731036",
+  "totals": {
+    "anchors": 87,
+    "prior": 76,
+    "grammar": 33,
+    "new_provisional": 2,
+    "provisional_union": 78,
+    "admitted_new": 0,
+    "comparisons": {
+      "EQUAL": 41,
+      "SUBSET": 87,
+      "SUPERSET": 14
+    },
+    "grammar_cross_claim_anchors": 0,
+    "prior_cross_claim_anchors": 0
+  },
+  "new_provisional": [
+    {
+      "paper": "P001",
+      "page": 13,
+      "anchor": "R:22:0:2:0",
+      "kind": "SQUARE_ROOT",
+      "options": 1
+    },
+    {
+      "paper": "P003",
+      "page": 25,
+      "anchor": "R:10:3:0:0",
+      "kind": "SQUARE_ROOT",
+      "options": 5
+    }
+  ],
+  "archive": {
+    "sha256": "2792bb9413d91a3e57cc0df7dbd50d05c959fdd4a4f5eaa28946e5f0b5b6e7db",
+    "matrix_sha256": "e8cb561c93d6c3cf0bcb7f4a69c3ca9975f54d4d8f6e314102b75f4536a280b3",
+    "bytes": 29354,
+    "library_file_id": "file_00000000a3c082098e49bdf430321c07",
+    "archive": "trends_r1d46_fix51_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Membership only comparisons, recorded order not necessarily reference order. Existing old/region claim comparison is not exhaustive ownership proof. Both new roots lack verified full extent and remain provisional. No semantic selection."
+}
