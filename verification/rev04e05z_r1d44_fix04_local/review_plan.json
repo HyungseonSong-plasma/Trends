@@ -1,0 +1,13 @@
+{
+  "revision": "R1D44-FIX04-REVIEW-PACKET",
+  "baseline": "578a9f9f2b6366ac106282347aabf5de492c9e02",
+  "inputs": {
+    "role": "53eb2cead28a45756625398db74b62df7726cf67d57f774202ed0083c7bde43c",
+    "audit": "edf00081fa38aca72a7cdabb7743c5d47844c2923aea2905e029773300839735",
+    "composition": "e787d9706cc639859f2ef08dfb7c2399d3cd20f17d06d59468ad3763bb8cad83",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "17 distinct page-local conflict pairs, 63 repeated observations, 2 distinct overlay alternatives, 3 source pages; 843 prior records pinned. No new papers or holdout.",
+  "rules": "Deduplicate by paper/page/outer/child. All repeated records must agree on audit hash, typed relation and topology; preserve each originating candidate and forest ID. Re-extract original source with exact PDF and bundle hashes; crop rendered source using MuPDF API, include context and indexed bounding boxes separately. Local-only packet containing original crops and observed characters, never upload to GitHub. Machine-readable blind review stage: source evidence only, neutral case IDs, no candidate trees or predicted classification; reviewer must independently record proposed ordered structure or abstain before comparison stage. Comparison stage retains all candidate trees with opaque IDs, no preferred choice; separate extraction, layout scope, mark role, attachment and ambiguity checks, explicit status; no semantic admission from pair review alone. Review submission contract binds packet/case/version, reviewer declaration, source-blind response digest, explicit evidence and status, validates complete case roster, rejects missing/foreign/stale or synthetic attestations for actual admission (no authenticity claim). No automatic review, selection or AST. Provide local HTML or static files and JSON response template. CI synthetic validation, real local packet generation, source/digest inventory, no PDF/raw text in repository.",
+  "validation": "17 cases exactly, 63 occurrences, 2 distinct overlay hypotheses, 3 source pages, original source crop valid and hash recorded; deterministic case IDs and manifest, reviewer template unanswered, independent review NOT_EVALUATED; no product change. All originals pinned."
+}
