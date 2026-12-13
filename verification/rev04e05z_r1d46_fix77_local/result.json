@@ -1,0 +1,32 @@
+{
+  "plan": "017d1a54f5924caf68d1d4889d63d4e7ed004b54",
+  "implementation": "09e6437c4ebf4af50918aba5715a281c2ac4b6eb",
+  "archive": {
+    "name": "trends_r1d46_fix77_79_evidence.zip",
+    "sha256": "4e6a4a746d22138f1ad8994b768ae1989577b503d9631d219f485e05e02cf07f",
+    "bytes": 220224,
+    "file_id": "file_00000000c6a88211b3774dc3bcf2e059",
+    "library_file_id": "libfile_b8dd9700655481918fa767f1c92a07c2",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "49ce933ac9810b0ec718803bee5368bd02a2c42dbf436137866db06b50ace644"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr_evaluation": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX77",
+  "baseline": "c01072b40c57ac8ba30644c54622d12c83128db3",
+  "status": "PARTIAL_RESEARCH_ACCESS",
+  "research": {
+    "IBR01_06": "DRAFT_PARTIAL_APPLIED",
+    "IBR07_12": "NOT_AVAILABLE_IN_CURRENT_ACCESSIBLE_LISTING_PRIOR_READ_BLOCKED",
+    "IBR13_15": {
+      "file_id": "file_00000000a6808209b623ddfa11b981cd",
+      "access": "RAW_MATERIALIZATION_DENIED",
+      "applied": false
+    }
+  },
+  "limitations": "No raw hash of inaccessible research archives, no invented contents, no official verified-reference metrics."
+}
