@@ -1,0 +1,35 @@
+{
+  "revision": "R1D28-NATIVE-STRUCTURE",
+  "baseline": "40212a6598e0f8684b2cdee8ab226e5182a39b09",
+  "triage_archive_sha256": "5d485af471f7d4bda81e06d7474208f0d6b15197f78d24c38c7b660a08204cc7",
+  "recovery_archive_sha256": "9e72d0c22ef6e82297e6f0bf23c0b06927badd9f02c098cc1439d575998c5307",
+  "original_archive_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "profile_id": 27,
+  "pilot_pages": [
+    [
+      "P013",
+      9
+    ],
+    [
+      "P014",
+      13
+    ],
+    [
+      "P015",
+      4
+    ]
+  ],
+  "scope": "All retained candidates of three previously exposed failure pages, never annotation-conditioned selection. Synthetic layout fixtures plus source fidelity/invariant checks on real pages. No structure gold available.",
+  "geometry": {
+    "baseline_tolerance": 0.18,
+    "script_size_ratio": 0.78,
+    "script_min_shift": 0.18,
+    "script_max_shift": 0.9,
+    "script_max_gap": 0.4,
+    "bar_aspect_min": 3,
+    "fraction_side_gap": 1.1,
+    "fraction_x_overlap": 0.6
+  },
+  "contract": "Native glyph roles and geometry only. Partition all significant glyphs into deterministic baseline runs; space glyphs retained separately. Emit typed script, native-bar fraction and delimiter hypotheses with explicit member references and alternatives. Do not infer missing fraction bars, bracket type, operator identity or semantic AST. Multiple possible script anchors or fraction sides marked AMBIGUOUS; no forced selection. Source provenance and unresolved glyphs preserved; no raw characters/PDF export. Candidate identity unchanged.",
+  "validation": "Exact replay original and recovery candidate hashes, triage selected mask and candidate IDs. Invariants: every source glyph accounted once; all relation endpoints belong to candidate; unique deterministic relation IDs; ambiguity explicit; no fabricated glyphs. Fixtures for superscript/subscript, native horizontal bar fraction, ambiguous attachment, delimiter order and missing bar. Pilot records geometry/roles only, no semantic accuracy claim. Full 316-page fixed triage replay still pending; no product/default change, no holdout, no external downloads."
+}
