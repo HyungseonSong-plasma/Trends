@@ -1,0 +1,42 @@
+{
+  "revision": "R1D27-CANDIDATE-TRIAGE",
+  "baseline": "08d44310d8e3077830bbe7af14bc1d9b68bafa6c",
+  "prior_archive_sha256": "9e72d0c22ef6e82297e6f0bf23c0b06927badd9f02c098cc1439d575998c5307",
+  "original_archive_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "scope": {
+    "papers": 13,
+    "annotated_pages": 102,
+    "annotations": 241,
+    "unannotated_pages": 214,
+    "holdout": "excluded"
+  },
+  "protocol": "Exact R1D26 candidate replay on all 102 existing draft-annotated pages (including zero-reference pages), not unannotated pages. Source-only evidence triage and reversible pairwise redundancy suppression. No reference-conditioned ranking or candidate creation. Evaluate all fixed profiles with cached matching. Preserve original candidate pool for audit; selected mask is review queue, not final accepted equations.",
+  "profiles": {
+    "iou": [
+      0.65,
+      0.8,
+      0.9
+    ],
+    "glyph_jaccard": [
+      0.5,
+      0.7,
+      0.85
+    ],
+    "ranking": [
+      "evidence",
+      "compact"
+    ],
+    "gate": [
+      "all",
+      "math_or_label"
+    ],
+    "extra": [
+      "neutral",
+      "gate_only"
+    ]
+  },
+  "ranking": "Evidence: explicit relation/operator or whole-line label, then lower prose-word density, higher math-role fraction, fewer blocked lines, fewer significant glyphs, original index. Compact: lower prose density, fewer glyphs, then explicit evidence, math fraction, blocked lines, index. Label evidence only when all significant glyphs on the labeled native line belong to the proposal.",
+  "dedup": "Greedy direct pairwise IoU and significant-glyph Jaccard thresholds; suppress only against an already retained higher-priority proposal, never transitively. Keep candidates with disjoint significant glyphs, even at same coordinates. Keep membership, channel, original ID; no geometry edits. Gate math_or_label requires a relation/operator/bar or complete native label. Triaging is not semantic classification.",
+  "selection": "38 profiles (36 pairwise configurations plus neutral and gate-only). Require 241/241 matches and zero lost identities on full annotated scope. Minimize retained queue count, then profile ID. If neutral wins, report no reduction. Report per-paper and zero-reference candidate counts, failures and suppression provenance. No precision/recall claim, independent review, product default or new PDF.",
+  "execution": "Same 5/5/3 paper partition, bounded independent page batches, exact hash-verified checkpoints. Full 316-page fixed-profile replay and fresh generalization deferred."
+}
