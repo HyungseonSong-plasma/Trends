@@ -1,0 +1,79 @@
+{
+  "revision": "R1D44-FIX01-PACKED-FOREST",
+  "execution_commit": "9b1409b9d7eacc345d98e5d0bbb47a3b5943b7db",
+  "plan_commit": "95d5f69c03619e578182ed03e6a7dbfe98f1aefc",
+  "plan_sha256": "f4ed8bd7fc3c601a4cff931f124abfb41a6e288ccaee0776dfbeecf96684f0fb",
+  "ci": {
+    "run": 49139277131,
+    "status": "PASS",
+    "tests": 347
+  },
+  "source_archive": {
+    "id": 16687160955,
+    "sha256": "07fcc6974db4a27aee249d1c5c8cc31bf9f2fd309de3a4563b008aa37b882b3e"
+  },
+  "totals": {
+    "records": 843,
+    "source_leaves": 37263,
+    "original_alternatives": 1267,
+    "prior_novel_alternatives": 472,
+    "prior_materialized_combinations": 842,
+    "base_COMPLETE": 843,
+    "base_components": 692,
+    "base_local_choices": 747,
+    "base_combination_count_known_sum": 1034,
+    "base_max_combinations": 96,
+    "base_states": 1440,
+    "prior_limited_recovered": 6,
+    "expanded_COMPLETE": 843,
+    "new_hypotheses": 0,
+    "substitution_UNRESOLVED_CONTAINMENT": 63,
+    "substitution_limit_records": 0
+  },
+  "cohorts": {
+    "side": {
+      "records": 756,
+      "components": 562,
+      "local_choices": 562,
+      "combination_count_sum": 309
+    },
+    "scope": {
+      "records": 87,
+      "components": 130,
+      "local_choices": 185,
+      "combination_count_sum": 725
+    }
+  },
+  "synthetic": {
+    "independent_binary_components": 20,
+    "represented_combinations": 1048576,
+    "stored_local_choices": 40
+  },
+  "posthoc": {
+    "containment_script_script": 47,
+    "containment_root_script": 16,
+    "example_script": "P001p11 smaller attachment shares outer base and one upper leaf; already nested larger tree is not a legal single-slot insertion of smaller tree.",
+    "example_root": "P015p11 root sequence includes base and subscript separated by other direct leaves; contiguous ordered substitution fails.",
+    "status": "UNRESOLVED; no automatic reordering or scope inference"
+  },
+  "evidence": {
+    "report_sha256": "0e2d34fbb1e77dee4b78d1d92c7612092f3aece4277a58a30a8bdc28c41b322f",
+    "bytes": 1020617,
+    "location": "Local JSON; no raw source text/PDF."
+  },
+  "prior_replay": "EXACT",
+  "deterministic_replay": 843,
+  "selection": "NONE",
+  "scope_completeness": "UNKNOWN",
+  "limitations": "Packed representation is a factored conflict-component model over supplied roots, not a full shared packed parse forest for all grammar productions. Sum 1034 maximal disjoint choices across records (empty root sets counted as zero) is not equation count or accuracy. 747 local choices are stored without materializing Cartesian products; 6 formerly capped records now complete under local limits. Prior explicit combinations verified by recomputation; existing alternatives retained via pinned inputs and original IDs, report is a delta not standalone. All 63 containment conflicts remain unresolved, no real substitutions; synthetic substitutions validated only. One-step substitution only, no proof of mathematical equivalence or correct reading order. Prior reports still needed for original topology and operator fragments. No independent review, scope completeness, semantic AST or full fixed corpus matrix. No product change.",
+  "next": "R1D44-FIX02: source-grounded conflict audit and typed scope/attachment refinement using native order and geometry; distinguish partial same-base attachment from genuinely competing scope. Reconstruct root slot sequence from native evidence without arbitrary reorder. Define explicit selection and completeness gate before R1D45; no forced selection.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
