@@ -1,0 +1,30 @@
+{
+  "revision": "REV-04E-05Z-R1D11",
+  "baseline": "65c4d00d307e1c4a3fb11cc3e0a107f529e31083",
+  "prior": {
+    "run": 49079939651,
+    "artifact": 16661484179,
+    "digest": "sha256:f685d3972ce0b054772eba6c1ef9024091f47f006025ba8d45ef6983671c71d3",
+    "regions": 945,
+    "review_regions": 427,
+    "formula_regions": 84,
+    "formula_cells": 3056,
+    "formula_deficit": 2656
+  },
+  "scope": "Same immutable two training shards and same 100-page selection, retain all blocked samples. No product, detector, runtime, holdout or adoption.",
+  "engines": {
+    "primary": "PyMuPDF==1.26.7",
+    "alternative": "pdfminer.six==20260107",
+    "adapter": "verification only, explicitly replaceable; do not import from product runtime",
+    "text": "NFKC and whitespace removal per extracted character as in R1D9; PDFMiner LTChar only, recurse through LTContainer, no synthetic LTAnno; count per-region deficits against page-wide bags and compare two engines without selecting a winner."
+  },
+  "geometry": {
+    "policy": "PDFMiner LTPage media-coordinate bbox converted from bottom-left to top-left; compare only when prior PDF geometry is zero rotation, zero crop origin, dimensions agree within 1 point, and LTPage origin zero. Report geometry-conditioned composition as descriptive; no coordinate fitting, clipping or mapping for crop cases."
+  },
+  "evidence": {
+    "deficit": "For each source codepoint multiplicity, partition deficit relative to engine A into recovered by B versus common deficit; also report B-only deficit. Categories only, no text/codepoints. Report per-region sums, not unique glyph identities.",
+    "review": "Generate separate engine status and stable region ID; mark no text, parsing failures, and unsupported geometry explicitly. No inference of correct reference from agreement; neither engine is independent gold.",
+    "replay": "Assert 945 regions, 84 formula regions, 3056 formula cells, primary formula deficit 2656; reproduce original sample selection counts. No archived identity verification."
+  },
+  "acceptance": "Independent human/reference validation and rights remain pending; adoption BLOCKED."
+}
