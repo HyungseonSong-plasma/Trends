@@ -1,0 +1,67 @@
+{
+  "revision": "R1D44-FIX02-SCOPE-AUDIT",
+  "execution_commit": "b662b43571a505d81ecbc43f9a9d850e1cf1d6ce",
+  "plan_commit": "0dba7abafd034b2de86789611498388bcbb738da",
+  "plan_sha256": "44f2528e4073c19ff8a007e08508003f74c6e85b6168495f71184b7c620ddbda",
+  "ci": {
+    "run": 49139857375,
+    "status": "PASS",
+    "tests": 351
+  },
+  "source_archive": {
+    "id": 16686644295,
+    "sha256": "10b6140c0f5c5b792ffcb7b1c8cea1ccaf16676e65765b9bcb90ea079039eadb"
+  },
+  "totals": {
+    "records": 843,
+    "source_leaves": 37263,
+    "original_alternatives": 1267,
+    "conflicts": 63,
+    "records_with_conflicts": 9,
+    "source_pages_replayed": 3,
+    "COMPETING_DIRECT_VS_NESTED_ATTACHMENT": 46,
+    "OVERLAID_MARK_ORDER_AMBIGUITY": 16,
+    "PARTIAL_ORDERED_SLOT_PREFIX": 1,
+    "blocked": 843
+  },
+  "distinct_conflicts": {
+    "COMPETING_DIRECT_VS_NESTED_ATTACHMENT": 12,
+    "OVERLAID_MARK_ORDER_AMBIGUITY": 4,
+    "PARTIAL_ORDERED_SLOT_PREFIX": 1
+  },
+  "source_pages": [
+    [
+      "P001",
+      11
+    ],
+    [
+      "P015",
+      11
+    ],
+    [
+      "P015",
+      13
+    ]
+  ],
+  "diagnostic": "Native adjacent smaller glyph chain and original API agreement support nested hypotheses for the skipped-intermediate cases, but direct attachment remains a competing hypothesis. Root scopes contain overlapping macron glyph interposed by legacy order, not an independently verified radical bar. Prefix is compatible partial evidence, not a selection.",
+  "admission": "Explicit selection, scoped completeness, ambiguity and operator scope assessments, residual accounting and independent structural review attestation required. Gate validates contract fields, not independent reviewer authenticity or truth of supplied evidence. Tested synthetically; actual 9 conflict records evaluated with typed forests and absent claims, other 834 blocked via pinned no-selection/unknown-scope status and absent claims; no actual semantic AST produced.",
+  "evidence": {
+    "report_sha256": "edf00081fa38aca72a7cdabb7743c5d47844c2923aea2905e029773300839735",
+    "bytes": 396200,
+    "location": "Local source references, geometry diagnostics and counts, no raw text/PDF."
+  },
+  "prior_forest": "UNCHANGED_BY_PINNED_REFERENCE",
+  "selection": "NONE",
+  "limitations": "All 63 pairs classified, not resolved or removed. 17 distinct page-local pair topologies, not equations. Source bundle replay on three conflict pages; other records inventory checked by pinned digests, not fresh extraction or full packed replay. Original graph and forest hash check on 9 conflict records. Independent review not performed. No new substitutions, selection, full fixed-profile fusion matrix or product changes.",
+  "next": "R1D44-FIX03: distinguish compatible partial evidence from competing attachments with typed relation refinement; handle overlaid mark as separate source-owned layout role rather than reorder/delete; test new alternatives against frozen source and layout ownership. Establish reviewable scope/selection evidence before real AST admission. Keep independent verification separate; do not force selection.",
+  "scope_completeness": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
