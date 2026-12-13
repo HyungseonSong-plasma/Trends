@@ -1,0 +1,13 @@
+{
+  "revision": "R1D30-FRACTION-HIERARCHY",
+  "baseline": "8c95a936a7ef7af64d1f4bf619503f0018d79b29",
+  "structure_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+  "vector_sha256": "60c1c4718c9ebb5b34a6c7156576ef6bc520e40b81a531f1ddd54c86c28a16df",
+  "scope": "All R1D29 vector hypotheses, 756 R1D28 candidate graphs on 3 exposed pages. No annotation input. No candidate deletion.",
+  "protocol": "Within each candidate and bar, group side alternatives by exact glyph membership. Construct side expansions using only unique R1D28 script attachments whose base glyph belongs to the side, whose script glyph centers remain on the same side of the actual bar and within its x span plus 0.25 median glyph height. Iterative closure with disjoint glyph sets; preserve all alternatives and provenance. Rank alternatives via lexicographic nearest vertical ink-center gap normalized by local glyph height, then horizontal center alignment, then coverage of bar width; do not equate ranking with truth. Select only when best alternative dominates all others on all three metrics and has a strict advantage >=0.15 on at least one metric. Otherwise AMBIGUOUS; no forced selection. Resolve exact same expanded membership only, not geometry overlap alone. Emit partial layout hierarchy for selected side with script nodes, unique glyph leaf ownership, all unassigned glyphs retained. Conflicting selected fractions or script ownership, nested fractions not proven by strict containment/disjoint membership: abstain, preserve hypotheses. No semantic AST, no inferred text, no new PDFs, no holdout, no product change.",
+  "metrics": {
+    "margin_height": 0.25,
+    "dominance_margin": 0.15
+  },
+  "validation": "Synthetic known layout, ambiguity, scripts on wrong bar side, conflicting ownership, deterministic replay, full pilot source provenance and unchanged glyph roster. No structural gold or independent verification; report unresolved cases and unique bar vs candidate occurrences separately."
+}
