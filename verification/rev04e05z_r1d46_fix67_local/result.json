@@ -1,0 +1,105 @@
+{
+  "revision": "FIX67",
+  "baseline": "ab546820ff09c289e56255c8430d650ebf18bb25",
+  "plan": "a0bcb7e4121ec7beaa05f605ae144a560f531e52",
+  "implementation": "37cbb5631a5bef9cb38c3fc1b07d1ba03ce3eeb6",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "exact": 24,
+      "negative_controls": 8,
+      "fp_anchors": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "exact": 64,
+      "negative_controls": 40,
+      "fp_anchors": 0
+    },
+    "tex": {
+      "positive": 36,
+      "anchor_detected": 36,
+      "proposal_anchors": 22,
+      "operand_topology": 22,
+      "all_role_topology": 20,
+      "exact_options": 20,
+      "unique_all_role_topology": 20,
+      "options": 22,
+      "negative_controls": 12,
+      "fp_anchors": 0,
+      "root_exact": 12,
+      "sum_exact": 2,
+      "integral_exact": 6
+    },
+    "evaluated_slots": 184,
+    "prior_real_anchors": 87,
+    "prior_real_evidence": 76,
+    "prior_real_provisional": 78,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205
+  },
+  "verification": {
+    "local_tests": 684,
+    "passed": 684,
+    "new_tests": 11,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      150
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 96,
+    "prior_nonempty_proposals_preserved": 90,
+    "source_and_glyph_observations_preserved": true,
+    "legacy_score_files_byte_identical": 2,
+    "repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "score_sha256": {
+    "original": "89d0720752e32c830a59fb7e740827cabcfffe5e5c8e577a7ae98dd88fde29eb",
+    "expanded": "6867ea16fe86f69f7aa0ef55404839eaed019a00dd817698efe17b171a1773ef",
+    "tex": "ed0b26c744d7e801090dfa0a833801cedf4859aa877e3159483d7ae761380f42"
+  },
+  "integrity_sha256": "d6af8a2664f2e59296fe333affeb0f32c855fd6ecdfc938ed8088aa75b960085",
+  "archive": {
+    "name": "trends_r1d46_fix67_evidence.zip",
+    "sha256": "65767cb9fbb36f8833fbeeca0319f47b6712a6746f6647b2d18c08451b1ddaad",
+    "bytes": 24531,
+    "file_id": "file_00000000fb948209b24df6cd2baccab6",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "evaluated_slots": {
+      "done": 184,
+      "total": 184
+    },
+    "tex_full_role_topology": {
+      "done": 20,
+      "total": 36
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "limitations": "Same-author exposed TeX development benchmark. Source geometry examined before implementation. Unhinted Type1 design outline in restricted upright unit CTM, not rendered ink, full expression detection or semantic admission. Existing incomplete sum proposals retained; no merging of arbitrary words. No real-corpus rerun, independent labels, new CI or code coverage. Joint runner with three stage views. GitHub pins/results, private Library executable sources/logs. Library visibility delay on FIX67 resolved and cmp verified.",
+  "next": "FIX68-70: audit font-size mismatch using operand-local baseline scale rather than anchor em, preserve exact source identity. Separate explicit glyph/font-boundary differential evidence from arbitrary word splitting and retain abstention. Compare sum side/display bounds with role completeness gate, retain competing alternatives rather than selecting by gold. Freeze rules then evaluate three unchanged benchmarks and negative controls; no holdout or default promotion."
+}
