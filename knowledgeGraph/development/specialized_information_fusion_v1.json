@@ -1,0 +1,23 @@
+{
+  "revision": "REV-04H-02",
+  "baseline": "d018a7b54fa3a6bc70e4122039ee7ad32b9d0957",
+  "scope": "Integrated region and structure fusion experiment on exposed 69-page/172-draft-region corpus. No production changes.",
+  "inputs": [
+    "R1B immutable glyph/run/vector references",
+    "R1C graph/scripts/fractions/labels (H01 exact replay)",
+    "Frozen D3 line pool and D4 selection",
+    "Native text/font/geometry, existing protected context and gutter"
+  ],
+  "fusion": [
+    "Keep D3 and D4 intact as controls. Add graph-derived candidates from connected components of RIGHT_NEAR only, all graph relations, and each composite or label attachment (including all equal-support alternatives). Exact source membership deduplication; no reference boxes in generation.",
+    "Region membership is exact typed source refs, not bbox overlap. Index contained and boundary-crossing structure/label support; preserve all original nodes and hypotheses. Distinguish glyph-only and vector-backed hypotheses. Do not silently merge across lines or protected context.",
+    "Report conflict on shared glyph support; containment may be legitimate nesting, so no hard rejection from overlap alone. Build conservative consensus among candidates with same exact membership, no automatic selection among unequal memberships. Optional structural evidence subset is a separate experiment, never replaces recall-first union.",
+    "Construct machine-readable partial expression records with source glyph refs, supported relations, alternative role assignments and status UNKNOWN/AMBIGUOUS. No semantic AST claim; no arbitrary scalar confidence."
+  ],
+  "evaluation": [
+    "Reproduce frozen D3 166/172 173269 and D4 149/172 24715; compare graph-only, union, structurally supported subset and consensus groups with identical one-to-one IoU>=0.5 matching, max IoU and candidate burden.",
+    "Report six historical misses, each reference's candidate membership contamination (outside glyph count) and structural evidence. Distinguish bounding-box matches from exact expression identity.",
+    "Authored tests for components, typed support, equal-member dedup, conflicting alternatives, simple/empty/unsupported cases, deterministic reconstruction and tamper rejection. Full source/hash/69 pages and regression 372. No threshold tuning from reference results."
+  ],
+  "limits": "Exposed approximate draft references only; no independent annotation, holdout, precision/semantic acceptance, own engine, Main merge. Full AST construction remains separate; incomplete or competing memberships explicitly retained."
+}
