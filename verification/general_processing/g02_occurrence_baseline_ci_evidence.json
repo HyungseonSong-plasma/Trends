@@ -1,0 +1,364 @@
+{
+  "revision": "REV-04G-G02-01",
+  "head_sha": "3a72b2971583cff7a0e2f201a581afc3efb46330",
+  "run_id": 48982054415,
+  "audit_job": 150656960659,
+  "regression_job": 150656960818,
+  "report": {
+    "cases": [
+      {
+        "case": "TEXT_SHOW_OPERATORS",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "expected_trace_codepoints": [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "native_records": 8,
+        "raw_codepoints": [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "raw_occurrence_accuracy": "PASS",
+        "source_content_sha256": "919634872620d4f6d6da55760d26237cb50c900bcbed2b258abf6e0e8f9ba54c",
+        "source_sha256": "afc9da391c9b11d03861fb999b99a205e905dcc2dc4215420aeff745621a3b29",
+        "status": "PASS",
+        "strict_codepoints": [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "strict_occurrence_accuracy": "PASS",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 8,
+        "trace_types": [
+          0
+        ]
+      },
+      {
+        "case": "REPEATED_OVERPRINT",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          88,
+          88
+        ],
+        "expected_trace_codepoints": [
+          88,
+          88
+        ],
+        "native_records": 1,
+        "raw_codepoints": [
+          88
+        ],
+        "raw_occurrence_accuracy": "FAIL",
+        "source_content_sha256": "492f965575fe9fd61410dac91c5cf539a3857e041afaf281f38ac2f0c99ad9a9",
+        "source_sha256": "4c1dd142d3ef41ca69b5d2323514d9825fac3b915cec9bff40cf1accf834948d",
+        "status": "FAIL",
+        "strict_codepoints": [
+          88
+        ],
+        "strict_occurrence_accuracy": "FAIL",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          88,
+          88
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 2,
+        "trace_types": [
+          0,
+          0
+        ]
+      },
+      {
+        "case": "EXPLICIT_SPACE",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          65,
+          32,
+          66,
+          67
+        ],
+        "expected_trace_codepoints": [
+          65,
+          32,
+          66,
+          67
+        ],
+        "native_records": 4,
+        "raw_codepoints": [
+          65,
+          32,
+          66,
+          67
+        ],
+        "raw_occurrence_accuracy": "PASS",
+        "source_content_sha256": "3dc8d465db595b4f3b9d3f806749c943991180c2b825cb6b8cac1e0bd0e70fcb",
+        "source_sha256": "8e0306a0bf75933f48fbdf27397727353fe2c969ec866b953050f00d70fecec0",
+        "status": "PASS",
+        "strict_codepoints": [
+          65,
+          32,
+          66,
+          67
+        ],
+        "strict_occurrence_accuracy": "PASS",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          65,
+          32,
+          66,
+          67
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 4,
+        "trace_types": [
+          0,
+          0
+        ]
+      },
+      {
+        "case": "ROTATED_TEXT",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          85,
+          80
+        ],
+        "expected_trace_codepoints": [
+          85,
+          80
+        ],
+        "native_records": 2,
+        "raw_codepoints": [
+          85,
+          80
+        ],
+        "raw_occurrence_accuracy": "PASS",
+        "source_content_sha256": "f052c7d7f55bbdfebbdbd9efd2e816f65d384b1dcfa581eae5bf61fb063324d5",
+        "source_sha256": "46c43c395115e6870f6f5b146c28f1f4568024d56ff655cd89b372665edd44b5",
+        "status": "PASS",
+        "strict_codepoints": [
+          85,
+          80
+        ],
+        "strict_occurrence_accuracy": "PASS",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          85,
+          80
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 2,
+        "trace_types": [
+          0
+        ]
+      },
+      {
+        "case": "INVISIBLE_TEXT",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          72,
+          73,
+          68,
+          69
+        ],
+        "expected_trace_codepoints": [
+          72,
+          73,
+          68,
+          69
+        ],
+        "native_records": 4,
+        "raw_codepoints": [
+          72,
+          73,
+          68,
+          69
+        ],
+        "raw_occurrence_accuracy": "PASS",
+        "source_content_sha256": "74cbdf4e56c9796d4e0a9740b0d776b460c681cd0ae3a806051140ce8a9b42c0",
+        "source_sha256": "0fb93990b30ff9f394acd133b5e4afde3b4e8da19c1192c4e4ee6fc4e4ef192e",
+        "status": "PASS",
+        "strict_codepoints": [
+          72,
+          73,
+          68,
+          69
+        ],
+        "strict_occurrence_accuracy": "PASS",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          72,
+          73,
+          68,
+          69
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 4,
+        "trace_types": [
+          3
+        ]
+      },
+      {
+        "case": "OUTSIDE_CROP",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": [
+          86
+        ],
+        "expected_trace_codepoints": [
+          86,
+          79
+        ],
+        "native_records": 1,
+        "raw_codepoints": [
+          86
+        ],
+        "raw_occurrence_accuracy": "PASS",
+        "source_content_sha256": "e71d76c44fbfe10a7b687992db5d008c212d05e1db2a75b47012d96caaec2080",
+        "source_sha256": "fffcac8c698782a2e24d686fd80f1d222ace29eb67b6eed1050b3a65a0a4d165",
+        "status": "PASS",
+        "strict_codepoints": [
+          86
+        ],
+        "strict_occurrence_accuracy": "PASS",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          86,
+          79
+        ],
+        "trace_occurrence_accuracy": "PASS",
+        "trace_records": 2,
+        "trace_types": [
+          0,
+          0
+        ]
+      },
+      {
+        "case": "UNKNOWN_GLYPH_NAME",
+        "checks": {
+          "diagnostic_replay": true,
+          "inventory_fidelity": true,
+          "invisible_trace_type": true,
+          "rawdict_replay": true,
+          "source_unchanged": true
+        },
+        "expected_raw_codepoints": null,
+        "expected_trace_codepoints": null,
+        "native_records": 1,
+        "raw_codepoints": [
+          65
+        ],
+        "raw_occurrence_accuracy": "NOT_EVALUATED",
+        "source_content_sha256": "3b8b829f13f6cb627fd5469757f9f6dbcb55dbedcbce700ad05460e47af0c750",
+        "source_sha256": "a26b2bf7d22f3155878508c89c5fa141c6b3e51883b21957b84ef29d3a0e07ac",
+        "status": "UNKNOWN",
+        "strict_codepoints": [
+          65533
+        ],
+        "strict_occurrence_accuracy": "NOT_EVALUATED",
+        "synthetic_records": 0,
+        "trace_codepoints": [
+          65533
+        ],
+        "trace_occurrence_accuracy": "NOT_EVALUATED",
+        "trace_records": 1,
+        "trace_types": [
+          0
+        ]
+      }
+    ],
+    "engine_version": "1.26.7",
+    "general_acceptance": "BLOCKED",
+    "general_source_code_recovery": "NOT_EVALUATED",
+    "known_cases": 6,
+    "prior_unicode_scope_status": "PASS",
+    "product_changed": false,
+    "rawdict_pass_cases": 5,
+    "revision": "REV-04G-G02-01",
+    "status": "FAIL",
+    "trace_pass_cases": 6,
+    "unknown_mapping_accuracy": "NOT_EVALUATED"
+  },
+  "regression_log": [
+    "2026-12-12T13:52:09.3703128Z Ran 13 tests in 0.073s",
+    "2026-12-12T13:52:09.3703561Z OK",
+    "2026-12-12T13:52:09.4974267Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+    "2026-12-12T13:52:12.1129481Z Ran 372 tests in 2.152s",
+    "2026-12-12T13:52:12.1138877Z OK"
+  ],
+  "disposition": "FAIL_RAWDICT_OCCURRENCE_FIDELITY",
+  "product_changed": false
+}

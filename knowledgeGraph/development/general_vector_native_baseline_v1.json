@@ -1,0 +1,27 @@
+{
+  "revision": "REV-04G-G04-NATIVE-01",
+  "baseline": "a7dd482878bf4783dc6f05c4debfb70dbd328657",
+  "policy": "knowledgeGraph/development/general_processing_mupdf_policy_v3.json",
+  "current_engine": "PyMuPDF 1.26.7",
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED",
+  "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "scope": "Existing audit-side vectors_from_drawings and exact native observations only; no product vector persistence or alternate path interpreter.",
+  "native_apis": [
+    "Page.get_drawings()",
+    "Page.get_drawings(extended=True)",
+    "Page.get_cdrawings()"
+  ],
+  "acceptance": [
+    "Reuse existing authored G04 and inventory tests. Independently authored line, cubic curve, rectangle, fill/stroke, clipping, repeated Form and empty page; check native path counts, types, geometry and styles from source fixture.",
+    "For all 69 pinned pages preserve existing inventory vector ordinal, seqno, bbox, item kinds and full source snapshot; compare with separate native calls and replay exact on each OS.",
+    "Extended clipping/group records are a distinct channel; do not infer source operator identity or path equivalence from them. Preserve all fields with native type encoding; report count and hash separately.",
+    "Compare OS stable record structure and counts, record per-channel hash drift; numerical cross-OS equivalence not inferred from hashes. Existing G01/13/372 regression unchanged."
+  ],
+  "limitations": [
+    "Native path records can merge or transform original operators and omit non-path graphics such as shadings. Full source lexical and visual fidelity not evaluated.",
+    "Product raw page schema does not persist vector paths; existing verification inventory is audit-side, not product persistence.",
+    "Extended clip/group observation is not a proof of clipping composition or actual visibility."
+  ],
+  "migration_acceptance": "Independent authored original path/paint/clip identity and geometry, resource/source provenance and complete native-equivalent observation, deterministic replay and mandatory three-OS/security/regression gates. See general_processing_owned_engine_transition_v1.json."
+}

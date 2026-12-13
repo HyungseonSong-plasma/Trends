@@ -1,0 +1,17 @@
+{
+  "revision": "REV-04G-G02-03",
+  "baseline": "6bacdf4652e8091abe1d321cb4e227d2f507d3f1",
+  "scope": "Trusted authored fixtures only. Recover original one-byte Type1 text-show codes, independent of rawdict and texttrace; no new PDF lexer. Reuse existing pinned audit-only pypdf 5.9.0, known vulnerable, never use untrusted PDF and never adopt as runtime dependency.",
+  "contract": {
+    "input": "One unencrypted page with exactly one direct content stream reference, explicit simple Type1 resource, supported text operators, balanced BT/ET. No Form Do, Type0/Type3, inline images, marked content, graphics-state nesting or arbitrary operators in this limited audit.",
+    "identity": "Source SHA-256, page, stream xref/generation, decoded stream bytes, operator ordinal, string operand position, byte offset within string, font resource name, text rendering mode, original byte value. Source bytes remain authoritative; parser decoded stream not original lexical bytes.",
+    "unsupported": "Return explicit UNSUPPORTED status and reason, no partial accepted occurrence list. Do not infer unknown Unicode from byte, glyph ID or replacement character.",
+    "comparison": "Exact authored code occurrences in six known cases and unknown mapping case, literal/hex/escaped strings, TJ numeric spacing, one source X with fill+stroke vs two source X overprints; compare source and native counts separately. No invented general source-to-trace linkage. Prior G01 and G02 observation replay mandatory.",
+    "acceptance": "All authored original code sequences and refs exactly match, unknown source code preserved even if Unicode unresolved, unsupported fixtures explicitly rejected. G02 stays open until wider font encoding, nested forms, stream arrays and exact mapping correspondence resolved."
+  },
+  "limits": [
+    "Historical pypdf is not safe for arbitrary untrusted inputs.",
+    "Only one-byte Type1, controlled operators. No general PDF interpretation, arbitrary text mapping or cross-channel correspondence yet.",
+    "No product or Main changes; no independent human signoff."
+  ]
+}

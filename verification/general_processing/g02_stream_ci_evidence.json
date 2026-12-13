@@ -1,0 +1,47 @@
+{
+  "revision": "REV-04G-G02-05B",
+  "head_sha": "05c82ede354861699e56e1224cdde0a91e710d7a",
+  "run_id": 48985381641,
+  "audit_job": 150667522071,
+  "regression_job": 150667522411,
+  "stream_tests": {
+    "status": "PASS",
+    "tests": 5
+  },
+  "prior_g02_tests": 24,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:26:16.7791044Z Ran 5 tests in 0.042s",
+      "2026-12-12T14:26:16.7791251Z OK",
+      "2026-12-12T14:26:17.5577634Z Ran 6 tests in 0.014s",
+      "2026-12-12T14:26:17.5577910Z OK",
+      "2026-12-12T14:26:17.8363362Z Ran 7 tests in 0.055s",
+      "2026-12-12T14:26:17.8363610Z OK",
+      "2026-12-12T14:26:18.0972097Z Ran 6 tests in 0.035s",
+      "2026-12-12T14:26:18.0972376Z OK",
+      "2026-12-12T14:26:18.3265081Z test_array_state_and_repeated_stream (verification.general_processing.test_character_stream_inventory.StreamInventoryTests.test_array_state_and_repeated_stream) ... ok",
+      "2026-12-12T14:26:18.3275389Z test_integrity (verification.general_processing.test_character_stream_inventory.StreamInventoryTests.test_integrity) ... ok",
+      "2026-12-12T14:26:18.3295796Z test_negative_controls (verification.general_processing.test_character_stream_inventory.StreamInventoryTests.test_negative_controls) ... ok",
+      "2026-12-12T14:26:18.3321155Z test_nested_repeated_form_and_shadowed_font (verification.general_processing.test_character_stream_inventory.StreamInventoryTests.test_nested_repeated_form_and_shadowed_font) ... ok",
+      "2026-12-12T14:26:18.3327856Z test_resource_inheritance_and_graphics_state (verification.general_processing.test_character_stream_inventory.StreamInventoryTests.test_resource_inheritance_and_graphics_state) ... ok",
+      "2026-12-12T14:26:18.3329340Z Ran 5 tests in 0.008s",
+      "2026-12-12T14:26:18.3329576Z OK"
+    ],
+    [
+      "2026-12-12T14:26:19.7936451Z Ran 13 tests in 0.103s",
+      "2026-12-12T14:26:19.7936800Z OK",
+      "2026-12-12T14:26:19.8823598Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:26:23.3867522Z Ran 372 tests in 2.991s",
+      "2026-12-12T14:26:23.3867890Z OK"
+    ]
+  ],
+  "scope": "Trusted authored bounded stream arrays and Form invocation traversal only",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

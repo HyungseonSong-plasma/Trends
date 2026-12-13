@@ -1,0 +1,146 @@
+{
+  "revision": "REV-04G-NATIVE-CLOSURE-01",
+  "status": "SCOPED_NATIVE_VALIDATION_PASS",
+  "scope": "Approved general processing interim baseline only; no universal extraction accuracy or scientific validity claim.",
+  "policy": "knowledgeGraph/development/general_processing_mupdf_policy_v3.json",
+  "integrated_policy": "knowledgeGraph/development/general_native_integrated_validation_v1.json",
+  "current_engine": "PyMuPDF 1.26.7",
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED",
+  "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "stages": [
+    {
+      "id": "G01",
+      "status": "SCOPED_DEVELOPMENT_FREEZE",
+      "mode": "DIRECT_DEVELOPMENT",
+      "transition_status": "REUSE_FROZEN_DIRECT_DEVELOPMENT",
+      "evidence": "knowledgeGraph/development/general_page_extraction_closure_v1.json",
+      "run_id": 48981322090
+    },
+    {
+      "id": "G02",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g02_native_baseline_ci_evidence.json",
+      "run_id": 49041443434
+    },
+    {
+      "id": "G03",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g03_native_ci_evidence.json",
+      "run_id": 49043036695
+    },
+    {
+      "id": "G04",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G05",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G06",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G07",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G08",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G09",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G10",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G11",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    },
+    {
+      "id": "G12",
+      "status": "NATIVE_SCOPED_PASS",
+      "mode": "MUPDF_NATIVE_OR_EXISTING_INTEGRATION",
+      "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+      "evidence": "verification/general_processing/g04_g12_native_integrated_ci_evidence.json",
+      "run_id": 49044224848
+    }
+  ],
+  "validation": {
+    "stages_passed": 12,
+    "stages_total": 12,
+    "meaning": "Count of approved scoped gates; not extraction accuracy",
+    "product_regression": 372,
+    "baseline_regression": 13,
+    "platforms": [
+      "linux",
+      "win32",
+      "darwin"
+    ],
+    "pinned_corpus_pages": 69
+  },
+  "preserved_failures": [
+    "G02 authored rawdict 5/6 and original correspondence 11/69 FAIL",
+    "G03 attempt01 authored cache replay FAIL, R1 fixed audit channel isolation, raw native cache behavior remains documented"
+  ],
+  "known_limitations": [
+    "G02 416 replacement-or-literal trace records and macOS 66 rawdict/strict hash differences",
+    "G03 74 xref-zero occurrences unresolved, mask composition and clipping not evaluated",
+    "G04 vector operator identity and actual clipping not evaluated",
+    "G06 198 font resource occurrence rows without payload, 946 ToUnicode absent/null, 131 observed; not independent mapping truth",
+    "G09/G11 macOS stored-page hashes differ for P013 pages 1 and 9, numerical cause not determined; stable structure matches",
+    "Product image/vector/font payload persistence not implemented",
+    "Arbitrary PDF errors, lexical/source-level fidelity, security, and scientific assessment not established"
+  ],
+  "reopen_conditions": [
+    "Regression",
+    "Engine or contract change",
+    "Approved scope expansion",
+    "Independent evidence contradicting a scoped pass"
+  ],
+  "migration_acceptance": "knowledgeGraph/development/general_processing_owned_engine_transition_v1.json; separate explicit user approval before own engine phase. Preserve original source, authored oracle, negative controls, compatibility, security/licensing and rollback.",
+  "main_merge": false,
+  "main_head_observed": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "product_code_changed": false,
+  "next": "General interim verification complete; subsequent specialized work or owned engine development requires user decision."
+}

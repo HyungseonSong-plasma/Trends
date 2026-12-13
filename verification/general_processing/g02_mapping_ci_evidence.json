@@ -1,0 +1,47 @@
+{
+  "revision": "REV-04G-G02-05A",
+  "head_sha": "308882b0d780ed69449514c229f8bf9a42d7f741",
+  "run_id": 48985041680,
+  "audit_job": 150666442536,
+  "regression_job": 150666442785,
+  "mapping_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 18,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:22:47.8286829Z Ran 5 tests in 0.033s",
+      "2026-12-12T14:22:47.8288333Z OK",
+      "2026-12-12T14:22:48.7901770Z Ran 6 tests in 0.013s",
+      "2026-12-12T14:22:48.7901991Z OK",
+      "2026-12-12T14:22:49.1009272Z Ran 7 tests in 0.060s",
+      "2026-12-12T14:22:49.1009701Z OK",
+      "2026-12-12T14:22:49.3462371Z test_composite_source_codes (verification.general_processing.test_declared_character_mapping.MappingTests.test_composite_source_codes) ... ok",
+      "2026-12-12T14:22:49.3463305Z G02-05A composite native trace codepoints: [945, 102, 105, 120572]",
+      "2026-12-12T14:22:49.3512374Z test_incomplete_code_and_tamper (verification.general_processing.test_declared_character_mapping.MappingTests.test_incomplete_code_and_tamper) ... ok",
+      "2026-12-12T14:22:49.3517824Z test_invalid_cmap_rejected (verification.general_processing.test_declared_character_mapping.MappingTests.test_invalid_cmap_rejected) ... ok",
+      "2026-12-12T14:22:49.3533591Z test_missing_mapping_retains_source (verification.general_processing.test_declared_character_mapping.MappingTests.test_missing_mapping_retains_source) ... ok",
+      "2026-12-12T14:22:49.3614308Z test_reuse_prior_simple_font_pages (verification.general_processing.test_declared_character_mapping.MappingTests.test_reuse_prior_simple_font_pages) ... ok",
+      "2026-12-12T14:22:49.3615683Z test_scalar_and_array_ranges (verification.general_processing.test_declared_character_mapping.MappingTests.test_scalar_and_array_ranges) ... ok",
+      "2026-12-12T14:22:49.3622396Z Ran 6 tests in 0.024s",
+      "2026-12-12T14:22:49.3622620Z OK"
+    ],
+    [
+      "2026-12-12T14:22:50.1456986Z Ran 13 tests in 0.460s",
+      "2026-12-12T14:22:50.1457332Z OK",
+      "2026-12-12T14:22:50.2905302Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:22:54.2055856Z Ran 372 tests in 3.531s",
+      "2026-12-12T14:22:54.2056131Z OK"
+    ]
+  ],
+  "scope": "Trusted fixed-width Type1 and Type0 Identity-H authored mappings only; no native occurrence identity proof",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

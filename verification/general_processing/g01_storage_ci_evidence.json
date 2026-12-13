@@ -1,0 +1,221 @@
+{
+  "revision": "REV-04G-G01-STORAGE",
+  "head_sha": "1490096e4db36b3404f7d7ddb9bcc29caa53d9ec",
+  "run_id": 48981322090,
+  "audit_job": 150654640485,
+  "regression_job": 150654640235,
+  "report": {
+    "additional_expected_pages": 12,
+    "additional_ordered_matches": 12,
+    "cases": [
+      {
+        "case": "XREF_STREAM",
+        "checks": {
+          "detail_ordered_identity": true,
+          "detail_pages_count": true,
+          "exact_detail_pages": true,
+          "exact_replay": true,
+          "inspect_count": true,
+          "ordered_identity": true,
+          "pages_count": true,
+          "repeat_page_identity": true,
+          "source_unchanged": true,
+          "unique_indices": true,
+          "unrepaired": true
+        },
+        "fixture_sha256": "3eb4560e68ea60120417190c5e88b05bfc005733f5b1a5a87ff54fdd8da48d99",
+        "metrics": {
+          "detail_ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "detail_pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "inspect_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "repeat_page_identity": {
+            "expected": 3,
+            "observed": 3
+          }
+        },
+        "reader_warnings": [],
+        "status": "PASS"
+      },
+      {
+        "case": "OBJECT_STREAM",
+        "checks": {
+          "detail_ordered_identity": true,
+          "detail_pages_count": true,
+          "exact_detail_pages": true,
+          "exact_replay": true,
+          "inspect_count": true,
+          "ordered_identity": true,
+          "pages_count": true,
+          "repeat_page_identity": true,
+          "source_unchanged": true,
+          "unique_indices": true,
+          "unrepaired": true
+        },
+        "fixture_sha256": "c307c95f041fa202a6ac27fa3dba03429c6f55bd28b0b6dd143432c276b39965",
+        "metrics": {
+          "detail_ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "detail_pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "inspect_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "repeat_page_identity": {
+            "expected": 3,
+            "observed": 3
+          }
+        },
+        "reader_warnings": [],
+        "status": "PASS"
+      },
+      {
+        "case": "INCREMENTAL_BASE",
+        "checks": {
+          "detail_ordered_identity": true,
+          "detail_pages_count": true,
+          "exact_detail_pages": true,
+          "exact_replay": true,
+          "inspect_count": true,
+          "ordered_identity": true,
+          "pages_count": true,
+          "repeat_page_identity": true,
+          "source_unchanged": true,
+          "unique_indices": true,
+          "unrepaired": true
+        },
+        "fixture_sha256": "2448b8b460016e146075b1e52c5cf9a303dcdd667916e35ccb3ba24c4860397a",
+        "metrics": {
+          "detail_ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "detail_pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "inspect_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "repeat_page_identity": {
+            "expected": 3,
+            "observed": 3
+          }
+        },
+        "reader_warnings": [],
+        "status": "PASS"
+      },
+      {
+        "case": "INCREMENTAL_UPDATE",
+        "checks": {
+          "detail_ordered_identity": true,
+          "detail_pages_count": true,
+          "exact_detail_pages": true,
+          "exact_replay": true,
+          "inspect_count": true,
+          "ordered_identity": true,
+          "pages_count": true,
+          "repeat_page_identity": true,
+          "source_unchanged": true,
+          "unique_indices": true,
+          "unrepaired": true
+        },
+        "fixture_sha256": "87e5fcef68142b76f19c01ca4301d16a0f36c4291b9aa16f1154481756a22418",
+        "metrics": {
+          "detail_ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "detail_pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "inspect_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "ordered_identity": {
+            "expected": 3,
+            "observed": 3
+          },
+          "pages_count": {
+            "expected": 3,
+            "observed": 3
+          },
+          "repeat_page_identity": {
+            "expected": 3,
+            "observed": 3
+          }
+        },
+        "reader_warnings": [],
+        "status": "PASS"
+      }
+    ],
+    "engine_version": "1.26.7",
+    "general_acceptance": "BLOCKED",
+    "prior_expected_pages": 2009,
+    "prior_matched_pages": 2009,
+    "prior_passed_rejections": 18,
+    "prior_rejection_checks": 18,
+    "prior_scope_status": "PASS",
+    "product_changed": false,
+    "revision": "REV-04G-G01-STORAGE",
+    "status": "PASS",
+    "universal_pdf_completeness": "NOT_EVALUATED"
+  },
+  "regression_log": [
+    "2026-12-12T13:44:13.5458731Z Ran 13 tests in 0.202s",
+    "2026-12-12T13:44:13.5459335Z OK",
+    "2026-12-12T13:44:13.6796215Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+    "2026-12-12T13:44:17.0560702Z Ran 372 tests in 2.887s",
+    "2026-12-12T13:44:17.0561064Z OK"
+  ],
+  "artifact": [
+    {
+      "id": 16619880249,
+      "digest": "sha256:0b3883975bd519ad9818354c87798bdf81ac5343ae57d9c882498594873c48a3",
+      "name": "g01-page-storage-report"
+    }
+  ],
+  "scope_acceptance": "PASS",
+  "universal_pdf_completeness": "NOT_EVALUATED",
+  "independent_human_review": "NOT_EVALUATED"
+}

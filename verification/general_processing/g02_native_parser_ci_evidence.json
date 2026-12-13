@@ -1,0 +1,58 @@
+{
+  "revision": "REV-04G-G02-06B",
+  "head_sha": "eae96c1d053799d576632434eb16f31c58a0e0d5",
+  "run_id": 48986300917,
+  "audit_job": 150670451666,
+  "regression_job": 150670451900,
+  "probe_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 33,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:35:48.3435330Z Ran 5 tests in 0.034s",
+      "2026-12-12T14:35:48.3435789Z OK",
+      "2026-12-12T14:35:49.8489243Z Ran 6 tests in 0.012s",
+      "2026-12-12T14:35:49.8489489Z OK",
+      "2026-12-12T14:35:50.0923969Z Ran 7 tests in 0.048s",
+      "2026-12-12T14:35:50.0924516Z OK",
+      "2026-12-12T14:35:50.3022849Z Ran 6 tests in 0.022s",
+      "2026-12-12T14:35:50.3023083Z OK",
+      "2026-12-12T14:35:50.5017928Z Ran 5 tests in 0.007s",
+      "2026-12-12T14:35:50.5018405Z OK",
+      "2026-12-12T14:35:50.8442489Z Ran 4 tests in 0.052s",
+      "2026-12-12T14:35:50.8443000Z OK",
+      "2026-12-12T14:35:51.0345688Z test_array_transport (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_array_transport) ... ok",
+      "2026-12-12T14:35:51.0378464Z test_binary_transport (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_binary_transport) ... ok",
+      "2026-12-12T14:35:51.0380913Z test_callback_disqualified_by_embedded_nul (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_callback_disqualified_by_embedded_nul) ... ok",
+      "2026-12-12T14:35:51.0382130Z NATIVE_CALLBACK_DISQUALIFIED: length 3, returned string length 1",
+      "2026-12-12T14:35:51.0387723Z test_error_cookie_blocks_partial_recovery (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_error_cookie_blocks_partial_recovery) ... ok",
+      "2026-12-12T14:35:51.0388854Z NATIVE_RECOVERY_REJECTED: partial normalized output despite parser errors",
+      "2026-12-12T14:35:51.0395376Z test_form_reference_not_recursive_inventory (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_form_reference_not_recursive_inventory) ... ok",
+      "2026-12-12T14:35:51.0439316Z test_prior_authored_show_operators (verification.general_processing.test_native_character_parser_probe.NativeParserProbeTests.test_prior_authored_show_operators) ... ok",
+      "2026-12-12T14:35:51.0441446Z Ran 6 tests in 0.011s",
+      "2026-12-12T14:35:51.0442130Z OK"
+    ],
+    [
+      "2026-12-12T14:35:38.5267213Z Ran 13 tests in 0.081s",
+      "2026-12-12T14:35:38.5267445Z OK",
+      "2026-12-12T14:35:38.7210246Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:35:41.8251720Z Ran 372 tests in 2.675s",
+      "2026-12-12T14:35:41.8251956Z OK"
+    ]
+  ],
+  "disposition": {
+    "swig_callback": "REJECTED_BINARY_TRUNCATION",
+    "native_buffer": "CANDIDATE_NORMALIZED_TRANSPORT_ONLY",
+    "partial_recovery": "REJECT"
+  },
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

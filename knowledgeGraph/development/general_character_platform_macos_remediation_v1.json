@@ -1,0 +1,9 @@
+{
+  "revision": "REV-04G-G02-06E4-R1",
+  "baseline": "b8c21963ba3bd808cae016cc682b2d73eeed6234",
+  "failure_run": 49038075430,
+  "decision": "Separate macOS VM limit from Linux absolute address space. Apple XNU kern_resource.c RLIMIT_AS rejects a limit lower than current mapped usage. Measure actual current virtual address space via public libproc proc_pidinfo PROC_PIDTASKINFO, apply baseline + existing memory budget with kernel setrlimit and readback, retain strict CPU/file/core limits. Record peak RSS check before emitting product output. Fail closed on measurement/installation error. Do not fall back to unbounded execution.",
+  "memory_semantics": "macOS budget is additional virtual address space after worker startup, not an absolute address space cap. Peak resident bytes are checked before output; this is not an allocation-time RSS hard cap. Linux absolute virtual address space and Windows committed-memory semantics unchanged.",
+  "acceptance": "Unchanged mandatory 6 tests per OS, including actual 384 MiB allocation rejection under 256 MiB requested growth budget, CPU exhaustion, real installed product, output and timeout. Three-platform comparison must pass. Add diagnostic log for current virtual bytes, effective bound, and resource on setup failure; do not weaken prior negative controls. No G02 closure until all pass.",
+  "reference": "https://github.com/apple-oss-distributions/xnu/blob/main/bsd/kern/kern_resource.c (RLIMIT_AS case), https://github.com/apple-oss-distributions/xnu/blob/main/bsd/sys/proc_info.h (proc_taskinfo)"
+}

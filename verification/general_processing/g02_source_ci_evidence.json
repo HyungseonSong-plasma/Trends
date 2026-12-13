@@ -1,0 +1,50 @@
+{
+  "revision": "REV-04G-G02-03",
+  "head_sha": "3ae8b9095a22ac7ee9d36a8fdfea40707375ce34",
+  "run_id": 48982819013,
+  "audit_job": 150659426824,
+  "regression_job": 150659427067,
+  "source_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "observation_tests": {
+    "status": "PASS",
+    "tests": 5
+  },
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:00:26.7449152Z test_authored_cases (verification.general_processing.test_character_observation.ObservationTests.test_authored_cases) ... ok",
+      "2026-12-12T14:00:26.7456414Z test_fill_stroke_not_source_occurrence_claim (verification.general_processing.test_character_observation.ObservationTests.test_fill_stroke_not_source_occurrence_claim) ... ok",
+      "2026-12-12T14:00:26.7465917Z test_literal_replacement_character_is_not_certified_unmapped (verification.general_processing.test_character_observation.ObservationTests.test_literal_replacement_character_is_not_certified_unmapped) ... ok",
+      "2026-12-12T14:00:26.7475382Z test_overprint_preserved_without_merging_channels (verification.general_processing.test_character_observation.ObservationTests.test_overprint_preserved_without_merging_channels) ... ok",
+      "2026-12-12T14:00:26.7551993Z test_page_identity_and_tamper (verification.general_processing.test_character_observation.ObservationTests.test_page_identity_and_tamper) ... ok",
+      "2026-12-12T14:00:26.7553201Z Ran 5 tests in 0.034s",
+      "2026-12-12T14:00:26.7553459Z OK",
+      "2026-12-12T14:00:28.1202093Z test_authored_source_codes (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_authored_source_codes) ... ok",
+      "2026-12-12T14:00:28.1203696Z test_exact_operator_identity (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_exact_operator_identity) ... ok",
+      "2026-12-12T14:00:28.1207701Z test_literal_hex_octal_and_tj (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_literal_hex_octal_and_tj) ... ok",
+      "2026-12-12T14:00:28.1264499Z test_paint_count_is_not_source_count (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_paint_count_is_not_source_count) ... ok",
+      "2026-12-12T14:00:28.1273010Z test_trust_and_integrity (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_trust_and_integrity) ... ok",
+      "2026-12-12T14:00:28.1278725Z test_unsupported_no_partial_acceptance (verification.general_processing.test_source_character_inventory.SourceCharacterTests.test_unsupported_no_partial_acceptance) ... ok",
+      "2026-12-12T14:00:28.1280492Z Ran 6 tests in 0.012s",
+      "2026-12-12T14:00:28.1280977Z OK"
+    ],
+    [
+      "2026-12-12T14:00:19.8919679Z Ran 13 tests in 0.143s",
+      "2026-12-12T14:00:19.8920031Z OK",
+      "2026-12-12T14:00:20.0336788Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:00:23.6546139Z Ran 372 tests in 3.042s",
+      "2026-12-12T14:00:23.6546472Z OK"
+    ]
+  ],
+  "scope": "Trusted authored single-stream Type1 fixtures only",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

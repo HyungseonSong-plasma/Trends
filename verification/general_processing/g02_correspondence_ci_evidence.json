@@ -1,0 +1,46 @@
+{
+  "revision": "REV-04G-G02-04",
+  "head_sha": "22fada5d829f08b9e9646eba8801b4f423ef3791",
+  "run_id": 48984553105,
+  "audit_job": 150664912401,
+  "regression_job": 150664911948,
+  "correspondence_tests": {
+    "status": "PASS",
+    "tests": 7
+  },
+  "source_tests": 6,
+  "observation_tests": 5,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:17:52.6931500Z Ran 5 tests in 0.031s",
+      "2026-12-12T14:17:52.6931937Z OK",
+      "2026-12-12T14:17:53.7383814Z Ran 6 tests in 0.011s",
+      "2026-12-12T14:17:53.7384167Z OK",
+      "2026-12-12T14:17:53.9265892Z test_known_fixture_links (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_known_fixture_links) ... ok",
+      "2026-12-12T14:17:53.9278784Z test_multi_character_fill_stroke_and_mixed_modes (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_multi_character_fill_stroke_and_mixed_modes) ... ok",
+      "2026-12-12T14:17:53.9291005Z test_one_fill_stroke (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_one_fill_stroke) ... ok",
+      "2026-12-12T14:17:53.9291802Z test_ordered_channel_rejection_and_alternate_interleaving (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_ordered_channel_rejection_and_alternate_interleaving) ... ok",
+      "2026-12-12T14:17:53.9404377Z test_replay_and_tamper (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_replay_and_tamper) ... ok",
+      "2026-12-12T14:17:53.9417814Z test_two_distinct_overprints (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_two_distinct_overprints) ... ok",
+      "2026-12-12T14:17:53.9457228Z test_unsupported_mappings (verification.general_processing.test_character_correspondence.CorrespondenceTests.test_unsupported_mappings) ... ok",
+      "2026-12-12T14:17:53.9458238Z Ran 7 tests in 0.038s",
+      "2026-12-12T14:17:53.9458442Z OK"
+    ],
+    [
+      "2026-12-12T14:18:02.7603050Z Ran 13 tests in 0.073s",
+      "2026-12-12T14:18:02.7610466Z OK",
+      "2026-12-12T14:18:02.8762051Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:18:05.4355265Z Ran 372 tests in 2.128s",
+      "2026-12-12T14:18:05.4355864Z OK"
+    ]
+  ],
+  "scope": "Conditional ordered-channel matching for authored printable ASCII Helvetica WinAnsi; not physical identity proof",
+  "general_acceptance": "BLOCKED",
+  "product_changed": false
+}

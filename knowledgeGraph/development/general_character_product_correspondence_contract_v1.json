@@ -1,0 +1,10 @@
+{
+  "revision": "REV-04G-G02-06E3",
+  "baseline": "ce63e6059e516f46b0832d4c70e05206276eb201",
+  "scope": "Product conditional correspondence from normalized source operand code refs to native texttrace refs. Reuse G02-04 ordered paint-channel run algorithm, generalized to declared Unicode sequences, including one-to-many expansion. Existing mapping and observation algorithms unchanged.",
+  "identity": "Source SHA-256/page/engine; source ref = transport row index and byte offset, resolving to stream slot, Form path, font ref, normalized operator and operand. Native ref = span index and char index. Neither is a proven original lexical offset.",
+  "assumptions": "Native texttrace preserves source order within each maximal same-render-mode run and each paint channel. Render modes 0/1/2/3 only; exact Unicode scalar sequences and multiplicity required, replacement scalar U+FFFD excluded even if declared. No geometry, glyph ID, rawdict deduplication, text normalization, or semantic inference. Match is conditional, not verified physical occurrence identity.",
+  "failure": "Retain entire mapping/observation evidence; no partial accepted links if unsupported mapping, mode, extra/missing/reordered tokens, repeated trace refs or mismatch. Empty source and trace NOT_APPLICABLE; unknown mapping UNKNOWN. Capture both in the same isolated Linux worker. Source and trace identity checks, worker bounds, deterministic replay.",
+  "gates": "Authored overprint, fill/stroke, composite sequence, nested Form and crop, mixed mode, negative sequence and unknown controls, service replay/integrity. Existing 68 G02 tests, 13 general, 372 regression, G01 replay. Existing product APIs and Main unchanged except new service entry point.",
+  "remaining": "Original lexical identity, general CMap/font coverage, independent real-paper coverage, approved Linux/Windows/macOS gate, final acceptance remain blocked."
+}

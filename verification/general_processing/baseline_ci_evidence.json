@@ -1,0 +1,22 @@
+{
+  "revision": "REV-04G-GENERAL-01",
+  "kind": "CI_LOG_EVIDENCE",
+  "head_sha": "b4734fabab6b9ac539ad84de3e5a3472246964fe",
+  "run_id": 48979108827,
+  "job_id": 150647388903,
+  "conclusion": "success",
+  "scoped_fixture_tests": {
+    "status": "PASS",
+    "tests": 13
+  },
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "original_fixture_sha256": "7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3",
+  "fixture_identity": "PASS",
+  "general_acceptance": "BLOCKED",
+  "scope": "Authored baseline fixture only, existing product regression, no universal extraction completeness",
+  "product_changed": false,
+  "independent_human_review": "NOT_EVALUATED"
+}

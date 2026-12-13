@@ -1,0 +1,89 @@
+name: REV-04G G02 declared Unicode mapping
+on:
+  push:
+    branches: [rev04-general-completeness]
+    paths:
+      - 'verification/general_processing/declared_character_mapping.py'
+      - 'verification/general_processing/test_declared_character_mapping.py'
+      - 'knowledgeGraph/development/general_character_mapping_contract_v1.json'
+      - '.github/workflows/rev04g-g02-mapping.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/general_processing/declared_character_mapping.py'
+      - 'verification/general_processing/test_declared_character_mapping.py'
+      - 'knowledgeGraph/development/general_character_mapping_contract_v1.json'
+      - '.github/workflows/rev04g-g02-mapping.yml'
+permissions:
+  contents: read
+jobs:
+  page-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect existing product and frozen G01 scope
+        run: |
+          git diff --exit-code c00577566dd7d5f2d0bd9d2c81762cc0240a2f51 HEAD -- core reader storage document collection tests pyproject.toml verification/native_primitives verification/test_general_completeness.py verification/general_processing/font_evidence.py verification/general_processing/text_font_audit.py knowledgeGraph/development/general_page_extraction_contract_v1.json knowledgeGraph/development/general_page_storage_contract_v1.json verification/general_processing/page_extraction_audit.py verification/general_processing/g01_page_ci_evidence.json verification/general_processing/g01_storage_ci_evidence.json verification/general_processing/page_storage_audit.py knowledgeGraph/development/general_page_extraction_closure_v1.json knowledgeGraph/development/general_character_extraction_contract_v1.json knowledgeGraph/development/general_character_observation_contract_v1.json verification/general_processing/character_occurrence_audit.py verification/general_processing/g02_occurrence_baseline_ci_evidence.json verification/general_processing/character_observation.py verification/general_processing/test_character_observation.py verification/general_processing/g02_observation_ci_evidence.json knowledgeGraph/development/general_character_source_contract_v1.json requirements-verification.txt verification/general_processing/source_character_inventory.py verification/general_processing/test_source_character_inventory.py verification/general_processing/g02_source_ci_evidence.json knowledgeGraph/development/general_character_correspondence_contract_v1.json verification/general_processing/character_correspondence.py verification/general_processing/test_character_correspondence.py verification/general_processing/g02_correspondence_ci_evidence.json knowledgeGraph/development/general_character_mapping_contract_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+      - name: Preserve prior failing rawdict baseline
+        run: |
+          set +e
+          python -B -m verification.general_processing.character_occurrence_audit --output "$RUNNER_TEMP/g02-baseline-replay.json"
+          rc=$?
+          set -e
+          test "$rc" -eq 1
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          d=json.loads((Path(os.environ['RUNNER_TEMP'])/'g02-baseline-replay.json').read_text())
+          assert d['status']=='FAIL' and d['rawdict_pass_cases']==5 and d['trace_pass_cases']==6
+          PY
+      - name: New native observation preservation controls
+        run: python -B -m unittest verification.general_processing.test_character_observation -v
+      - name: Install historical trusted-fixture-only parser
+        run: python -m pip install pypdf==5.9.0
+      - name: Authored source character occurrence controls
+        run: python -B -m unittest verification.general_processing.test_source_character_inventory -v
+      - name: Conditional source and paint correspondence controls
+        run: python -B -m unittest verification.general_processing.test_character_correspondence -v
+      - name: Declared fixed-width Unicode mapping controls
+        run: python -B -m unittest verification.general_processing.test_declared_character_mapping -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g02-mapping-baseline-replay
+          path: ${{ runner.temp }}/g02-baseline-replay.json
+          if-no-files-found: error
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install .
+      - name: Replay frozen G01
+        run: python -B -m verification.general_processing.page_storage_audit --output "$RUNNER_TEMP/g01-replay.json"
+      - name: Repeat frozen baseline
+        run: python -B -m unittest verification.test_general_completeness verification.native_primitives.test_inventory -v
+      - name: Restore exact historical fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v

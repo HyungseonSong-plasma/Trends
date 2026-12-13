@@ -1,0 +1,18 @@
+{
+  "revision": "REV-04G-G02-PLATFORM-GATE",
+  "decision": "User approved OS independence before G02 final freeze.",
+  "required_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "architecture": "Separate platform-specific process controls from shared parsing/mapping algorithms. No platform-specific extraction heuristics. Enforce bounded worker lifetime and documented resource controls appropriate to each OS.",
+  "acceptance": [
+    "Installed product API runs independently on each OS with pinned engine version",
+    "Identical authored PDF bytes yield identical normalized operands, declared mapping and stable source refs; compare canonical outputs and classify any native observation numeric differences explicitly",
+    "Per-platform timeout/worker failure and resource control tests pass, no silent skip counts as pass",
+    "Existing G01 and product regressions retained"
+  ],
+  "status": "NOT_EVALUATED",
+  "blocker": "Currently product operand workers explicitly reject non-Linux. Cross-platform worker implementation and CI matrix required before G02 closure."
+}

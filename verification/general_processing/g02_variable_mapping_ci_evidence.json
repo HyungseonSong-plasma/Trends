@@ -1,0 +1,62 @@
+{
+  "revision": "REV-04G-G02-06E2",
+  "head_sha": "ce63e6059e516f46b0832d4c70e05206276eb201",
+  "run_id": 48989583418,
+  "audit_job": 150680797139,
+  "regression_job": 150680796801,
+  "variable_mapping_tests": {
+    "status": "PASS",
+    "tests": 6
+  },
+  "prior_g02_tests": 62,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T15:08:54.6937612Z Ran 5 tests in 0.041s",
+      "2026-12-12T15:08:54.6938047Z OK",
+      "2026-12-12T15:08:56.2553599Z Ran 6 tests in 0.015s",
+      "2026-12-12T15:08:56.2553858Z OK",
+      "2026-12-12T15:08:56.5174155Z Ran 7 tests in 0.053s",
+      "2026-12-12T15:08:56.5174414Z OK",
+      "2026-12-12T15:08:56.7667654Z Ran 6 tests in 0.035s",
+      "2026-12-12T15:08:56.7668031Z OK",
+      "2026-12-12T15:08:56.9974529Z Ran 5 tests in 0.008s",
+      "2026-12-12T15:08:56.9974724Z OK",
+      "2026-12-12T15:08:57.7733060Z Ran 4 tests in 0.530s",
+      "2026-12-12T15:08:57.7733248Z OK",
+      "2026-12-12T15:08:58.0138500Z Ran 6 tests in 0.020s",
+      "2026-12-12T15:08:58.0138763Z OK",
+      "2026-12-12T15:08:58.2517900Z Ran 6 tests in 0.015s",
+      "2026-12-12T15:08:58.2518164Z OK",
+      "2026-12-12T15:09:01.1771517Z Ran 5 tests in 2.236s",
+      "2026-12-12T15:09:01.1771780Z OK",
+      "2026-12-12T15:09:03.0979468Z Ran 6 tests in 1.676s",
+      "2026-12-12T15:09:03.0979647Z OK",
+      "2026-12-12T15:09:05.2453456Z Ran 6 tests in 1.906s",
+      "2026-12-12T15:09:05.2453701Z OK",
+      "2026-12-12T15:09:05.4306914Z test_ambiguous_or_invalid_grammar (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_ambiguous_or_invalid_grammar) ... ok",
+      "2026-12-12T15:09:05.4312018Z test_declared_grammar_and_cid_ranges (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_declared_grammar_and_cid_ranges) ... ok",
+      "2026-12-12T15:09:05.7609764Z test_incomplete_and_missing_cid_preserve_whole_operand (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_incomplete_and_missing_cid_preserve_whole_operand) ... ok",
+      "2026-12-12T15:09:06.0904004Z test_inconsistent_codespace_and_undeclared_unicode (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_inconsistent_codespace_and_undeclared_unicode) ... ok",
+      "2026-12-12T15:09:06.2550993Z test_missing_unicode_not_missing_code (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_missing_unicode_not_missing_code) ... ok",
+      "2026-12-12T15:09:06.6991910Z test_mixed_width_product (verification.general_processing.test_product_variable_mapping.VariableMappingTests.test_mixed_width_product) ... ok",
+      "2026-12-12T15:09:06.6992837Z Ran 6 tests in 1.269s",
+      "2026-12-12T15:09:06.6993035Z OK"
+    ],
+    [
+      "2026-12-12T15:08:50.2470836Z Ran 13 tests in 0.060s",
+      "2026-12-12T15:08:50.2471025Z OK",
+      "2026-12-12T15:08:50.3989663Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T15:08:52.7247842Z Ran 372 tests in 1.988s",
+      "2026-12-12T15:08:52.7248032Z OK"
+    ]
+  ],
+  "scope": "Explicit embedded mixed-width Encoding and ToUnicode CMaps; not universal CMaps",
+  "general_acceptance": "BLOCKED",
+  "main_changed": false
+}

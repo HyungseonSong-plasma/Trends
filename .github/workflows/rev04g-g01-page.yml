@@ -1,0 +1,64 @@
+name: REV-04G G01 page extraction
+on:
+  push:
+    branches: [rev04-general-completeness]
+    paths:
+      - 'verification/general_processing/page_extraction_audit.py'
+      - 'knowledgeGraph/development/general_page_extraction_contract_v1.json'
+      - '.github/workflows/rev04g-g01-page.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'verification/general_processing/page_extraction_audit.py'
+      - 'knowledgeGraph/development/general_page_extraction_contract_v1.json'
+      - '.github/workflows/rev04g-g01-page.yml'
+permissions:
+  contents: read
+jobs:
+  page-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect existing product and frozen G01 scope
+        run: |
+          git diff --exit-code 84586e88aa7e417cf157b2c469371d89565f0936 HEAD -- core reader storage document collection tests pyproject.toml verification/native_primitives verification/test_general_completeness.py verification/general_processing/font_evidence.py verification/general_processing/text_font_audit.py knowledgeGraph/development/general_page_extraction_contract_v1.json
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build"
+      - name: G01 independent authored page enumeration audit
+        run: python -B -m verification.general_processing.page_extraction_audit --output "$RUNNER_TEMP/g01-report.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g01-page-extraction-report
+          path: ${{ runner.temp }}/g01-report.json
+          if-no-files-found: error
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install .
+      - name: Repeat frozen baseline
+        run: python -B -m unittest verification.test_general_completeness verification.native_primitives.test_inventory -v
+      - name: Restore exact historical fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v

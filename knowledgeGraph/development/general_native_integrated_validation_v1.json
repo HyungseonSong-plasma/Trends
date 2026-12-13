@@ -1,0 +1,24 @@
+{
+  "revision": "REV-04G-G04-G12-NATIVE-INTEGRATED-01",
+  "baseline": "19d4352d3443b177bbfe1651dbe6a77459869dc9",
+  "decision": "User directs G04 through G12 to be verified together because this phase is native-engine reuse, not new engine development. Supersede sequential execution schedule only; preserve policy v3 and every prior acceptance record.",
+  "current_engine": "PyMuPDF 1.26.7",
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED",
+  "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "scope": {
+    "G04": "Reuse existing native_vector_baseline verbatim; full authored and 69-page gate.",
+    "G05": "Existing PageGeometry exact native field projection; native rotation/derotation matrices and authored cropped/rotated coordinates.",
+    "G06": "Existing font_evidence.observe and extract_font native resource observation, explicit unavailable/absent/unsupported; authored Type1 WinAnsi/ToUnicode oracle retained. No new font mapping.",
+    "G07": "Existing source SHA, page number, block ordinal, resource references and exact reader identity; run-scoped and source-scoped identity distinguished.",
+    "G08": "Existing geometry controls plus MuPDF Rect union/intersection cross-check on bounded finite nondegenerate raw block rectangles; no new geometry algorithm.",
+    "G09": "Canonical serialization and existing SQLite raw page roundtrip; font/vector evidence audit-only; no storage schema changes.",
+    "G10": "Exact source SHA/size and stored pages unchanged; SQLite integrity/foreign key checks; existing tamper/rollback fixture.",
+    "G11": "Two actual ingestion runs from identical pinned source; page and native observation repeat exact per OS, compare stable counts/refs across OS with hash drift separately reported.",
+    "G12": "Existing malformed/locked/page-limit/transaction/integrity/invalid render controls and source warning retention; no new repair logic."
+  },
+  "acceptance": "Single CI matrix Linux/Windows/macOS, same pinned 69-page corpus downloaded once per OS; both G04 and G05–G12 steps run even if one fails, per-stage reports and complete failure evidence. G01 replay and all 13+372 regressions preserved. Native fidelity/geometry comparison within explicit scope only; do not promote original PDF accuracy, source operator identities, font semantics, arbitrary repair or cross-OS numeric equivalence from native hash comparisons.",
+  "limits": "Use 1e-5 pt for authored and corpus coordinate roundtrip/geometry comparisons; no tolerance widening on failure. Native font byte digests are observations, not recoverable archive or physical mapping. Unavailable native font stream/extract states explicitly recorded, not guessed. Product schema unchanged. No new external dependency, parser, algorithms or Main merge.",
+  "migration_acceptance": "Keep per-stage limitations, APIs, actual CI evidence and target transition status; see knowledgeGraph/development/general_processing_owned_engine_transition_v1.json.",
+  "prior_G04_run": 49043773741
+}

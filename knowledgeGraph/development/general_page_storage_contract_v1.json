@@ -1,0 +1,33 @@
+{
+  "revision": "REV-04G-G01-STORAGE",
+  "baseline": "2ab1d905ce1ca12ce1d088a34599436bcc39c609",
+  "scope": "G01 only; broaden page enumeration evidence to PDF 1.5 xref streams, compressed object streams, and classic incremental revisions. Existing G01 oracle and product reader reused unchanged.",
+  "fixtures": [
+    {
+      "id": "XREF_STREAM",
+      "pages": 3,
+      "format": "PDF 1.5, binary W=[1,4,2], FlateDecode, nonmonotonic Kids order"
+    },
+    {
+      "id": "OBJECT_STREAM",
+      "pages": 3,
+      "format": "PDF 1.5 xref type 2 records for page tree and three leaves; FlateDecode ObjStm"
+    },
+    {
+      "id": "INCREMENTAL_BASE",
+      "pages": 3,
+      "format": "classic xref base before incremental revision"
+    },
+    {
+      "id": "INCREMENTAL_UPDATE",
+      "pages": 3,
+      "format": "append xref with Prev; reorder leaves, remove one, add one and replace existing page dictionary"
+    }
+  ],
+  "oracle": "Independent authored bytes, leaf identities via unique dimensions and explicit rotations; exact ordered witnesses, no repair warnings for valid fixtures, check each expected count and iterator, source unchanged. Reuse prior valid_case. Incremental prefix byte equality and prior xref offset explicitly checked.",
+  "acceptance": "All 12 page occurrences match in every iterator and replay, all fixtures unrepaired. Prior G01 2009 pages and 18 rejection controls pass again, 13 baseline tests, 372 historical product regression. No general universal PDF guarantee. Close named G01 scope only once actual CI evidence is persisted and review limitations stated.",
+  "limitations": [
+    "Hybrid-reference files, xref-stream incremental updates, arbitrary PDF repair, extreme nesting and nonstandard/invalid PDF syntax not evaluated by this extension. Do not silently treat untested classes as validated.",
+    "No content extraction, Font, OCR or semantic changes; G02 remains parked until G01 closure."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "revision": "REV-04G-G02-06F-R1",
+  "baseline": "7c31243a033f07953ca84fab113c4304eb767733",
+  "failure_run": 49039093055,
+  "objective": "Correct first demonstrated stream support defect, not weaken 69-page gate. Native normalized operator diagnostics report exact offending operator. Allow general graphics state and color operators within text objects; retain rejection of path construction/painting, clipping, XObject invocation and q/Q/cm within BT. Support color-space selection and numeric color operands including variable arity; reject pattern resources and pattern paint because nested text may occur. Resolve ExtGState Font entry and preserve render-mode state; reject non-None SMask and unresolved resources. Marked content/inline images remain explicitly unsupported in this revision. No original lexical identity claim.",
+  "acceptance": "Independent authored controls for legal color/state within BT, gs font change, invalid operator and unsupported soft mask/pattern, unchanged 75 previous tests and all platform checks, identical 69-page evaluation. No unsupported as PASS.",
+  "limitation": "Initial failure logs contain reason categories only, not exact offending operators; this revision must identify residual causes, not claim all 69 fixed."
+}

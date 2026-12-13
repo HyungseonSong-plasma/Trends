@@ -1,0 +1,13 @@
+{
+  "revision": "REV-04G-G02-05A",
+  "baseline": "c5208bde880c351f721ff44b14200338a3623589",
+  "scope": "Extend audit-only source-code/Unicode mapping to fixed-width 1-byte Type1 WinAnsi and explicit ToUnicode, and fixed-width 2-byte Type0 Identity-H with explicit ToUnicode. Use trusted authored PDF fixtures only; reuse pinned historical pypdf ContentStream and existing character observation, source inventory and font evidence. Do not alter frozen earlier functions.",
+  "contract": "Do not infer Unicode when mapping absent, invalid, ambiguous or unsupported. Strictly validate supported CMap syntax (one codespace covering full fixed-width code domain, bfchar and bfrange scalar/array with explicit non-overlapping entries; no usecmap or variable-width); independent strict UTF-16BE decode; no surrogate normalization. Separate source-code bytes, expected Unicode sequence, and native observed codepoints. Mapping is declared PDF mapping, not scientific meaning or rendered glyph identity.",
+  "tests": [
+    "Reuse prior authored WinAnsi and ToUnicode pages, including ligature, supplementary scalar and combining mark.",
+    "Authored fixed-width Type0 Identity-H CIDFontType2 fixture with explicit ToUnicode; base font substitution means no embedded font fidelity claim.",
+    "CMap ranges scalar and array, missing code, duplicate source, invalid UTF-16BE, unsupported codespace and incomplete source code.",
+    "Report mapping vs rawdict and texttrace channel fidelity independently; never force correspondence if observations differ."
+  ],
+  "acceptance": "Exact source code and declared Unicode results for all named fixtures; explicit unknown/unsupported results for negative controls. Re-run G01/G02 earlier gates, no product dependency change. G02 not closed; general complex CMap, vertical fonts, embedded font program fidelity, nested Forms/stream arrays, production parser/security and arbitrary PDF completeness unresolved."
+}

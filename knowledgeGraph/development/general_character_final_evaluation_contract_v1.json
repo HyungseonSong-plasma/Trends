@@ -1,0 +1,20 @@
+{
+  "revision": "REV-04G-G02-06F",
+  "baseline": "86704e3d72f378431062761bc30bb62cd8073362",
+  "corpus": {
+    "manifest": "verification/rev04e05z_g1/manifest.json",
+    "blob": "925ec617dd5b82b426fbfec80b37cf1f9bf57774",
+    "papers": 3,
+    "pages": 69,
+    "role": "Previously exposed development corpus; no new corpus, no holdout or independent scientific ground truth."
+  },
+  "objective": "Measure actual product support on every page, no selected successful subset. Use actual ingestion and CharacterObservationService. Preserve independent native snapshots and compare previous R1B raw count; replay every product correspondence result. Explicitly count unsupported/unknown/empty, byte partitions and link references. No unsupported treated as PASS; no accuracy claim from replay.",
+  "gates": [
+    "Source SHA/size and page counts pinned, exact historical native raw counts, unchanged stored pages",
+    "All pages evaluated; source operand transport conditional support, mapping MAPPED or legitimate empty, conditional correspondence or genuinely empty, deterministic replay, exact reference/byte partition checks; nonempty denominator required",
+    "Real corpus support must reach 69/69 for this corpus gate; failures block closure, no tuning on this run",
+    "Prior 75 G02 tests, OS 18 tests and comparison PASS evidence bound to unchanged product, 13 baseline and 372 product regressions, G01 replay",
+    "Independent original lexical completeness, broader font/CMap/graphics feature support and security review remain separately unresolved; even 69/69 support cannot prove universal 100% accuracy"
+  ],
+  "result_policy": "Exit nonzero if coverage or integrity fails; always upload full per-page JSON. Counts distinguish native records from source code occurrences and Unicode scalars. No automatic freeze or Main merge."
+}

@@ -1,0 +1,16 @@
+{
+  "revision": "REV-04G-G03-NATIVE-01-R1",
+  "baseline": "00dbf1550da92b82f8b9190f619cccfbdc7e31fc",
+  "prior_failure": "verification/general_processing/g03_native_attempt01_ci_evidence.json",
+  "current_engine": "PyMuPDF 1.26.7",
+  "engine_role": "INTERIM_ENGINE",
+  "target_engine": "RBE_OWNED",
+  "transition_status": "REPLACEMENT_REQUIRED_DEFERRED",
+  "root_cause": {
+    "local_fixture_sha256": "dc9e18dd755fc72d55c4687f3c0e7c1744d41486e881339651a45b2e963f0e6b",
+    "observation": "get_image_info(xrefs=True) stores enriched image records in Page._image_info; subsequent plain call on same Page returns digest and xref too. All original fields equal in three authored occurrences, fresh Page plain call equals cold output. Confirmed locally with pinned version and identical authored PDF; CI previous report showed extended_replay false but did not record field deltas."
+  },
+  "correction": "Use fresh native Page handles for plain and xref-resolved channels, retain full unmodified native outputs. Verify independent fresh replay exactly. Explicitly retain warm-cache diagnostic: verify all cold fields unchanged, only digest/xref added, warm result equals resolved result, fresh plain exactly equals cold. Preserve original naive replay failure as observed native behavior, not passed. No filtering/normalization or product extraction change.",
+  "acceptance": "All prior authored geometry/pixels/refs checks unchanged, all 69-page product projection/replay on each OS, explicit cache control and cross-platform comparison. Record native cache semantics as migration requirement; previous failed gate retained. No Main merge.",
+  "limitations": "Native xref resolution by digest and 74 xref-zero records remain unresolved; payload audit is hashes only, persistence and mask composition/clipping not evaluated."
+}

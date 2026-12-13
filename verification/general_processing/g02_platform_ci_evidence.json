@@ -1,0 +1,169 @@
+{
+  "revision": "REV-04G-G02-06E4-R1",
+  "head_sha": "bd5f5a1242de1db39e697801380f006572ae61c6",
+  "run_id": 49038662772,
+  "status": "PASS",
+  "jobs": [
+    150839511461,
+    150839511676,
+    150839511682,
+    150839511746,
+    150839511747,
+    150839762104
+  ],
+  "prior_g02_tests": 75,
+  "platform_tests": {
+    "linux": 6,
+    "windows": 6,
+    "macos": 6
+  },
+  "baseline_tests": 13,
+  "product_regression": 372,
+  "g01": "PASS",
+  "comparison": {
+    "status": "PASS",
+    "baseline": "linux",
+    "numeric_tolerance": 0.00001,
+    "results": {
+      "win32": {
+        "stable_exact": true,
+        "native_exact": true,
+        "native_within_tolerance": true,
+        "native_differences": []
+      },
+      "darwin": {
+        "stable_exact": true,
+        "native_exact": false,
+        "native_within_tolerance": true,
+        "native_differences": [
+          {
+            "path": [
+              "ascii",
+              "rawdict_json",
+              "blocks",
+              3,
+              "lines",
+              0,
+              "spans",
+              0,
+              "chars",
+              0,
+              "bbox",
+              2
+            ],
+            "kind": "FLOAT_WITHIN_1E-5",
+            "a": "39.33599853515625",
+            "b": "39.336002349853516"
+          },
+          {
+            "path": [
+              "ascii",
+              "strict_rawdict_json",
+              "blocks",
+              3,
+              "lines",
+              0,
+              "spans",
+              0,
+              "chars",
+              0,
+              "bbox",
+              2
+            ],
+            "kind": "FLOAT_WITHIN_1E-5",
+            "a": "39.33599853515625",
+            "b": "39.336002349853516"
+          }
+        ]
+      }
+    }
+  },
+  "logs": [
+    {
+      "job": 150839511461,
+      "lines": [
+        "2026-12-12T23:11:37.3343708Z Ran 13 tests in 0.107s",
+        "2026-12-12T23:11:37.3344068Z OK",
+        "2026-12-12T23:11:37.5213174Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+        "2026-12-12T23:11:40.5639316Z Ran 372 tests in 2.623s",
+        "2026-12-12T23:11:40.5642747Z OK"
+      ]
+    },
+    {
+      "job": 150839511676,
+      "lines": [
+        "2026-12-12T23:11:40.3913950Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... ok",
+        "2026-12-12T23:11:40.4269360Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... ok",
+        "2026-12-12T23:11:42.7036600Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... ok",
+        "2026-12-12T23:11:42.7649580Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok",
+        "2026-12-12T23:11:42.7879370Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... ok",
+        "2026-12-12T23:11:43.3254430Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok",
+        "2026-12-12T23:11:43.3257590Z Ran 6 tests in 3.995s",
+        "2026-12-12T23:11:43.3257880Z OK"
+      ]
+    },
+    {
+      "job": 150839511682,
+      "lines": [
+        "2026-12-12T23:12:05.1755969Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... ok\r",
+        "2026-12-12T23:12:05.2091224Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... ok\r",
+        "2026-12-12T23:12:07.8585610Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... ok\r",
+        "2026-12-12T23:12:07.9078543Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok\r",
+        "2026-12-12T23:12:07.9410776Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... ok\r",
+        "2026-12-12T23:12:08.4769307Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok\r",
+        "2026-12-12T23:12:08.4770879Z Ran 6 tests in 9.079s\r",
+        "2026-12-12T23:12:08.4771082Z OK\r"
+      ]
+    },
+    {
+      "job": 150839511746,
+      "lines": [
+        "2026-12-12T23:11:37.6538124Z Ran 5 tests in 0.052s",
+        "2026-12-12T23:11:37.6538867Z OK",
+        "2026-12-12T23:11:38.6580400Z Ran 6 tests in 0.020s",
+        "2026-12-12T23:11:38.6580724Z OK",
+        "2026-12-12T23:11:38.9746588Z Ran 7 tests in 0.064s",
+        "2026-12-12T23:11:38.9747067Z OK",
+        "2026-12-12T23:11:39.2664007Z Ran 6 tests in 0.038s",
+        "2026-12-12T23:11:39.2664267Z OK",
+        "2026-12-12T23:11:39.5357790Z Ran 5 tests in 0.011s",
+        "2026-12-12T23:11:39.5358122Z OK",
+        "2026-12-12T23:11:39.8668099Z Ran 4 tests in 0.077s",
+        "2026-12-12T23:11:39.8668345Z OK",
+        "2026-12-12T23:11:40.1524818Z Ran 6 tests in 0.021s",
+        "2026-12-12T23:11:40.1525196Z OK",
+        "2026-12-12T23:11:40.4440298Z Ran 6 tests in 0.020s",
+        "2026-12-12T23:11:40.4440522Z OK",
+        "2026-12-12T23:11:43.6863005Z Ran 5 tests in 2.835s",
+        "2026-12-12T23:11:43.6863233Z OK",
+        "2026-12-12T23:11:45.8148877Z Ran 6 tests in 1.836s",
+        "2026-12-12T23:11:45.8149217Z OK",
+        "2026-12-12T23:11:48.2534955Z Ran 6 tests in 2.159s",
+        "2026-12-12T23:11:48.2535294Z OK",
+        "2026-12-12T23:11:49.7848109Z Ran 6 tests in 1.320s",
+        "2026-12-12T23:11:49.7848513Z OK",
+        "2026-12-12T23:11:52.8740567Z Ran 7 tests in 2.816s",
+        "2026-12-12T23:11:52.8740874Z OK"
+      ]
+    },
+    {
+      "job": 150839511747,
+      "lines": [
+        "2026-12-12T23:11:45.0242348Z test_actual_cpu_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_cpu_limit) ... ok",
+        "2026-12-12T23:11:45.0328251Z test_actual_memory_limit (verification.general_processing.test_character_platform.PlatformTests.test_actual_memory_limit) ... ok",
+        "2026-12-12T23:11:46.5206128Z test_installed_apis_and_platform_projection (verification.general_processing.test_character_platform.PlatformTests.test_installed_apis_and_platform_projection) ... ok",
+        "2026-12-12T23:11:46.5357327Z test_output_bound_and_utf8 (verification.general_processing.test_character_platform.PlatformTests.test_output_bound_and_utf8) ... ok",
+        "2026-12-12T23:11:46.5437015Z test_supported_and_real_guard (verification.general_processing.test_character_platform.PlatformTests.test_supported_and_real_guard) ... ok",
+        "2026-12-12T23:11:47.0560876Z test_wall_timeout_and_failure (verification.general_processing.test_character_platform.PlatformTests.test_wall_timeout_and_failure) ... ok",
+        "2026-12-12T23:11:47.0563044Z Ran 6 tests in 3.033s",
+        "2026-12-12T23:11:47.0563670Z OK"
+      ]
+    },
+    {
+      "job": 150839762104,
+      "lines": []
+    }
+  ],
+  "scope": "Authored cross-platform controls only. Resource semantics differ, no security certification.",
+  "general_acceptance": "BLOCKED_PENDING_CORPUS"
+}

@@ -1,0 +1,55 @@
+{
+  "revision": "REV-04G-G02-06D",
+  "head_sha": "f0ab8b637bb9e7ab60f510653cf694db96723b40",
+  "run_id": 48987634381,
+  "audit_job": 150674680990,
+  "regression_job": 150674680811,
+  "product_transport_tests": {
+    "status": "PASS",
+    "tests": 5
+  },
+  "prior_g02_tests": 45,
+  "g01_replay": "PASS",
+  "baseline_tests": 13,
+  "product_regression": {
+    "status": "PASS",
+    "tests": 372
+  },
+  "log": [
+    [
+      "2026-12-12T14:49:49.6038017Z Ran 5 tests in 0.034s",
+      "2026-12-12T14:49:49.6038451Z OK",
+      "2026-12-12T14:49:51.0568969Z Ran 6 tests in 0.012s",
+      "2026-12-12T14:49:51.0569292Z OK",
+      "2026-12-12T14:49:51.2942869Z Ran 7 tests in 0.048s",
+      "2026-12-12T14:49:51.2943099Z OK",
+      "2026-12-12T14:49:51.5039175Z Ran 6 tests in 0.023s",
+      "2026-12-12T14:49:51.5039561Z OK",
+      "2026-12-12T14:49:51.6978539Z Ran 5 tests in 0.007s",
+      "2026-12-12T14:49:51.6979038Z OK",
+      "2026-12-12T14:49:52.0544984Z Ran 4 tests in 0.052s",
+      "2026-12-12T14:49:52.0545224Z OK",
+      "2026-12-12T14:49:52.2531849Z Ran 6 tests in 0.010s",
+      "2026-12-12T14:49:52.2532080Z OK",
+      "2026-12-12T14:49:52.4586383Z Ran 6 tests in 0.013s",
+      "2026-12-12T14:49:52.4586641Z OK",
+      "2026-12-12T14:49:53.3431113Z test_actual_run_integration (verification.general_processing.test_product_character_transport.ProductTransportTests.test_actual_run_integration) ... ok",
+      "2026-12-12T14:49:54.2689425Z test_frozen_candidate_parity (verification.general_processing.test_product_character_transport.ProductTransportTests.test_frozen_candidate_parity) ... ok",
+      "2026-12-12T14:49:54.6122316Z test_native_unsupported_structures (verification.general_processing.test_product_character_transport.ProductTransportTests.test_native_unsupported_structures) ... ok",
+      "2026-12-12T14:49:54.9580293Z test_source_limits_and_tamper (verification.general_processing.test_product_character_transport.ProductTransportTests.test_source_limits_and_tamper) ... ok",
+      "2026-12-12T14:49:54.9587340Z test_worker_failure_and_timeout (verification.general_processing.test_product_character_transport.ProductTransportTests.test_worker_failure_and_timeout) ... ok",
+      "2026-12-12T14:49:54.9588387Z Ran 5 tests in 1.972s",
+      "2026-12-12T14:49:54.9588614Z OK"
+    ],
+    [
+      "2026-12-12T14:49:39.2136581Z Ran 13 tests in 0.077s",
+      "2026-12-12T14:49:39.2136811Z OK",
+      "2026-12-12T14:49:39.4385681Z sample_workspace/sources/p001/2612.01003v1.pdf: OK",
+      "2026-12-12T14:49:42.1224530Z Ran 372 tests in 2.321s",
+      "2026-12-12T14:49:42.1224756Z OK"
+    ]
+  ],
+  "scope": "Linux bounded single-stream normalized operands, not original lexical identity",
+  "general_acceptance": "BLOCKED",
+  "main_changed": false
+}

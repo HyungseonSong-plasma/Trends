@@ -1,0 +1,16 @@
+{
+  "revision": "REV-04G-G02-NATIVE-01",
+  "baseline": "686fbe1672be21140c45fbed8c5429e156f1891d",
+  "policy": "knowledgeGraph/development/general_processing_mupdf_policy_v2.json",
+  "scope": "Native MuPDF observation preservation only. Reuse CharacterObservationService.read_page and product capture/serialize; no new reader, parser, mapping or inference.",
+  "corpus": "Existing exposed G1 P013–P015, pinned 69 pages and historical raw count 238257. Prior trace count 234114 from R2. No new corpus or holdout.",
+  "acceptance": [
+    "Compare each complete product rawdict, strict rawdict, texttrace snapshot against independent direct calls with the same flags and pinned engine; exact canonical field preservation, not source accuracy.",
+    "Trace ordinal, codepoint, glyph ID and unresolved classification match direct observation; complete partition, no silent drops.",
+    "Replay actual ingested source, retain exact source SHA, page ID and engine; no mutation of storage; all 69 pages with nonzero raw/trace denominators.",
+    "Reuse existing five native observation and four product observation tests; replay prior authored occurrence audit with rawdict 5/6 and trace 6/6 explicitly retained as separate FAIL/limited scope.",
+    "Run existing G01 and 13+372 regression; run native authored and 69-page snapshot checks on all three OS, compare stable identity/record counts, report snapshot hash differences without claiming bit-identical geometry across OS."
+  ],
+  "limitations": "Rawdict repeated overprint loss and unknown mapping are native engine limitations; full source lexical and Unicode accuracy remain NOT_EVALUATED/BLOCKED. Previous 11/69 full conditional correspondence gate stays FAIL and deferred. PASS here means native output fidelity only, not 100% PDF extraction. No product code changes or main merge.",
+  "next": "G03 native image observation and evidence audit."
+}

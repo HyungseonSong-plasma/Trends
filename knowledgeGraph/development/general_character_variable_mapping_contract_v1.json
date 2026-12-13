@@ -1,0 +1,8 @@
+{
+  "revision": "REV-04G-G02-06E2",
+  "baseline": "7de107509aaa801639b06105ce32082d052ac3c1",
+  "scope": "Extend existing product declared mapping (no separate product API) to explicit embedded Type0 Encoding CMaps and ToUnicode CMaps with deterministic mixed 1–4 byte codespaces. Reuse bounded grammar and worker; retain prior fixed-width behavior and schema fields.",
+  "acceptance": "Only accept explicit CMapType 1 Encoding with cidchar/cidrange and CMapType 2 ToUnicode with bfchar/bfrange. Require identical sorted codespace ranges and nonoverlapping, prefix-unambiguous ranges. Restrict ranges to contiguous byte rectangles, where integer and bytewise ranges agree. Every code must be declared in Encoding; missing ToUnicode entry UNKNOWN. Invalid, ambiguous, truncated, or unmapped encoding input retains whole operand with UNSUPPORTED and no partial codes. Preserve both CMap streams, hashes, widths, CID mapping and normalized source reference. No inference from native glyph IDs.",
+  "limits": "No predefined CMap names other than existing Identity-H/V; no usecmap inheritance, notdef mappings, arbitrary PostScript, nonrectangular codespaces, Differences, or original lexical positions. Linux only pending approved platform gate. Security and representative real-paper coverage remain open.",
+  "tests": "Independent authored custom Type0 encoding fixtures, mixed widths with explicit CID mappings, Unicode ligature and supplementary scalar, CID ranges and Unicode arrays, missing ToUnicode, ambiguous ranges, truncated code, inconsistent codespaces, absent CID mapping and regression of all 62 prior G02 tests. Existing product/G01 unchanged except declared mapping module; no Main merge."
+}
