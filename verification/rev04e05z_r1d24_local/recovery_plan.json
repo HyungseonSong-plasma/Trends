@@ -1,0 +1,46 @@
+{
+  "revision": "R1D24-LOCAL-PROPOSAL-RECOVERY",
+  "baseline": "caa0287008a50804c0c4251f2232caf702b73577",
+  "scope": "Three exposed failure pages only; preserve R1D22 integrated pool exactly, no product changes, no holdout.",
+  "targets": [
+    [
+      "P013",
+      9
+    ],
+    [
+      "P014",
+      13
+    ],
+    [
+      "P015",
+      4
+    ]
+  ],
+  "channels": {
+    "STRICT_WORD_RESCUE": {
+      "max_lines": 4,
+      "seed": "strict_or_label",
+      "mean_words": 3,
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "labels": "at_most_one",
+      "id": 0
+    },
+    "HALF_COLUMN": {
+      "split": "page midpoint, use lines entirely in one half; require >=2 lines in both halves",
+      "line_window": 24,
+      "band_window": 3,
+      "gap_scale": 0,
+      "filter": "strict or extended or label anywhere in group; retain as unclassified"
+    },
+    "GLYPH_SUFFIX": {
+      "min_glyphs": 4,
+      "max_glyphs": 32,
+      "seed": "strict or extended or label line, exclude spaces",
+      "attach": "one step, nearby small lines, horizontal bounds within suffix envelope +/- 0.5 median significant glyph height; vertical gap <= 0.5 height; neighbor center-y >= suffix center-y; height <=1.5 height; width <=1.5 suffix width",
+      "include": "suffix alone and suffix plus all qualifying lines, no annotations"
+    }
+  },
+  "evaluation": "Run fixed separate channels then union with baseline; deduplicate same native glyph membership + normalized box, preserve baseline candidate IDs; exact per-page R1D22 stage replay, IoU >=0.5 maximum-cardinality matching, matched identity retention, candidate counts by channel. No parameter search or claim of independent recall. If improved, require 316-page matrix regression in later revision.",
+  "rights": "Existing user-held PDFs only; no raw text/PDF export or acquisition."
+}
