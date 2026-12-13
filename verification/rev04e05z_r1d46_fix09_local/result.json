@@ -1,0 +1,51 @@
+{
+  "revision": "R1D46-FIX09-OWNERSHIP-GRAPH",
+  "baseline": "02efc46730c219817418260841c242c2c7225681",
+  "plan_commit": "89c86c42c9acd53797bd8c51bcab73978adcd767",
+  "implementation_pin_commit": "d90aceb88b8fc2a722e678aeb97e273ac30f5c60",
+  "totals": {
+    "pages": 316,
+    "anchors": 87,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "original_option_observations": 138,
+    "unique_options": 137,
+    "typed_options": 79,
+    "prefix_options": 58,
+    "edges": 26,
+    "cross_anchor_edges": 9,
+    "cross_anchor_glyphs": 13,
+    "cross_role_edges": 0,
+    "vector_edges": 0,
+    "prefix_overlaps": 25,
+    "prefix_cross_anchor_overlaps": 4,
+    "components": 58,
+    "ambiguous_components": 11,
+    "maximal_choices": 71,
+    "incomplete_components": 0,
+    "max_component_size": 5
+  },
+  "verification": {
+    "local_tests": 450,
+    "batches": [
+      228,
+      222
+    ],
+    "independent_pairwise_and_subset_oracle": "PASS",
+    "prior_option_provenance": "PASS",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "archive": "trends_r1d46_fix09_evidence.zip",
+    "archive_sha256": "1764ef655db98fcb8c455dab84af3c60c9612411815175f3afdf53d8e8706fc6",
+    "matrix_sha256": "33225d22cafdabeb7ae0f1c2c6807941d71f9bb26d03e2ce4e38494bda1d94b4",
+    "bytes": 73312,
+    "library_upload": "PASS",
+    "library_roundtrip": "NOT_VERIFIED_VISIBILITY"
+  },
+  "scope_completeness": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "FIX10 source-native delimiter and differential endpoint hypotheses with explicit ambiguity and ownership reconciliation"
+}
