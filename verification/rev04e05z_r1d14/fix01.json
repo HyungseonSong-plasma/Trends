@@ -1,0 +1,10 @@
+{
+  "revision": "REV-04E-05Z-R1D14-FIX01",
+  "failed_commit": "9239d0edea88881045f6ea2c7396450a94f8a240",
+  "failed_run": 49087508514,
+  "failure": "Native feature membership drift in three synthetic tests",
+  "root_cause": "Synthetic Line fixtures declared native glyph references without corresponding Feature instances; Pool correctly rejected inconsistent membership.",
+  "fix": "Construct native features with matching identity, bbox, origin and role; retain existing Pool guards; add negative membership and duplicate-glyph regressions and a synthetic PDF end-to-end source pipeline smoke test.",
+  "unchanged": "Frozen detector plan, original D3/D4 algorithms, source and reference gate, product engine and main.",
+  "validation": "All prior tests plus three additional tests; actual 60-page candidate generation must pass before claiming preparation complete."
+}
