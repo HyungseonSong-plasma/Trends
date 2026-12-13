@@ -1,0 +1,32 @@
+{
+  "revision": "REV-04E-05Z-R1D22-LOCAL",
+  "baseline": "9f96fd4a496da6dd453258c03236be24bfd0e7da",
+  "decision": "Owner directs existing PDFs for development; acquire new PDFs only for separately frozen generalization checks.",
+  "development": {
+    "source": "Already held user PDFs only; no HTTP acquisition, no copying original PDFs into git, no new permanent external dataset store.",
+    "initial_cohort": {
+      "manifest": "verification/rev04e05z_g1/manifest.json",
+      "references": "verification/rev04e05z_g1/reference_draft.json",
+      "papers": [
+        "P013",
+        "P014",
+        "P015"
+      ],
+      "pages": 69,
+      "draft_regions": 172,
+      "role": "EXPOSED_DEVELOPMENT",
+      "reason": "Prior G1 inference is already exposed; these papers may be reused for development, not claimed as fresh generalization."
+    },
+    "reserved": [
+      "P008",
+      "P009"
+    ],
+    "prior_doclaynet": "Preserve existing evidence; do not reacquire shards for iterative development."
+  },
+  "generalization": {
+    "acquisition": "Explicit separate run after algorithm/configuration and protocol freeze; newly selected document groups only; verify rights, identity, versions and hashes before inference; source-only reference preparation; no new PDF persistence or redistribution by default.",
+    "reuse": "If a generalization result informs tuning, reclassify that cohort as exposed development and use new documents for the next generalization check.",
+    "final_holdout": "Do not access until final protocol freeze."
+  },
+  "limits": "No claim of independent gold or semantic validation. R1D21 acquisition run is separate historical experiment. No product default or main change."
+}
