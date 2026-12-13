@@ -1,0 +1,120 @@
+{
+  "plan": "922e1354ed8d3a7359d33f8b9cab9b5544d57f01",
+  "benchmark_pin": "5403462754fe868832c9f44309640ddce2e876a8",
+  "implementation": "cf5d0577098a291b85b4418ae149a8e1ccffc6aa",
+  "correction": "8dec60b2a3f59f76fc9bf8f7579b2f06b6116ff1",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX61",
+  "baseline": "57b4312ffcaf2a964d4d7e40e323c9c519b35c1c",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "negative_controls": 8,
+      "exact": 24,
+      "fp_anchors": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "negative_controls": 40,
+      "exact": 64,
+      "fp_anchors": 0
+    },
+    "tex": {
+      "positive": 36,
+      "negative_controls": 12,
+      "anchor_detected": 8,
+      "missing_anchor": 28,
+      "mapping_complete": 8,
+      "root_bar_not_unique": 8,
+      "exact": 0,
+      "options": 0,
+      "fp_anchors": 0,
+      "precision": "UNDEFINED_NO_PROPOSALS"
+    },
+    "evaluated_slots": 184,
+    "pdf_pages": 160,
+    "real_anchors": 87,
+    "prior_real_operand_evidence": 76,
+    "prior_real_provisional": 78,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205
+  },
+  "scores": {
+    "original": "89d0720752e32c830a59fb7e740827cabcfffe5e5c8e577a7ae98dd88fde29eb",
+    "expanded": "6867ea16fe86f69f7aa0ef55404839eaed019a00dd817698efe17b171a1773ef",
+    "tex": "08828ef78eb1571b7f9cccd5c3c350a60e5e43c2b8b5cef3d3c2721675f0e2b1"
+  },
+  "verification": {
+    "local_tests": 665,
+    "passed": 665,
+    "new_tests": 8,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      131
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 88,
+    "repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "planned_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "evaluated_slots": {
+      "done": 184,
+      "total": 184
+    },
+    "tex_structure": {
+      "done": 0,
+      "total": 36
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "59": {
+      "sha256": "612ba4afaa070a1767cf9637cc8d2e18e9f0c37a77f075e9edb9abf04f6357da",
+      "bytes": 102013,
+      "file_id": "file_00000000d9c88209990d26b0457db65d",
+      "library_file_id": "libfile_74a6d7e4136881918cd15eae9bfefa63",
+      "archive": "trends_r1d46_fix59_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "60": {
+      "sha256": "1a3211a53e8a5501c131741f2c90f5ad5d97f5a8199ff15fee90bedabc91e98e",
+      "bytes": 37748,
+      "file_id": "file_00000000f49c820982b37fee5fa0d3c9",
+      "library_file_id": "libfile_07f05e1f6ef48191ba762cd3de6cedc7",
+      "archive": "trends_r1d46_fix60_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "61": {
+      "sha256": "ff46089abd33e3f7f6a196678df269361860c559fe475db4a8b20a3371358d0f",
+      "bytes": 23272,
+      "file_id": "file_000000004f608209b2f4b1f627b96ff9",
+      "library_file_id": "libfile_7363fc2f26088191b009e15ea77f8d92",
+      "archive": "trends_r1d46_fix61_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Actual TeX benchmark is not real paper evaluation or blind benchmark. Two spaced expressions per page, simple authored trees. Implicit-one positive contract differs from legacy negative control. No recovered TeX anchors due to extension encoding and no unique overbar for detected roots. Zero proposals implies undefined precision, not 100%. No real corpus rerun, no holdout, no default change. GitHub plan/pins/results, private Library executable sources and generated PDF/logs. Source correction only status, no membership changed.",
+  "next": "FIX62-64 prioritize source-derived Type1 Encoding Differences and ToUnicode omission diagnostics with unique content-stream code/resource/origin and glyph name corroboration. Preserve original raw glyph and provenance, overlay candidate normalization only, no name-only Unicode substitution. Evaluate immutable TeX benchmark: recover anchor identity first, then intrinsic/vector bar and role geometry; report actual change and negative controls. No threshold tuning on reference truth, no default/holdout changes."
+}
