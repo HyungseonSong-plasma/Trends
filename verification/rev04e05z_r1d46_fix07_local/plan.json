@@ -1,0 +1,14 @@
+{
+  "revision": "R1D46-FIX07-OPERAND-SLOTS",
+  "baseline": "870cb4dd9123862a0f34301eb29f5ad254eccf09",
+  "inputs": {
+    "fix06_matrix": "c33a45e2f009bd47be63ea1b48f689eb21dbcda152aaa249fc2e9ebe837fad16",
+    "fix06_archive": "125ed8ce0f39e3e294a7b57fff45bc5a36d5973394f323bed0acc06c144cb7ba",
+    "base_source": "7e5ca77ac84ce44b6e9d11516f36f2cda176ae4ec509028017acee75006e1ffd",
+    "coverage": "10f8185395801b6cc5af71fe18627328f307d85eddd169e52690b612d97bf6f5",
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3"
+  },
+  "protocol": "Run all 316 pinned pages, compare exact FIX06 anchors, ordered original candidates and proposal membership. On 87 operator anchors, preserve FIX06 right-prefix and inspect immediate source-line/cross-line alternatives independently. Upper/lower bound fragment alternatives for integral/sum/product only, reuse R1D32 geometry (height <=0.8H, shift 0.12..1.25H, horizontal center within bbox +/-0.8H, gap <=0.65 local height); require mutual raw/trace agreement, native token contiguity, no skipped ineligible nonspace token, prose and other large operators break groups, at least one alphanumeric operand; multiple options retained and marked ambiguous. Right prefix: use existing FIX06 proposal, no forced extent; independently collect explicit balanced-delimiter and literal differential-endpoint hypotheses with existing R1D33 scope rules on that prefix. Root: use R1D29 simple vector bar inventory and R1D33 fixed join/start/gap/cover criteria; require native agreed source refs, contiguous FIX06 prefix or separately enumerated native token run beginning at the bar edge, no prose, skipped blockers, or competing root anchor; ambiguous paths preserved. All bounds and right/radicand options remain separate, overlapping ownership flagged, no accepted combined tree. Record nearest native glyph geometry and nearby simple path counts for unresolved radical (all eight original misses separately); no raw text export, no human-labelled coordinates. No tuning from real results. Do not change FIX06 additive roster or infer recovered equation recall. Synthetic controls and exact deterministic replay first; corpus evaluation, independent membership and slot-accounting checker, regression tests; retain explicit UNKNOWN and semantic admission BLOCKED. No new PDFs, holdout, ML, runtime/main/default changes.",
+  "validation": "Compare to 87 anchor roster, 79 original covered and 7 FIX06 additions, 40486 original candidates, 316 pages, all frozen PDF hashes. Report slots by family and unique vs ambiguous, new glyph membership outside FIX06, ownership conflict, unresolved reasons. No structure accuracy claim. Checkpoint source, plan, logs, report, original hashes, Library roundtrip. Separate subsequent reinforcement only after frozen audit."
+}
