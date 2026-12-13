@@ -1,0 +1,10 @@
+{
+  "baseline": "bec27adb318151026b3eac7e62e53ac69af3d44b",
+  "pins": {
+    "FIX07": "32bdb66ab64646854919f24dce8c949de573a50c7d8063f02763040b7ebb3aa1",
+    "FIX08": "b79bc60c67ff84b798ecfd6e282c1c54aae3a03ec8eb0fafa2890febb3af29f7",
+    "FIX26": "08033cb3d3ee5a19c06084a1f958eb7fb9138f455bf46cdc63a7ad46268a039e",
+    "FIX28": "a4a241a68d12e585b5d522af271bc4bbd6bd91ea3c1537ff0a812b10135386b0"
+  },
+  "protocol": "FIX29: all 36 roots, exact 316 page lineage and 13 PDF pins, re-extract only root pages and verify FIX07 source and vector inventory digests. Audit exact FIX08 joined bars, classify all whole native token runs on any line in the existing bar-relative side corridor, retain blockers and partial/discontinuous token disposition. FIX30: per exactly joined bar, permit a single native line run independent of root line; require whole token membership, mutual agreement, existing FIX08 side/gap/cover conditions, alphanumeric operand, no competing operator or prose. Other eligible in-corridor line runs are recorded, mark ambiguous even if only one spans the bar; do not merge disconnected lines. On root native line exclude preceding tokens and forbid skipped successor before a selected run. No globally relaxed thresholds, reference coordinates, candidate additions, or accepted full scope. Typed review-only node ROOT_LAYOUT with explicit anchor and ordered RADICAND_FRAGMENT references, vector provenance; preserve old alternatives and compare membership. FIX31: count old and new evidence by anchor, competing old/new membership and shared glyph/bar claims across roots, report union evidence coverage and conservative unconflicted options separately. Synthetic controls before corpus and deterministic replay, source hashes; no new product/default/main/holdout changes. Independent mathematical fidelity remains NOT_EVALUATED."
+}
