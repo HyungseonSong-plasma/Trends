@@ -1,0 +1,36 @@
+{
+  "revision": "R1D29-VECTOR-FRACTION",
+  "baseline": "afc9725f3d04ae33525a039e9bbe6b45145359b6",
+  "prior_report_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+  "pages": [
+    [
+      "P013",
+      9
+    ],
+    [
+      "P014",
+      13
+    ],
+    [
+      "P015",
+      4
+    ]
+  ],
+  "protocol": "Replay every R1D28 graph from source native glyphs using exact original PDF hash and unrotated visible page frame. Separate MuPDF vector adapter using get_drawings; no change to product reader. Retain source drawing ordinal, item ordinal and seqno; only single-item visible stroke horizontal segment or single filled thin rectangle; ignore multi-item, curves, dashed strokes, nonfinite or out-of-frame geometry. Flag stroke/rectangle touching vertical segment from any drawing as junction; exclude junctions. No assertion of effective visibility after clipping/overpainting.",
+  "geometry": {
+    "horizontal_tolerance": 0.05,
+    "min_width": 2,
+    "max_thickness": 1.5,
+    "min_aspect": 4,
+    "junction_tolerance": 0.5,
+    "max_width_page_fraction": 0.45,
+    "x_margin_height": 0.25,
+    "run_gap_height": 0.65,
+    "side_gap_height": 1.1,
+    "side_overlap": 0.6,
+    "side_cross_height": 0.35,
+    "max_bar_height_ratio": 0.25
+  },
+  "association": "Candidate-contained bar with 0.25 median run height tolerance; build contiguous x-local glyph segments from existing baseline runs, no reference input. Require sides above/below bar center, bbox crossing <=0.35 local glyph height, vertical gap <=1.1 heights, overlap >=0.6 of smaller width. Preserve alternatives, no forced semantic fraction. No raster/implicit bar. Same source drawing can participate in multiple candidates; report unique vector IDs separately from hypothesis occurrences.",
+  "validation": "Synthetic actual PDF horizontal stroke/filled rectangle, junction and dash rejection, one-sided and ambiguity controls; replay 756 graphs, all candidate memberships unchanged, source geometry and provenance. Actual structural accuracy NOT_EVALUATED; no annotation-conditioned generation, no raw text/PDF export, no new PDFs or holdout. MuPDF replacement dependency explicit."
+}
