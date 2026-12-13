@@ -5,6 +5,7 @@ on:
     paths:
       - 'math_engine/packed_matrix.py'
       - 'verification/packed_corpus_matrix.py'
+      - 'verification/packed_corpus_merge.py'
       - 'verification/test_packed_matrix.py'
       - 'verification/rev04e05z_r1d46_fix03_local/**'
       - '.github/workflows/rev04e05z-r1d46-fix03-local.yml'
@@ -26,7 +27,7 @@ jobs:
       - name: Verify frozen plan and isolation
         run: |
           git diff --exit-code 7a5fd4a9f6958721d0698124cb50facdc5249a1b HEAD -- verification/rev04e05z_r1d46_fix03_local/packed_matrix_plan.json
-          git diff --exit-code 34c88543013189c74b4e55434c8734e8c572b026 HEAD -- . ':!math_engine/packed_matrix.py' ':!verification/packed_corpus_matrix.py' ':!verification/test_packed_matrix.py' ':!verification/rev04e05z_r1d46_fix03_local' ':!.github/workflows/rev04e05z-r1d46-fix03-local.yml'
+          git diff --exit-code 34c88543013189c74b4e55434c8734e8c572b026 HEAD -- . ':!math_engine/packed_matrix.py' ':!verification/packed_corpus_matrix.py' ':!verification/packed_corpus_merge.py' ':!verification/test_packed_matrix.py' ':!verification/rev04e05z_r1d46_fix03_local' ':!.github/workflows/rev04e05z-r1d46-fix03-local.yml'
           python - <<'PY'
           import ast
           import sys
