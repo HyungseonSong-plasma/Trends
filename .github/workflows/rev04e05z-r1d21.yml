@@ -7,6 +7,18 @@ on:
       - 'verification/rev04e05z_r1d21/**'
       - '.github/workflows/rev04e05z-r1d21.yml'
   workflow_dispatch:
+    inputs:
+      checkpoint_artifact_id:
+        description: 'Optional prior metadata checkpoint artifact ID'
+        required: false
+        type: string
+      checkpoint_sha256:
+        description: 'Exact SHA-256 of optional checkpoint ZIP'
+        required: false
+        type: string
+concurrency:
+  group: rev04e05z-r1d21-fresh-corpus
+  cancel-in-progress: true
 permissions:
   contents: read
   actions: read
@@ -26,6 +38,7 @@ jobs:
         run: |
           git diff --exit-code 0093a61cd379a4c938597d33a882b13d56b06174 HEAD -- verification/rev04e05z_r1d21/fresh_plan.json
           git diff --exit-code bd80c795a1f31f8f71091e5ebc5d6480f3571428 HEAD -- . ':!verification/doclaynet_fresh' ':!verification/rev04e05z_r1d21' ':!.github/workflows/rev04e05z-r1d21.yml'
+          git diff --exit-code 8693e2b4b520495d93231951b7467ae2e3502ce1 HEAD -- verification/rev04e05z_r1d21/fix01.json
           mkdir "$RUNNER_TEMP/build"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
           python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
@@ -63,6 +76,7 @@ jobs:
           python -B -m unittest verification.doclaynet_bands.test_bands -v
           python -B -m unittest verification.doclaynet_integrated.test_integrated -v
           python -B -m unittest verification.doclaynet_fresh.test_fresh -v
+          python -B -m unittest verification.doclaynet_fresh.test_transport -v
       - name: Download frozen integrated baseline and source review archives
         env:
           GH_TOKEN: ${{ github.token }}
@@ -72,9 +86,27 @@ jobs:
           echo "6f9295e7b0b03f9a9284b7c9df02e7fb5ccbb13805cb4eb1d267cae7ffe60f48  $RUNNER_TEMP/prior.zip" | sha256sum -c -
           echo "ea9dff5f833b5a23243e0524b813a12453b9521d58e1249f68ba95def0a5b066  $RUNNER_TEMP/source.zip" | sha256sum -c -
       - name: Inventory all training shards and evaluate frozen detector on fresh documents
-        run: python -B -m verification.doclaynet_fresh.runner "$RUNNER_TEMP/prior.zip" "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/fresh-replay" --output-dir "$RUNNER_TEMP/fresh-evidence"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECKPOINT_ID: ${{ inputs.checkpoint_artifact_id }}
+          CHECKPOINT_SHA: ${{ inputs.checkpoint_sha256 }}
+        run: |
+          args=()
+          if [[ -n "$CHECKPOINT_ID" || -n "$CHECKPOINT_SHA" ]]; then
+            [[ "$CHECKPOINT_ID" =~ ^[0-9]+$ && "$CHECKPOINT_SHA" =~ ^[a-f0-9]{64}$ ]]
+            gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$CHECKPOINT_ID/zip" > "$RUNNER_TEMP/checkpoint.zip"
+            echo "$CHECKPOINT_SHA  $RUNNER_TEMP/checkpoint.zip" | sha256sum -c -
+            args+=(--resume-checkpoint "$RUNNER_TEMP/checkpoint.zip" --resume-sha256 "$CHECKPOINT_SHA")
+          fi
+          python -B -m verification.doclaynet_fresh.runner "$RUNNER_TEMP/prior.zip" "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/fresh-replay" --output-dir "$RUNNER_TEMP/fresh-evidence" --checkpoint-dir "$RUNNER_TEMP/fresh-checkpoints" "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
+        with:
+          name: doclaynet-metadata-checkpoints
+          path: ${{ runner.temp }}/fresh-checkpoints/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: success()
         with:
           name: doclaynet-fresh-corpus-evidence
           path: ${{ runner.temp }}/fresh-evidence/
