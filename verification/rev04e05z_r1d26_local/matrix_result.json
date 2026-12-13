@@ -1,0 +1,113 @@
+{
+  "revision": "R1D26-FULL-RECOVERY-MATRIX",
+  "execution_commit": "705b2fff7882f8226c30a10994a7300abbd5bfcf",
+  "plan_sha256": "9a655140af67813a4f84561ea06a4d2478b277e5504f94bad651be71356e5cbc",
+  "ci": {
+    "run": 49095976084,
+    "status": "PASS",
+    "tests": 231
+  },
+  "source_archive": {
+    "id": 16668377343,
+    "sha256": "28dfc772de6f56cb69a7fd727236a523365c45c80737aaff715e154fd9361da6"
+  },
+  "profile": {
+    "column_max_lines": 16,
+    "column_max_mean_words": 2,
+    "id": 510,
+    "strict_word_rescue": true,
+    "suffix_max_glyphs": 8,
+    "suffix_seed": "relation"
+  },
+  "execution": "Exact committed source, existing user-library PDF bytes, unchanged 5/5/3 local process matrix, bounded resumable batches. All baseline D3/D4/INTEGRATED candidate digests matched prior checkpoints, selected trial exact match on three target pages. No new PDF acquisition.",
+  "scope": {
+    "papers": 13,
+    "pages": 316,
+    "annotated_pages": 102,
+    "annotations": 241,
+    "unannotated_pages": 214
+  },
+  "groups": [
+    {
+      "id": "A",
+      "pages": 106,
+      "annotations": 181,
+      "baseline_matched": 174,
+      "matched": 181,
+      "baseline_candidates": 44771,
+      "candidates": 73356
+    },
+    {
+      "id": "B",
+      "pages": 104,
+      "annotations": 29,
+      "baseline_matched": 29,
+      "matched": 29,
+      "baseline_candidates": 26456,
+      "candidates": 44583
+    },
+    {
+      "id": "C",
+      "pages": 106,
+      "annotations": 31,
+      "baseline_matched": 30,
+      "matched": 31,
+      "baseline_candidates": 18238,
+      "candidates": 27887
+    }
+  ],
+  "counts": {
+    "added": 56361,
+    "annotated_baseline_candidates": 46693,
+    "annotated_candidates": 76728,
+    "annotated_pages": 102,
+    "annotations": 241,
+    "baseline_candidates": 89465,
+    "baseline_matched": 233,
+    "candidates": 145826,
+    "covered": 241,
+    "matched": 241,
+    "pages": 316,
+    "unannotated_candidates": 69098,
+    "unannotated_pages": 214
+  },
+  "channel_additions": {
+    "GLYPH_SUFFIX": 1981,
+    "HALF_COLUMN": 53579,
+    "STRICT_WORD_RESCUE": 801
+  },
+  "gained": [
+    "P013-p9-01",
+    "P013-p9-03",
+    "P013-p9-06",
+    "P014-p13-01",
+    "P015-p4-11",
+    "P015-p4-12",
+    "P015-p4-13",
+    "P015-p4-14"
+  ],
+  "lost": [],
+  "unmatched": [],
+  "complete": true,
+  "target": "MET",
+  "evidence": {
+    "context_sha256": "3bab8bbd80c9ec434c3f4e21a50a7c649d8d638dd5dfa669d0ff9b967ffb73bf",
+    "page_evidence_sha256": "bdaf73f9ebc5d2a5c45c57f54b91d9c1447ccf346f8b3f1feeafe7cb51a949e4",
+    "summary_sha256": "9f4b942cfa2604bcc77c46d82df917b5b3fa07d41b9b5077d38f74b5096365a6",
+    "zip_sha256": "9e72d0c22ef6e82297e6f0bf23c0b06927badd9f02c098cc1439d575998c5307",
+    "zip_bytes": 177934,
+    "zip_members": 318,
+    "checkpoint_pages": 316,
+    "location": "User-delivered local evidence ZIP; no raw PDF or article text. GitHub stores summary and hashes only."
+  },
+  "adoption": "BLOCKED",
+  "classification": "NOT_EVALUATED",
+  "reference_review": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "holdout_access": false,
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "default_changed": false,
+  "limits": "Exposed draft geometry matching only. Candidate pool grew by 62.9978% against R1D22 integrated baseline. Candidate counts are not false positives. No precision, independent validation, final structure or product acceptance claim."
+}
