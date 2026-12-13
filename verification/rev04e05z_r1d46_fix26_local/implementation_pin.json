@@ -1,0 +1,10 @@
+{
+  "plan": "907a959ea417fc783f0e3a3f099f74b630909c60",
+  "files": {
+    "verification/operator_fidelity.py": "72e6f285f6838952e97aab9ba46c1e89a7686ce36e5b8a318d17c093dd306f51",
+    "verification/operator_fidelity_matrix.py": "c7a3cf99a15cf6ce4c7e0afe3182306bf596bc793e6b6594109c8b6e5cab2c15",
+    "verification/test_operator_fidelity.py": "ffb5d58f1403268736ea729c71a11450bcda043cc283c59937174d5a26a1fba1"
+  },
+  "targeted_tests": 10,
+  "corpus": "NOT_YET_RUN"
+}
