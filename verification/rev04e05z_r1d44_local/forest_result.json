@@ -1,0 +1,102 @@
+{
+  "revision": "R1D44-PARSE-FOREST",
+  "execution_commit": "17f5a21d24859e968d062f4022d73b99a8e096a2",
+  "plan_commit": "a755984e696b09f84330c6a2be2389d563e523c1",
+  "plan_sha256": "2a83f142bd8daafe2d1a7db190a2ce31bceaa2d291048fc399385e3a5523ee9d",
+  "ci": {
+    "run": 49114833982,
+    "status": "PASS",
+    "tests": 341
+  },
+  "source_archive": {
+    "id": 16676177464,
+    "sha256": "7e71fe0c832ba1557d33c888ceff755e44459b1dd48bbed25c57f889ae9f6a11"
+  },
+  "totals": {
+    "records": 843,
+    "raw_leaves": 37190,
+    "path_leaves": 73,
+    "source_leaves": 37263,
+    "original_alternatives": 1267,
+    "root_hypotheses": 748,
+    "distinct_page_root_topologies": 133,
+    "new_alternatives": 472,
+    "records_with_new": 8,
+    "maximal_combinations": 842,
+    "records_with_multiple_maximal": 9,
+    "records_with_conflicts": 9,
+    "pair_DISJOINT": 1055,
+    "pair_EXACT_SUBTREE": 1,
+    "pair_CONTAINMENT_WITHOUT_SUBTREE": 63,
+    "search_states": 1827,
+    "search_COMPLETE": 837,
+    "search_SOLUTION_LIMIT": 6,
+    "new_structured_leaves": 7980,
+    "new_residual_leaves": 20226
+  },
+  "cohorts": {
+    "side": {
+      "records": 756,
+      "original_alternatives": 1065,
+      "root_hypotheses": 562,
+      "new_alternatives": 0,
+      "search_complete": 756
+    },
+    "scope": {
+      "records": 87,
+      "original_alternatives": 202,
+      "root_hypotheses": 186,
+      "new_alternatives": 472,
+      "records_with_new": 8,
+      "search_complete": 81,
+      "search_solution_limit": 6
+    }
+  },
+  "posthoc_conflict_locations": [
+    {
+      "paper": "P001",
+      "page": 11,
+      "records": 1,
+      "conflicts": 1,
+      "new_alternatives": 0,
+      "limited": 0
+    },
+    {
+      "paper": "P015",
+      "page": 11,
+      "records": 4,
+      "conflicts": 31,
+      "new_alternatives": 236,
+      "limited": 3
+    },
+    {
+      "paper": "P015",
+      "page": 13,
+      "records": 4,
+      "conflicts": 31,
+      "new_alternatives": 236,
+      "limited": 3
+    }
+  ],
+  "evidence": {
+    "report_sha256": "e787d9706cc639859f2ef08dfb7c2399d3cd20f17d06d59468ad3763bb8cad83",
+    "bytes": 7764884,
+    "location": "Local canonical JSON, original graph/forest digests and novel alternatives with source IDs only."
+  },
+  "prior_forest_replay": "EXACT",
+  "source_partition": "EXACT_PER_ALTERNATIVE",
+  "deterministic_replay": 843,
+  "selection": "NONE",
+  "scope_completeness": "UNKNOWN",
+  "limitations": "472 novel combinations are alternative partial layouts, not distinct equations, accuracy improvement, or independent validations. All 63 conflicting pairs are strict leaf-set containment without exact subtree topology. Disjoint root composition cannot introduce missing nesting or reconcile script vs root scope. Existing tree slot item order preserved; root order is deterministic serialization, not reading order. 6 records exceed the frozen 64-solution cap; truncated solutions are not exhaustive and originals remain available. Search COMPLETE means only exhaustive maximal disjoint combinations over supplied hypotheses, not complete mathematical parsing. Original forest alternatives preserved by immutable reference and validated together with novel alternatives; output is delta not standalone source graph. 133 distinct root topology signatures are page-local layouts, not equations. Partial operator components remain in pinned prior scope report, not promoted. No independent human review, no scope completeness/structure/semantic validation, no full fixed triage/fusion matrix or product changes.",
+  "next": "R1D44-FIX01: resolve structurally compatible containment using explicit ordered-slot/subtree substitution and source evidence; factor independent ambiguity components into compact forest instead of enumerating Cartesian combinations. Preserve conflict/unknown extent where evidence insufficient. Do not proceed to semantic AST until layout selection and completeness gates exist.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
