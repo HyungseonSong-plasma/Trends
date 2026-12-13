@@ -1,0 +1,81 @@
+{
+  "revision": "R1D46-FIX08-ROOT-BAR-JOIN",
+  "status": "COMPLETE_FIXED_CORPUS_VECTOR_ENDPOINT_FRAGMENT_REVIEW",
+  "baseline": "9dea2f13fc5a88ff9aeeaba36168000e0f9f2100",
+  "plan_commit": "b6a09b8434940b92adcbdaef05e2bb675b317da5",
+  "implementation_pin_commit": "78a9b74b9571ad366cce54314dc2c01acc30d2b3",
+  "totals": {
+    "pages": 316,
+    "papers": 13,
+    "all_anchors": 87,
+    "roots": 36,
+    "baseline_candidates": 40486,
+    "fix06_additions": 7,
+    "joined_root_anchors": 34,
+    "joined_bar_observations": 34,
+    "fragment_root_anchors": 12,
+    "fragment_options": 12,
+    "new_membership_options": 11,
+    "prior_radicand_anchors": 4,
+    "root_anchors_with_either_fragment": 15,
+    "root_claim_conflicts": 0,
+    "hypothetical_additions": 1,
+    "hypothetical_anchor_coverage": 87,
+    "hypothetical_candidates": 40494,
+    "added_glyph_observations": 5,
+    "join_status": {
+      "ABSTAIN_BLOCKED": 8,
+      "ABSTAIN_COVERAGE": 1,
+      "ABSTAIN_NO_OPERAND": 13,
+      "REVIEW_FRAGMENT": 12
+    }
+  },
+  "recovered": {
+    "paper": "P002",
+    "page": 9,
+    "anchor": "R:11:0:22:0",
+    "glyph_refs": [
+      "R:11:0:22:0",
+      "R:11:0:23:0",
+      "R:11:0:24:0",
+      "R:11:0:25:0",
+      "R:11:0:26:0"
+    ],
+    "bar_path": 6,
+    "bar_coverage": 0.9673827157310386,
+    "join_delta_pt": 0.003143310546875,
+    "proposal_id": "931abc3a262f7b23239d9c718b8db0ead022208c965a3ce6a96c7e2bbf0d8d6b"
+  },
+  "verification": {
+    "local_unit_tests": 440,
+    "passed": 440,
+    "command_groups": 71,
+    "new_tests": 17,
+    "all_FIX06_page_records_exact": true,
+    "all_FIX07_roster_and_root_source_pins": "PASS",
+    "separate_native_and_path_geometry_checker": "PASS",
+    "original_source_files_byte_identical": 981,
+    "prior_overlay_files_byte_identical": 10,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "archive": {
+      "name": "trends_r1d46_fix08_evidence.zip",
+      "sha256": "86273dcc87d409fa860e674f5f8e1914de10c70485c97c340ff50fbb37040f80",
+      "bytes": 121991,
+      "members": 36,
+      "library_roundtrip": "BYTE_IDENTICAL"
+    },
+    "matrix_sha256": "b79bc60c67ff84b798ecfd6e282c1c54aae3a03ec8eb0fafa2890febb3af29f7",
+    "integrity_sha256": "6aa77d9be72970da1ea089d7bc8cce06aabadb9f24e08b985eea69cd99fcd61e",
+    "manifest_sha256": "d92032fc831ec3bbd2b5ec959668cd13e58ea94659d2599b69aae8cbc0c14b0c"
+  },
+  "limits": "Review-only source membership and vector geometry, not an accepted complete radicand. 87/87 is hypothetical anchor coverage in exposed development corpus, not generalization or equation recall. FIX07's 13 cross-anchor glyph conflicts remain unresolved; zero conflicts here applies only to root-claim ledger. Existing 241 draft matches preserved by fixed roster, not reevaluated. No new product code or main update. Full local source overlays, logs and paper checkpoints retained in private Library, GitHub plan/source pins/result only. Prior CI installation and semantic pilot not rerun.",
+  "scope_completeness": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX09: reconcile full typed operator slots and root alternatives through source ownership graph, including FIX07 13 cross-anchor glyph conflicts, then inspect differential and explicit-delimiter extent failure modes without claiming complete operand recovery."
+}
