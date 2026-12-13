@@ -1,0 +1,72 @@
+name: REV-04E-05Z-R1D15 Source review packet
+on:
+  push:
+    branches: [rev04e05z-r1d15-source-review-packet]
+    paths:
+      - 'verification/doclaynet_review_packet/**'
+      - 'verification/rev04e05z_r1d15/**'
+      - '.github/workflows/rev04e05z-r1d15.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen plan and isolation
+        run: |
+          git diff --exit-code 227fa268ae25d9d376ea69c777041b57c99abfe6 HEAD -- verification/rev04e05z_r1d15/review_packet_plan.json
+          git diff --exit-code be8a2a013b200ed107c7f0aff69aeaaa5a1599ff HEAD -- . ':!verification/doclaynet_review_packet' ':!verification/rev04e05z_r1d15' ':!.github/workflows/rev04e05z-r1d15.yml'
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
+          python -m pip freeze > "$RUNNER_TEMP/cross-engine-environment.txt"
+      - name: Regression and new alignment tests
+        run: |
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_alignment.test_alignment -v
+          python -B -m unittest verification.doclaynet_characters.test_characters -v
+          python -B -m unittest verification.doclaynet_context.test_context -v
+          python -B -m unittest verification.doclaynet_sequence.test_sequence -v
+          python -B -m unittest verification.doclaynet_order.test_order -v
+          python -B -m unittest verification.doclaynet_bag.test_bag -v
+          python -B -m unittest verification.doclaynet_fusion.test_fusion -v
+          python -B -m unittest verification.doclaynet_cross_engine.test_cross_engine -v
+          python -B -m unittest verification.doclaynet_representation.test_representation -v
+          python -B -m unittest verification.doclaynet_reference.test_reference -v
+          python -B -m unittest verification.doclaynet_detector.test_detector -v
+          python -B -m unittest verification.doclaynet_review_packet.test_packet -v
+      - name: Download exact prior archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16664638407/zip" > "$RUNNER_TEMP/reference-review.zip"
+          echo "65aee1b146ee56cbd5ce7f1ae6623117135c1a62de4f2da7116270ef2dbd3620  $RUNNER_TEMP/reference-review.zip" | sha256sum -c -
+      - name: Prepare source-only independent review coordinates
+        run: python -B -m verification.doclaynet_review_packet.runner "$RUNNER_TEMP/reference-review.zip" "$RUNNER_TEMP/packet-source-replay" --output-dir "$RUNNER_TEMP/source-review-packet"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-source-review-packet
+          path: ${{ runner.temp }}/source-review-packet/
+          if-no-files-found: error
