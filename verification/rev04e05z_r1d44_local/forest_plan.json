@@ -1,0 +1,11 @@
+{
+  "revision": "R1D44-PARSE-FOREST",
+  "baseline": "1c3e56729bef32fd1f698fcad1f2ff7082a72e0a",
+  "inputs": {
+    "side": "07197e633919725d436c7c09f11c4e70c2aead2231dea638b17a2e9823064cf7",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8"
+  },
+  "scope": "843 frozen records in two separate cohorts, 37190 raw occurrences plus 73 path occurrences. No new PDF extraction, no annotation-driven tuning.",
+  "rules": "Validate and deserialize existing typed graph and forest exactly. Canonicalize each root tree by kind, named slots and ordered source leaves; retain all originating alternative/node evidence; deduplicate exact topology only. Pairwise relation: disjoint, identical (deduplicated), exact subtree containment, or overlap conflict. Do not infer missing nesting by geometric or ID order. Compose only disjoint roots; exact existing subtree may be represented by its containing root with provenance retained. Treat other overlap (including strict set containment without exact subtree) as competing, never silently discard originals. Enumerate maximal disjoint combinations using bounded deterministic branching, max 32 distinct root hypotheses per record, 4096 search states and 64 solutions; if any limit hit, record explicit incomplete search and retain originals, no claim of exhaustive alternatives. Materialize novel combinations with ordered slots preserved, residual source leaves exact, independent roots not interpreted as mathematical order. Never select final alternative; scope completeness remains UNKNOWN, partial operator components remain evidence-only. Output delta of novel alternatives and conflict/containment audit, with exact original graph/forest digest. Keep old alternatives unchanged. No score or semantic inference.",
+  "validation": "Synthetic disjoint combination, equal topology dedup/provenance, exact subtree containment, conflicting overlap, bounds and source conservation. All 843 replayed twice, existing forest and graph hashes checked via canonical roundtrip, original alternatives preserved, generated alternatives validated by original layout contract. Quantify distinct structures vs occurrences, alternatives, abstentions and incomplete search. Independent human structural review unavailable; not accuracy validation. No new PDFs, holdout, defaults or full fixed triage matrix."
+}
