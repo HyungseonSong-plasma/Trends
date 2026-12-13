@@ -1,0 +1,33 @@
+{
+  "plan": "7d7170aa5cf0eed2424864430a1127425d3606f7",
+  "benchmark_pin": "0343de74d977c4b8dd197f6a1c58956022a8943d",
+  "implementation": "046907280f18423c9d7ef8e0517b49b00ad8744d",
+  "correction": "08d5bf44a443180773766d7de82cffd3fa858873",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX54",
+  "baseline": "69ab00f5a3132a028a2296e74a39039e2f4fc02c",
+  "totals": {
+    "positive_anchors": 24,
+    "old_proposal_anchors": 12,
+    "new_proposal_anchors": 20,
+    "old_options": 20,
+    "new_options": 20,
+    "old_ambiguous_positive": 8,
+    "new_ambiguous_positive": 0,
+    "new_abstain_integral_prose": 4
+  },
+  "predictions_sha256": "f265402a75ee13199a539dcc915515c553223c8886776a6d678d23e9b17c2793",
+  "archive": {
+    "sha256": "0a04286f32714368f81bdcc71130bfac4400bb246792cd9b6b79ceb3c765b754",
+    "bytes": 15791,
+    "library_file_id": "file_0000000076d482099d557c5dc919ab39",
+    "archive": "trends_r1d46_fix54_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "First live inference failed on tuple versus JSON list adapter; fixed adapter only, no threshold or truth change. Existing comparator is FIX52 prefix grammar, not entire product. New parser is restricted 2D layout review grammar; does not implement full expression detector or semantic tree admission."
+}
