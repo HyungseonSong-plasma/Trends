@@ -1,0 +1,51 @@
+{
+  "revision": "R1D39-ENGINE-CONTRACT",
+  "execution_commit": "84ae3f6d1b8066bf3d2dfd0be2bca5461388fec2",
+  "frozen_plan_commit": "653a79eddcd16ae2a9575ca913868ac2e8d69e1f",
+  "baseline": "e8696d1267bb7f9da2d363b0b69d8c3a141f914a",
+  "ci": {
+    "run": 49105794597,
+    "status": "PASS",
+    "tests": 298,
+    "previous_tests": 289,
+    "new_contract_tests": 9,
+    "dependency_isolation": "PASS",
+    "installed_package_import": "PASS",
+    "legacy_source_isolation": "PASS"
+  },
+  "source_archive": {
+    "id": 16672073794,
+    "sha256": "d4981a0fd19f4fcef38bdb2a7bd4a52e3142d3f4ce0113b9a991ff6fb6e81cd6"
+  },
+  "implementation": {
+    "package": "math_engine",
+    "schema_version": "1.0",
+    "modules": [
+      "source",
+      "spatial",
+      "layout",
+      "semantic",
+      "interfaces"
+    ],
+    "architecture": "math_engine/ARCHITECTURE.md",
+    "status": "CONTRACTS_IMPLEMENTED",
+    "backend": "NONE_IN_NEW_CONTRACT_PACKAGE",
+    "adapter": "NOT_IMPLEMENTED",
+    "spatial_analysis": "NOT_IMPLEMENTED",
+    "recursive_parser": "NOT_IMPLEMENTED",
+    "semantic_conversion": "NOT_IMPLEMENTED"
+  },
+  "verification": "Synthetic interface and structural invariant checks only; legacy regression unchanged. No new extraction or structural accuracy assessment. No independent reviewer.",
+  "decisions": "New standard-library-only package, typed frozen records and tuple-valued fields, explicit separate source/layout/semantic provenance and alternative selection. Packaging metadata extended to include new package, not product entrypoint. Existing G01 own-engine target and G02-G12 temporary MuPDF policy retained.",
+  "limitations": "Contract validations cover identity, references, source conservation, ordered tree ownership, ambiguity and reporting dimensions; not a full runtime schema loader, glyph decoder, backend adapter, arity/grammar validator or proof of semantic equivalence. Frozen dataclasses assume callers honor tuple annotations. No cross-backend identity claim. Real PDFs remain for R1D40 matrix. No independent structural gold.",
+  "pdf_reextraction": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
