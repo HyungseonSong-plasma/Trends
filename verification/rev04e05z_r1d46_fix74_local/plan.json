@@ -1,0 +1,12 @@
+{
+  "baseline": "031533823d7d5c5c0bd6cbed19abd40381a7c0c3",
+  "research": {
+    "IBR01_03": "file_00000000fb248209a2aaef1e4811c6a7",
+    "IBR04": "file_000000008ddc8208a77838b64bb0b4ed",
+    "IBR05": "file_000000000b808209b38d74422072fdef",
+    "IBR06": "file_000000007f3c820980bfa143c7b9e0c9",
+    "status": "DRAFT_LIMITED_PILOT",
+    "raw_access": "BLOCKED; read textual JSON via Files; no claim original byte hashes"
+  },
+  "protocol": "FIX74 separate quality codebase, source-only authored TeX challenge 2 styles, multi-character lower bounds, nested root/sum, grouping, differential ambiguity, nonformula controls, source family split; explicit L0-L5 statuses, exact literal character matching only when unique, no NFKC; same-author exposed development, no evaluation-ready VERIFIED real references. Freeze gold and generator before inference. FIX75 extend paired sum with bounded multi-character equality lower role and optionally child ROOT composition only with unique source-bound child proposal and exact disjoint membership. Preserve old nonempty results and abstain on unresolved boundaries. FIX76 independently score scoped operator roles from serialized outputs with no target imports; record per-role any/unique and joint, missing, unsupported and ambiguous; family variant robustness and coverage taxonomy occupied/predeclared cells; no full formula detection, no L4/L5 claims, no global score. Negative/duplicate/wrong-role controls. Compare existing frozen results with provenance and incremental replay when feasible; explicitly disclose execution limits. No holdout, main, product default or semantic approval."
+}
