@@ -1,0 +1,20 @@
+{
+  "revision": "FIX18",
+  "baseline": "e15400aa900cb74c600f74b06f39f5910315bba9",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "anchors": 87,
+    "nonroot": 51,
+    "tails": 43,
+    "proposals": 0,
+    "new_refs": 0,
+    "anchors_with_proposals": 0
+  },
+  "matrix_sha256": "f392dc8e042ad75f02d1b43f8f209446f0102e87d4fe58c28ca662a38050ab82",
+  "verification": "Positive and negative synthetic controls, independent transition accounting, pinned audit replay",
+  "limitations": "No real-corpus benefit. No fully script-accounted native suffix on the 43 tails; do not relax boundary or reciprocal constraints.",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED"
+}
