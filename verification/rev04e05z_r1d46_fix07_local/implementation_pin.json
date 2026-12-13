@@ -1,0 +1,14 @@
+{
+  "plan_commit": "74cca70eb5dd2cae9df570af1575f0e1a8d5fcdb",
+  "sha256": {
+    "verification/operator_slots.py": "a6ffffbd4ef76ab54319abba89daba23bf86c6174516dbf0d3153757da7f6a3a",
+    "verification/operator_slots_matrix.py": "e40956435903f46171795865a2817bb616e2953d843afce4f48e94164d7fd163",
+    "verification/test_operator_slots.py": "46f26ac9cdff49e18c45b98254fffd8155f2d3e31af527e70b23624d0f5d164c"
+  },
+  "targeted_tests": {
+    "passed": 40,
+    "new": 18
+  },
+  "corpus_inference": "NOT_YET_RUN",
+  "note": "Verification module, not product dependency. Prior FIX06 evidence frozen; cross-role and cross-anchor competing glyph claims reported."
+}
