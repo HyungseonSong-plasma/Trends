@@ -1,0 +1,143 @@
+{
+  "revision": "R1D46-FIX04-SCOPE-COVERAGE",
+  "status": "COMPLETE_FIXED_ROSTER_NATIVE_SCRIPT_AND_OPERATOR_ANCHOR_AUDIT",
+  "execution_commit": "54976714deb42765665264c06cf19871960a3d6a",
+  "prior_result_commit": "536b8889c4e1dd450bfc42baa0f95248281729ba",
+  "context": "24b3396180d2f42e2e36ac93542fa099651f8b7fdb867eb3bf0035eae4041518",
+  "ci": {
+    "run": 49149819703,
+    "status": "PASS",
+    "tests": 387,
+    "source_artifact": 16690847585,
+    "scope": "Regression only, no PDF acquisition"
+  },
+  "local_runtime": {
+    "pymupdf": "1.26.7",
+    "pdfminer_six": "20251230",
+    "ci_pdfminer_six": "20260107",
+    "note": "Dependency version differs; all pinned PDF, graph, fusion and candidate hashes replay exactly. Timing is local native_nested only, not full parser throughput."
+  },
+  "inputs": {
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "pdf_hashes_verified": 13
+  },
+  "totals": {
+    "pages": 316,
+    "candidates": 40486,
+    "zero_candidate_pages": 58,
+    "raw_leaf_observations": 2203495,
+    "operator_anchors": 87,
+    "covered": 79,
+    "uncovered": 8,
+    "operator_occurrences": 2750,
+    "frozen_window_anchors": 87,
+    "candidates_with_nested": 2178,
+    "nested_hypotheses": 4698,
+    "candidates_with_abstentions": 854,
+    "native_extent_abstentions": 1087,
+    "parser_ns": 5429916068,
+    "median_candidate_parser_ns": 78618,
+    "p95_candidate_parser_ns": 425658,
+    "max_candidate_parser_ns": 12737572
+  },
+  "operators": {
+    "SQUARE_ROOT": {
+      "anchors": 36,
+      "covered": 33,
+      "occurrences": 941
+    },
+    "INTEGRAL": {
+      "anchors": 16,
+      "covered": 15,
+      "occurrences": 429
+    },
+    "SUM": {
+      "anchors": 35,
+      "covered": 31,
+      "occurrences": 1380
+    }
+  },
+  "uncovered": [
+    [
+      "P001",
+      11,
+      "R:45:9:2:0",
+      "SQUARE_ROOT"
+    ],
+    [
+      "P002",
+      9,
+      "R:11:0:22:0",
+      "SQUARE_ROOT"
+    ],
+    [
+      "P006",
+      39,
+      "R:2:0:1:4",
+      "INTEGRAL"
+    ],
+    [
+      "P010",
+      2,
+      "R:3:18:4:1",
+      "SUM"
+    ],
+    [
+      "P010",
+      2,
+      "R:5:0:3:1",
+      "SUM"
+    ],
+    [
+      "P010",
+      3,
+      "R:14:3:24:1",
+      "SUM"
+    ],
+    [
+      "P010",
+      3,
+      "R:19:8:1:1",
+      "SUM"
+    ],
+    [
+      "P015",
+      5,
+      "R:1:1:4:0",
+      "SQUARE_ROOT"
+    ]
+  ],
+  "artifacts": {
+    "trends_r1d46_fix04_scope_matrix.json": {
+      "sha256": "b7201047b2dca6eaaeae549258d7ccdef9bf40ae9d6cbf577d63e0390c669048",
+      "bytes": 91831
+    },
+    "trends_r1d46_fix04_scope_checkpoints.zip": {
+      "sha256": "10f8185395801b6cc5af71fe18627328f307d85eddd169e52690b612d97bf6f5",
+      "bytes": 3767313,
+      "members": 316
+    },
+    "trends_r1d46_fix04_integrity.json": {
+      "sha256": "95e680c12c37780046e3487d18c504692cd5acf1be1f36a671d7513056d52928",
+      "bytes": 1919
+    },
+    "trends_r1d46_fix04_source.zip": {
+      "sha256": "7e5ca77ac84ce44b6e9d11516f36f2cda176ae4ec509028017acee75006e1ffd",
+      "bytes": 3028046
+    }
+  },
+  "artifact_storage": "Private Library; all four re-materialized and byte-identical; original frozen archives untouched. Result recorded on separate evidence branch to preserve code-only CI isolation and original execution commit.",
+  "verification": "316 page roster and 40486 ordered candidate IDs/fusion hashes compared to original frozen layout ZIP by separate local check; row digests, counts and ZIP bytes verified. No algorithm change.",
+  "limits": "Anchor inventory only exact single-character types from pinned operator map; 87/87 anchors already in frozen cohort. Coverage means candidate inclusion, not operand scope or mathematical correctness; no independent semantic validation or new recall claim. Native script hypotheses are overlapping candidate observations, not distinct equations. Existing 241 draft matches unchanged by fixed roster.",
+  "scope_completeness": "UNKNOWN",
+  "operator_operand_scope": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "final_holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX05: trace eight uncovered anchor identities through frozen pool/triage decisions, then audit actual operand scope of covered operator anchors; no reference-driven tuning or promotion."
+}
