@@ -1,0 +1,123 @@
+{
+  "revision": "IBR-HANDOFF-R04",
+  "parent": "IBR-HANDOFF-R03",
+  "parent_commit": "b8de89e4a943fe33f6bfe6897944e8135acce46b",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_13_15_r01.zip",
+    "sha256": "70d06efc478ab40c99f8ffbdda411502a3f5380ee3387dcbc34dfb3fb91f4a5b",
+    "bytes": 557881,
+    "members": 54,
+    "manifest_sha256": "a832d9a4a669f19ed07148131328c8004b72b39658afe7890a7fc96c59928557",
+    "zip_member_hashes": "PASS"
+  },
+  "localization": {
+    "scope": "48 frozen isolated pages, 40 positive / 8 negative; 12 source groups x 4 variants",
+    "gold": "Poppler 144 dpi gray ink <128, normalized rendered-page bbox, source presence labels; not real mixed-page reviewed gold",
+    "predictions": "PyMuPDF text span envelope; one per page; no rotation support",
+    "matching": "maximize eligible one-to-one cardinality, then summed IoU; duplicates FP; flag tied optimum; numerical tolerance 1e-12",
+    "thresholds": [
+      0.5,
+      0.75
+    ],
+    "results": {
+      "all_text": {
+        "0.5": {
+          "tp": 40,
+          "fp": 8,
+          "fn": 0,
+          "f1": 0.9090909090909091
+        },
+        "0.75": {
+          "tp": 32,
+          "fp": 16,
+          "fn": 8,
+          "f1": 0.7272727272727273
+        }
+      },
+      "math_font_text": {
+        "0.5": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1
+        },
+        "0.75": {
+          "tp": 24,
+          "fp": 16,
+          "fn": 16,
+          "f1": 0.6
+        }
+      }
+    }
+  },
+  "structure": {
+    "scope": "already-aligned ordered abstract trees only; exact comparison and explicit scope tree, alternatives, abstention, unknown and nonexhaustive references; no parsing or automatic semantic equivalence; no joint detection/structure score",
+    "actual_pdf_structure_accuracy": "NOT_EVALUATED"
+  },
+  "validation": {
+    "initial_unit_tests": "23/23",
+    "corrected_unit_tests": "24/24",
+    "initial_enumeration_crosscheck": "198/200",
+    "corrected_enumeration_crosscheck": "200/200",
+    "defect": "two exact 0.5 grid IoU values incorrectly rejected by floating point comparison",
+    "correction": "1e-12 tolerance; preserve original and failure evidence",
+    "four_run_outputs": "BYTE_IDENTICAL"
+  },
+  "trends_replay": {
+    "archive": "trends_r1d46_fix60_evidence.zip",
+    "sha256": "1a3211a53e8a5501c131741f2c90f5ad5d97f5a8199ff15fee90bedabc91e98e",
+    "fix61_archive_sha256": "ff46089abd33e3f7f6a196678df269361860c559fe475db4a8b20a3371358d0f",
+    "pages": 160,
+    "anchor_records": 136,
+    "routes": 6,
+    "cohorts": [
+      {
+        "source": "FIX53",
+        "pages": 32,
+        "anchors": 28,
+        "new_route_options": 24
+      },
+      {
+        "source": "FIX56",
+        "pages": 104,
+        "anchors": 96,
+        "new_route_options": 64
+      },
+      {
+        "source": "FIX59",
+        "pages": 24,
+        "anchors": 12,
+        "new_route_options": 0
+      }
+    ],
+    "full_bbox": "UNSUPPORTED",
+    "full_notation": "UNSUPPORTED",
+    "new_inference": "NOT_EVALUATED",
+    "note": "Adapter preserves archived anchor evidence and role options, not a live product adapter or full formula output."
+  },
+  "statuses": {
+    "IBR13": "PILOT_COMPLETE",
+    "IBR14": "ALIGNED_STRUCTURE_PILOT_COMPLETE",
+    "IBR15": "PARTIAL_ARCHIVED_OUTPUT_ADAPTER",
+    "IBR12": "BLOCKED",
+    "IBR02": "PARTIAL"
+  },
+  "adoption": [
+    "Report both IoU thresholds and counts; do not select metric after ranking. Different bbox conventions must be documented.",
+    "Do not infer whole-formula boxes or structures from anchor origins and partial role options.",
+    "Export candidate bbox, coordinate metadata, ordered notation and explicit scope without gold; bind source hash and page index.",
+    "Keep historical result and numerical correction separately, rerun same cohorts."
+  ],
+  "next": [
+    "IBR-16 mixed-page and real paper gold with independent review",
+    "IBR-17 cross-check broader evaluator and audit of input alignment",
+    "IBR-18 versioned report integration",
+    "Complete live Trends adapter when executable dependency closure available"
+  ],
+  "limitations": [
+    "Same-author development pilot, no blind data or independent second reviewer",
+    "Ink extent vs text envelope conventions differ",
+    "No product/CI changes; PR remains draft"
+  ]
+}
