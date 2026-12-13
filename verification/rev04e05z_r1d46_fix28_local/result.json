@@ -1,0 +1,103 @@
+{
+  "plan": "907a959ea417fc783f0e3a3f099f74b630909c60",
+  "implementation": "6d9d08c1bd0f80b6f218e2c842ec519298e8d95b",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX28",
+  "baseline": "421378fc1ce56313660a198b507211468a3cc575",
+  "totals": {
+    "anchor_roster": 87,
+    "all_role_slots": 435,
+    "potentially_applicable_roles": 205,
+    "reference_known_roles": 0,
+    "independently_accepted_anchors": 0,
+    "role_counts": {
+      "RADICAND": 36,
+      "OPERAND": 51,
+      "UPPER_BOUND": 51,
+      "LOWER_BOUND": 51,
+      "DIFFERENTIAL": 16
+    }
+  },
+  "protocol_sha256": "4ef049b08a751d968646f305bef572012ea20d24c87a4d3f7c1f18ddf599549c",
+  "roster_generator_sha256": "8668303fa17269c6cb13207bc986d79fce0f809c546fa347e3ab830ceb820295",
+  "verification": {
+    "local_tests": 544,
+    "passed": 544,
+    "groups": 76,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      10
+    ],
+    "new_tests": 10,
+    "original_source_files_byte_identical": 981,
+    "prior_overlay_files_byte_identical": 50,
+    "roster_repeat": "PASS",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "missing_audit": {
+      "done": 29,
+      "total": 29
+    },
+    "representative_packed_replay": {
+      "done": 63,
+      "total": 63
+    },
+    "reference_roster": {
+      "done": 87,
+      "total": 87
+    },
+    "operand_evidence": {
+      "done": 58,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "26": {
+      "sha256": "f9d25a94408b85e154aab996d36dde647994939b8c46ee8fe44573682be5e267",
+      "matrix_sha256": "08033cb3d3ee5a19c06084a1f958eb7fb9138f455bf46cdc63a7ad46268a039e",
+      "bytes": 13821,
+      "library_file_id": "file_0000000090f882099cf934fe6318b2d7",
+      "archive": "trends_r1d46_fix26_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "27": {
+      "sha256": "2cd49c21a29c60ec31844e189fd30a9333bd7262eeff85522008ff1582dc2ac7",
+      "matrix_sha256": "86be2cd3645ad7ea743283964bc4d45ee5e66864dd305112864e2609d822998e",
+      "bytes": 56110,
+      "library_file_id": "file_00000000705082099b0805e115318c82",
+      "archive": "trends_r1d46_fix27_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "28": {
+      "sha256": "8e9a5bde11653a064be028fbcd983df71e864f209d4e94bb76e780961397c244",
+      "matrix_sha256": "a4a241a68d12e585b5d522af271bc4bbd6bd91ea3c1537ff0a812b10135386b0",
+      "bytes": 29968,
+      "library_file_id": "file_00000000fab082098b6f12f5415b125b",
+      "archive": "trends_r1d46_fix28_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Protocol and synthetic scoring only; candidate_blind flag is not proof of independent provenance. Real reference validation and joint-reference topology validation remain to be implemented; no actual reference labels, no structure accuracy measurement. Product/default/main unchanged. Source overlays preserved in private Library; GitHub records protocol hashes and results only.",
+  "next": "FIX29-31: prioritize root missing-evidence cases: inspect vector join alternatives and native radicand layout for all 36 roots, compare exact source-supported root geometry against prior 21 missing anchors, implement explicit radicand typed-layout proposal (review-only) with ambiguity/abstention and source identity constraints; include negative cases, no threshold tuning against reference coordinates and no product admission. Preserve FIX28 reference-neutral roster."
+}
