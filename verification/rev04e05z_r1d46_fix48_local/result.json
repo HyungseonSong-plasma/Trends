@@ -1,0 +1,40 @@
+{
+  "plan": "dfdbdec5288e08feab659150a898ee08179fd142",
+  "implementation": "fa80d52332ba00665daa4ecc198a5d0910f9b885",
+  "correction": "86bab4e96ceb89f8cbbbd30b22ef8ea60ee6e27b",
+  "pages_checked": 316,
+  "fresh_pages": 30,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner, three stage views. Initial replay and corrected replay each byte identical. Corrected type and option ID only, no membership or threshold change.",
+  "revision": "FIX48",
+  "baseline": "379027de85b9de42f981ac62dce4a49637a0585a",
+  "totals": {
+    "anchors": 87,
+    "anchors_with_options": 3,
+    "options": 3,
+    "by_kind": {
+      "SQUARE_ROOT": 2,
+      "SUM": 0,
+      "INTEGRAL": 1
+    },
+    "ABSTAIN_NO_UNIQUE_STROKE": 24,
+    "ABSTAIN_NO_RUN": 60,
+    "REVIEW_FRAGMENT": 3
+  },
+  "archive": {
+    "sha256": "33c1f7c7cae2ef4fb0d6fdd878409fc15ae54d1d32d31c51d666092367f714e5",
+    "matrix_sha256": "41355c0fe7c46e77ed91884638084db3f5f89c6404080c99786a2a7a32eb9e6f",
+    "bytes": 20258,
+    "library_file_id": "file_00000000ef08820998ebf6e0a90c9dd9",
+    "archive": "trends_r1d46_fix48_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Projection reuses previous glyph membership and ownership rules, not an independent full parser. First result inherited SUM_FRACTION_FRAGMENT for an integral; corrected kind and content ID, archived pre-correction matrices. No source-bound admission."
+}
