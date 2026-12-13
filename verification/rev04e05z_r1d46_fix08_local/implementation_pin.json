@@ -1,0 +1,13 @@
+{
+  "plan_commit": "b6a09b8434940b92adcbdaef05e2bb675b317da5",
+  "sha256": {
+    "verification/root_bar_join.py": "2e1483c133e6bf7b47b5a1563df98a2946b77e7fdd0d758e8cdb32a376f324b3",
+    "verification/root_bar_join_matrix.py": "31dad029da49afd83d41b131e0f791893733f12ed22222e94a16d12414a6471c",
+    "verification/test_root_bar_join.py": "6f45fd15c570970b36e0eea2ef6eb2243ff061a6610d9a7b291b2f586a91952c"
+  },
+  "targeted_tests": {
+    "passed": 42,
+    "new": 17
+  },
+  "corpus_inference": "NOT_YET_RUN"
+}
