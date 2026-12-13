@@ -1,0 +1,6 @@
+{
+  "prior_pin": "445fd5ae343219ae55205b99f101195bd61c8caf",
+  "before": "f5aca8ba34d76be4e0a3764acb635912bea1f861154047a73c3fa3401ab2c927",
+  "after": "90ef11a0388775c6285c1db782dfa8ff756963cc9463a265f3dee22bb4ac3366",
+  "reason": "First replay compared in-memory tuples to JSON arrays directly. Canonical digests compare identical serialized content; algorithm and old graph unchanged. Full replay now completed. Zero real-corpus endpoint options."
+}
