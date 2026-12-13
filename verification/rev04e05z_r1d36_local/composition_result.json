@@ -1,0 +1,97 @@
+{
+  "revision": "R1D36-COMPOSITION",
+  "execution_commit": "e33c3f3e92526b7df924d08a8e42a944bd118bf7",
+  "plan_sha256": "9e3caa6d4720d49e81243e5ac46f99341bf9f20fe1236d6f4865fc82f97eccd7",
+  "ci": {
+    "run": 49103734989,
+    "status": "PASS",
+    "tests": 279
+  },
+  "source_archive": {
+    "id": 16671937050,
+    "sha256": "1c541169f5f1609d41e8fa7dbcedc65cef7ce441eb294e027c56bfd94ef768d3"
+  },
+  "cohorts": {
+    "RETAINED_CANDIDATES": {
+      "records": 756,
+      "glyph_occurrences": 34528,
+      "regions": 406,
+      "forest_roots": 281,
+      "records_with_forest": 232,
+      "composed_glyph_occurrences": 840,
+      "residual_glyph_occurrences": 33688,
+      "unresolved_regions": 125,
+      "conflicts": 68,
+      "nested_edges": 0,
+      "evidence_only": 1080,
+      "retained_by_kind": {
+        "SUPERSCRIPT": 271,
+        "SUBSCRIPT": 10
+      },
+      "rejected_by_kind": {
+        "SUPERSCRIPT": 60,
+        "SUBSCRIPT": 54,
+        "FRACTION_LAYOUT": 11
+      }
+    },
+    "OPERATOR_SOURCE_WINDOWS": {
+      "records": 87,
+      "glyph_occurrences": 2662,
+      "regions": 115,
+      "forest_roots": 42,
+      "records_with_forest": 37,
+      "composed_glyph_occurrences": 160,
+      "residual_glyph_occurrences": 2502,
+      "unresolved_regions": 73,
+      "conflicts": 57,
+      "nested_edges": 0,
+      "evidence_only": 256,
+      "retained_by_kind": {
+        "SUPERSCRIPT": 22,
+        "SUBSCRIPT": 20
+      },
+      "rejected_by_kind": {
+        "SUPERSCRIPT": 15,
+        "SUBSCRIPT": 50,
+        "SQUARE_ROOT_LAYOUT": 8
+      }
+    }
+  },
+  "totals": {
+    "records": 843,
+    "glyph_occurrences": 37190,
+    "composed_glyph_occurrences": 1000,
+    "residual_glyph_occurrences": 36190,
+    "regions": 521,
+    "forest_roots": 323,
+    "unresolved_regions": 198,
+    "conflict_pairs": 125,
+    "nested_edges": 0
+  },
+  "diagnosis": {
+    "same_base_disjoint_upper_lower_script_conflict_pairs": 64,
+    "other_upper_lower_script_pairs": 2,
+    "all_fraction_occurrences_rejected": 11,
+    "all_root_layout_occurrences_rejected": 8,
+    "next": "Merge compatible upper/lower scripts sharing a single base into one multi-slot layout region; distinguish legitimate containment from actual cross-slot ownership, then replay immutable evidence."
+  },
+  "evidence": {
+    "report_sha256": "823673e8dbc30ab9235d9bb3a8727ffcbba90350c44e1210191571165a37d83b",
+    "bytes": 1129888,
+    "location": "User-delivered local JSON; source references and existing hypotheses only."
+  },
+  "input_replay": "HASH_PINNED_LINKED_EVIDENCE",
+  "source_partition": "EXACT",
+  "pdf_reextraction": "NOT_EVALUATED",
+  "composition_target": "PARTIAL_IMPLEMENTATION_REAL_NESTING_NOT_OBSERVED",
+  "limitations": "Synthetic nesting passes, real cohort has zero nested edges. Composition rejects all prior fraction and root layouts due to partial overlap with script candidates. Prior immutable evidence remains intact; this is a separate provisional layer, not a product regression or accepted output. Cohorts separate, occurrences overlap across windows, no unique equation count or structure accuracy. No new PDF extraction, no full fixed triage matrix replay, no semantic AST or independent review.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
