@@ -1,0 +1,32 @@
+{
+  "plan": "b4daa74c16884a34523c92595f5987149c7195e6",
+  "implementation": "0ffdce14fc02894971ea195e478850f8b1e3c303",
+  "correction": "15dd65e2608874e72dcb5549154116259ef0613a",
+  "pages_checked": 316,
+  "fresh_pages": 5,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner with three stage views, deterministic replay. First run failed due to lazy indirect font map read after file closure; corrected before complete matrix.",
+  "revision": "FIX41",
+  "baseline": "914cb57715f22d1c41403b4123dd5d233a18310c",
+  "totals": {
+    "roots": 3,
+    "matched": 3,
+    "max_origin_delta_pt": 0.00011641464724786412
+  },
+  "archive": {
+    "sha256": "4a37373d02ba51bc2c3424d027d055a9c58f933edef2c15971bb7b05bbac4281",
+    "matrix_sha256": "92961249a164a57946c5913d8026cd5af11a99ee3b6ba13221a488f7c772a2df",
+    "bytes": 10037,
+    "library_file_id": "file_00000000ee448209823693d41a26f9ee",
+    "archive": "trends_r1d46_fix41_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Restricted unrotated equal crop/media frame; no generic rotated-page support claimed."
+}
