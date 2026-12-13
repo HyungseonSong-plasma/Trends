@@ -1,0 +1,11 @@
+{
+  "previous": "baa971289ea59dd13666585e247615f50fec1bee",
+  "reason": "Full four-cohort replay interrupted by execution timeout after successful original cohort repeat; regression interrupted after batch 1. Incremental runner uses exact cached FIX70 prediction hashes and PDF hash, fresh per-page source digest on applicable nonempty-ink abstentions, unchanged pinned inference functions. Not full independent rerun.",
+  "file": "verification/paired_limit_incremental.py",
+  "sha256": "495c0337c1a231dc801fc4bb2dcd300184de3e570c77845c70541ea0c48fc9b8",
+  "cache": {
+    "fix53_benchmark": "8159390cdf5a74b20cf9e3cec7f5e6dc049f46a0ca1d03edb98e9696c11ce29a",
+    "fix56_benchmark": "e04111f66109cd2c84ac8a613bc53a8d37f11fd098c397622756337a3967ca80",
+    "fix59_tex": "19d61262d6158bd48a8f9a9acdf839d9d6f665a008ea251488826d5d7dc21102"
+  }
+}
