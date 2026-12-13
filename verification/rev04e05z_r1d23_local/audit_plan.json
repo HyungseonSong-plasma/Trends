@@ -1,0 +1,21 @@
+{
+  "revision": "R1D23-LOCAL-FAILURE-AUDIT",
+  "baseline": "c4394d473cb0fb2dc967a712993a30b65f369400",
+  "evidence_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "targets": [
+    [
+      "P013",
+      9
+    ],
+    [
+      "P014",
+      13
+    ],
+    [
+      "P015",
+      4
+    ]
+  ],
+  "protocol": "Exact per-page replay against R1D22 checkpoints, native geometry, threshold candidate counts, D4/alternative predicate failures and matching competition. Reference-conditioned geometry diagnostic only; no proposed region constructed from annotation. Use local held PDFs only. No holdout or downloads. No detector changes.",
+  "expected_misses": 8
+}
