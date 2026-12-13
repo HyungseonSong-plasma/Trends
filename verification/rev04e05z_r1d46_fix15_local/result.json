@@ -1,0 +1,47 @@
+{
+  "revision": "FIX15",
+  "baseline": "245a21dcc18a299d6e29243aeee35e456d361c2f",
+  "plan": "579415d162f769b9ddc11409f29f69afc74eba20",
+  "implementation": "abcb9b765517f9f73a24f2aaea90856cd58acd26",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "seeds": 73,
+    "alternatives": 5,
+    "seeds_extended": 5,
+    "new_glyph_observations": 6,
+    "cross_line_paths": 0,
+    "multi_hop_paths": 0,
+    "anchors": 87,
+    "anchors_extended": 5
+  },
+  "statuses": {
+    "ABSTAIN_ROLE": 30,
+    "NO_EXTENSION": 38,
+    "REVIEW_PREFIX_ALTERNATIVES": 5
+  },
+  "stops": {
+    "TOKEN_BOUNDARY": 2
+  },
+  "verification": {
+    "new_tests": 8,
+    "passed": 8,
+    "breadth_first_oracle": "PASS",
+    "permutation": "PASS",
+    "full_regression": "NOT_RERUN_THIS_REVISION"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix15_evidence.zip",
+    "bytes": 28347,
+    "sha256": "34c7cae9860f32b89a9c98274e1670b81b2a7c5e17269d0ac6ca1cfd91aa910f",
+    "matrix_sha256": "fae7466d6954faeb0afdaa19afa76af11786ec728d1a7c19ad6342d540417255",
+    "library_upload": "PASS",
+    "roundtrip": "PENDING"
+  },
+  "limitations": "All five alternatives are same-native-line, one hop, partial prefix only; no full operand or cross-line extension demonstrated.",
+  "semantic_ast": "BLOCKED",
+  "scope": "UNKNOWN",
+  "default_changed": false,
+  "main_changed": false
+}
