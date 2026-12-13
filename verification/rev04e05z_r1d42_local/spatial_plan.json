@@ -1,0 +1,23 @@
+{
+  "revision": "R1D42-SPATIAL-GRAPH",
+  "baseline": "ad08ce6583a425dda3384264366bd5cd8df8a192",
+  "prior_sha256": "4c2242f7fa701d9ba75938d3133ca30df12501afe125b06fb40bd713499751d2",
+  "scope": "316 existing pages 5/5/3 matrix; 102 draft reference pages 241 regions; no holdout or new PDFs.",
+  "contract": "Reader bridge produces engine-neutral graph input with every trace/raw/path/image observation ID, valid trace glyphs as active geometry, raw observations and invalid/invisible glyphs as preserved inactive evidence, native path centerlines with degenerate bounds allowed. Raw links retained as evidence, not duplicates of active glyphs. No inference of decoded text. Separate experimental graph contract from legacy PageIR SpatialGraph; no product wiring.",
+  "rules": {
+    "cell_points": 16,
+    "horizontal_max_gap_height": 0.8,
+    "baseline_tolerance": 0.22,
+    "size_ratio": 0.78,
+    "script_min_shift": 0.18,
+    "script_max_shift": 0.9,
+    "script_gap_height": 0.4,
+    "nearest_tie": 0.05,
+    "bar_max_width_fraction": 0.45,
+    "bar_max_thickness": 1.5,
+    "bar_min_aspect": 4,
+    "bar_side_gap_height": 1.1
+  },
+  "generation": "Local grid searches only, retain nearest horizontal ties and all local script candidates, simple horizontal stroke/fill bar hypotheses with adjacent above/below glyphs. Proposals: connected components of horizontal/script/bar edges with explicit math anchor (relation/operator or bar with both sides); separate horizontal components with anchor; exact glyph membership dedup. No tuning on annotations. No raw-only text promoted yet. Draft region matching IoU >= .5 one-to-one; compare pinned R1D27 19928 candidates 241 matches on 102 pages; report misses, no precision claim, no replacement. Existing 214 unannotated pages not negatives.",
+  "validation": "Exact R1D41 bundle digest each page, graph roster and endpoints, deterministic replay on sampled pages, synthetic spatial locality, ambiguity, degenerate vector, source ownership and graph generation tests. Source-only graph/proposals; references used after generation. Per-page checkpoint and aggregate digests/counts only; no text/PDF export. No structural or semantic accuracy claim."
+}
