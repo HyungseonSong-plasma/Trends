@@ -1,0 +1,6 @@
+{
+  "revision": "R1D22-FULL-FIX02",
+  "baseline": "1712dbaea30e2fca4334b81664ca313752b733e0",
+  "observation": "Exact existing PDFs 13/13, 316 pages; local full run exceeded tool timeout. P001 page1 baseline 2004 D3, 0 D4, 9 integrated. No detector or reference changes.",
+  "execution": "Reuse one generated candidate pool instead of generating it twice, verify exact canonical candidate records with legacy path in tests. Page-level atomic checkpoints with pinned context (plan, controls, reference roster, implementation and dependency versions). Explicit bounded batches; resume only matching context and row digests. Partial coverage never full evaluation. No raw PDF/text export."
+}
