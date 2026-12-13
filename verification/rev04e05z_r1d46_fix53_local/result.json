@@ -1,0 +1,35 @@
+{
+  "plan": "7d7170aa5cf0eed2424864430a1127425d3606f7",
+  "benchmark_pin": "0343de74d977c4b8dd197f6a1c58956022a8943d",
+  "implementation": "046907280f18423c9d7ef8e0517b49b00ad8744d",
+  "correction": "08d5bf44a443180773766d7de82cffd3fa858873",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX53",
+  "baseline": "7c2024f661a0dacadc8d2eed8917260e38cc838d",
+  "totals": {
+    "pages": 32,
+    "positive": 24,
+    "negative": 8,
+    "positive_families": 6,
+    "negative_families": 2,
+    "fonts": 2,
+    "variants_per_family": 4,
+    "potential_roles": 44,
+    "author_glyph_mappings": 104
+  },
+  "pdf_sha256": "d8dd893a74bf07467a5813a2ba31801c105b5aa71b6371ae5dd238b3c557991d",
+  "truth_sha256": "47474a6230ee7dc4c8ac73a37ec3754721226014729a059ef134178389079a7d",
+  "archive": {
+    "sha256": "1e7c2123a6d8a41a96ee5fbed15d2f0085cd6e6d505742a1bc2f9ef00f757189",
+    "bytes": 107890,
+    "library_file_id": "file_0000000041b88209aef7da2c2bcb2687",
+    "archive": "trends_r1d46_fix53_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Hand-positioned ReportLab synthetic examples; root-fraction glyph not vertically stretched; sum additive scope authored, visually ambiguous; size and spacing co-vary. Two simple negative families; not blind or representative real-paper evaluation. No standalone font files."
+}
