@@ -1,0 +1,118 @@
+{
+  "plan": "dfdbdec5288e08feab659150a898ee08179fd142",
+  "implementation": "fa80d52332ba00665daa4ecc198a5d0910f9b885",
+  "correction": "86bab4e96ceb89f8cbbbd30b22ef8ea60ee6e27b",
+  "pages_checked": 316,
+  "fresh_pages": 30,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner, three stage views. Initial replay and corrected replay each byte identical. Corrected type and option ID only, no membership or threshold change.",
+  "revision": "FIX49",
+  "baseline": "cac78b4dd84b076185829f6efec755010b431a88",
+  "totals": {
+    "anchors": 87,
+    "old": 76,
+    "region": 42,
+    "rendered": 3,
+    "prior": 76,
+    "provisional_union": 76,
+    "new_provisional": 0,
+    "cross_claim_anchors": 0,
+    "EQUAL": 2,
+    "INCOMPARABLE": 1,
+    "admitted_new": 0,
+    "remaining_missing": 11,
+    "root_evidence": 33,
+    "sum_evidence": 27,
+    "integral_evidence": 16,
+    "reference_roles_known": 0,
+    "potential_roles": 205
+  },
+  "verification": {
+    "local_tests": 619,
+    "passed": 619,
+    "new_tests": 13,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      85
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 73,
+    "matrix_repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "raster_analysis": {
+      "done": 87,
+      "total": 87
+    },
+    "stable_stroke_anchors": {
+      "done": 41,
+      "total": 87
+    },
+    "raster_review_options": {
+      "done": 3,
+      "total": 87
+    },
+    "new_evidence": {
+      "done": 0,
+      "total": 11
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "47": {
+      "sha256": "d3e8e5f4e739b7716ea4dd8abd0920e64dfd45cad99ae234b66440d24ecc2bad",
+      "matrix_sha256": "f4c0b4e924e487870022ec1b1f87adc3baffc61f4e958d7afce13edea2469139",
+      "bytes": 26596,
+      "library_file_id": "file_00000000a2bc8209b2f6189a3e94d32b",
+      "archive": "trends_r1d46_fix47_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "48": {
+      "sha256": "33c1f7c7cae2ef4fb0d6fdd878409fc15ae54d1d32d31c51d666092367f714e5",
+      "matrix_sha256": "41355c0fe7c46e77ed91884638084db3f5f89c6404080c99786a2a7a32eb9e6f",
+      "bytes": 20258,
+      "library_file_id": "file_00000000ef08820998ebf6e0a90c9dd9",
+      "archive": "trends_r1d46_fix48_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "49": {
+      "sha256": "4c42d2b43d2116ce109bad6c67fcb57ff4dfe054a5506f070ffc9a67733b67ee",
+      "matrix_sha256": "4aacfd58a52e861bb347dc1dd6aeeb6db5333b2638c605a793ddede6259784f7",
+      "bytes": 71783,
+      "library_file_id": "file_0000000078cc820986005d43e908b967",
+      "archive": "trends_r1d46_fix49_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Old route includes FIX25 prior memberships and FIX31/34 root evidence; all region and raster anchors are subsets at the anchor level. Membership comparisons ignore exact role/topology. No paint provenance verified or new operand evidence admitted. Joint runner, not three separate full runs. Explicit correction after corpus; no threshold tuning. All source PDFs frozen and local. No independent accuracy, code coverage, holdout or GitHub CI. No product/default/main changes. GitHub stores plans/pins/results, private Library executable overlays/logs.",
+  "next": "FIX50-52 proposed: stop repeated residual coverage optimization; build a bounded grammar-based parser for synthetic and frozen-source operator examples with explicit role topology and abstentions; prepare a review interface/package and measure development-only structural fidelity only against genuine source-backed reference labels, distinguish self-generated provisional labels from independent review; compare methods on matched scope and reference status. No fake independent annotation, no holdout or product approval."
+}
