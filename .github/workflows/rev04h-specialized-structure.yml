@@ -1,0 +1,80 @@
+name: REV-04H-01 real-paper specialized structure diagnostic
+on:
+  push:
+    branches: [rev04h-specialized-structure]
+    paths:
+      - 'verification/native_primitives/real_structure_diagnostic.py'
+      - 'verification/native_primitives/spatial_graph.py'
+      - 'verification/native_primitives/structure_hypotheses.py'
+      - 'verification/native_primitives/equation_labels.py'
+      - 'knowledgeGraph/development/specialized_structure_resume_v1.json'
+      - '.github/workflows/rev04h-specialized-structure.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Protect general baseline and prior exposed references
+        run: |
+          git diff --exit-code 98d000a517dfd36979fa7904604d1ca8d0886e8b HEAD -- reader core storage collection document tests pyproject.toml verification/general_processing verification/native_primitives/inventory.py verification/rev04e05z_g1 verification/rev04e05z_r1 verification/rev04e05z_r1b knowledgeGraph/development/general_processing_native_closure_v1.json
+          python -m pip install .
+          python - <<'PY'
+          import json,subprocess
+          plan=json.load(open('knowledgeGraph/development/specialized_structure_resume_v1.json'))
+          for path,expected in plan['reused_blobs'].items():
+              actual=subprocess.check_output(['git','hash-object',path],text=True).strip()
+              assert actual==expected,(path,actual,expected)
+          PY
+      - name: Replay all prior structure controls
+        run: python -B -m unittest verification.native_primitives.test_inventory verification.native_primitives.test_spatial_graph verification.native_primitives.test_structure_hypotheses verification.native_primitives.test_equation_labels -v
+      - name: Acquire exact exposed G1 corpus
+        shell: python
+        run: |
+          import hashlib,json,pathlib,urllib.request
+          root=pathlib.Path('local_corpus')
+          root.mkdir()
+          for ident,name,version,role,pages,size,sha in json.load(open('verification/rev04e05z_g1/manifest.json',encoding='utf-8'))['papers']:
+              assert role=='generalization_check'
+              req=urllib.request.Request('https://arxiv.org/pdf/'+version,headers={'User-Agent':'RBE source verification'})
+              with urllib.request.urlopen(req,timeout=90) as response:
+                  data=response.read(size+1)
+              assert len(data)==size and hashlib.sha256(data).hexdigest()==sha,ident
+              (root/name).write_bytes(data)
+      - name: Independent full-page inference and post-inference draft comparison
+        run: python -B -m verification.native_primitives.real_structure_diagnostic local_corpus --output structure.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rev04h-structure-diagnostic
+          path: structure.json
+          if-no-files-found: error
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install .
+      - name: Replay frozen G01
+        run: python -B -m verification.general_processing.page_storage_audit --output "$RUNNER_TEMP/g01-replay.json"
+      - name: Restore exact historical fixture
+        run: |
+          mkdir -p sample_workspace/sources/p001
+          curl --fail --location --retry 1 --max-time 45 https://arxiv.org/pdf/2612.01003v1 -o sample_workspace/sources/p001/2612.01003v1.pdf
+          echo '7088c2bfce9b37f4e5a27ac351ea74e374b70ad4a6166ef81ccbcdd9870f07b3  sample_workspace/sources/p001/2612.01003v1.pdf' | sha256sum -c -
+      - name: Product regression
+        run: python -B -m unittest discover -s tests -v

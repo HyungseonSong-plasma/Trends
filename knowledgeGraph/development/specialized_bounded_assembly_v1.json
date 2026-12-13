@@ -1,0 +1,16 @@
+{
+  "revision": "REV-04H-03",
+  "baseline": "d690472ed0093965a91fbabe0120b84e29df8f7b",
+  "motivation": "H02 union 195268 candidates, 166/172 matches (same six misses as D3), every page one transitive shared-glyph overlap group; do not promote union or overlap group to ownership.",
+  "scope": "Bounded source-linked region assembly across run, row, script, fraction and label evidence on frozen exposed G1. No new external corpus or product changes.",
+  "channels": {
+    "LOCAL": "RIGHT_NEAR components within each native line; contiguous windows of 1..8 runs, gated by native math marker, structural membership, label or all short symbolic runs (<=2 codepoints). Also complete eligible component. Preserve source order and exact membership.",
+    "FRACTION": "For each observed horizontal stroke, partition above/below support into induced RIGHT_NEAR connected components. Emit each component pair with stroke and full-side union as alternative. No invented bar or numerator/denominator ownership.",
+    "SCRIPT": "Expand each existing script/dual-script by containing local row component of base, preserving script members.",
+    "LABEL": "Expand every existing label attachment by containing local row components of anchor nodes, preserve label and stroke refs separately.",
+    "MULTILINE": "Seed from eligible row components; chain nearest vertically lower overlapping row (horizontal overlap >=25% narrower width, nonnegative vertical bbox gap <=1.5 max font size, same column when known), up to 8 rows, retain tied alternatives via deterministic order only, no reference boxes. Include each prefix of length 2..8; do not claim ownership."
+  },
+  "controls": "D3/D4 exactly reproduced; H01 source hash replay and H02 results preserved. Compare each channel, bounded union, D3 plus bounded union, and bounded structural subset; report exact source support, outside/missing membership of matched/best candidate, six prior misses, unique candidates and runtime. No promotion on mere PASS; no reference-driven tuning or scalar confidence. Candidate budget reported, not silently truncate.",
+  "acceptance": "Independent authored multi-run fraction, script expansion, mixed prose and short expression, isolated label, multirow and cross-column negatives, exact dedup/replay and tamper rejection. 69 pages/172 draft regions, 6 misses, 372 regression; exact source references and geometry, no loss of D3 baseline in additive experiment. Independent semantic truth NOT_EVALUATED.",
+  "limits": "Rule constants prospective engineering choices, not optimized. Approximate exposed boxes not semantic oracle. No final region ownership, AST correctness, precision, holdout or Main merge."
+}
