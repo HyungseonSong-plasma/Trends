@@ -1,0 +1,35 @@
+{
+  "plan": "315310b8c14d0ed2ac60432954fea15780e02123",
+  "implementation": "dc2fd27b3f6e62a0103859be35c9ae493f02e51e",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "One joint pinned PDF replay produces three separate stage views.",
+  "revision": "FIX36",
+  "baseline": "53726825b8eb79f13f19c626c1c463d8f6798245",
+  "totals": {
+    "audited": 8,
+    "missing_sums": 8,
+    "eligible_initial_bars": 4,
+    "INTERVENING_BLOCKER": 4,
+    "blocked_denominator_runs": 4,
+    "options": 0,
+    "new_sum_anchors": 0,
+    "union_sum": 27,
+    "union_operand": 76
+  },
+  "archive": {
+    "sha256": "7c5a9e0cc56a835deec69384c98d2264d8b63e859df75ae3f846325cfe26c21f",
+    "matrix_sha256": "224fbc07a4da60a60b22906a69b791f3073d1cfd44b7765beb7b6d81c61c218b",
+    "bytes": 15903,
+    "library_file_id": "file_000000003230820990e749e711dc4b78",
+    "archive": "trends_r1d46_fix36_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "All four qualifying bars vetoed by intervening source evidence; denominator token runs also blocked. Seven nearby-bar cases observed during exploration are not seven eligible bars. No product adoption."
+}
