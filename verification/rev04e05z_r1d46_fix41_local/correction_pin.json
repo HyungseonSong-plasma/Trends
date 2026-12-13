@@ -1,0 +1,11 @@
+{
+  "previous": "0ffdce14fc02894971ea195e478850f8b1e3c303",
+  "failure": "ValueError: seek of closed file on first source CIDToGIDMap indirect stream; no matrix emitted",
+  "correction": "Resolve mapping metadata while PDFMiner source stream is open; materialize map bytes only in memory, no threshold changes. Extend existing mapping test to stream bytes.",
+  "files": {
+    "verification/content_matrix_review.py": "3497dd653cd11a807292c2b07674bba81aded179f99e9a3b682f5e3d207f4d16",
+    "verification/content_matrix_runner.py": "8ea0cae6670d79546f1170f66a99ae36f3c2b748d9406f9a4e0fb7066ed4fdb8",
+    "verification/test_content_matrix_review.py": "e21bb023ab45656e8ff56c35da34f1f54b3d883ba331dce4593c5500a8096085"
+  },
+  "targeted_tests": 9
+}
