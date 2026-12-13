@@ -1,0 +1,14 @@
+{
+  "plan": "b24bb51033e6cf2de4c9506dd1f58d7468b2ea36",
+  "files": {
+    "verification/type1_operator_overlay.py": "5b42a6103670503e737ebc03f1d83541e5418a9fb08e307388ac1eff0df6b247",
+    "verification/type1_overlay_matrix.py": "6cc9f01c1f1a53dd7eef267c44a565b6e6c5a385bb793d5c0376d733cf023118",
+    "verification/test_type1_operator_overlay.py": "b06e29dbb537b84968901e4cb57af7394fb258c38b2fb2f5c9a5c8a9b96dde73"
+  },
+  "targeted_tests": {
+    "passed": 8,
+    "total": 8
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Finite Type1 allowlist; one-byte explicit bfchar CMap only; original trace replacement character and raw ASCII fallback required. No universal mapping. Normalized source evidence distinct from Unicode agreement."
+}
