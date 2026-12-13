@@ -1,0 +1,104 @@
+{
+  "revision": "R1D38-SCRIPT-BOUNDARIES",
+  "execution_commit": "73fb5e5dbffe79e2aeff13b598c9a6bf09a3767e",
+  "plan_sha256": "aa76cd719a36dd344a6a798bf0d0f501e974f8b7fae8a3e57d013aaf620d2b50",
+  "ci": {
+    "run": 49104680450,
+    "status": "PASS",
+    "tests": 289,
+    "initial_failure": {
+      "run": 49104642974,
+      "cause": "Rollback fixture accidentally expressed valid nesting rather than partial overlap; one assertion failed.",
+      "fix": "Corrected synthetic fixture only; frozen plan and repair algorithm unchanged."
+    }
+  },
+  "source_archive": {
+    "id": 16672172619,
+    "sha256": "d0823bd526f20cc62eb58ffbd71c87779657a7f15baac3147d8ec5f5fc5f311b"
+  },
+  "geometry_pages": [
+    [
+      "P001",
+      11
+    ],
+    [
+      "P013",
+      9
+    ],
+    [
+      "P015",
+      4
+    ],
+    [
+      "P015",
+      8
+    ],
+    [
+      "P015",
+      11
+    ],
+    [
+      "P015",
+      13
+    ],
+    [
+      "P015",
+      24
+    ]
+  ],
+  "totals": {
+    "records": 843,
+    "glyph_occurrences": 37190,
+    "prior_conflicts": 67,
+    "audited_conflicts": 67,
+    "conflict_with_disconnected": 57,
+    "conflict_with_radical_base": 49,
+    "affected_records": 27,
+    "repair_fragments": 207,
+    "fragment_NO_LOCAL_ANCHOR": 156,
+    "fragment_REBUILT": 51,
+    "prior_retained": 371,
+    "new_prior_retained": 20,
+    "retained_rebuilt": 27,
+    "retained_regions": 418,
+    "conflicts": 8,
+    "nested_edges": 1,
+    "rollbacks": 0,
+    "composed_glyph_occurrences": 1546,
+    "residual_glyph_occurrences": 35644,
+    "new_prior_FRACTION_LAYOUT": 11,
+    "new_prior_SQUARE_ROOT_LAYOUT": 8,
+    "new_prior_SUPERSCRIPT": 1
+  },
+  "unique_membership_layouts": {
+    "FRACTION_LAYOUT": 2,
+    "SQUARE_ROOT_LAYOUT": 2
+  },
+  "nested_example": {
+    "paper": "P015",
+    "page": 4,
+    "parent": "FRACTION_LAYOUT",
+    "child": "SUPERSCRIPT",
+    "slot": "denominator"
+  },
+  "remaining_conflicts": {
+    "SUPERSCRIPT_SUPERSCRIPT": 8
+  },
+  "evidence": {
+    "report_sha256": "5177cecec49a5c254c7e6ad5ee3079060185ff69a935f663fde576c531002f7d",
+    "bytes": 1349339,
+    "location": "Local JSON with geometry references and provenance, no raw text or source PDF."
+  },
+  "prior_replay": "EXACT",
+  "source_partition": "EXACT",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false,
+  "limitations": "Conflict categories overlap. 156 fragments have no local anchor and remain in evidence, not repaired; conflict reduction is not accuracy. 51 rebuilt fragment occurrences yield 27 retained new normalized regions, not 51 proven relationships. 11 fractions and 8 roots correspond to two distinct memberships each. One nested layout hypothesis, not validated AST. No scope expansion or full fixed triage replay; independent structure review pending. MuPDF geometry adapter retained. Next: inspect eight remaining competing superscript pairs and review unresolved fragments against rendered source."
+}
