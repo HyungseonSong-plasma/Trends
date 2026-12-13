@@ -1,0 +1,9 @@
+{
+  "baseline": "0e51e81ace92b5dbba9a2248c81ade25b267b793",
+  "pins": {
+    "FIX35": "3b5643837897629c4ece5cb077b37ec7ae09045cba5e7a7712fb864dca4fb03b",
+    "FIX36": "224fbc07a4da60a60b22906a69b791f3073d1cfd44b7765beb7b6d81c61c218b",
+    "FIX37": "746312306630cb01db5efa62a3035e954e341c3dcddb1cf8cce1db2c38c0719a"
+  },
+  "protocol": "Replay 30 source pages with exact FIX07 digest and original PDF pins. FIX38 record all per-bar veto triggers and denominator token rejection classes for all 8 missing sums; preserve original route; do not bypass intervening blockers. FIX39 inspect 3 missing roots via mutual trace link, unique font resource, embedded font digest, glyph ID and cmap/charset corroboration; extract design-space outline bounds only, no share of font bytes or outline points. Do not infer page transform from size/bbox alone. FIX40 package neutral source inventory for 87 anchor roster, original source identity, role template and instructions, no candidate outcomes or labels. Verify source inventory and roster pins, no trusted manifest issued. No holdout or default change. Exploratory font inspection preceded this plan."
+}
