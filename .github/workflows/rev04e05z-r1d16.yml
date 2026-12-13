@@ -1,0 +1,75 @@
+name: REV-04E-05Z-R1D16 Draft localization
+on:
+  push:
+    branches: [rev04e05z-r1d16-draft-localization]
+    paths:
+      - 'verification/doclaynet_localization/**'
+      - 'verification/rev04e05z_r1d16/**'
+      - '.github/workflows/rev04e05z-r1d16.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify frozen plan and isolation
+        run: |
+          git diff --exit-code 7d5cd9a6c214bbb15b76d907a104039c2a8beb20 HEAD -- verification/rev04e05z_r1d16/localization_plan.json
+          git diff --exit-code d517a11b4bf61a8656ad88128275f591afba31ef HEAD -- . ':!verification/doclaynet_localization' ':!verification/rev04e05z_r1d16' ':!.github/workflows/rev04e05z-r1d16.yml'
+          mkdir "$RUNNER_TEMP/build"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
+          python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
+          python -m pip freeze > "$RUNNER_TEMP/cross-engine-environment.txt"
+      - name: Regression and new alignment tests
+        run: |
+          python -B -m unittest discover -s verification/algorithm_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/ensemble_search -p 'test_*.py' -v
+          python -B -m unittest discover -s verification/adaptive_search -p 'test_*.py' -v
+          python -B -m unittest verification.development_extension.test_extension -v
+          python -B -m unittest verification.detector_research.test_research -v
+          python -B -m unittest verification.recall_first.test_generation -v
+          python -B -m unittest verification.recall_screening.test_screen -v
+          python -B -m unittest verification.generalization_check.test_generalization -v
+          python -B -m unittest verification.failure_audit.test_audit -v
+          python -B -m unittest verification.native_primitives.test_inventory -v
+          python -B -m unittest verification.benchmark_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_acquisition.test_acquisition -v
+          python -B -m unittest verification.doclaynet_audit.test_audit -v
+          python -B -m unittest verification.doclaynet_alignment.test_alignment -v
+          python -B -m unittest verification.doclaynet_characters.test_characters -v
+          python -B -m unittest verification.doclaynet_context.test_context -v
+          python -B -m unittest verification.doclaynet_sequence.test_sequence -v
+          python -B -m unittest verification.doclaynet_order.test_order -v
+          python -B -m unittest verification.doclaynet_bag.test_bag -v
+          python -B -m unittest verification.doclaynet_fusion.test_fusion -v
+          python -B -m unittest verification.doclaynet_cross_engine.test_cross_engine -v
+          python -B -m unittest verification.doclaynet_representation.test_representation -v
+          python -B -m unittest verification.doclaynet_reference.test_reference -v
+          python -B -m unittest verification.doclaynet_detector.test_detector -v
+          python -B -m unittest verification.doclaynet_review_packet.test_packet -v
+          python -B -m unittest verification.doclaynet_localization.test_localization -v
+      - name: Download exact candidate and source archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16664149394/zip" > "$RUNNER_TEMP/candidates.zip"
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16664754644/zip" > "$RUNNER_TEMP/source.zip"
+          echo "f9baa29324c3b9fa203339b7622cbc0ef76753a06e4badc35cc0e186663ff42a  $RUNNER_TEMP/candidates.zip" | sha256sum -c -
+          echo "ea9dff5f833b5a23243e0524b813a12453b9521d58e1249f68ba95def0a5b066  $RUNNER_TEMP/source.zip" | sha256sum -c -
+      - name: Compare frozen candidates against unapproved source annotations
+        run: python -B -m verification.doclaynet_localization.runner "$RUNNER_TEMP/candidates.zip" "$RUNNER_TEMP/source.zip" --output "$RUNNER_TEMP/draft-localization.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doclaynet-draft-localization
+          path: ${{ runner.temp }}/draft-localization.json
+          if-no-files-found: error
