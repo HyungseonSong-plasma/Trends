@@ -1,0 +1,80 @@
+{
+  "revision": "R1D29-VECTOR-FRACTION",
+  "execution_commit": "8fefcc51bd41f65af25b30595e3dd4c07b1e765a",
+  "plan_sha256": "33b95693d69af4367bb89a2cf9f50fcbc1ae90b871fbf4cd4d52c23cd403fd65",
+  "prior_report_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+  "ci": {
+    "run": 49099813382,
+    "status": "PASS",
+    "tests": 243
+  },
+  "source_archive": {
+    "id": 16670655410,
+    "sha256": "8cddb5d4e19dbb9f2eaf57a1cc3d8d0653f5bfed65f7d0c0c4cefa23b3e92053"
+  },
+  "scope": "EXPOSED_THREE_PAGE_PILOT",
+  "pages": [
+    {
+      "paper": "P013",
+      "page": 9,
+      "graphs": 201,
+      "paths": 0,
+      "bar_hypotheses": 0,
+      "unique_associated_bars": 0
+    },
+    {
+      "paper": "P014",
+      "page": 13,
+      "graphs": 152,
+      "paths": 2,
+      "bar_hypotheses": 2,
+      "unique_associated_bars": 0
+    },
+    {
+      "paper": "P015",
+      "page": 4,
+      "graphs": 403,
+      "paths": 4,
+      "bar_hypotheses": 3,
+      "shape_limit": 1,
+      "unique_associated_bars": 2,
+      "fraction_hypotheses": 11,
+      "ambiguous": 11
+    }
+  ],
+  "totals": {
+    "graphs": 756,
+    "annotations": 22,
+    "matched": 22,
+    "paths": 6,
+    "bar_hypotheses": 5,
+    "shape_limit": 1,
+    "unique_associated_bars": 2,
+    "fraction_hypotheses": 11,
+    "ambiguous": 11,
+    "alternatives_per_hypothesis": [
+      10,
+      16
+    ]
+  },
+  "diagnosis": "Local render spot-check of the two associated P015 page 4 bars confirms visible fraction rules. This is developer observation, not independent ground truth. Alternative numerator/denominator segments remain unresolved; all 11 repeated candidate occurrences ambiguous.",
+  "evidence": {
+    "report_sha256": "60c1c4718c9ebb5b34a6c7156576ef6bc520e40b81a531f1ddd54c86c28a16df",
+    "bytes": 50853,
+    "location": "User-delivered local JSON, no source PDF, image or raw text."
+  },
+  "source_replay": "EXACT",
+  "drawing_dependency": "MuPDF get_drawings; replace with own vector adapter in future",
+  "effective_visibility": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "external_acquisition": false,
+  "default_changed": false,
+  "limitations": "Single-item painted paths only. Multi-item paths, clipping, raster and implicit bars unsupported; junction exclusion not a complete table classifier. No new region generation, all previous graph memberships preserved. No final fraction accuracy claim. Full 316-page triage replay remains pending."
+}
