@@ -1,0 +1,63 @@
+{
+  "revision": "FIX13",
+  "baseline": "28de3f239b6907b07a27a6a2fd6117fdfa1992e5",
+  "plan": "455b191f1391daea3be26c75a0a0b48479058a4a",
+  "implementation": "2348dbdc1e6af1a6b2fc4d4c6c8c540ab5d57c30",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "old_nodes": 137,
+    "old_edges": 26,
+    "seeds": 73,
+    "paths": 45,
+    "new_glyph_observations": 16,
+    "ownership_overlap_observations": 1,
+    "seeds_with_new_glyphs": 8,
+    "seeds_with_ownership_overlap": 1,
+    "baseline_frontier_observations": 21,
+    "competing_child_observations": 0,
+    "anchors": 87,
+    "anchors_with_seed": 67,
+    "anchors_with_new_glyphs": 8,
+    "anchors_with_recursive_depth_gt1": 0
+  },
+  "statuses": {
+    "REVIEW_SCRIPT_PATHS": 26,
+    "NO_SCRIPT_PATHS": 47
+  },
+  "verification": {
+    "new_tests_fix11_to_fix13": 25,
+    "full_local_regression": 491,
+    "passed": 491,
+    "groups": 71,
+    "exit": 0,
+    "breadth_first_oracle": "PASS",
+    "source_membership": "PASS",
+    "permutation": "PASS",
+    "original_source_files_byte_identical": 981,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "archive": {
+      "name": "trends_r1d46_fix13_evidence.zip",
+      "sha256": "a414b65053d2c62c06b58486fc8f1781c3a50e21e4ac79e899290642df883c70",
+      "bytes": 53442,
+      "library_file_id": "file_00000000ee248209bf1440b90da0f2a5",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "matrix_sha256": "b145799d7f7a31fd8c1ea16c8ec4c9290b9702942dde2b1935a8fa4df7a9e186",
+    "prior_library_roundtrips": {
+      "FIX10": "cc6e4c9e6b2ac35ff903d03de9cebd26dce4400c09d02f627998263b6bff6cf5",
+      "FIX11": "c818d5cfcc24160733cc3f68ef14be11f0d0803344031acb39838441a8c2e708",
+      "FIX12": "e0fce375cd70f91b5445dc4718e03c5cd52af71e24c4682ae8d6498a1ff037ba"
+    }
+  },
+  "limitations": "Local audit-only source overlays, GitHub plan/pins/results, no product integration. No real nested script path beyond depth one, 21 baseline frontier observations unexpanded, one old typed ownership overlap, no new explicit operand endpoints, scope completeness and structural correctness not established; no holdout or independent scientific evaluation.",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX14 audit the 21 baseline frontier observations and one ownership overlap; FIX15 bounded peer composition with blockers, competing operator and explicit relation boundaries; FIX16 evaluate structure alternative ledger and integration gate without semantic admission."
+}
