@@ -1,0 +1,24 @@
+{
+  "revision": "REV-04E-05Z-R1D12",
+  "baseline": "6d674bdf5d48eae1b174f0601a655a608446735f",
+  "prior": {
+    "run": 49080180352,
+    "artifact": 16662375017,
+    "digest": "sha256:1015996cef02c78a266363bf17bf0dd56055654e5f0df21b6211b4bc42e35635",
+    "formula_regions": 84,
+    "formula_cells": 3056,
+    "formula_source_codepoints": 7684,
+    "common_deficit": 2656,
+    "alternative_only_deficit": 38
+  },
+  "scope": "Same two SHA256-pinned training shards and 100 selected pages. All 39 bounds-invalid rows separately quarantined and inventoried; no raw PDF or text exported, no holdout or detector.",
+  "protocol": {
+    "source": "Inspect original cell text locally for explicit paired dollar math delimiters, paired escaped delimiters, TeX control words and braces/underscore/caret. Record category counts only. Lexical evidence not proof of LaTeX or semantic equivalence.",
+    "projection": "Frozen diagnostic projection only for full-cell paired math wrappers. Remove outer delimiters and unescaped braces, underscore, caret; replace only fixed Greek/math command dictionary; unknown commands preserved and counted. No changes to raw annotation or use as gold. Compare raw and projected page-wide bags against both parsers; separate removed and added codepoint counts and deficit reduction/increase; no geometry-based fitting.",
+    "control": "Apply projection to all regions identically, report formula and nonformula separately. Report wrapper and command prevalence by region and cell. No optimization based on results.",
+    "quarantine": "Record all invalid row indices, page hashes, raw bounding coordinates, overflow evidence and PDF SHA256; no repair or selection for gold.",
+    "review": "Preserve region IDs, record lexical evidence, no raw text. Independent visual/reference validation and document rights remain pending."
+  },
+  "replay": "Assert previous region and common deficit counts; count replay only, no archived ID equality claim.",
+  "adoption": "BLOCKED"
+}
