@@ -1,0 +1,39 @@
+{
+  "plan": "e2ec8449ef775f240d9fdc2625fea0f5494a1b1b",
+  "implementation": "7cca02bb7020287ec66b010cdffea97b38accfbd",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint pinned runner; FIX32 and FIX33 matrices are derived stage views of same replay, not separate full corpus runs.",
+  "revision": "FIX33",
+  "baseline": "3820d41ea0b6e90a5e9b7c57f459fb5f51c0349a",
+  "totals": {
+    "options": 8,
+    "accent_pairs": 8,
+    "script_attachments": 16,
+    "nested_script_options": 8,
+    "new_options_with_packed_script_support": 6,
+    "packed_script_support_observations": 6,
+    "new_anchors": 8
+  },
+  "verification": {
+    "targeted_tests": 10,
+    "passed": 10,
+    "whole_native_membership": "PASS",
+    "permutation": "PASS"
+  },
+  "archive": {
+    "sha256": "04d6d7e9a870afaab94cd4ce39d43437da53c5458da68310ae6b2c702fc847bf",
+    "matrix_sha256": "7d2e36410ef0a216cd3260a07f14cb7353f597d87f1859e61e4bc0031173c169",
+    "bytes": 31429,
+    "library_file_id": "file_0000000080a48209b15c4d064a204b03",
+    "archive": "trends_r1d46_fix33_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Spacing macron paired by source geometry to next singleton base; no accepted accent semantics. All script links remain independent hypotheses. No fraction expansion. Two initial positive synthetic fixtures had script geometry outside fixed corridor; corrected fixture only before pin."
+}
