@@ -1,0 +1,12 @@
+{
+  "plan": "96012e2af181d51a4607b516cda9e9efaf185c2a",
+  "generator_sha256": "bfe1bc91bb27351fe3af8ad29c69fd166292935d21f2acf369a6607cce769847",
+  "pdf_sha256": "4cc0678709dc511bb335a4ceaf2bb3cd120235adc06e17c922c15475a02b2283",
+  "truth_sha256": "5094c7302739218f432c99edbb0bff721da9092f2f073244e756020301a00d36",
+  "pages": 104,
+  "positive": 64,
+  "negative": 40,
+  "variants_per_family": 8,
+  "inference": "NOT_RUN",
+  "limitations": "Hand-positioned ReportLab layout; TeX-generated/tall radical benchmark deferred to separate protocol. The exposed original benchmark guided this route."
+}
