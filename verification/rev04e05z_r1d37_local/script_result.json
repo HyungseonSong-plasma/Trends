@@ -1,0 +1,73 @@
+{
+  "revision": "R1D37-SCRIPT-COMPOSITION",
+  "execution_commit": "ba9c41af9750dc4ade8c51072d7a5264a8df3e7d",
+  "plan_sha256": "cf45a1cb4d86d34b4de579ad0f0c0f3f0ac482cc9e1d25b276dd6e0c094b3b39",
+  "ci": {
+    "run": 49104168993,
+    "status": "PASS",
+    "tests": 284
+  },
+  "source_archive": {
+    "id": 16672246281,
+    "sha256": "deab97fb2a3cd8ab3331d62a8560b47efacc95b301247a2eda397b645397215c"
+  },
+  "totals": {
+    "records": 843,
+    "glyph_occurrences": 37190,
+    "original_regions": 521,
+    "normalized_regions": 463,
+    "merged_pairs": 58,
+    "retained_merged_layouts": 48,
+    "normalization_abstentions": 3,
+    "represented_originals": 419,
+    "recovered_originals": 96,
+    "lost_originals": 0,
+    "unrepresented_originals": 102,
+    "unresolved_normalized_regions": 92,
+    "forest_roots": 371,
+    "conflicts": 67,
+    "nested_edges": 0,
+    "composed_glyph_occurrences": 1349,
+    "residual_glyph_occurrences": 35841
+  },
+  "prior": {
+    "represented_originals": 323,
+    "conflicts": 125,
+    "composed_glyph_occurrences": 1000,
+    "nested_edges": 0
+  },
+  "remaining_conflicts": {
+    "SUBSCRIPT_SUBSCRIPT": 24,
+    "SQUARE_ROOT_LAYOUT_SUBSCRIPT": 16,
+    "FRACTION_LAYOUT_SCRIPT_LAYOUT": 10,
+    "SUPERSCRIPT_SUPERSCRIPT": 8,
+    "SUBSCRIPT_SUPERSCRIPT": 8,
+    "FRACTION_LAYOUT_SUBSCRIPT": 1
+  },
+  "diagnosis": {
+    "root_script_base_inside_but_script_extends_outside": 16,
+    "fraction_shared_base_outside": 10,
+    "fraction_script_base_inside_but_script_extends_outside": 1,
+    "unrepresented_fraction_occurrences": 11,
+    "unrepresented_root_occurrences": 8,
+    "next": "Inspect actual glyph membership and source geometry around fraction/root boundaries, distinguish wrong script attachment from incomplete scope. No automatic preference or deletion."
+  },
+  "evidence": {
+    "report_sha256": "d5b9eca896a8942510ef5d6978129117be5f8ae1e1557bfb577330bd265845f3",
+    "bytes": 1561576,
+    "location": "Local JSON, no PDF or raw article text."
+  },
+  "input_replay": "EXACT_PRIOR_COMPOSITION",
+  "source_partition": "EXACT",
+  "pdf_reextraction": "NOT_EVALUATED",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false,
+  "limitations": "All 96 recovered original hypotheses are upper/lower scripts, not independent verified equations. 58 normalized pairs, 48 survive downstream conflicts. Zero real nested edges; all prior fraction and root occurrences still unresolved. Counts refer to overlapping records. No new PDF extraction, independent structural gold, or full fixed triage matrix replay."
+}
