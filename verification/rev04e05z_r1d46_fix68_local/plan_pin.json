@@ -1,0 +1,16 @@
+{
+  "baseline": "21d844e4805292e8961757a8f432d4c78ba3ad14",
+  "scope": "synthetic development only",
+  "plan": "Validate distinct case IDs, aggregate counts and bounded ratios; zero denominator undefined, no clipping. Use operand-local scale on integral abstentions, preserve original corridor membership; keep merged arbitrary tokens abstained. Compare sum script scale and preserve strict compatible role extensions as alternatives. Freeze new code before inference; evaluate three unchanged cohorts, no product/default/main/holdout changes. Exploratory inspection of previously exposed source and prior result before design.",
+  "files": {
+    "verification/metric_contract.py": "ef4231f6ee7396e112abcf77a0b8dbeb183ffb65620b7fe0a79fea2d751f9282",
+    "verification/local_scale_layout.py": "87f5cfd267f1ac0baf0ee0553f31b941344566ad06950a2ec7101a1e86f78c34",
+    "verification/local_scale_matrix.py": "156a75bedf4cc399a55ef486d5aac873eb62b597e40c17803e474fa4b71de3d7",
+    "verification/test_local_scale_layout.py": "7f136b37cbb7d4278eb493013f694ab0185841a076dfa3c03c78c9bc9cdf0435"
+  },
+  "targeted_tests": {
+    "passed": 14,
+    "total": 14
+  },
+  "inference": "NOT_RUN"
+}
