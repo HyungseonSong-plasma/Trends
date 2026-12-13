@@ -1,0 +1,97 @@
+{
+  "plan": "96012e2af181d51a4607b516cda9e9efaf185c2a",
+  "benchmark_pin": "6622f96a74754f21ec39dcb972a3e2d5889aeb87",
+  "implementation": "551b957250d77d6d495997963749afe416fef59d",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX58",
+  "baseline": "933af3a87d2bd9997480c5dad1182341d046e1c8",
+  "totals": {
+    "original": {
+      "positive": 24,
+      "negative_controls": 8,
+      "baseline_exact": 20,
+      "grouped_only_exact": 24,
+      "fallback_exact": 24,
+      "all_routes_fp_anchors": 0
+    },
+    "expanded": {
+      "positive": 64,
+      "negative_controls": 40,
+      "baseline_exact": 56,
+      "grouped_only_exact": 40,
+      "fallback_exact": 56,
+      "all_routes_fp_anchors": 0,
+      "tight_integral_failed": 8
+    },
+    "real_anchors": 87,
+    "real_operand_evidence_prior": 76,
+    "real_provisional_prior": 78,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205
+  },
+  "score_sha256": {
+    "original": "89d0720752e32c830a59fb7e740827cabcfffe5e5c8e577a7ae98dd88fde29eb",
+    "expanded": "27d021518938d81bfb3c657816cde27f5b280e4bb12790c871d746b4bf00ecc6",
+    "expanded_fallback": "7946b34e99bda21f4b576795ec18ffe8c6d47bbe1f90645b1f375f41715f6b61"
+  },
+  "fallback": {
+    "sha256": "dab10bdc32187e3242334715e06603c2427953e21d15b70f29c73b3c6c134b26",
+    "design": "POST_RESULT_EXPLORATORY",
+    "policy": "Keep FIX55 if any options exist; otherwise grouped route. No truth input, no semantic acceptance."
+  },
+  "verification": {
+    "local_tests": 657,
+    "passed": 657,
+    "new_tests": 12,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      123
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 84,
+    "repeat": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "56": {
+      "sha256": "ca649cb61555dc9bacc2b220061fbe5377e78cd78b62c90c44fe6af32b8877d8",
+      "bytes": 94655,
+      "library_file_id": "file_00000000eb8882099d0db31b77e7c6e1",
+      "archive": "trends_r1d46_fix56_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "57": {
+      "sha256": "7b0a48c9c911b54bf24825584c0b199dee787e058e0e103a0519623a033f2ba5",
+      "bytes": 30740,
+      "library_file_id": "file_00000000fd6c8209bccca968f5d12bdf",
+      "archive": "trends_r1d46_fix57_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "58": {
+      "sha256": "0b702cf4c57613839dfee6ee739ccbf292377b542b883d6fda77163ef40820d2",
+      "bytes": 55534,
+      "library_file_id": "file_00000000664882099ac39afada09736b",
+      "archive": "trends_r1d46_fix58_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Preserve negative results; expanded grouped-only performance drops 25 percentage points. Fallback explored after seeing scores, not predeclared or blind and no independent validation. All metrics are explicit-operand anchor/role/tree controls, not full equation detection, scientific truth or real-paper accuracy. No raw real PDFs used, no product or main change. Code/logs private Library; GitHub pins/results only.",
+  "next": "FIX59-61: build separate genuinely typeset TeX synthetic benchmark with independently fixed expressions and reference mapping; include implicit-one integral as positive, tightly spaced differential, additive grouping and multiple equations per page, and explicit negative controls. Preserve FIX53/FIX56 frozen benchmarks and baseline. Compare source routes using predeclared grouped and split token selection and abstention, distinguish author-labeled layout ambiguity. No holdout or automatic product promotion."
+}
