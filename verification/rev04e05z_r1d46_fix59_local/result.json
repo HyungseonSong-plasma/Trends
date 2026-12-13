@@ -1,0 +1,58 @@
+{
+  "plan": "922e1354ed8d3a7359d33f8b9cab9b5544d57f01",
+  "benchmark_pin": "5403462754fe868832c9f44309640ddce2e876a8",
+  "implementation": "cf5d0577098a291b85b4418ae149a8e1ccffc6aa",
+  "correction": "8dec60b2a3f59f76fc9bf8f7579b2f06b6116ff1",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX59",
+  "baseline": "71bbf174ad5558a5cd1427eccd74820d6de59912",
+  "totals": {
+    "pages": 24,
+    "slots": 48,
+    "positive": 36,
+    "negative_controls": 12,
+    "positive_families": 9,
+    "variants": 4
+  },
+  "pdf_sha256": "3a37e3df7a60a48d1ca240b61e07aa0cc0093ae5b64de84c8b54fa2ff8e115ab",
+  "truth_sha256": "3f4b08b10688ec752a4d44d7bb436e9d205d8e1b02ab7ec0436fc8ed02828474",
+  "encoding_audit": {
+    "font_xref": 12,
+    "encoding_xref": 90,
+    "to_unicode_xref": 110,
+    "observed_codes": [
+      80,
+      82,
+      88,
+      90,
+      112,
+      113,
+      114,
+      115
+    ],
+    "names": [
+      "summationtext",
+      "integraltext",
+      "summationdisplay",
+      "integraldisplay",
+      "radicalbig",
+      "radicalBig",
+      "radicalbigg",
+      "radicalBigg"
+    ],
+    "to_unicode_missing": true
+  },
+  "archive": {
+    "sha256": "612ba4afaa070a1767cf9637cc8d2e18e9f0c37a77f075e9edb9abf04f6357da",
+    "bytes": 102013,
+    "file_id": "file_00000000d9c88209990d26b0457db65d",
+    "library_file_id": "libfile_74a6d7e4136881918cd15eae9bfefa63",
+    "archive": "trends_r1d46_fix59_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Actual TeX, same-author authored development benchmark. Two spaced slots per page, not dense equations. Exploratory raw extraction before pin, no inference before pin. Scoring by slot and unique NFKC character; missing mappings are failures. No font mapping correction applied."
+}
