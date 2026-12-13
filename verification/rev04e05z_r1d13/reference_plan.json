@@ -1,0 +1,29 @@
+{
+  "revision": "REV-04E-05Z-R1D13",
+  "baseline": "3d5d6db5c5f9545a1c880d190849c62347ad70b7",
+  "source_artifact": {
+    "run_id": 49086546215,
+    "artifact_id": 16664517624,
+    "sha256": "c2a4fd9783772ed331ece6aa7a2308aaa1e1bc7a46436ce6e5893c54f883c351",
+    "member": "source-evidence.json",
+    "expected_revision": "REV-04E-05Z-R1D12"
+  },
+  "scope": "Reference eligibility only; no detector, holdout, runtime changes or source repair. Preserve all evidence. Development data only.",
+  "expected": {
+    "regions": 945,
+    "formula_regions": 84,
+    "formula_cells": 3056,
+    "positive_pages": 30,
+    "negative_pages": 30,
+    "quarantined_rows": 39,
+    "primary_deficit": 2656
+  },
+  "policy": {
+    "region_geometry": "Requires independent visual region boundary review and source identity verification. Text correspondence is supporting diagnostic evidence only.",
+    "page_completeness": "All 60 scientific pages require independent full-page review including missing and spurious formula regions. Negative pages require explicit confirmation of absence of target formulas, not just no labels.",
+    "semantic": "Formula content and expression structure not independently validated; not eligible.",
+    "rights": "Separate explicit original document rights clearance required. Dataset license declaration is insufficient for original document redistribution.",
+    "review": "Blank manifest is not a review. Record reviewer ID, independent declaration, timestamp, exact source manifest digest, page/region decisions with evidence locator and scope. Reject unknown or duplicate identifiers. Preserve FAIL and UNKNOWN. Automated validation is structural only and never authenticates reviewer identity.",
+    "gate": "Geometry development benchmark remains BLOCKED until all required review records PASS and scoped rights clearance independently verified. No automatic adoption by this module. Final holdout remains NOT_EVALUATED."
+  }
+}
