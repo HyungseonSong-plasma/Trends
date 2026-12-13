@@ -1,0 +1,36 @@
+{
+  "plan": "99809cc68b59215d04f95b9c0815e7dc13574b64",
+  "implementation": "52518fcbb984665150dd41c1e549704b65855264",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX23",
+  "baseline": "2621f32389e04616e5b2335eb9ab5f42e97669a5",
+  "totals": {
+    "supports": 1140,
+    "fragments": 53,
+    "supersets": 5,
+    "unique_packed_support_candidates": 810,
+    "supports_with_packed_roots": 1007,
+    "multi_line_supports": 178,
+    "multi_parent_supports": 0,
+    "HORIZONTAL": 1171,
+    "UPPER": 325,
+    "LOWER": 303,
+    "cross_line": 333
+  },
+  "archive": {
+    "sha256": "1b8899ec731c9669b8896a15ae3aa753513aa82cb9f46481c29a90db9c5233c1",
+    "matrix_sha256": "6e68058e85a80e881d6d3536b5c2012a57707c8f7400534fc9198edb1174cf2f",
+    "bytes": 103419,
+    "library_file_id": "file_00000000d92c8209baade6b5dcc0c5b1",
+    "archive": "trends_r1d46_fix23_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Stored component/token and exact FIX04 fusion and FIX03 packed summary replay. No fresh PDF extraction, no packed tree reconstruction or slot truth."
+}
