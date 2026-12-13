@@ -1,0 +1,22 @@
+{
+  "revision": "FIX44",
+  "baseline": "3cd865c6323d93f329a33cfb05b9ae0acd44cb8e",
+  "plan": "abb11395928d7b3625ae85faa6e6b77472807e83",
+  "implementation": "f31790b3d02a708a76bfee9e2884eac81427bd91",
+  "totals": {
+    "audited": 4,
+    "unique_resource_states": 4,
+    "cmap_corroborated_only": 4,
+    "explicit_gid_mapping": 0,
+    "new_anchors": 0
+  },
+  "archive": {
+    "name": "trends_r1d46_fix44_evidence.zip",
+    "sha256": "17f5bc01530b7e4a7063b7c931ee7fea47d06f58145f19f5b39f0e3ca0aa8f1f",
+    "matrix_sha256": "c21e9f9fcc01ee2cc4ea438874c95270fd9dcda3e3b848394ed586a724fd9f83",
+    "bytes": 9746,
+    "library_file_id": "file_00000000d94c8209b21118fd99f2a9b3",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Unique resource state xref 33, glyph 92 corroborated by Macintosh cmap code 60; not explicit PDF glyph mapping. All vetoes preserved. Exploratory corpus inspection preceded implementation pin. No product changes."
+}
