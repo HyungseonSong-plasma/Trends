@@ -1,0 +1,13 @@
+{
+  "plan": "512e5e4868e5919b9ec11ad7c00d627f0087bd79",
+  "files": {
+    "verification/radicand_layout.py": "94595c4fea2d7f61cda7b8166fe29546812a408989aa5aff28b12e271a96392b",
+    "verification/radicand_layout_matrix.py": "3c92b1d693a44dd360af601430db9a25738b4bcd9687016c923cdfb06f6e1c40",
+    "verification/test_radicand_layout.py": "d9c9d949ca567aec97de46b19fd9e8b697c21801134d1cd0e0a1e3b26652390d"
+  },
+  "targeted_tests": {
+    "passed": 11,
+    "total": 11
+  },
+  "corpus": "NOT_YET_RUN"
+}
