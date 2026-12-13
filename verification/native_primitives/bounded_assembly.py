@@ -3,6 +3,7 @@
 All records are alternatives. No reference input, semantic interpretation,
 or ownership selection. Constants are prospective and fixed.
 """
+from bisect import bisect_left,bisect_right
 from collections import defaultdict
 from dataclasses import dataclass
 from document.native_geometry import bounding_union,valid_bbox
@@ -120,25 +121,37 @@ def assemble(page,inv,graph,structures,labels):
     # Directional, bounded nearest-row chains. The native gutter is respected;
     # multiple equally plausible alternatives remain in the LOCAL pool.
     # A chain is not a final multiline equation.
-    for seed in row_info:
-        chosen=[seed]
-        for _ in range(7):
-            _,_,box,size,col=chosen[-1]
+    by_column=defaultdict(list)
+    for row in row_info:
+        if row[4]>=0:
+            by_column[row[4]].append(row)
+    successor={}
+    for rows in by_column.values():
+        ordered=sorted(rows,key=lambda x:(x[2][1],x[0]))
+        tops=[x[2][1] for x in ordered]
+        max_size=max(x[3] for x in ordered)
+        for row in ordered:
+            i,_,box,size,col=row
+            lo=bisect_left(tops,box[3])
+            hi=bisect_right(tops,box[3]+1.5*max(size,max_size))
             choices=[]
-            if col<0:
-                break
-            for other in row_info:
+            for other in ordered[lo:hi]:
                 j,_,b,fs,c=other
-                if c!=col or j in {x[0] for x in chosen}:
+                if j==i:
                     continue
                 gap=b[1]-box[3]
                 overlap=max(0,min(box[2],b[2])-max(box[0],b[0]))
                 narrow=min(box[2]-box[0],b[2]-b[0])
                 if 0<=gap<=1.5*max(size,fs) and narrow>0 and overlap>=.25*narrow:
                     choices.append((gap,-overlap,j,other))
-            if not choices:
+            if choices:
+                successor[i]=min(choices,key=lambda x:x[:3])[3]
+    for seed in row_info:
+        chosen=[seed]
+        for _ in range(7):
+            nxt=successor.get(chosen[-1][0])
+            if nxt is None or nxt[0] in {x[0] for x in chosen}:
                 break
-            nxt=min(choices,key=lambda x:x[:3])[3]
             chosen.append(nxt)
             add((n for _,row,_,_,_ in chosen for n in row),"MULTILINE",
                 "chain:"+":".join(str(x[0]) for x in chosen))
