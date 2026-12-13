@@ -1,0 +1,123 @@
+{
+  "plan": "7d7170aa5cf0eed2424864430a1127425d3606f7",
+  "benchmark_pin": "0343de74d977c4b8dd197f6a1c58956022a8943d",
+  "implementation": "046907280f18423c9d7ef8e0517b49b00ad8744d",
+  "correction": "08d5bf44a443180773766d7de82cffd3fa858873",
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "real_structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX55",
+  "baseline": "2fa2ed4721d9fe698ec9bda5d80551b299f388cc",
+  "totals": {
+    "positive": 24,
+    "negative": 8,
+    "old": {
+      "raw_anchor": 24,
+      "tp": 12,
+      "fn": 12,
+      "fp_anchors": 0,
+      "options": 20,
+      "operand_membership": 12,
+      "operand_order": 12,
+      "operand_topology": 8,
+      "all_role_membership": 8,
+      "all_role_topology": 4,
+      "unique_all_role_topology": 0,
+      "exact_all_role_options": 4
+    },
+    "new": {
+      "raw_anchor": 24,
+      "tp": 20,
+      "fn": 4,
+      "fp_anchors": 0,
+      "options": 20,
+      "operand_membership": 20,
+      "operand_order": 20,
+      "operand_topology": 20,
+      "all_role_membership": 20,
+      "all_role_topology": 20,
+      "unique_all_role_topology": 20,
+      "exact_all_role_options": 20
+    },
+    "oracle_union_operand_topology": 24,
+    "oracle_union_all_role_topology": 20,
+    "new_correct_all_role_case_roles": 36,
+    "authored_roles": 44,
+    "actual_real_operand_evidence_prior": 76,
+    "actual_real_provisional_prior": 78,
+    "real_anchors": 87,
+    "real_reference_roles_known": 0,
+    "real_potential_roles": 205
+  },
+  "results_sha256": "719fb221862d357e51b7c1550cfc376156156c6b6cafe088fdb53d9feb25ccc7",
+  "verification": {
+    "local_tests": 645,
+    "passed": 645,
+    "new_tests": 10,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      111
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 80,
+    "repeat_pdf_truth_predictions_score": "BYTE_IDENTICAL",
+    "roundtrips": 3,
+    "real_pdfs_used": 0,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "benchmark_pages": {
+      "done": 32,
+      "total": 32
+    },
+    "synthetic_cases_scored": {
+      "done": 32,
+      "total": 32
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "53": {
+      "sha256": "1e7c2123a6d8a41a96ee5fbed15d2f0085cd6e6d505742a1bc2f9ef00f757189",
+      "bytes": 107890,
+      "library_file_id": "file_0000000041b88209aef7da2c2bcb2687",
+      "archive": "trends_r1d46_fix53_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "54": {
+      "sha256": "0a04286f32714368f81bdcc71130bfac4400bb246792cd9b6b79ceb3c765b754",
+      "bytes": 15791,
+      "library_file_id": "file_0000000076d482099d557c5dc919ab39",
+      "archive": "trends_r1d46_fix54_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "55": {
+      "sha256": "bb9fff654bfad2120085f7580a347647aa0581c93d641d28fda67eb6a72295ad",
+      "bytes": 20555,
+      "library_file_id": "file_00000000967082098c30e17a87064335",
+      "archive": "trends_r1d46_fix55_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Proposal precision is anchor-level not full equation detection. Topology metrics use any matching alternative per positive case, separate unique and option precision. Oracle union is not a deployed selector. Synthetic same-author development benchmark, visually simplified and possible scope ambiguity. No actual real-paper accuracy measurement or independent labels. No threshold change after complete result. First adapter failure corrected. No real corpus rerun, product/default/main unchanged; GitHub stores pins/results and executable code private Library.",
+  "next": "FIX56-58: freeze an expanded synthetic benchmark with explicit differential vs prose decoys, independent font/size/gap combinations and physically faithful tall radicals or TeX-generated equations if available. Implement source-bound differential token grouping with explicit negative controls; evaluate unchanged FIX55 benchmark and separately pre-pinned expanded benchmark, compare old/new role membership/topology and false positives; no real holdout or product promotion. Keep exact original FIX55 benchmark immutable."
+}
