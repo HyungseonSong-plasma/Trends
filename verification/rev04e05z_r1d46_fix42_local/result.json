@@ -1,0 +1,33 @@
+{
+  "plan": "b4daa74c16884a34523c92595f5987149c7195e6",
+  "implementation": "0ffdce14fc02894971ea195e478850f8b1e3c303",
+  "correction": "15dd65e2608874e72dcb5549154116259ef0613a",
+  "pages_checked": 316,
+  "fresh_pages": 5,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner with three stage views, deterministic replay. First run failed due to lazy indirect font map read after file closure; corrected before complete matrix.",
+  "revision": "FIX42",
+  "baseline": "c71cafede5afe1b6bb6b0602717eb7160458367e",
+  "totals": {
+    "roots": 3,
+    "transformed_design_outlines": 3,
+    "rendered_ink_verified": 0,
+    "new_root_evidence": 0
+  },
+  "archive": {
+    "sha256": "3d0b9477b3149b71398d17123a98e5f35c45a43fce6358faa260341bd087e6e6",
+    "matrix_sha256": "0fb2c7a03b6ffc2c314c1aafea7c9d3561fd3d7269ccd7ba56f0d57e9557b2a1",
+    "bytes": 10329,
+    "library_file_id": "file_00000000238882099ca0686495e9bbeb",
+    "archive": "trends_r1d46_fix42_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Transformed design outline bounds only. Actual clipping, occlusion, raster ink, internal overbar topology and scope not verified. No font bytes or outline points exported."
+}
