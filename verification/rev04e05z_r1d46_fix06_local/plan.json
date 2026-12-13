@@ -1,0 +1,12 @@
+{
+  "revision": "R1D46-FIX06-OPERATOR-LOCAL",
+  "baseline": "9d42ac2033fe471e39226aaf855cd24753afdfbb",
+  "inputs": {
+    "coverage": "10f8185395801b6cc5af71fe18627328f307d85eddd169e52690b612d97bf6f5",
+    "matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "trace": "c5517392f4c110c5ca415751cee3c3657112140138674b815aaab357f60e7e31"
+  },
+  "protocol": "Freeze before real execution. For every exact operator codepoint on 316 pinned pages, generate at most one review-only contiguous immediate-right native-line glyph island per anchor. Permit separate native-line only if a unique nearest eligible token on same geometric band (no skipping blockers, ties abstain). Require mutual raw/trace Unicode agreement and valid geometry for anchor and each emitted glyph, and at least one operand-like letter/number. No bare anchor success. Stop at prose-like Latin alphabetic runs of length >=2 except fixed math-function allowlist (sin cos tan exp log ln lim max min det), at conflicting operator, unmatched glyph, excessive gap or extent, punctuation boundary or ambiguous neighbor; conservative unknown extent, no inferred radicand/limits/AST. Frozen constants: maximum horizontal gap 0.65 anchor height, max center vertical offset 0.65 anchor height, maximum right extent 4 anchor heights, at most 24 nonspace glyphs; no global threshold relaxation, no reference boxes. Report proposal membership, disposition, overlaps with existing frozen candidates, uncovered-anchor recovery and number of additional proposals; add only where anchor absent in frozen roster, keep others diagnostic. All baseline candidates and packed evidence unmodified. Do not interpret anchor inclusion as operand correctness or reference recall improvement.",
+  "validation": "Synthetic positive/negative fixtures including prose, competing nearby tokens, missing trace agreement, bare operators, gap and bounds, Greek sigma and ambiguous native lines; independent exact source membership/accounting and repeated output hashes. Corpus-wide exact PDF hash and anchor roster replay, all 87 anchors (79 covered / 8 missing). Retain unchanged 241 historical draft matches by fixed roster, do not evaluate new localization without independent reference. No holdout, ML, product default, main merge or scientific approval."
+}
