@@ -1,0 +1,17 @@
+{
+  "revision": "R1D38-SCRIPT-BOUNDARIES",
+  "baseline": "06416485b95dfe2438ff30829253394de3ba49a0",
+  "prior_sha256": "d5b9eca896a8942510ef5d6978129117be5f8ae1e1557bfb577330bd265845f3",
+  "scope": "All 843 immutable R1D37 records, 67 conflict pairs; exact PDF identity and native glyph geometry on conflict pages only. No annotation or new PDF.",
+  "diagnosis": "Preliminary native coordinate inspection: baseline-run grouping joins horizontally disconnected scripts, including different variables and distant columns; radical glyph treated as generic subscript base. Both can cause false cross-boundary overlaps.",
+  "rules": "Audit all original conflicts, record script slot discontinuity and radical base. Only repair unresolved script regions with a disconnected slot or radical base; preserve other regions and all original evidence. Split each affected script slot at horizontal gaps >0.65 median slot glyph height. For each fragment seek source-owned local base from candidate glyphs: role symbol/digit/close or exact partial derivative, not generic root/large operator, not fragment member; size <=0.78 of base height, signed origin delta 0.18..0.9 base height, fragment begins no further left than base, gap -0.4..0.4 base height. Prefer exact native line identity if available; require unique remaining anchor, otherwise retain unresolved fragment as evidence. Rebuild upper/lower pairs with existing R1D37 rules. No new glyphs or expansion of fraction/root scopes. Deduplicate exact rebuilt memberships only, retain origin links. Recompose all records with unchanged conflict rules. If an originally retained normalized region would be lost, keep original composition for that record and record attempted repair separately. Report original retained IDs, repaired fragments, newly retained fraction/root hypotheses and nested edges; never count modified original script as exact recovery.",
+  "validation": "Synthetic disconnected and radical-base cases, ambiguous anchors, direction/size, provenance, conservation, prior replay and loss guard. Actual all 843 records; source geometry only on conflict pages. No semantic AST, no independent structure gold, no product default or holdout.",
+  "geometry": {
+    "gap_height": 0.65,
+    "size_ratio": 0.78,
+    "min_shift": 0.18,
+    "max_shift": 0.9,
+    "min_gap": -0.4,
+    "max_gap": 0.4
+  }
+}
