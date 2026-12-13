@@ -1,0 +1,22 @@
+{
+  "revision": "REV-04E-05Z-R1D7",
+  "baseline": "2f72c3116f10ff355d9f52a3cc76ca26d0fe6f70",
+  "prior": {
+    "run": 49068157774,
+    "artifact": 16656518093,
+    "digest": "sha256:105350409277163eadd676ea212f8406eebc29752df1aa29a47ae31ec1015434",
+    "formula_cells": 3056,
+    "matched": 999,
+    "contained": 990,
+    "mean_iou": 0.9171457849226649
+  },
+  "scope": "Same pinned development shards and sample counts; no detector, runtime change, held-out inference, or automatic benchmark adoption.",
+  "method": {
+    "baseline": "Preserve R1D6 unambiguous matches; do not resolve their conflicts by changing assignments.",
+    "sequence": "For each source region, use consecutive cells with confirmed text-only anchors on both sides. Only fill gaps when anchors share the same native line, occur in increasing order, and normalized native substring exactly equals concatenated source gap. Require every cell boundary to be a native glyph boundary.",
+    "guard": "Reject all new claims colliding with an existing match or any competing proposal. No cross-line inference, no geometry-based candidate selection, no fuzzy text correction.",
+    "crop": "Retain both fixed R1D6 diagnostic hypotheses; crop-relative scale remains a candidate, not product default.",
+    "report": "Separate baseline and recovered matches, conflict counts, incremental coverage and IoU; report no recovery as valid outcome."
+  },
+  "acceptance": "Diagnostic only; independently verified gold, document rights and reference completeness remain pending."
+}
