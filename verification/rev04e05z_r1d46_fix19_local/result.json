@@ -1,0 +1,72 @@
+{
+  "revision": "R1D46-FIX19",
+  "baseline": "ed8461fc8b2182bcfa17ecbed72dce8141a158e6",
+  "plan": "682f5ba6d27edef02dc48f21487daf431f38f35f",
+  "implementation": "b2027943c6cc308f7fd9ff419067d85f4bba340f",
+  "status": "COMPLETE_NEGATIVE_DEVELOPMENT_RESULT",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "anchors": 87,
+    "prior_nodes": 137,
+    "prior_edges": 26,
+    "prior_observations": 50,
+    "new_observations": 0,
+    "new_collisions": 0,
+    "old_overlaps": 0
+  },
+  "verification": {
+    "local_tests": 517,
+    "passed": 517,
+    "groups": 73,
+    "group_pass": 73,
+    "batches": [
+      117,
+      118,
+      99,
+      183
+    ],
+    "new_tests": 7,
+    "original_source_files": 981,
+    "original_changes": 0,
+    "prior_overlays_FIX05_to_FIX16": "BYTE_IDENTICAL",
+    "prior_page_and_matrix_lineage": "PASS",
+    "new_ci": "NOT_EVALUATED",
+    "fresh_pdf_extraction": "NOT_RUN"
+  },
+  "artifacts": {
+    "FIX17": {
+      "archive": "trends_r1d46_fix17_evidence.zip",
+      "sha256": "1ee2e45de96f21731f6e5afe958ea0af4d972bdfca57c2219bab429b7dd43e6d",
+      "bytes": 37712,
+      "matrix_sha256": "4e3cadce5247cdc4aa5106c922889f3db3e1a50945729466da069735b7b2991c",
+      "library_file_id": "file_0000000094448209866a418226febf9d",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "FIX18": {
+      "archive": "trends_r1d46_fix18_evidence.zip",
+      "sha256": "6d5bb0d64c2337d8d3e79a67c803b6a7eed087072917459d640b453213500465",
+      "bytes": 37387,
+      "matrix_sha256": "f392dc8e042ad75f02d1b43f8f209446f0102e87d4fe58c28ca662a38050ab82",
+      "library_file_id": "file_00000000d33c82099d17e38767c57209",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "FIX19": {
+      "archive": "trends_r1d46_fix19_evidence.zip",
+      "sha256": "e3253d4d833f150ea1764f8a240ea8f25dcb300f9d55d3d7f9e050dc10c5059e",
+      "bytes": 112910,
+      "matrix_sha256": "08fd63168e0825482897d15ff6293b8260dbe73b09b443bdb7816e0e7c22154d",
+      "library_file_id": "file_00000000d4b8820991142bd52bd344de",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "FIX16_prior_roundtrip": "07f0629b13270791aa16947cbf53f292621457750476c82b608a35e8da6ec1f6"
+  },
+  "limitations": "Replay of existing pinned source-token ledgers, not fresh extraction. Seven new synthetic tests cover combined FIX17-19. No eligible real cross-line transition, no improvement in operand extent. Existing 13 competing glyphs unresolved. GitHub stores plan/pins/results; exact code preserved in Library. No structural truth or scientific acceptance.",
+  "scope": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX20-22 pivot: audit source-native geometric/graph grouping at the expression region level rather than extending tiny operator-prefix seeds. Reuse frozen region candidate evidence and existing layout factors; compare candidate-first versus anchor-first scope hypotheses with explicit ambiguity, source evidence and independent synthetic controls. No broad threshold relaxation, reference-driven tuning or automatic product integration."
+}
