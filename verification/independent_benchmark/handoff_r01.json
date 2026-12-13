@@ -1,0 +1,142 @@
+{
+  "revision": "IBR-HANDOFF-R01",
+  "status": "DRAFT_ADOPTION_POLICY",
+  "scope": "Independent benchmark research for born-digital scientific PDF formula extraction; no product behavior change",
+  "baseline_reference": "rev04e05z-r1d46-fix61-tex-comparison",
+  "source_checkpoints": [
+    {
+      "file": "trends_ibr_01_03_r01.json",
+      "file_id": "file_00000000fb248209a2aaef1e4811c6a7",
+      "sha256": "bddd4a7af3baddd99c2ba5f2fa689dd3345714e37fe4643764aead146048404d"
+    },
+    {
+      "file": "trends_ibr_04_06_r01.zip",
+      "file_id": "file_00000000af248209aea151ba2345209e",
+      "sha256": "1b9771c380d0b5430dcc6a4bc1bfc077307878cd8ff0ee2632fe021ef12fa4c0",
+      "members": {
+        "oracle_spec.json": "55bc34601a4b0b50b8c7affe3064d08d490e8668d25a5dfe25e649aea0d7a0e1",
+        "metric_spec.json": "3431504c6b17824e1d955d5a9e4313d0d73db47c24b6e83449fa8d3f5f2b1f13",
+        "coverage_taxonomy.json": "acb873df3dd78255a21d7a6c5933b43841c905c5f7b8d17a5262b5cd33b4e76d"
+      }
+    }
+  ],
+  "roles": {
+    "REGRESSION": "Existing internal contract; preserve baseline",
+    "DEVELOPMENT": "May inspect and tune",
+    "EXTERNAL_VALIDATION": "Restricted reuse; report exposure",
+    "RESERVED_PUBLIC": "Not blind; audit overlap/exposure",
+    "BLIND_HOLDOUT": "No access to labels or case-level failures by development; independent custodian required",
+    "ORACLE_VALIDATION": "Evaluator only"
+  },
+  "layers": {
+    "L0": "source/page/region fidelity",
+    "L1": "symbol identity including meaningful style",
+    "L2": "typed spatial relationships",
+    "L3": "notation structure",
+    "L4": "mathematical meaning under assumptions",
+    "L5": "contextual quantities/units/definitions"
+  },
+  "metrics": {
+    "M01": "Detection precision",
+    "M02": "Detection recall",
+    "M03": "Detection F1",
+    "M04": "Symbol P/R/F1",
+    "M05": "Spatial relation F1",
+    "M06": "Notation exact match",
+    "M07": "Scope exact",
+    "M08": "Meaning exact",
+    "M09": "Negative-control FPR",
+    "M10": "Coverage",
+    "M11": "Paired robustness",
+    "M12": "Generalization on untouched split",
+    "M13": "CDM auxiliary",
+    "M14": "Oracle mutation score",
+    "M15": "Context linkage"
+  },
+  "families": {
+    "F01": "Symbols",
+    "F02": "Numbers",
+    "F03": "Operators and precedence",
+    "F04": "Relations and logic",
+    "F05": "Scripts",
+    "F06": "Fractions",
+    "F07": "Radicals",
+    "F08": "Functions",
+    "F09": "Binders and large operators",
+    "F10": "Derivatives",
+    "F11": "Accents",
+    "F12": "Fences/grouping",
+    "F13": "Arrays/matrices",
+    "F14": "Piecewise/multiline",
+    "F15": "Sets/special operators",
+    "F16": "Domain scientific notation",
+    "F17": "Ambiguity/malformed",
+    "F18": "Nonformula/mixed context"
+  },
+  "axes": {
+    "A01": "Structure",
+    "A02": "Typography",
+    "A03": "Document context",
+    "A04": "PDF encoding",
+    "A05": "Domain",
+    "A06": "Evidence quality"
+  },
+  "policy": {
+    "oracle": "Source-first, independent review; reference independent of product AST; accept evidenced alternatives; separate notation from semantics; no global NFKC, style stripping, algebraic rewriting or truth-aware adapters.",
+    "evaluation": "Predeclare matching, thresholds, target metrics and eligible cases; one-to-one geometry matching, duplicate predictions FP; no geometry score without verified geometry. Report counts, micro/document/family/stratum results, coverage and unknown counts. No composite score.",
+    "denominator": "Known applicable = PASS+FAIL+MISSING+ABSTAINED+UNSUPPORTED+UNRESOLVED_JUDGMENT; exact interval [PASS/known,(PASS+UNRESOLVED_JUDGMENT)/known]; zero denominator UNDEFINED. UNKNOWN gold separate; NOT_EVALUATED/BLOCKED never fabricated. Conditional accuracy PASS/(PASS+FAIL) cannot replace end-to-end.",
+    "split": "Group source, near duplicate, template and document before splitting; record hashes/exposure. Public reserve is not proven blind. Disclosed cases become development, replaced for independent evaluation.",
+    "changes": "Freeze original checkpoints. Correct oracle/metric independently, version with evidence, replay baseline and candidate on identical reference. No changing thresholds or gold to improve candidate score."
+  },
+  "revision_handoff": {
+    "before": [
+      "Pin baseline commit, candidate scope, IBR spec version, public dataset manifest, split and eligibility",
+      "Predeclare metrics, comparison and acceptance criteria; any unset threshold UNDEFINED",
+      "Use only development data for tuning; document exposure"
+    ],
+    "after": [
+      "Run frozen regressions and development benchmark; record exact commands/environment, hashes and counts",
+      "Compare baseline and candidate under same dataset/metric version; preserve failures and unknowns",
+      "Request independent external evaluation only when evaluator and source evidence ready; otherwise NOT_EVALUATED/BLOCKED",
+      "Record coverage by family/axis and per-document/stratum; distinguish test pass from product accuracy"
+    ],
+    "promotion": "No automatic promotion; independent evidence required for exact scoped claim; existing product gate unchanged."
+  },
+  "report_required_fields": [
+    "revision",
+    "baseline_commit",
+    "candidate_commit",
+    "ibr_spec_version",
+    "dataset_manifest_sha256",
+    "reference_version",
+    "evaluator_version",
+    "adapter_version",
+    "split_role",
+    "exposure_history",
+    "metric_policy_version",
+    "commands",
+    "environment",
+    "status",
+    "counts",
+    "per_family",
+    "per_document",
+    "unknown_and_missing",
+    "limitations",
+    "artifact_hashes"
+  ],
+  "observed_fix61": {
+    "regression": "665/665",
+    "legacy_synthetic": "24/24",
+    "expanded_synthetic": "64/64",
+    "tex_anchor": "8/36",
+    "tex_exact": "0/36",
+    "real_generalization": "NOT_EVALUATED",
+    "source": "https://github.com/HyungseonSong-plasma/Trends/blob/rev04e05z-r1d46-fix61-tex-comparison/verification/rev04e05z_r1d46_fix61_local/result.json"
+  },
+  "limitations": [
+    "Summary contract derived from IBR drafts; not byte-identical replacement for pinned originals",
+    "Pilot evaluated abstract aligned tuples only; no PDF adapter, geometry matcher or independent review",
+    "IBR-07 through IBR-12 pending; blind evaluation and empirical coverage NOT_EVALUATED",
+    "No CI enforcement or product change in this handoff"
+  ]
+}
