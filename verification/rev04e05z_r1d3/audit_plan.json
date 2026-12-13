@@ -1,0 +1,38 @@
+{
+  "revision": "REV-04E-05Z-R1D3",
+  "baseline": "bc4f588c16a618e00f14bf69c2d4a00bce608f46",
+  "previous_evidence": {
+    "run_id": 49065844761,
+    "artifact_id": 16655852619,
+    "artifact_sha256": "ad6195a7a49ef5cdf86b073ab68af9005158d6679af736c9237097df9014e653",
+    "rows": 964,
+    "valid_rows": 930,
+    "invalid_rows": 34,
+    "formula_positive_valid_rows": 0,
+    "byte_acquisition": "PASS",
+    "adoption": "BLOCKED"
+  },
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "revision": "0daf93102e2efce76c3e11a274a5e0d0969391d3",
+    "train_shards": 72,
+    "card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2"
+  },
+  "selection": {
+    "scope": "Only train. Enumerate exact revision LFS SHA256 + size from repository tree. Read metadata and category_id columns in shard order using range requests; select first shard with >=30 distinct scientific formula-positive pages and >=30 distinct scientific formula-negative pages; if none, first positive and first negative qualifying shards separately. No detector access. Full SHA256 verification of selected shards before PDF inspection. Replay original shard for all invalid rows.",
+    "minimum_each": 30,
+    "max_full_science_shards": 2,
+    "max_shard_bytes": 800000000,
+    "range_scan_budget_bytes": 2000000000
+  },
+  "diagnostics": {
+    "bbox": "Preserve raw coordinates; measure signed edge overflow; compare declared xywh and polygon envelope, without clipping. Distinguish schema errors from bounds errors.",
+    "pdf": "Record geometry, rotation, crop origin, text count and MuPDF warnings; compare R1D2 blocked samples.",
+    "alignment": "Use unique exact normalized text-cell matches against PDF words, comparing transformed annotated region containment. Diagnostic only; no automatic adoption or transform fitting.",
+    "holdout": "NOT_EVALUATED",
+    "rights": "PENDING",
+    "detector": "NOT_EVALUATED",
+    "clamping": false,
+    "product_changes": false
+  }
+}
