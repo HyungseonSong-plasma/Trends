@@ -11,4 +11,4 @@ research-app = "cli:main"
 [tool.setuptools]
 py-modules = ["cli"]
 [tool.setuptools.packages.find]
-include = ["collection", "core", "document", "reader", "storage"]
+include = ["collection", "core", "document", "reader", "storage", "math_engine", "math_engine.*"]
