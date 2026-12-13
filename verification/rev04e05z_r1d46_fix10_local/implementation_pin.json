@@ -1,0 +1,11 @@
+{
+  "plan_commit": "8e91e852bbe7ee4068b4833bdc09c61231ffbd06",
+  "sha256": {
+    "verification/operator_endpoints.py": "170eae411caf6ae30108c4a94f5f0c876503cbb316927212a3d3830cc48b8a4f",
+    "verification/test_operator_endpoints.py": "b0e9766265d1a3db7982a0cac11dc92a5e7d4c86c1fbef0d13c75ca8a2784dfc",
+    "verification/operator_endpoints_matrix.py": "f5aca8ba34d76be4e0a3764acb635912bea1f861154047a73c3fa3401ab2c927"
+  },
+  "targeted_tests": 26,
+  "new_tests": 16,
+  "corpus": "NOT_YET_RUN"
+}
