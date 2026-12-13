@@ -1,0 +1,56 @@
+{
+  "revision": "R1D25-RECOVERY-SCREENING",
+  "baseline": "4241e405540727d1b278034c0f91450a2c12de6a",
+  "scope": "Three exposed failure pages; screen only R1D24 additions, never remove R1D22 integrated candidates.",
+  "baseline_evidence_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "recovery_report_sha256": "6b32e02f6da07c43a28b09ee1ff7c2c1c8c42f24e999a7c688a780b72c6635c9",
+  "targets": [
+    [
+      "P013",
+      9
+    ],
+    [
+      "P014",
+      13
+    ],
+    [
+      "P015",
+      4
+    ]
+  ],
+  "space": {
+    "column_max_lines": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      24,
+      null
+    ],
+    "column_max_mean_words": [
+      1,
+      2,
+      4,
+      null
+    ],
+    "suffix_seed": [
+      "relation",
+      "operator_or_relation",
+      "any"
+    ],
+    "suffix_max_glyphs": [
+      8,
+      16,
+      24,
+      32,
+      null
+    ],
+    "strict_word_rescue": [
+      true,
+      false
+    ]
+  },
+  "selection": "All 840 predetermined combinations; keep baseline order and identities, deduplicate source membership and geometry in fixed channel order. Require all 22 draft references matched and no baseline losses on all three pages; minimize unique additions, then trial ID. No reference inputs to filtering. No per-page settings. Full 316-page matrix verification required next.",
+  "limits": "Development tuning only. Candidate count is not false positive count. No final classification, independent review, product default, new PDF or holdout."
+}
