@@ -1,0 +1,74 @@
+{
+  "revision": "R1D28-NATIVE-STRUCTURE",
+  "execution_commit": "f63126a55f88266d0b4659ea6214323209a25ad4",
+  "plan_sha256": "fc71891850ba692aa04dd91964fe3de8dfd1413b1e8a98aaf050e8a79794dc8a",
+  "ci": {
+    "run": 49099241149,
+    "status": "PASS",
+    "tests": 240
+  },
+  "source_archive": {
+    "id": 16669622791,
+    "sha256": "3308d07cc7b932c981ba779fe3f52ceaed45958843dbcd11ef9eb6b1352c7810"
+  },
+  "scope": "EXPOSED_THREE_PAGE_STRUCTURE_PILOT",
+  "pages": [
+    {
+      "paper": "P013",
+      "page": 9,
+      "retained_candidates": 201,
+      "annotations": 7,
+      "matched": 7
+    },
+    {
+      "paper": "P014",
+      "page": 13,
+      "retained_candidates": 152,
+      "annotations": 1,
+      "matched": 1
+    },
+    {
+      "paper": "P015",
+      "page": 4,
+      "retained_candidates": 403,
+      "annotations": 14,
+      "matched": 14
+    }
+  ],
+  "totals": {
+    "candidates": 756,
+    "unique_candidate_ids": 756,
+    "annotations": 22,
+    "matched": 22,
+    "source_glyph_occurrences": 34528,
+    "baseline_runs": 3497,
+    "with_typed_hypotheses": 495,
+    "without_typed_hypotheses": 261,
+    "superscript_hypotheses": 331,
+    "subscript_hypotheses": 64,
+    "delimiter_order_hypotheses": 1080,
+    "unpaired_delimiter_occurrences": 5,
+    "bar_role_occurrences": 1520,
+    "native_bar_fraction_hypotheses": 0,
+    "ambiguous_hypotheses": 0
+  },
+  "evidence": {
+    "report_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+    "bytes": 1774955,
+    "location": "User-delivered local JSON; no PDF or raw character text."
+  },
+  "candidate_replay": "EXACT",
+  "triage_replay": "EXACT",
+  "glyph_partition": "EXACT",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "full_corpus_fixed_profile_replay": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false,
+  "limitations": "Synthetic fraction fixture passes, real pages yielded zero native-bar fraction hypotheses despite bar-role occurrences. Need distinguish text strokes from vector drawing paths, verify source association and review geometry. Role-only delimiter order is not type compatibility; run partition can group disconnected horizontal spans. Hypotheses and glyph occurrences repeat across candidate regions and are not unique equations, accepted relations or structural accuracy. No structural gold. No claim of correct AST."
+}
