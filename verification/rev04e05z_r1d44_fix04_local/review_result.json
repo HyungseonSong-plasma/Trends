@@ -1,0 +1,55 @@
+{
+  "revision": "R1D44-FIX04-REVIEW-PACKET",
+  "execution_commit": "fa8bb5e0a74d39980723bd8de0c8fa6d19c2ce34",
+  "plan_commit": "bb46fcc8368f0cf18d826183d4a7a85f7d5fc045",
+  "plan_sha256": "b1d912b3ac0b8ebaf163c9d1b956dfb04917fd8085eec1610582445ed2372c8e",
+  "ci": {
+    "run": 49141756702,
+    "status": "PASS",
+    "tests": 362
+  },
+  "source_archive": {
+    "id": 16687168312,
+    "sha256": "a0df9f00d318b973a967aaa7af00bac195f5842d7da7a340ddcdd41909779bf1"
+  },
+  "review_packet": {
+    "prior_records": 843,
+    "source_pages": 3,
+    "distinct_cases": 17,
+    "conflict_occurrences": 63,
+    "hypothesis_entries": 36,
+    "distinct_overlay_topologies": 2,
+    "detail_crops": 17,
+    "context_crops": 17,
+    "all_image_hashes_and_dimensions_verified": true,
+    "zip_integrity": "PASS",
+    "contact_sheet_visual_check": "PASS for crop presence and legibility; not structural review",
+    "blind_manifest_sha256": "61ce143c0b32f585b125baa57bd9382448da3fc71fc3043e97a0df246dc1bcd1",
+    "comparison_manifest_sha256": "3fdc9cef7a540fb2f91edcfd7b0da56c7b3af6eeb304be40f82dc0aeb54d378d",
+    "blind_zip_sha256": "974d54509d8a83084475288108bf1e7c6286343dd278161292f5e47721a30a20",
+    "comparison_zip_sha256": "5f84397a482b57cfe1da7d8f8622309602d3e3e989f3034e2300ea1cfc48f3f8",
+    "result_sha256": "ec3b3a89b67a440dcfdae5c9959887f06063699f82ffa31e946ac37ce919d50e",
+    "local_only": true
+  },
+  "intake": {
+    "blank_blind_template_rejected": true,
+    "blank_comparison_template_rejected": true,
+    "manifest_and_case_binding": "PASS",
+    "human_responses": 0,
+    "independent_review": "NOT_EVALUATED",
+    "reviewer_authenticity": "NOT_VERIFIED",
+    "semantic_admission": "BLOCKED",
+    "note": "The review intake CLI emits the canonical blind-response digest. Use that digest for stage two, not the byte hash of a prettified JSON file. A complete case-local review submission is not a whole-equation admission."
+  },
+  "limitations": "Distinct 17 means page-local pair identities, not 17 independent equations. PDF context includes repeated equation occurrences. Source crops and glyph observations remain local/user-facing, not in the GitHub repository. Blind-stage separation hides competing trees and diagnostic labels, but cannot guarantee a human has not viewed prior discussions; declaration and hashes do not establish authenticity or chronology. Visual crop QA only, no independent structural adjudication. No final parse selection, AST, full fixed-profile matrix, new PDFs, holdout, or product changes.",
+  "next": "R1D45 synthetic-only semantic interpreter under existing explicit admission gate may proceed without fabricating independent review. In parallel, obtain actual two-stage review inputs and validate intake; pair-local decisions require additional whole-equation scope and structural validation before real AST admission. Full fixed-profile corpus fusion still required.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export_to_repository": false,
+  "source_text_export_to_repository": false,
+  "default_changed": false
+}
