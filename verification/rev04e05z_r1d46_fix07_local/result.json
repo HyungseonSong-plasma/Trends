@@ -1,0 +1,98 @@
+{
+  "revision": "R1D46-FIX07-OPERAND-SLOTS",
+  "status": "COMPLETE_FULL_CORPUS_TYPED_SLOT_EVIDENCE",
+  "baseline": "870cb4dd9123862a0f34301eb29f5ad254eccf09",
+  "plan_commit": "74cca70eb5dd2cae9df570af1575f0e1a8d5fcdb",
+  "implementation_pin": "efbafc878bea0fb0089040cebf53a261ebce9a86",
+  "totals": {
+    "pages": 316,
+    "anchor_pages": 30,
+    "anchors": 87,
+    "baseline_candidates": 40486,
+    "baseline_covered": 79,
+    "fix06_added": 7,
+    "fix06_uncovered": 1,
+    "any_slot": 65,
+    "new_typed_slot": 42,
+    "additional_glyph_anchors": 34,
+    "additional_glyph_observations": 68,
+    "cross_anchor_conflict_glyphs": 13,
+    "cross_role_conflict_anchors": 0,
+    "qualifying_overbar_observations": 18
+  },
+  "slots": {
+    "upper": {
+      "single": 9,
+      "ambiguous": 4,
+      "options": 17
+    },
+    "lower": {
+      "single": 24,
+      "ambiguous": 11,
+      "options": 47
+    },
+    "right": {
+      "single": 58,
+      "ambiguous": 0,
+      "options": 58
+    },
+    "radicand": {
+      "single": 4,
+      "ambiguous": 0,
+      "options": 4
+    },
+    "delimited": {
+      "single": 0,
+      "ambiguous": 0,
+      "options": 0
+    },
+    "differential": {
+      "single": 0,
+      "ambiguous": 0,
+      "options": 0
+    }
+  },
+  "uncovered_root": {
+    "paper": "P002",
+    "page": 9,
+    "anchor": "R:11:0:22:0",
+    "nearest_agreed_token_dy_over_anchor_height": 0.6581754244089519,
+    "existing_right_band": 0.65,
+    "bar_path_ordinal": 6,
+    "bar_start_minus_anchor_right_points": 0.003143310546875,
+    "bar_top_relative_to_anchor_top_over_height": 0.75455,
+    "existing_bar_start_band": 0.5,
+    "diagnosis": "Exact native near-join, but vertically displaced raw radical bbox. Existing bar/top and center bands exclude it. No accepted radicand."
+  },
+  "verification": {
+    "tests": 423,
+    "passed": 423,
+    "command_groups": 71,
+    "targeted_new": 18,
+    "all_FIX06_page_records_exact": true,
+    "original_source_files_byte_identical": 981,
+    "fix06_overlay_files_byte_identical": 4,
+    "separate_membership_checker": "PASS",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "archive": {
+      "name": "trends_r1d46_fix07_evidence.zip",
+      "sha256": "a049c71993eb8df97ba790d9874156819c868d1d45a2fe7d515adc4d5ffeca49",
+      "bytes": 158364,
+      "members": 32,
+      "library_roundtrip": "BYTE_IDENTICAL"
+    },
+    "matrix_sha256": "32bdb66ab64646854919f24dce8c949de573a50c7d8063f02763040b7ebb3aa1",
+    "integrity_sha256": "a90cd236bab9c5a4d36b8fa97a10816b2c3c278a11bda725e37274e7e5b7d6e5",
+    "manifest_sha256": "5c68661ecc9dd3b854a66027368194fbe9398449c9f090f94275f46c7eee91b6"
+  },
+  "limits": "No new candidate membership added to FIX06 roster. Single slot option not semantic correctness. No delimited or differential endpoint on strict FIX06 prefixes; upper/lower fragments may be same prior glyphs. 13 shared glyphs across distinct operator anchors require explicit ambiguity. Source-only diagnostic code, private archive with cumulative overlays; GitHub plan, source pins and result only. 241 draft matches unchanged by frozen roster, not reevaluated.",
+  "scope_completeness": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "FIX08: exact root-right vector join with bar-relative native contiguous glyph fragments (do not relax global anchor-centered bands); freeze controls before testing all 36 roots."
+}
