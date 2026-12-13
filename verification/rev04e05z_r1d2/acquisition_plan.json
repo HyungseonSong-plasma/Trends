@@ -1,0 +1,41 @@
+{
+  "revision": "REV-04E-05Z-R1D2",
+  "baseline": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "scope": "Acquisition and geometry feasibility only; no detector, tuning, held-out inference, ML or runtime change.",
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "revision": "0daf93102e2efce76c3e11a274a5e0d0969391d3",
+    "license_declared": "CDLA-Permissive-1.0",
+    "card": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2",
+    "shards": [
+      {
+        "path": "data/train-00000-of-00072.parquet",
+        "sha256": "5aa0eb1e70b586e70c47cc9116c9c6a233a51bac142b47d738a92b507b83a675",
+        "max_bytes": 600000000,
+        "split": "train"
+      }
+    ]
+  },
+  "selection": {
+    "policy": "Audit every row's metadata and bbox/category arrays; inspect first 30 formula-positive and first 30 formula-negative distinct page hashes in shard order, independent of detector output. No val/test access.",
+    "max_each": 30,
+    "formula_category": 3
+  },
+  "geometry": {
+    "source": "COCO pixel-space xywh, top-left; candidate mapping separately scales x and y to unrotated zero-origin PDF page points",
+    "reject_nonzero_rotation": true,
+    "reject_nonzero_crop_origin": true,
+    "require_single_page": true,
+    "require_native_text": true,
+    "alignment_status": "NOT_VERIFIED until independent visual or text-cell correspondence checks",
+    "formula_gold": "Region-level only; no inline or symbol-level completeness claim."
+  },
+  "acceptance": {
+    "byte_pin": "Exact SHA256",
+    "metadata": "Finite in-bounds positive boxes; categories 1–11; parallel arrays match",
+    "report": "Counts, sample page hashes, PDF SHA256, native character counts, candidate transformed boxes, blockers. No raw data redistribution.",
+    "holdout": "NOT_EVALUATED",
+    "adoption": "BLOCKED pending coordinate correspondence and rights review"
+  },
+  "status": "PLANNED"
+}
