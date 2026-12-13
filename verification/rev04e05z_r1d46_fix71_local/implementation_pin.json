@@ -1,0 +1,18 @@
+{
+  "plan": "61558eb5d6a67bd03b729b5f2aa6cedbd8d78753",
+  "files": {
+    "verification/paired_limit_layout.py": "6119484217d11d967d6759d85bd4211b4d06c0188d5a183f9772919251bf1c07",
+    "verification/paired_limit_matrix.py": "c5f71197e8885966a361373db70654a125a884f587388300c213d9586bc1ac6b",
+    "verification/paired_limit_benchmark.py": "d58b6294553ccf92b2b96259bff2b56f5f0347576aec86e8572cca55e8cb94e3",
+    "verification/test_paired_limit_layout.py": "c80b9e53397727dbd79ec39e67638d827fe75126647e7eb8d52eff1a33a7b625"
+  },
+  "new_cohort": {
+    "pdf": "c1339afa5f46409038f4a944cbefa03a86a866afe856c15b7129a5fd237be0d4",
+    "truth": "0b3a780cb90ecbafcaf48eff36b45ab4ea70dd199561415e4fe4057d9012759a",
+    "positive": 16,
+    "negative": 8,
+    "pages": 12
+  },
+  "targeted_tests": 10,
+  "inference": "NOT_RUN"
+}
