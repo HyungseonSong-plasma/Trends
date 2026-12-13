@@ -1,0 +1,14 @@
+{
+  "id": 16664978913,
+  "run": 49088299745,
+  "sha256": "1ab2bb2cd4b72847bdd687cdb5a8832cd4d81be7bb4f6a4e474131af20def93f",
+  "member": "screening-audit.json",
+  "revision": "REV-04E-05Z-R1D17",
+  "expected": {
+    "seed_losses": 5,
+    "mean_words_losses": 1,
+    "blocked_losses": 1,
+    "generation_losses": 1
+  },
+  "note": "Pinned after plan freeze; no search-space or selection-policy modification."
+}
