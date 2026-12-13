@@ -1,0 +1,104 @@
+{
+  "plan": "315310b8c14d0ed2ac60432954fea15780e02123",
+  "implementation": "dc2fd27b3f6e62a0103859be35c9ae493f02e51e",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "One joint pinned PDF replay produces three separate stage views.",
+  "revision": "FIX37",
+  "baseline": "0a7a0223ac2591a7319e44e171049ffd75034e1e",
+  "totals": {
+    "anchors": 87,
+    "potential_roles": 205,
+    "known_reference_roles": 0,
+    "accepted_artifacts": 0,
+    "fresh_pdf_pages": 30,
+    "pdfs": 13,
+    "union_operand": 76,
+    "remaining_missing": 11
+  },
+  "roster_sha256": "9fd03f11864eab5e101e98d404447985a06ef898b6653690067da418869165b2",
+  "source_inventory_sha256": "18c1d883f6d6ca862dbba1f3fd52e0dd09e9d1c498dd84d223ca34ca7b265b39",
+  "reference_gate": "IMPLEMENTED_EXTERNAL_AUTHORIZATION_REQUIRED",
+  "verification": {
+    "local_tests": 581,
+    "passed": 581,
+    "new_tests": 16,
+    "regression_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      47
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 60,
+    "roundtrips": 3,
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "missing_anchors_audited": {
+      "done": 11,
+      "total": 11
+    },
+    "new_evidence": {
+      "done": 0,
+      "total": 11
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "35": {
+      "sha256": "e85258011552a7b34b27f199704a1f9b59a1d163f5d947fe24bc718433b5f8bc",
+      "matrix_sha256": "3b5643837897629c4ece5cb077b37ec7ae09045cba5e7a7712fb864dca4fb03b",
+      "bytes": 16144,
+      "library_file_id": "file_0000000002908209b50bcc8ff7eb467c",
+      "archive": "trends_r1d46_fix35_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "36": {
+      "sha256": "7c5a9e0cc56a835deec69384c98d2264d8b63e859df75ae3f846325cfe26c21f",
+      "matrix_sha256": "224fbc07a4da60a60b22906a69b791f3073d1cfd44b7765beb7b6d81c61c218b",
+      "bytes": 15903,
+      "library_file_id": "file_000000003230820990e749e711dc4b78",
+      "archive": "trends_r1d46_fix36_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "37": {
+      "sha256": "29a15359f0ffb1972f1eb52119364d1a7cb607d0e002a4dc523c0a77f4f5dc8d",
+      "matrix_sha256": "746312306630cb01db5efa62a3035e954e341c3dcddb1cf8cce1db2c38c0719a",
+      "bytes": 32965,
+      "library_file_id": "file_00000000482c82099e7cf496821c8c1d",
+      "archive": "trends_r1d46_fix37_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Trusted manifest digest must be configured out of band; matching digest and distinct identity strings do not prove actual human independence. No accepted real reference, no accuracy measurement. Joint alternatives validate explicit role-option selections and disjointness, not full semantic tree truth. All root/sum review evidence unchanged. GitHub stores plan/pins/results; code archived privately. No product/default/main change.",
+  "next": "FIX38-40: audit exact denominator blocker categories and gap/native successor geometry, examine source-backed fraction construction without relaxing blockers; inspect font outline availability and transform provenance for two vector-less roots and distinguish glyph ink extent from bbox for third; if insufficient extent remains, retain abstentions. Prepare candidate-blind reference handoff schema and source identity package without fabricating labels or claiming independence."
+}
