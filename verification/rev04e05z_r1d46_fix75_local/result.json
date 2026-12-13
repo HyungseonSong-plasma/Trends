@@ -1,0 +1,37 @@
+{
+  "plan": "8bc276995572e808846b4d311af39603582f0d33",
+  "challenge_pin": "7dea98e2b4fcac6ca0b3d4206fdfcef9af65773a",
+  "implementation_pin": "989903e265d1460db38c47a12af228545bf39ecb",
+  "archive": {
+    "name": "trends_r1d46_fix74_76_evidence.zip",
+    "sha256": "af618eac53c37e26067907b2b982ae2a7f7f757d4d675b660f224ff1967d02f5",
+    "bytes": 124448,
+    "file_id": "file_000000000920820987a8babe092e2e59",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "0db24c70998d6ab733a106b49ad03d8d61391c7aaac7077757de0542a6a58c7d"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr_evaluation": "NOT_EVALUATED_NO_VERIFIED_REFERENCES",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX75",
+  "baseline": "f0053d0c939afe164f2ea51015b275cc8a0faf2d",
+  "totals": {
+    "baseline_joint_exact": 2,
+    "new_joint_exact": 7,
+    "positive_slots": 10,
+    "baseline_operator_exact": 3,
+    "new_operator_exact": 9,
+    "operator_refs": 12,
+    "multi_limit_exact": 2,
+    "multi_limit_fraction_exact": 2,
+    "nested_parent_sum_exact": 2,
+    "nested_joint_exact": 1,
+    "fenced_root_exact": 0,
+    "negative_fp": 0,
+    "unknown_slots": 2
+  },
+  "limitations": "Review-only explicit binary equality bound and single nested root with source ink join and whole operand membership. No automatic scope admission. Existing successful proposals preserved; one nested inner root remains independently abstained despite parent correct. No merged-token splitting."
+}
