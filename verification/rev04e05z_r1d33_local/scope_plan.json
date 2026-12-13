@@ -1,0 +1,16 @@
+{
+  "revision": "R1D33-OPERATOR-SCOPE",
+  "baseline": "b2970cce0b5ee8172d55937422a944e1de2f1c9b",
+  "operator_report_sha256": "2e7a1673ea16fdb19f9eeaf402db0c7e11d5a267de94d3ec7dc71856ff85eb8e",
+  "scope": "All 87 exact operator anchors on 30 exposed pages from R1D32, source-only windows, not accepted detector candidates. Verify full 316-page operator inventory identity, replay seven previous windows. No new PDF or holdout.",
+  "geometry": {
+    "baseline_ratio": 0.65,
+    "max_gap_height": 0.8,
+    "overbar_join_height": 0.6,
+    "overbar_start_height": 0.5,
+    "overbar_max_gap_height": 0.55,
+    "overbar_min_cover": 0.85
+  },
+  "rules": "Root: only a simple visible-paint horizontal vector bar from R1D29 inventory, anchored near root right edge, above radicand glyph centers, x-contained; require baseline-consistent contiguous right run and sufficient bar coverage; competing bars remain ambiguous. No implicit radical extent. Sum/product: only immediate balanced explicit delimiter group on a contiguous native baseline, exact delimiter types; no unparenthesized extent claim. Integral: only contiguous baseline tokens ending in explicit d + single alphabetic variable, with nonempty preceding body, outside balanced delimiters, no relation or second large operator before differential; ambiguous multiple endpoints abstain; literal d may be variable, so hypothesis only. Preserve existing bound evidence, operator source ref and every source glyph. Compose partial layout only when unique scope and bound groups are disjoint, no shared glyph ownership; no semantic AST, no inferred multiplication. Source-only diagnostics, no product default, no independent structure gold. Root overbar extraction limited to simple paths; effective visibility unverified.",
+  "validation": "Synthetic positive and negative cases for each scope, typed mismatched delimiters, nested delimiters, ambiguous integral, ownership conflict, deterministic replay. Actual inventory full roster, all anchor windows and prior 7 windows exact, report counts by family and statuses. Existing fraction hypotheses remain untouched."
+}
