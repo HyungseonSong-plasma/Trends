@@ -1,0 +1,110 @@
+{
+  "plan": "b4daa74c16884a34523c92595f5987149c7195e6",
+  "implementation": "0ffdce14fc02894971ea195e478850f8b1e3c303",
+  "correction": "15dd65e2608874e72dcb5549154116259ef0613a",
+  "pages_checked": 316,
+  "fresh_pages": 5,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner with three stage views, deterministic replay. First run failed due to lazy indirect font map read after file closure; corrected before complete matrix.",
+  "revision": "FIX43",
+  "baseline": "902eea239ec11f8ebdb7060b6c66842de89a67ed",
+  "totals": {
+    "anchors": 87,
+    "operand_evidence": 76,
+    "root_evidence": 33,
+    "sum_evidence": 27,
+    "integral_evidence": 16,
+    "missing": 11,
+    "relations_audited": 4,
+    "mutual_raw_trace_unicode_agreement": 4,
+    "unique_resource_matches": 0,
+    "ambiguous_resource_count_per_relation": 3,
+    "new_anchors": 0,
+    "known_reference_roles": 0,
+    "potential_roles": 205
+  },
+  "verification": {
+    "local_tests": 595,
+    "passed": 595,
+    "new_tests": 9,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      61
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "original_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 67,
+    "roundtrips": 3,
+    "matrix_repeat": "BYTE_IDENTICAL",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "root_transforms": {
+      "done": 3,
+      "total": 3
+    },
+    "relation_audit": {
+      "done": 4,
+      "total": 4
+    },
+    "relation_unique_font": {
+      "done": 0,
+      "total": 4
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "41": {
+      "sha256": "4a37373d02ba51bc2c3424d027d055a9c58f933edef2c15971bb7b05bbac4281",
+      "matrix_sha256": "92961249a164a57946c5913d8026cd5af11a99ee3b6ba13221a488f7c772a2df",
+      "bytes": 10037,
+      "library_file_id": "file_00000000ee448209823693d41a26f9ee",
+      "archive": "trends_r1d46_fix41_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "42": {
+      "sha256": "3d0b9477b3149b71398d17123a98e5f35c45a43fce6358faa260341bd087e6e6",
+      "matrix_sha256": "0fb2c7a03b6ffc2c314c1aafea7c9d3561fd3d7269ccd7ba56f0d57e9557b2a1",
+      "bytes": 10329,
+      "library_file_id": "file_00000000238882099ca0686495e9bbeb",
+      "archive": "trends_r1d46_fix42_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "43": {
+      "sha256": "b4bb4682823c4cd7d16a11b48b4395a4ec085e40d274c1377ec7c4842025aa0f",
+      "matrix_sha256": "fadb676093baa08fea051f5b9920663e79debb15a57640a959068b7dc3cf618d",
+      "bytes": 24186,
+      "library_file_id": "file_00000000128c8209868262b721f404a0",
+      "archive": "trends_r1d46_fix43_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "All four relation source links abstained because subset font name has three resource candidates each; separate source diagnostic established raw/trace agreement, not content matrix match. Existing blocker preserved. No actual rendered ink or operator scope proof, no reference labels. No new candidates or product integration. First failure and correction logged. GitHub records plan/pins/results; executable overlay and tests in private Library.",
+  "next": "FIX44-46: resolve subset font resource ambiguity using source content stream resource xrefs plus independent coordinate and codepoint matching across competing font candidates without trusting names alone; examine horizontal top-stroke geometry from verified root outlines and nearby separate paths, explicitly abstain if no overbar extent. Compare exact source membership and preserve original evidence gate. No font file export, holdout or product adoption."
+}
