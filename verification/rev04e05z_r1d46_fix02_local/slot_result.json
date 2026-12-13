@@ -1,0 +1,63 @@
+{
+  "revision": "R1D46-FIX02-SLOT-GROUPS",
+  "status": "COMPLETE_TARGETED_REFINEMENT",
+  "execution_commit": "79b84da631c1fd7b4747615a281122db058c672d",
+  "plan_commit": "defcc21a2326fd253eeef5ff998b6d56fc0deb14",
+  "plan_sha256": "c387ba18822a6d1ee6fbf8f3f3f2e3b1b629f361f729d6554b22aa8cb0d2b65c",
+  "ci": {
+    "run": 49147489648,
+    "status": "PASS",
+    "tests": 378
+  },
+  "source_archive": {
+    "id": 16690406931,
+    "sha256": "e0ad2508608878096a329195e82cb529e6abc24990b71c4e2d0951af5d46981f"
+  },
+  "totals": {
+    "pages": 9,
+    "other_pages_pinned": 307,
+    "candidate_dispatches": 4797,
+    "unchanged_controls": 4426,
+    "rollback_records": 371,
+    "affected_slots": 1105,
+    "distinct_anchors": 58,
+    "groups": 2210,
+    "distinct_groups": 116,
+    "group_ORDERED_COMPONENT": 2210,
+    "multi_seed_groups": 0,
+    "groups_with_competing_incoming": 0,
+    "groups_with_new_attachment": 1105,
+    "covered_attachments": 2210,
+    "uncovered_attachments": 0,
+    "covered_added": 1105,
+    "relevant_added": 1105,
+    "prior_alternatives": 1100,
+    "novel_alternatives": 1105,
+    "records_with_novel": 371,
+    "previously_no_attempt_with_novel": 13,
+    "limited_slots": 0,
+    "source_leaves": 39119
+  },
+  "evidence": {
+    "summary_sha256": "a4b47884a3d238b191ff67d98c7d8e76c3991f1637df687136f7e6e713122bfd",
+    "summary_bytes": 6087,
+    "archive_sha256": "95f93126790ecc804952419cbbdc705a92646e51081066126b5b0cbf0c01eeff",
+    "archive_bytes": 1036175,
+    "members": 10,
+    "zip_integrity": "PASS",
+    "local_only": true
+  },
+  "prior_alternatives": "EXACT_PRESERVED",
+  "source_partition": "EXACT_PER_ALTERNATIVE",
+  "deterministic_replay": 371,
+  "selection": "NONE",
+  "scope_completeness": "UNKNOWN",
+  "limitations": "Frozen FIX01 graph/forest replay, not fresh PDF extraction. Controls verified by pinned candidate ID and no-op dispatch only, not fresh parser execution. All affected slots have two disconnected single-seed components; no real multi-seed chain recovered. 1105 novel alternatives are individual local choices with disjoint baseline roots, not resolved combined scripts or independent equations. 116 distinct page-local groups include both original and added hypotheses. No newly inferred edges, no arbitrary order, and no original alternatives removed. Covered attachment counts refer only to affected slots, not all 1416 prior augmentation relations. Partial scope remains unknown. Previous rollback flag unchanged in immutable baseline matrix; the new alternative layer addresses evidence preservation but does not determine the correct attachment. No all-corpus packed forest, independent review, real AST, holdout or product change.",
+  "next": "R1D46-FIX03: integrate base and refined alternatives into conflict-component packed forest across all 40486 fixed candidates with resumable checkpoints. Explicitly account for operator windows and recursive_scope coverage; report separate gates and do not claim complete scope. Analyze costs and remaining ambiguity; independent structural review required before real AST.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "adoption": "BLOCKED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "default_changed": false
+}
