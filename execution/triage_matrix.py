@@ -17,8 +17,8 @@ from verification.local_candidate_triage import profiles,assess_profiles,select
 from verification.doclaynet_reference.runner import canonical,digest
 from verification.doclaynet_audit.runner import require
 
-PLAN=CORPUS.parent/"rev04e05z_r1d27_local/triage_plan.json"
-PROFILE=CORPUS.parent/"rev04e05z_r1d26_local/matrix_plan.json"
+PLAN=CORPUS.parent.parent/"rev04e05z_r1d27_local/triage_plan.json"
+PROFILE=CORPUS.parent.parent/"rev04e05z_r1d26_local/matrix_plan.json"
 
 
 def read_prior(archive,expected_hash,expected_pages):
