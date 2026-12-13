@@ -1,0 +1,98 @@
+{
+  "plan": "99809cc68b59215d04f95b9c0815e7dc13574b64",
+  "implementation": "52518fcbb984665150dd41c1e549704b65855264",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX25",
+  "baseline": "5e5008786739333c9fcafe2bdf3c6ce7f435532f",
+  "totals": {
+    "anchors": 87,
+    "old_operand_anchors": 58,
+    "region_anchors": 42,
+    "either_route": 58,
+    "baseline_covered": 79,
+    "NO_OPERAND_EVIDENCE": 29,
+    "PRIOR_ONLY": 16,
+    "REVIEW_WITH_CONSTRAINTS": 24,
+    "REVIEW_REGION": 18
+  },
+  "verification": {
+    "local_tests": 534,
+    "passed": 534,
+    "groups": 75,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187
+    ],
+    "new_tests": 8,
+    "original_source_files_byte_identical": 981,
+    "prior_overlay_files_byte_identical": 47,
+    "new_ci": "NOT_EVALUATED",
+    "fresh_pdf_extraction": "NOT_RUN",
+    "packed_tree_reconstruction": "NOT_RUN"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "source_fragments": {
+      "done": 53,
+      "total": 53
+    },
+    "compatibility_components": {
+      "done": 81,
+      "total": 81
+    },
+    "gate_anchor_audit": {
+      "done": 87,
+      "total": 87
+    },
+    "operand_evidence": {
+      "done": 58,
+      "total": 87
+    },
+    "overall_project_percent": "NOT_DEFINED_NO_FROZEN_TOTAL_WORK_DENOMINATOR"
+  },
+  "gate": {
+    "evidence_review": "PASS_LINEAGE",
+    "product": "BLOCKED"
+  },
+  "artifacts": {
+    "23": {
+      "sha256": "1b8899ec731c9669b8896a15ae3aa753513aa82cb9f46481c29a90db9c5233c1",
+      "matrix_sha256": "6e68058e85a80e881d6d3536b5c2012a57707c8f7400534fc9198edb1174cf2f",
+      "bytes": 103419,
+      "library_file_id": "file_00000000d92c8209baade6b5dcc0c5b1",
+      "archive": "trends_r1d46_fix23_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "24": {
+      "sha256": "865a386b75ac2a1ea3a991973ee52d59dfb6082887b5a4f5fada1e3576c54a21",
+      "matrix_sha256": "5d0306cbf0897bb80e36361b3b04e2e25aff9ddf3c46c6cc30e496651c5342e9",
+      "bytes": 34220,
+      "library_file_id": "file_000000002c148209a5fa5d7fcbe446f1",
+      "archive": "trends_r1d46_fix24_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "25": {
+      "sha256": "948974a8d2df404d6d283f7b30d56892ebf6c03ceb29e9be2b26a3049dad0dcf",
+      "matrix_sha256": "c7cc06a632433df48bcd3000da65ae62516436c5859eb797a077bf909260c860",
+      "bytes": 42489,
+      "library_file_id": "file_00000000fd2c820993cdd3b880eca32c",
+      "archive": "trends_r1d46_fix25_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "Review evidence only, 29 anchors have neither prior operand nor region fragment. 24 region anchors subject to compatibility constraints; 18 have no overlay edge, not necessarily correct. Earlier review-only 87/87 anchor inclusion retained, not re-evaluated. Actual mathematical accuracy not evaluated. No product or main changes. Exact source overlays archived privately; GitHub plan/pins/results only.",
+  "next": "Proposed FIX26-28: audit missing operand evidence by operator family and original candidate/added review route; reconstruct exact typed packed trees on representative frozen support regions and compare role-specific memberships rather than packed summary alone; define explicit operator structural fidelity reference protocol on exposed development corpus without holdout or product admission."
+}
