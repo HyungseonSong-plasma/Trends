@@ -1,0 +1,32 @@
+{
+  "plan": "315310b8c14d0ed2ac60432954fea15780e02123",
+  "implementation": "dc2fd27b3f6e62a0103859be35c9ae493f02e51e",
+  "pages": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "One joint pinned PDF replay produces three separate stage views.",
+  "revision": "FIX35",
+  "baseline": "32d4f2691f84be8bf8fccda261bf766f8260ac80",
+  "totals": {
+    "audited": 3,
+    "missing_roots": 3,
+    "new_roots": 0,
+    "ABSTAIN_INSUFFICIENT_EXTENT": 1,
+    "ABSTAIN_NO_JOINED_VECTOR": 2,
+    "root_union": 33
+  },
+  "archive": {
+    "sha256": "e85258011552a7b34b27f199704a1f9b59a1d163f5d947fe24bc718433b5f8bc",
+    "matrix_sha256": "3b5643837897629c4ece5cb077b37ec7ae09045cba5e7a7712fb864dca4fb03b",
+    "bytes": 16144,
+    "library_file_id": "file_0000000002908209b50bcc8ff7eb467c",
+    "archive": "trends_r1d46_fix35_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Glyph bounding box is not ink extent. No font-outline extraction or inferred root membership; exploratory case inspection preceded route design."
+}
