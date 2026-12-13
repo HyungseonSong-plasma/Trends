@@ -1,0 +1,66 @@
+{
+  "revision": "REV-04E-05Z-R1D21",
+  "baseline": "bd80c795a1f31f8f71091e5ebc5d6480f3571428",
+  "prior": {
+    "id": 16666190833,
+    "run": 49089060904,
+    "sha256": "6f9295e7b0b03f9a9284b7c9df02e7fb5ccbb13805cb4eb1d267cae7ffe60f48",
+    "member": "integrated-proposals.json",
+    "revision": "REV-04E-05Z-R1D20"
+  },
+  "source": {
+    "dataset": "docling-project/DocLayNet-v1.2",
+    "revision": "0daf93102e2efce76c3e11a274a5e0d0969391d3",
+    "train_shards": 72
+  },
+  "inventory": {
+    "columns": [
+      "metadata",
+      "category_id"
+    ],
+    "range_budget_bytes": 2000000000,
+    "scope": "All 72 training shards, no validation/test split access. Upstream LFS digest recorded; metadata range reads alone do not verify full shard hash."
+  },
+  "selection": {
+    "excluded_shard_indices": [
+      0,
+      20
+    ],
+    "exclude": "All page hashes and normalized original filenames in both previously acquired shards. Exclude all duplicate page hashes and all duplicate document/page number locators across full training inventory. Exclude missing source identity. No inference or geometry during selection.",
+    "document_key": "NFKC casefold basename of original_filename, SHA256; conservative filename grouping, not proof of document content independence.",
+    "max_shards": 4,
+    "max_shard_bytes": 800000000,
+    "target_each": 60,
+    "max_pages_per_document": 4,
+    "policy": "First four previously unacquired shards with eligible scientific rows, then deterministic round-robin by sorted document hash and within-document shard/row order, fill positive and negative quotas; preserve shortfalls. Freeze roster before full download. No substitutions after PDF inspection."
+  },
+  "controls": {
+    "D4": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    },
+    "additive": {
+      "blocked": "all",
+      "gutter": "all",
+      "id": 268,
+      "labels": "at_most_one",
+      "max_lines": 4,
+      "mean_words": 2,
+      "seed": "all"
+    },
+    "band": {
+      "gap_scale": 0,
+      "id": 0,
+      "max_bands": 1
+    }
+  },
+  "evaluation": {
+    "scope": "Fresh training-split draft diagnostic; no rule tuning, final holdout or independent reference adoption. Verify full selected shard hashes, replay metadata identities and bounds. Reject prior 60 PDF digests and all duplicate selected PDF digests; retain blocked rows with reasons and source counts. Single-page zero rotation/crop, text availability, coordinate frame checks. Generate fixed D3, D4, R1D20 proposal fusion without annotations in generation. Report IoU>=0.5 coverage and exact one-to-one matched counts on eligible pages, all selected/blocked denominators separately; count added/removed match IDs, candidate volume, channel counts by role and per document. No precision/F1 or accepted recall.",
+    "limits": "Document grouping based on filenames and hashes; renamed/near-duplicate papers and overlap with non-DocLayNet corpora not established. Source labels unadjudicated, rights pending; no PDF/text redistribution or runtime changes."
+  }
+}
