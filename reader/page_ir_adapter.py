@@ -84,6 +84,8 @@ def adapt(page,pdf_sha256):
                        (f"get_fonts:{i}:xref={xref}:resource={resource}:referencer={rest[0] if rest else 'unknown'}",))
         fonts.append(f)
         names[name].append(f.ref)
+    for key in ("trace_glyph_occurrences","rejected_glyph_geometry","glyphs","glyph_id_known","unicode_known","font_link_known","font_link_ambiguous","font_link_no_exact_name","font_size_known","unicode_replacement","rejected_drawing_geometry","unsupported_path_items","retained_drawings","rejected_image_geometry","retained_images"):
+        counts[key]=0
     glyphs=[]
     order=0
     for si,s in enumerate(trace):
