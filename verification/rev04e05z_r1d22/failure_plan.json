@@ -1,0 +1,12 @@
+{
+  "revision": "REV-04E-05Z-R1D22",
+  "baseline": "e6ab8c914c0f4dbbdd3bbd182d2eec8b0dc36be5",
+  "dependency": "R1D21 must complete successfully; pin exact artifact SHA256 separately. No substitutions for incomplete source evidence.",
+  "scope": "Audit frozen R1D21 roster, full inventory and all page/annotation denominators. Replay only evaluated pages with at least one unmatched integrated annotation or lost D4 match. No tuning, no new candidate rule, no final holdout.",
+  "protocol": {
+    "inventory": "Verify archive SHA, exact three members, inventory canonical digest, roster digest, replay eligibility and deterministic selection using frozen R1D21 policy. Verify all selected page identities and stage accounting; report quota shortfall and blocked annotations.",
+    "replay": "Download full SHA-verified shards for targeted pages only, validate source identities, PDF digest, geometry and original normalized formula boxes; reproduce full R1D21 per-page result exactly.",
+    "attribution": "For each targeted annotation report maximum IoU and threshold counts for D3, D4, additive and vertical-band channels, total generation union and integrated proposals. Partition into generation geometry miss, screening loss, matching competition, retained. Report all rejecting D4 and alternative predicates for threshold candidates; native geometry envelope for generation misses. Preserve original matched IDs and report lost D4 separately.",
+    "guard": "No raw PDF/text export; unadjudicated draft source, rights pending. No accepted precision, recall, semantic or adoption claims."
+  }
+}
