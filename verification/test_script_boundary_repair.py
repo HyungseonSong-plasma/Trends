@@ -45,11 +45,13 @@ class BoundaryTests(unittest.TestCase):
         self.assertFalse(anchors([e.ref],"SUPERSCRIPT",gm,C))
     def test_preexisting_region_loss_guard(self):
         a,e,b,i,d,gm,old=self.fixture()
+        z=g(5,"z",90,60)
+        gm[z.ref]=z
         u=set(gm)
         # Original bad script conflicts with other only through i. The
         # retained region owns b and d, and the rebuilt b_i crosses it.
         bad=region("SUBSCRIPT",{"base":[a.ref],"script":[e.ref,i.ref]},"bad",u)
-        competing=region("OTHER",{"body":[i.ref,e.ref]},"competing",u)
+        competing=region("OTHER",{"body":[i.ref,z.ref]},"competing",u)
         preserved=region("OTHER",{"body":[b.ref,d.ref]},"preserved",u)
         prior={"candidate_id":"q",**compose(u,[bad,competing,preserved],[])}
         out=repair(prior,gm,C)
