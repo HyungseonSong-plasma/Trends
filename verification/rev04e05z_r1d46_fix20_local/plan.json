@@ -1,0 +1,11 @@
+{
+  "revision": "FIX20-22",
+  "baseline": "7d90e9be1f496458bbbb63457d515f635aa3ac47",
+  "pins": {
+    "baseline_matrix": "56f91751ce408edef971b7dd963f433297a068a728490c91f2081ebb03ef1118",
+    "baseline_checkpoints": "c6c57c6fc1cf354f8a57e1c4cfeae55ed6bae0ebc3ad1c6eed895cd92b2ef3d3",
+    "scope_checkpoints": "10f8185395801b6cc5af71fe18627328f307d85eddd169e52690b612d97bf6f5",
+    "fix19": "08fd63168e0825482897d15ff6293b8260dbe73b09b443bdb7816e0e7c22154d"
+  },
+  "protocol": "FIX20: verify 316 page checkpoint rosters; re-extract only 30 frozen operator pages, exact PDF, graph and fusion digests for every operator-containing original candidate, not other candidates. Partition whole candidate into agreed, geometrically valid, complete native math tokens; operator, prose, relation and boundary tokens excluded but recorded as barriers. Use only frozen projected HORIZONTAL, UPPER, LOWER relations within math token membership; same-line horizontal requires exact native-token adjacency, cross-line horizontal only if source has no native successor and target no native predecessor; same-line scripts require adjacency; cross-line scripts retain as hypotheses. Components are undirected connectivity, not scope. FIX21: non-root only, require entire existing FIX06 right prefix inside one component or a frozen projected HORIZONTAL edge from anchor to component token with native adjacency/barriers as above, explicit alternative routes, components wholly to right of anchor center, no skipped anchor or relation via graph edges; root only corroborate existing radicand membership, never expand beyond bar. Report component membership as REVIEW_REGION_FRAGMENT, not scope. Eight no-baseline anchors remain outside region route; no modification to review roster. FIX22: compare unique component membership against old right/radicand evidence by anchor, preserve all original provenance; report strict superset/equal/subset/incomparable, competing membership and overlap with other operator claims, no accuracy inference. Synthetic negative and positive controls, independent component oracle, deterministic outputs. No new candidate, reference coordinates, holdout, product/default/main changes."
+}
