@@ -30,11 +30,12 @@ def run(root,fusion,prior):
             bundle=integrate(doc[n-1],sha)
             raw={"R:"+g.id:g for g in bundle.raw}
             pairs=native_pairs(raw)
+            bundle_id=bundle.id
         require(sha256(path.read_bytes()).hexdigest()==sha,"PDF changed")
         c=Counter()
         rows=[]
         for rec,prev in zip(page["records"],old["records"],strict=True):
-            require(rec["candidate_id"]==prev["candidate_id"] and rec["bundle_id"]==bundle.id,"Candidate or bundle drift")
+            require(rec["candidate_id"]==prev["candidate_id"] and rec["bundle_id"]==bundle_id,"Candidate or bundle drift")
             out=improve(rec,raw,pairs)
             require(out["prior_parse_sha256"]==digest(prev),"Prior parse replay drift")
             require(canonical(out)==canonical(improve(rec,raw,pairs)),"Augmentation replay drift")
