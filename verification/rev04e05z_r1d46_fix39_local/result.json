@@ -1,0 +1,31 @@
+{
+  "plan": "90b823f83d199bc6f1e23b98ee82aa3d724e13de",
+  "implementation": "9c24d2043408fb1034092d70949b3eb06e636fed",
+  "pages_checked": 316,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint runner; three derived stage views; 30 operator pages freshly extracted with prior source and vector pins.",
+  "revision": "FIX39",
+  "baseline": "c6ab83bd99a449e9112fae71ca05bfbaf2f2ee01",
+  "totals": {
+    "roots_audited": 3,
+    "design_outlines": 3,
+    "distinct_font_glyphs": 2,
+    "verified_page_transforms": 0,
+    "new_anchors": 0
+  },
+  "limitations": "TTF and CFF design-space bounds, trace glyph ID and cmap or charset corroboration. No text matrix/content stream transformation or actual rendered ink extent established. Font bytes not exported. Exploratory font resource checks preceded plan.",
+  "archive": {
+    "sha256": "2b6039be77d8ef0772c751daec5f2774ba6124239ff63c2d14701a1887d13691",
+    "bytes": 8898,
+    "matrix_sha256": "ef7546b7be56096a73bbff8cd8d577c2217841f246ce7e58089d0a372d534eff",
+    "library_file_id": "file_00000000c0888209b2e2524aa89a40e0",
+    "archive": "trends_r1d46_fix39_evidence.zip",
+    "roundtrip": "BYTE_IDENTICAL"
+  }
+}
