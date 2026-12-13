@@ -1,0 +1,27 @@
+{
+  "revision": "REV-04E-05Z-R1D10",
+  "baseline": "a89522fcaa0d95dc11f5e786f46db13764fbe1cb",
+  "prior": {
+    "run": 49071971535,
+    "artifact": 16657678614,
+    "digest": "sha256:b5918b508cf0878cb68bc26b86b0230b9b67d7912cbd2d0a5608310251099747",
+    "formula_regions": 84,
+    "formula_cells": 3056,
+    "sequence_matched": 1011,
+    "source_codepoints": 7684,
+    "region_shared": 4499,
+    "page_deficit_sum": 2656,
+    "bag_candidates": 4
+  },
+  "scope": "Same immutable two training shards and 100 sample selection. No new detector, runtime, holdout, gold adoption or raw PDF/text redistribution.",
+  "protocol": {
+    "ledger": "One record per region including source identity (shard,row,page_hash,region index,category), raw annotation rectangle, PDF SHA256 when available, separate evidence statuses and denominators. Preserve invalid or blocked regions; no correction.",
+    "sequence": "Replay R1D7 exact text-only assignment, per-region matched cells and valid geometry, IoU and containment. Preserve R1D8 adjacent candidate separately; never double count.",
+    "bag": "Replay R1D9 exact unordered region candidate and coordinate-conditioned composition separately. Character bag equality never implies semantic equivalence or individual cell identity.",
+    "deficit": "For each source region compute per-page normalized codepoint multiset deficit and classify missing multiplicity by Unicode general category; distinguish page-absent codepoints versus insufficient page multiplicity. No raw codepoints or text in evidence. Summation is per-region, not unique glyph counts.",
+    "fusion": "Non-scored evidence vector: text-only sequence, text-only bag, adjacent-line diagnostic, geometry-conditioned composition, source bounds, PDF availability, page-wide deficit. All channels share source annotation and MuPDF extraction; no statistical independence or automatic acceptance. Keep disagreements and unknowns.",
+    "review": "All formula regions and explicitly blocked/invalid regions get review flags; source geometry remains candidate only. Generate stable region IDs and review ledger without human labels. No reference promoted.",
+    "replay": "Assert R1D9 observed formula counts and prior sequence totals; check region/cell/status accounting. Compare counts, not archived per-page identities."
+  },
+  "acceptance": "Independent source review and rights clearance pending; adoption BLOCKED."
+}
