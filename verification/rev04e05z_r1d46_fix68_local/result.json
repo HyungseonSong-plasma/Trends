@@ -1,0 +1,21 @@
+{
+  "plan_pin": "8735db82dfd7398ca691678e9b2e23a0b073d20e",
+  "archive": {
+    "name": "trends_r1d46_fix68_70_evidence.zip",
+    "sha256": "8b73f016b5720ce1a05c9a4a7af5af831483eeb61bce19bed43609bb978a784e",
+    "bytes": 70007,
+    "file_id": "file_0000000080488209ae373bcc5a1e9b8b",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SYNTHETIC_DEVELOPMENT_ONLY",
+  "main_changed": false,
+  "default_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "revision": "FIX68",
+  "baseline": "21d844e4805292e8961757a8f432d4c78ba3ad14",
+  "baseline_slots_checked": 184,
+  "metric_gate": "PASS",
+  "targeted_tests": 14,
+  "limitations": "Gate checks selected bounded metrics from scorer rows, not independent re-derivation of gold labels. Zero denominator undefined; duplicate case keys and aggregate mismatch rejected."
+}
