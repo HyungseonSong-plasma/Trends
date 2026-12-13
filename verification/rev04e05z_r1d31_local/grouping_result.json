@@ -1,0 +1,57 @@
+{
+  "revision": "R1D31-NATIVE-SIDE-GROUPING",
+  "execution_commit": "cb83357638a4bd02478fa09cf67c9970895b739c",
+  "plan_sha256": "6cc1a720612c827fbdd9066b95ab58e4adf28fa80880c4a9bb9e8cf25a588149",
+  "ci": {
+    "run": 49100835157,
+    "status": "PASS",
+    "tests": 253
+  },
+  "source_archive": {
+    "id": 16670672780,
+    "sha256": "62e39b115a00623e4e5a9e0d12ea7b4c2fb61639d6a046a153792f7d5f1897c1"
+  },
+  "scope": "EXPOSED_THREE_PAGE_PILOT",
+  "source_replay": "EXACT",
+  "totals": {
+    "graphs": 756,
+    "glyph_occurrences": 34528,
+    "fraction_occurrences": 11,
+    "composite_layout_hypotheses": 11,
+    "selected_sides": 22,
+    "native_line_groups": 30,
+    "excluded_groups": 8,
+    "unassigned_glyph_occurrences": 34446,
+    "assigned_glyph_occurrences": 82,
+    "unique_associated_bars": 2,
+    "unique_bars_with_composite_layout": 2
+  },
+  "per_bar": [
+    {
+      "bar_id": "0a70095cadcdf8a238f31104b6126f168e302a101d6a1ce04498f6a849a7878e",
+      "occurrences": 1,
+      "distinct_composite_memberships": 1
+    },
+    {
+      "bar_id": "0e7cea37af519f700f2130b40e0dae9ce2e8df5386b3db79e6e0eeea99bef503",
+      "occurrences": 10,
+      "distinct_composite_memberships": 1
+    }
+  ],
+  "evidence": {
+    "report_sha256": "1821f51397c4556c34c5396fe37d600f3eb1b657f06b746545c954b4c10d421b",
+    "bytes": 605705,
+    "location": "User-delivered local JSON; no raw PDF or character text."
+  },
+  "limitations": "Composite grouping yields hypotheses, not verified mathematical structure. 11 repeated occurrences correspond to only two distinct physical vector bars. Source-line identity may fail for fractions split across lines, or include unrelated glyphs; grouping only seed glyphs does not establish completeness. Existing script relations only. 756 candidates are not 756 equations. No structure ground truth or independent verification, no full corpus structure run.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "full_corpus_fixed_triage_replay": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "raw_pdf_export": false,
+  "source_text_export": false,
+  "default_changed": false
+}
