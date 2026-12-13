@@ -1,0 +1,10 @@
+{
+  "baseline": "36aa2bb96b13c3363ea0d1659d6abc641a4ae7d1",
+  "pins": {
+    "FIX11": "2d79f34a2caa8c719f688ac1f050fbaf9b8ae4582ecec411a54aee0e7e54ea99",
+    "FIX12": "d243f851eb202071d10436aabfdf06e0a61ed7e9513fb1f079409876d80bcb06",
+    "FIX49": "4aacfd58a52e861bb347dc1dd6aeeb6db5333b2638c605a793ddede6259784f7",
+    "FIX40_handoff": "54fb2fd7cfa9adf52f3a66a28eea7f91bedc6ff79d620c061e22585689b0289e"
+  },
+  "protocol": "FIX50: independent grammar hypothesis generation from frozen whole-token neighborhood and neutral source inventory, exact source agreement, immediate same-native successor or explicit FIX12 baseline edge from anchor/current token; no skipped token, max 24 tokens and 64 glyphs, fixed .65H gap/band and 4H extent, monotone x; stop at relations, unsupported tokens, operators or ambiguity. Parse every complete prefix using bounded arithmetic grammar (atom, named function with explicit parentheses, unary sign, explicit + - multiply divide, implicit adjacency, balanced delimiters); retain alternatives with exact token membership, topology and source provenance, not semantic scope. Unsupported scripts/fractions/multiline grammar remain explicit limitations. FIX51: compare each independent grammar prefix against each frozen FIX49 old/region/rendered option separately, not union; record relation, order, competing claims, new provisional anchors; no product or source-bound evidence admission. FIX52: neutral source-only per-anchor review task and draft validator (no candidate outputs or auto-label), check source identity, role statuses and typed topology; draft not authorized; demonstrate scoring on authored synthetic cases only, separate membership, order, topology and abstention. No real independent labels or accuracy measurement. Exact pinned replay, deterministic checks, synthetic controls and full regression where feasible; no holdout/main/default changes. Existing corpus exposed; thresholds exploratory."
+}
