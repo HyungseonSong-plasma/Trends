@@ -1,0 +1,9 @@
+{
+  "baseline": "914cb57715f22d1c41403b4123dd5d233a18310c",
+  "pins": {
+    "FIX38": "25a1645f4b868e87de868ba39bb1cb4d7292da72e7d95b1cf1dadbaaf7f5bca9",
+    "FIX39": "ef7546b7be56096a73bbff8cd8d577c2217841f246ce7e58089d0a372d534eff",
+    "FIX40": "a3da046d8e036ab5dfd69783e4e95cbb9180cd2307d4e983fb9bb51d798479e4"
+  },
+  "protocol": "Verify exact all 13 PDF hashes and 316 page roster; fresh selected root and relation pages only. FIX41 intercept PDFMiner interpreter text state and render_char matrix including CTM, font object xref, CID, fontsize, scaling, rise. Require unique independent resource and Unicode and origin match to mutual MuPDF trace (0.05pt tolerance), zero page rotation, identical media/crop boxes. FIX42 transform exact embedded design outline via content stream matrix and font matrix; require verified mapping CID to GID (explicit identity/stream or Type1 encoding corroborated by glyph name), fill mode and independent origin/size corroboration. Report transformed outline bounds as un-clipped design ink geometry, not final raster ink or radical scope. No font bytes or outline points exported. FIX43 trace all exact FIX38 relation blocker refs through same independent source mapping; report Unicode and CID/font provenance and preserve relation veto regardless of outcome. Synthetic affine and ambiguity controls, all source hashes, no reference labels, no new candidates or product/holdout changes. If transforms fail, explicitly abstain."
+}
