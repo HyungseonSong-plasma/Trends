@@ -1,0 +1,29 @@
+{
+  "revision": "REV-04E-05Z-R1D14",
+  "baseline": "8af40f927ae159528022eb05a59b29e86ead827d",
+  "reference_artifact": {
+    "run_id": 49087284770,
+    "artifact_id": 16664638407,
+    "sha256": "65aee1b146ee56cbd5ce7f1ae6623117135c1a62de4f2da7116270ef2dbd3620",
+    "manifest_sha256": "864824ef90b0bbf7f29c14042a1c3d1631c9a0c154376375df04804ec5dec4b5"
+  },
+  "scope": "Prepare source-only frozen detector proposals on the exact 60 scientific development pages; not benchmark evaluation, not independent gold, no holdout or runtime change.",
+  "controls": {
+    "D3": "existing recall_screening.screen.generate, line windows 1..24",
+    "D4": {
+      "blocked": "not_all_blocked",
+      "gutter": "all",
+      "id": 869,
+      "labels": "at_most_one",
+      "max_lines": 24,
+      "mean_words": 1,
+      "seed": "strict_or_label"
+    }
+  },
+  "protocol": {
+    "source": "Verify exact manifest archive and manifest digest, two pinned train shard hashes, source row/page/PDF identity, one page, zero crop origin and rotation. Recheck source bounds, 60 pages/84 formula references metadata, no sample substitution.",
+    "blindness": "Detector receives PDF bytes and opaque page ID only; annotation geometry/category/role never passed into candidate generator. Use same source feature extraction as previous G1 cache; existing D3/D4 code and config, no tuning.",
+    "output": "Record candidate IDs, normalized geometry, native line/glyph references and stage membership. D4 subset of D3. Record per-page counts, hash and timing; never store raw PDF or native text in artifacts. No TP/FP/FN/recall/precision against unapproved references.",
+    "gate": "Keep geometry/semantic reference BLOCKED; any unverified rights or independent review blocks benchmark adoption. This preparation is internal diagnostic only, no source redistribution."
+  }
+}
