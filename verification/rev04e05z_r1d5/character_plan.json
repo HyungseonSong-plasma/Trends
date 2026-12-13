@@ -1,0 +1,24 @@
+{
+  "revision": "REV-04E-05Z-R1D5",
+  "baseline": "745764315e693f8f87f2ed26edc966e303e4331a",
+  "prior": {
+    "run": 49067673049,
+    "artifact": 16655619788,
+    "digest": "sha256:d09deceb47d8b1db4a9d98d80b9c6fd9997c1a8273a59f47e59773a320676608",
+    "formula_cells": 3056,
+    "word_matches": 89,
+    "word_contained": 88,
+    "invalid_rows": 39,
+    "overflow_regions": 40,
+    "blocked_samples": 7
+  },
+  "scope": "Replay same pinned two training shards and 100 selected pages. No detector, held-out inference, runtime or product modifications.",
+  "selection": "Identical R1D4 sample policy; count replay only unless archived IDs independently compared.",
+  "method": {
+    "native": "PyMuPDF rawdict chars grouped by native line; NFKC normalization per character, remove Unicode whitespace only; preserve char provenance; no case folding, transliteration or geometry-based candidate selection.",
+    "source": "Normalize source cell NFKC and remove whitespace. Search all lines, including overlapping occurrences; only page-unique exact sequence and page-unique source cell text count as matched; reject substring matches within a single expanded Unicode glyph boundary; no cross-line joins.",
+    "coordinates": "Fixed COCO XYWH to PDF points, no fitting, clipping or adaptive tolerances.",
+    "report": "Coverage and unique matched counts, mean IoU, center containment, ambiguous/unmatched counts separately for formulas and other regions; compare previous word metrics on identical samples, not detector scores. Also classify all blocked samples by rotation, crop origin, no native words, other geometry or unreadable PDF; do not silently replace any sample.",
+    "acceptance": "Diagnostic only. Independent visual/reference review and rights remain pending; no automatic adoption."
+  }
+}
