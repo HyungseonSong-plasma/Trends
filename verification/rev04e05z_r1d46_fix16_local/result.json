@@ -1,0 +1,69 @@
+{
+  "revision": "FIX16",
+  "baseline": "9aacef0e6c2f07f75377c5bfb4447cea481d3cd8",
+  "plan": "adc845512debb0b8860da62abab9a707679f4365",
+  "implementation": "596e6b284948155870b76bfa4352a7edc93807f7",
+  "totals": {
+    "pages": 316,
+    "anchors": 87,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "old_nodes": 137,
+    "old_edges": 26,
+    "observations": 50,
+    "with_new_membership": 21,
+    "without_new_membership": 29,
+    "new_glyph_observations": 22,
+    "old_overlaps": 1,
+    "old_cross_anchor": 0,
+    "observation_overlaps": 1,
+    "new_cross_anchor": 0,
+    "peer_alternatives": 0,
+    "anchors_with_evidence": 25,
+    "anchors_with_new_membership": 13
+  },
+  "stages": {
+    "FIX13": 45,
+    "FIX15": 5
+  },
+  "verification": {
+    "new_tests_FIX14_to_FIX16": 19,
+    "full_local_tests": 510,
+    "passed": 510,
+    "groups": 72,
+    "exit": 0,
+    "independent_pair_oracle": "PASS",
+    "permutation": "PASS",
+    "original_source_files": 981,
+    "original_changes": 0,
+    "old_overlays_FIX09_to_FIX15": "BYTE_IDENTICAL",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "archive": {
+    "name": "trends_r1d46_fix16_evidence.zip",
+    "bytes": 64202,
+    "sha256": "07f0629b13270791aa16947cbf53f292621457750476c82b608a35e8da6ec1f6",
+    "matrix_sha256": "ecf8eb484eaabed77b5cdbcabcb0c65ceeee28eadd21af5c5012e07e6dd7d90b",
+    "library_file_id": "file_0000000082488209825b06290c876f31",
+    "upload": "PASS",
+    "roundtrip": "PENDING_VISIBILITY",
+    "prior_roundtrips": {
+      "FIX14": "53fa3b7aabcf811b7eadbea003890782d1ec3b26a4e13537fad53ba9cd6e05c4",
+      "FIX15": "34c7cae9860f32b89a9c98274e1670b81b2a7c5e17269d0ac6ca1cfd91aa910f"
+    }
+  },
+  "gate": {
+    "review_evidence": "PASS_LINEAGE",
+    "scope": "UNKNOWN",
+    "structure_accuracy": "NOT_EVALUATED",
+    "semantic_validation": "NOT_EVALUATED",
+    "holdout": "NOT_EVALUATED",
+    "explicit_default_approval": "NOT_GRANTED",
+    "product_admission": "BLOCKED"
+  },
+  "limitations": "Review evidence only. Existing 13 cross-anchor glyph conflicts remain; one same-anchor overlap with an old node and one same-anchor overlap between observations; no multi-line or multi-hop peer expansion. No combined tree or scientific validation. Exposed development corpus. GitHub stores plan, pins and results; executable overlays retained privately.",
+  "semantic_ast": "BLOCKED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Proposed FIX17 audit cross-line blockers and operator-specific source layout for all 51 non-root anchors; FIX18 test explicit source-supported baseline transitions with ambiguity and barrier controls; FIX19 compare structure-evidence alternatives against frozen old ledger without semantic admission."
+}
