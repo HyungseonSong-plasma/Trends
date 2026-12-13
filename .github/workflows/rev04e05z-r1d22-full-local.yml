@@ -4,6 +4,8 @@ on:
     branches: [rev04e05z-r1d22-full-local]
     paths:
       - 'verification/full_local_corpus.py'
+      - 'verification/full_local_checkpoint.py'
+      - 'verification/test_full_local_checkpoint.py'
       - 'verification/test_full_local_corpus.py'
       - 'verification/rev04e05z_r1d22_full/**'
       - '.github/workflows/rev04e05z-r1d22-full-local.yml'
@@ -25,7 +27,8 @@ jobs:
       - name: Verify frozen policy and source isolation
         run: |
           git diff --exit-code a4926757562462c0571c65f33eab81443dd27b89 HEAD -- verification/rev04e05z_r1d22_full/full_corpus_plan.json
-          git diff --exit-code 93d16c80bfa6bd003a4cf9a7a25b1abdaa58b3d4 HEAD -- . ':!verification/full_local_corpus.py' ':!verification/test_full_local_corpus.py' ':!verification/rev04e05z_r1d22_full' ':!.github/workflows/rev04e05z-r1d22-full-local.yml'
+          git diff --exit-code 93d16c80bfa6bd003a4cf9a7a25b1abdaa58b3d4 HEAD -- . ':!verification/full_local_corpus.py' ':!verification/full_local_checkpoint.py' ':!verification/test_full_local_checkpoint.py' ':!verification/test_full_local_corpus.py' ':!verification/rev04e05z_r1d22_full' ':!.github/workflows/rev04e05z-r1d22-full-local.yml'
+          git diff --exit-code b97534aa59226c4c76a6130ca34c7f2ddd181435 HEAD -- verification/rev04e05z_r1d22_full/fix02.json
           mkdir "$RUNNER_TEMP/build"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/build"
           python -m pip install "$RUNNER_TEMP/build" pyarrow==19.0.1 pdfminer.six==20260107
@@ -63,7 +66,7 @@ jobs:
           python -B -m unittest verification.doclaynet_integrated.test_integrated -v
           python -B -m unittest verification.doclaynet_fresh.test_fresh -v
           python -B -m unittest verification.doclaynet_fresh.test_transport -v
-          python -B -m unittest verification.test_local_corpus_review verification.test_full_local_corpus -v
+          python -B -m unittest verification.test_local_corpus_review verification.test_full_local_corpus verification.test_full_local_checkpoint -v
       - name: Package exact source for local-only PDF execution
         run: |
           git archive --format=zip --output="$RUNNER_TEMP/trends-source.zip" HEAD
