@@ -1,0 +1,40 @@
+{
+  "revision": "R1D22-FULL-FIX03-MATRIX",
+  "baseline": "ae4f0ab80ca224886862f9ab3f753729b432be1a",
+  "groups": [
+    {
+      "id": "A",
+      "papers": [
+        "P001",
+        "P004",
+        "P007",
+        "P013",
+        "P015"
+      ],
+      "pages": 106
+    },
+    {
+      "id": "B",
+      "papers": [
+        "P002",
+        "P003",
+        "P005",
+        "P010",
+        "P012"
+      ],
+      "pages": 104
+    },
+    {
+      "id": "C",
+      "papers": [
+        "P006",
+        "P011",
+        "P014"
+      ],
+      "pages": 106
+    }
+  ],
+  "protocol": "Three independent local jobs; balanced by page count. Each group owns disjoint page checkpoints. Resume exact FIX02 context and row digests; no duplicate generation for completed pages. Bounded page batches within each group. Merge only validated page rows with exact roster and reference denominators; partial results explicitly incomplete.",
+  "isolation": "No raw PDF transfer to GitHub, no new corpus downloads. GitHub-hosted CI tests only synthetic matrix/merge contracts. Local runner uses existing PDFs. Keep detector and existing checkpoint implementation unchanged.",
+  "limits": "External tool execution time may still require multiple bounded batches. No claims of generalization or independent gold."
+}
