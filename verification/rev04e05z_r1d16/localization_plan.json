@@ -1,0 +1,37 @@
+{
+  "revision": "REV-04E-05Z-R1D16",
+  "baseline": "d517a11b4bf61a8656ad88128275f591afba31ef",
+  "artifacts": {
+    "candidate": {
+      "id": 16664149394,
+      "run": 49087632823,
+      "sha256": "f9baa29324c3b9fa203339b7622cbc0ef76753a06e4badc35cc0e186663ff42a",
+      "member": "detector-preparation.json",
+      "revision": "REV-04E-05Z-R1D14"
+    },
+    "source": {
+      "id": 16664754644,
+      "run": 49087887900,
+      "sha256": "ea9dff5f833b5a23243e0524b813a12453b9521d58e1249f68ba95def0a5b066",
+      "member": "source-review-packet.json",
+      "revision": "REV-04E-05Z-R1D15",
+      "canonical_sha256": "ce76b8ec0491b4bab357d6d784cebeffa19c5f36cc43ae4fe230c45bc26547f5"
+    }
+  },
+  "manifest_sha256": "864824ef90b0bbf7f29c14042a1c3d1631c9a0c154376375df04804ec5dec4b5",
+  "expected": {
+    "pages": 60,
+    "positive": 30,
+    "negative": 30,
+    "regions": 84,
+    "D3": 53453,
+    "D4": 13229
+  },
+  "protocol": {
+    "scope": "EXPOSED_DEVELOPMENT_DRAFT_DIAGNOSTIC; no tuning, no final performance, no adoption. Reviewer packet unchanged.",
+    "identity": "Check both archive digests, canonical packet digest, manifest link, source pins, page IDs, PDF digests, dimensions, unique region/candidate IDs, counts and exact D4 subset.",
+    "geometry": "Fixed IoU >= 0.5, visible top-left XYXY thousandths. Preserve source tolerance of 1e-6 raw pixels with no clipping; candidate geometry strict. Report best IoU per annotation and maximum-cardinality one-to-one matching, separate from independent overlap coverage.",
+    "diagnostic": "For each source annotation partition into D3 no overlap at threshold, D3 covered but D4 uncovered, D4 covered. Distinguish matching competition from coverage; do not label unassigned proposals as false positives. Count proposals on annotated-negative pages but do not infer absence of formulas. No precision/F1 or accepted recall.",
+    "gate": "Reference and rights pending; geometry/semantic adoption BLOCKED; detector_evaluation and holdout NOT_EVALUATED."
+  }
+}
