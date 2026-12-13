@@ -1,0 +1,24 @@
+{
+  "revision": "R1D26-FULL-RECOVERY-MATRIX",
+  "baseline": "36f4a20804acac47e7f560dbba3358cef82f11a8",
+  "selection": {
+    "column_max_lines": 16,
+    "column_max_mean_words": 2,
+    "id": 510,
+    "strict_word_rescue": true,
+    "suffix_max_glyphs": 8,
+    "suffix_seed": "relation"
+  },
+  "prior_evidence_sha256": "f0e56d812e1081edb15d9734762536c4f263a85c2a586d681664c9a6853672ee",
+  "screening_report_sha256": "6568404a0b847289289b522cfc58e4ee8fa2108f68d16104654ea55abb2afdcc",
+  "scope": {
+    "papers": 13,
+    "pages": 316,
+    "annotated_pages": 102,
+    "annotations": 241,
+    "unannotated_pages": 214,
+    "groups": "unchanged R1D22 5/5/3"
+  },
+  "protocol": "Exact replay D3/D4/INTEGRATED candidate digests on every page, then fixed R1D25 additions and union; preserve old integrated pool and identities. Verify exact selected trial on 3 failure pages. Record per-page stage counts and identity matches; never score unannotated pages as negatives. Independent local matrix checkpoints with context pinning and bounded batches; aggregate only exact roster. No external PDF download, no raw PDF or article text export.",
+  "acceptance": "All 316 pages replayed, all 241 draft regions matched, no baseline matched identity lost. Report candidate growth on entire and annotated scopes; candidate classification and generalization remain unverified. No parameter tuning, product defaults or holdout access."
+}
