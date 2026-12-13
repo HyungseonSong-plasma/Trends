@@ -1,0 +1,68 @@
+{
+  "revision": "R1D25-RECOVERY-SCREENING",
+  "execution_commit": "6be41dfa0f1389989fdb7a30c513c9087d7db5ac",
+  "ci": {
+    "run": 49095532478,
+    "status": "PASS",
+    "tests": 228
+  },
+  "source_archive": {
+    "id": 16668745799,
+    "sha256": "b042d33769a8298ee77c37874d305fc5b14a5a4ca2627aec1509bd5ea9f00caf"
+  },
+  "plan_sha256": "8b136b96e4b7f2947aa860453c7ebde5430a91bda5d8486c8033c79d887d8cdd",
+  "report_sha256": "6568404a0b847289289b522cfc58e4ee8fa2108f68d16104654ea55abb2afdcc",
+  "trial_count": 840,
+  "full_recovery_profiles": 267,
+  "selected": {
+    "config": {
+      "column_max_lines": 16,
+      "column_max_mean_words": 2,
+      "id": 510,
+      "strict_word_rescue": true,
+      "suffix_max_glyphs": 8,
+      "suffix_seed": "relation"
+    },
+    "added": 1584,
+    "candidates": 2869,
+    "covered": 22,
+    "matched": 22,
+    "lost": []
+  },
+  "neutral": {
+    "candidates": 6498,
+    "added": 5213,
+    "matched": 22
+  },
+  "baseline": {
+    "candidates": 1285,
+    "matched": 14
+  },
+  "pages": [
+    {
+      "paper": "P013",
+      "page": 9,
+      "candidates": 811,
+      "matched": 7
+    },
+    {
+      "paper": "P014",
+      "page": 13,
+      "candidates": 833,
+      "matched": 1
+    },
+    {
+      "paper": "P015",
+      "page": 4,
+      "candidates": 1225,
+      "matched": 14
+    }
+  ],
+  "scope": "EXPOSED_FAILURE_PAGES_ONLY",
+  "full_corpus_revalidation": "NOT_EVALUATED",
+  "adoption": "BLOCKED",
+  "reference_review": "NOT_EVALUATED",
+  "generalization": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "default_changed": false
+}
