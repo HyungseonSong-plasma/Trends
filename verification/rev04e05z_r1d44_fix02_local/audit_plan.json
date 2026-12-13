@@ -1,0 +1,13 @@
+{
+  "revision": "R1D44-FIX02-SCOPE-AUDIT",
+  "baseline": "bfffcb1d3e8bdc6e1f1d94c142bf450053c0b727",
+  "inputs": {
+    "composition": "e787d9706cc639859f2ef08dfb7c2399d3cd20f17d06d59468ad3763bb8cad83",
+    "packed": "0e2d34fbb1e77dee4b78d1d92c7612092f3aece4277a58a30a8bdc28c41b322f",
+    "scope": "6ff996b235ecdd04343b2d48f7e27393d73238ce4b0e7d70a4061b53559f72e8",
+    "spatial": "2ca26d9e078fdbc65b0d3ff96e347f41109e213c728e5c6c89935921059682c9"
+  },
+  "scope": "All 843 records inventory; 63 containment conflicts in 9 records on 3 source pages. Exact source PDF and bundle digest replay; no new PDFs or holdout.",
+  "rules": "For strict same-base script containment distinguish ordered direct-slot prefix (partial compatible evidence), skipped intermediate nested base (alternative attachment, geometry may support native chain but do not discard direct edge), or unresolved. Require native significant adjacency, API agreement for all participating leaves, and existing recursive_scope.attach and peer conditions; no threshold tuning. For root scope conflicts inspect intervening native leaves in existing slot; if intervening glyph is overbar U+00AF with overlapping x interval and same native line/baseline, classify OVERLAID_MARK_ORDER_AMBIGUITY; do not infer radical extent or remove mark. Keep all 63 conflicts, originals and packed counts unchanged; classify evidence, no new selected parse. Define explicit semantic gate requiring selected alternative, complete scoped leaf accounting, independent structural PASS, operator scope evidence and resolved relevant ambiguity; not a claim of actual review. No AST construction. Gate checks use versioned target ID, exact evidence IDs, explicit statuses; unresolved residuals or absent scope assessment block. Record reason per record, exact deterministic audit. Synthetic gate and diagnostic regression; no full corpus fusion or product wiring.",
+  "validation": "All 843 inventory records, exact 63 conflict audit with per-page distinct pairs; compare input identities, source hash and geometry replay. No final semantic selection; independent review unavailable."
+}
