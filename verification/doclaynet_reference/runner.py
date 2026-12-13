@@ -41,7 +41,7 @@ def page_id(shard,row,page_hash):
     return digest(canonical([shard,row,page_hash]))
 
 
-def build_manifest(evidence,plan):
+def build_manifest(evidence,plan,source_facts):
     expected=plan["expected"]
     records=evidence["region_records"]
     samples=evidence["samples"]
@@ -65,17 +65,34 @@ def build_manifest(evidence,plan):
     pages=[]
     regions=[]
     seen=set()
+    empty_pages=[]
+    source_audit=[]
     for sample in samples:
         key=(sample["shard"],sample["row"])
         require(key not in seen,"Duplicate sample row")
         seen.add(key)
         source=sample["primary"]
         h=source["page_hash"]
-        rows=by_page[key]
-        require(rows and all(r["page_hash"]==h and r["role"]==sample["role"] for r in rows),"Page provenance mismatch")
+        require(key in source_facts,f"Missing upstream source row: {key}")
+        fact=source_facts[key]
+        require(h==fact["page_hash"],f"Archive/source page hash mismatch: {key}")
+        require(source.get("pdf_sha256")==fact["pdf_sha256"],f"Archive/source PDF digest mismatch: {key}")
+        rows=by_page.get(key,[])
+        require(all(r["page_hash"]==h for r in rows),f"Region page hash mismatch: {key}")
+        require(all(r["role"]==sample["role"] for r in rows),f"Region role mismatch: {key}")
+        require(len(rows)==len(fact["category_ids"]),f"Region count differs from source: {key}, archive={len(rows)}, source={len(fact['category_ids'])}")
+        require(sorted(r["region"] for r in rows)==list(range(len(rows))),f"Region indices incomplete: {key}")
+        require(all(r["category"]==fact["category_ids"][r["region"]] and r["cells"]==fact["cell_counts"][r["region"]] for r in rows),f"Source annotation mismatch: {key}")
+        require(source["formula_regions"]==fact["category_ids"].count(3),f"Source formula count mismatch: {key}")
+        require((key in blocked_keys)==fact["bounds_invalid"],f"Quarantine/source mismatch: {key}")
+        source_audit.append({"shard":key[0],"row":key[1],"page_hash":h,"role":sample["role"],"region_count":len(rows),"status":"PASS"})
+        if not rows:
+            empty_pages.append({"shard":key[0],"row":key[1],"page_hash":h,"role":sample["role"],"status":"SOURCE_CONFIRMED_ZERO_REGIONS"})
+            print(json.dumps({"zero_region_source_verified":empty_pages[-1]},sort_keys=True),flush=True)
         if sample["role"] not in ("positive","negative"):
             continue
         require(key not in blocked_keys,"Invalid row entered scientific review")
+        require(fact["document_category"]=="scientific_articles",f"Scientific category mismatch: {key}")
         require(source["status"]=="DIAGNOSTIC_ONLY","Scientific page geometry unavailable")
         fs=[r for r in rows if r["category"]==3]
         require(bool(fs)==(sample["role"]=="positive"),"Scientific page class mismatch")
@@ -87,11 +104,14 @@ def build_manifest(evidence,plan):
         for r in fs:
             regions.append({"region_id":r["region_id"],"page_id":pid,"region_index":r["region"],
                             "category":3,"geometry":"NOT_EVALUATED","semantic":"NOT_EVALUATED"})
-    require(seen==set(by_page),"Unlinked region rows")
+    require(set(by_page)<=seen,"Unlinked region rows")
+    require(seen==set(source_facts),"Unlinked source sample rows")
+    require(len(seen)==100,"Sample count changed")
     require(Counter(p["role"] for p in pages)=={"positive":expected["positive_pages"],"negative":expected["negative_pages"]},"Scientific sample count changed")
     require(len(regions)==len(formula),"Formula review coverage mismatch")
     return {"revision":plan["revision"],"source_artifact":plan["source_artifact"],"scope":"DEVELOPMENT_ONLY",
             "pages":pages,"regions":regions,"quarantined_rows":quarantine,
+            "source_roster_audit":source_audit,"source_confirmed_empty_pages":empty_pages,
             "rights":"NOT_EVALUATED","semantic_reference":"NOT_EVALUATED","adoption":"BLOCKED"}
 
 
@@ -148,16 +168,21 @@ def main():
     p.add_argument("archive",type=Path)
     p.add_argument("--output-dir",type=Path,required=True)
     p.add_argument("--review",type=Path)
+    p.add_argument("--source-root",type=Path,required=True)
     a=p.parse_args()
     plan=json.loads(PLAN.read_text())
-    manifest=build_manifest(load_archive(a.archive,plan),plan)
+    evidence=load_archive(a.archive,plan)
+    from .source_replay import verify_sources
+    manifest=build_manifest(evidence,plan,verify_sources(evidence,a.source_root))
     review=json.loads(a.review.read_text()) if a.review else review_template(manifest)
     result=assess(manifest,review)
     a.output_dir.mkdir(parents=True,exist_ok=False)
     for name,value in (("reference-manifest.json",manifest),("review-template.json",review_template(manifest)),("gate-result.json",result)):
         (a.output_dir/name).write_text(json.dumps(value,sort_keys=True,indent=2,allow_nan=False)+"\n")
     print(json.dumps({"manifest_sha256":digest(canonical(manifest)),"pages":len(manifest["pages"]),
-                      "regions":len(manifest["regions"]),"quarantined_rows":len(manifest["quarantined_rows"]),**result},sort_keys=True))
+                      "regions":len(manifest["regions"]),"quarantined_rows":len(manifest["quarantined_rows"]),
+                      "source_roster_verified":len(manifest["source_roster_audit"]),
+                      "source_confirmed_empty_pages":manifest["source_confirmed_empty_pages"],**result},sort_keys=True))
 
 
 if __name__=="__main__":
