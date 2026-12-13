@@ -1,0 +1,49 @@
+{
+  "revision": "REV-04E-05Z-R1D18",
+  "baseline": "873ea072bc2e0869d2c4a60134ef977429f20ef4",
+  "dependency_status": "R1D17 regression passed; full native replay pending at freeze. This experiment is a predefined additive search, not a result-driven claim or product promotion.",
+  "scope": "Same 60 exposed development pages, 84 unadjudicated annotations, exact 53453 D3 and 13229 D4 proposals. No new generation; the D3 miss is outside screening scope.",
+  "controls": {
+    "baseline": "Frozen D4 id 869; preserve all baseline proposals in every alternative.",
+    "space": {
+      "max_lines": [
+        1,
+        2,
+        4,
+        8,
+        24
+      ],
+      "seed": [
+        "strict_or_label",
+        "extended_or_label",
+        "all"
+      ],
+      "mean_words": [
+        1,
+        2,
+        4,
+        null
+      ],
+      "blocked": [
+        "not_all_blocked",
+        "all"
+      ],
+      "gutter": [
+        "all",
+        "within_column"
+      ],
+      "labels": [
+        "at_most_one",
+        "all"
+      ]
+    },
+    "expected_trials": 480,
+    "rule": "D4 OR alternative predicate conjunction. Native features only; never reference coordinates or identities inside rule."
+  },
+  "protocol": {
+    "replay": "Use exact R1D16 pinned archives and R1D17 audit artifact; verify every candidate ID, geometry, native membership and stage, and replay R1D17 per-page diagnostic controls and region traces.",
+    "evaluation": "Fixed IoU>=0.5, maximum-cardinality matching plus independent coverage, per-role candidate counts and per-region match identity. Compare every setting. Preserve baseline matched reference IDs; retain every D4 candidate. No precision/F1.",
+    "selection": "Among settings covering and one-to-one matching all 83 D3-reachable draft regions without loss of baseline matched identities, choose minimum total candidates, then minimum annotated-negative candidates, then canonical trial ID. If none, no selected setting. Report Pareto frontier and all trial counts. Selection is exposed-development hypothesis only.",
+    "guard": "No changes to old algorithms or product defaults; no approved reference or holdout evaluation. Independent review, rights and fresh document-level evaluation required. No raw PDF/text in report."
+  }
+}
