@@ -1,0 +1,20 @@
+{
+  "revision": "FIX45",
+  "baseline": "c746ede587f73b6b547caaea4267108e2ca3f072",
+  "implementation": "f31790b3d02a708a76bfee9e2884eac81427bd91",
+  "totals": {
+    "audited": 3,
+    "exact_transform_replays": 3,
+    "paired_intrinsic_strokes": 0,
+    "near_vector_observations": 1
+  },
+  "archive": {
+    "name": "trends_r1d46_fix45_evidence.zip",
+    "sha256": "56c776bae7235c64cf2dc0eee0a054b608fbbf76c78b895dde838c462e9abdd3",
+    "matrix_sha256": "3d0547c92b4db4eee6b8dfb041d052faeb25795a9237c74fd8d4546914949d7f",
+    "bytes": 9830,
+    "library_file_id": "file_0000000057188209b77aa941318ea537",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Closed contour linear edges only; min span .65em chosen conservatively, not an externally validated overbar threshold. P001 vector near tip but not paired intrinsic stroke; P003 p10 visible bar in exploratory raster crop absent from get_drawings. Raster observation not a validated scope or proof of extraction API omission cause. No font bytes exported."
+}
