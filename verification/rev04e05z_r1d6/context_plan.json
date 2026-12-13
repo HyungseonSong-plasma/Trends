@@ -1,0 +1,36 @@
+{
+  "revision": "REV-04E-05Z-R1D6",
+  "baseline": "58b711f75793470b7e7072f4ef7d8bfa6daec680",
+  "prior": {
+    "run": 49067842847,
+    "artifact": 16656183377,
+    "digest": "sha256:b54b985dc6b70ed5df75c4270fda20c3288b38ce56a90fdd7181d16351ca34c5",
+    "formula_cells": 3056,
+    "matched": 171,
+    "contained": 171,
+    "blocked": 7
+  },
+  "scope": "Same pinned train shards and selected sample counts; no detector, holdout, runtime change or automatic adoption.",
+  "matching": {
+    "windows": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minimum_context_codepoints": 3,
+    "source_order": "Use supplied cell order within a region, never sort by geometry; no cross-region windows.",
+    "native_order": "Native rawdict line order; no cross-line matching.",
+    "rule": "Exact normalized text, unique source window across page and unique native occurrence, glyph-boundary checks at every cell boundary. Unanimous proposals per cell; reject every overlapping glyph claim across different cells. No coordinates used for selection.",
+    "baseline": "Replay R1D5 independently on identical eligible pages; compare coverage and overlap, do not force improvement."
+  },
+  "crop": {
+    "hypotheses": [
+      "crop_relative_scale",
+      "media_scale_minus_crop_origin"
+    ],
+    "status": "diagnostic only, no transform fitting or adoption; rotation zero only; keep no-text pages blocked"
+  },
+  "acceptance": "Report ambiguity and denominators, no forced match. Independent review and original document rights pending."
+}
