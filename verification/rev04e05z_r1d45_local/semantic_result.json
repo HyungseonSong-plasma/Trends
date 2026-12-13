@@ -1,0 +1,49 @@
+{
+  "revision": "R1D45-SEMANTIC-AST",
+  "execution_commit": "f3f6ad72eeb88096b4714eb7b1458acfbe67c216",
+  "plan_commit": "19fcc930574b58c1c4d298d7399b98819ecaf622",
+  "plan_sha256": "f3ee900d1d6df2f04ea739339435c7a8e550847c32ac46d23bf5c1eb3444ca75",
+  "ci": {
+    "run": 49142341749,
+    "status": "PASS",
+    "tests": 367
+  },
+  "source_archive": {
+    "id": 16687794144,
+    "sha256": "76147a63b85d0c9b60e12b8c6493df97f83db6b4e18896faa0033049abf6c3a7"
+  },
+  "synthetic": {
+    "positive_fixtures": 14,
+    "exact_expected_tree_matches": 14,
+    "deterministic_replays": 14,
+    "negative_fixtures": 12,
+    "expected_rejections": 12,
+    "source_elements": 61,
+    "source_partition": "EXACT",
+    "ast_nodes": 58,
+    "operator_registry_entries": 8,
+    "validation": "AST ownership and arity PASS; semantic/scientific validation NOT_EVALUATED"
+  },
+  "real_candidate_gate": {
+    "records": 843,
+    "status": "BLOCKED",
+    "prior_audit_sha256": "edf00081fa38aca72a7cdabb7743c5d47844c2923aea2905e029773300839735",
+    "verification": "Read pinned local audit; every record has no selected alternative and blocked admission. No real AST invocation or PDF extraction."
+  },
+  "evidence": {
+    "report_sha256": "216e1f1d5615339b2429d31d64876d16f32e0e85d83d81978e00700a2267a996",
+    "bytes": 57109,
+    "location": "Local synthetic expected/actual trees, typed AST and provenance records."
+  },
+  "limitations": "Synthetic grammar requires explicit token and power bindings, single ordered layout root. Number literal is bound to a source observation, not a general multi-glyph lexer. No implicit multiplication, lower-script semantics, integral/sum, overlay resolution, automatic symbol/quantity identification, dimension checking, evaluator or renderer. Quantity links are caller-provided, not physical inference. Synthetic fixtures use fixture attestations only, not independent human review; the production entrypoint unconditionally rejects. AST structural contract checks and expected-tree equality are not real-world semantic accuracy. No real ASTs, no independent review, no full corpus fixed-profile matrix, no holdout or product change.",
+  "next": "R1D46: integrated 5/5/3 fixed-profile corpus matrix; reproduce legacy recall-first candidate generation/triage on all 316 existing development/regression pages, preserve 241 draft regions and unannotated status, then fuse/parse with checkpointed evidence. Bound expensive stages and report unknowns; actual semantic admission remains blocked pending independently reviewed whole-layout scopes. No acquisition.",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_accuracy": "NOT_EVALUATED",
+  "scientific_assessment": "NOT_EVALUATED",
+  "real_ast_count": 0,
+  "adoption": "BLOCKED",
+  "full_matrix": "NOT_EVALUATED",
+  "final_holdout": "NOT_EVALUATED",
+  "external_acquisition": false,
+  "default_changed": false
+}
