@@ -1,0 +1,12 @@
+{
+  "baseline": "ef11da23ce387e12a9348de9939c8b5e51c5535a",
+  "protocol": "FIX26: verify 316 page identities and all 87 anchors against FIX04,06,07,08,10,22,25 and original retained roster. For each of 29 NO_OPERAND_EVIDENCE anchors report candidate ownership, prior proposal/stop, typed root/bar disposition or nonroot prefix and endpoint stops, and gate reason; classify without assuming truth. FIX27: deterministically choose lexicographically smallest candidate ID for each of 53 region fragments among pinned FIX23 supports and each of 29 missing anchors among original FIX04 owner IDs; deduplicate by page/candidate. Re-extract only selected pages; replay exact PDF/bundle/graph/fusion/layout hashes; reconstruct FIX01 rollback and FIX02 slot deltas where applicable and compare exact packed hash against FIX03. Store actual typed root trees and node provenance, compare exact slot membership for operator-containing nodes (anchor in direct base/operator slot, distinguish enclosing fraction/other nodes and unrelated script attachments); compare region fragment memberships against individual role slots, never union across alternatives. Explicit absent or partial scope, no structural correctness claim. FIX28: machine-readable reference protocol/schema with source IDs, per-role applicable/unknown/not evaluated and alternative representations, no forced exact matches on unknown references; exact ordered membership and topology separate; independent reference creation before viewing candidate output; no actual human reference annotation or holdout use. Synthetic controls and full local regression if possible. No candidate, product/main/default changes.",
+  "pins": {
+    "FIX25": "c7cc06a632433df48bcd3000da65ae62516436c5859eb797a077bf909260c860",
+    "FIX23": "6e68058e85a80e881d6d3536b5c2012a57707c8f7400534fc9198edb1174cf2f",
+    "FIX03": "960a3ba802075a487ae381fb2c1a4706e7287867c847b5cab8845f77bfdfd512",
+    "FIX01": "1339aa7436913100ce2566dfb3a97434e1568bc0d0823d8232bcc55df3194d9a",
+    "FIX02": "95f93126790ecc804952419cbbdc705a92646e51081066126b5b0cbf0c01eeff"
+  },
+  "completion": "3 planned deliverables equally weighted; separate execution, evidence and independent structural fidelity."
+}
