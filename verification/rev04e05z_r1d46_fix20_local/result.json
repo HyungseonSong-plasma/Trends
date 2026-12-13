@@ -1,0 +1,47 @@
+{
+  "plan": "4c84e90e237bae6147d3055709c3407e7ba2ac8b",
+  "implementation": "d5a612cf8879a2932d98820e9cff87820d51551b",
+  "semantic_ast": "BLOCKED",
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "revision": "FIX20",
+  "baseline": "7d90e9be1f496458bbbb63457d515f635aa3ac47",
+  "totals": {
+    "pages": 316,
+    "baseline_candidates": 40486,
+    "anchors": 87,
+    "anchor_pages": 30,
+    "covered": 79,
+    "uncovered": 8,
+    "added": 8,
+    "regions": 1835,
+    "operator_occurrences": 2750,
+    "components": 29160,
+    "component_glyph_observations": 49583,
+    "unassigned_raw_observations": 69028,
+    "edges": 20321,
+    "cross_line_edges": 1291,
+    "direct_edges": 786
+  },
+  "verification": {
+    "pdf_hashes": 13,
+    "fresh_pdf_pages": 30,
+    "exact_fusion_replays": 1835,
+    "independent_component_oracle": "PASS",
+    "original_source_membership": "PASS",
+    "other_candidate_fusion_replay": "NOT_RUN",
+    "combined_new_tests": 9
+  },
+  "archive": {
+    "archive": "trends_r1d46_fix20_evidence.zip",
+    "sha256": "06a25f77f31589a6123fa899b9563fabcf399fd64a4ac9b8bceddd25292329bf",
+    "bytes": 1093931,
+    "matrix_sha256": "a02cf880574d2e1e715f3de34c678b274b4994cc8804f3d93f1988b48073fcf2",
+    "library_file_id": "file_000000003bc08209be47ea9c6ff928aa",
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "limitations": "Components are connectivity, not operands; eight baseline-uncovered anchors not analyzed by this region route; original baseline retained."
+}
