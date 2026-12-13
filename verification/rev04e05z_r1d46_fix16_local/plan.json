@@ -1,0 +1,5 @@
+{
+  "baseline": "9aacef0e6c2f07f75377c5bfb4447cea481d3cd8",
+  "pin": "fae7466d6954faeb0afdaa19afa76af11786ec728d1a7c19ad6342d540417255",
+  "protocol": "Verify FIX10-15 pinned matrices and page lineage. Preserve existing graph unchanged; retain each FIX13 script path and FIX15 peer alternative as separate evidence observation linked to exact parent, source edge IDs and glyph membership; no Cartesian expansion or selected tree. Record every resource overlap with old nodes and other observations (same anchor corroboration/ambiguous role vs cross-anchor competition, and same-parent peer alternatives explicitly competing). Distinguish no new source membership vs added glyph observations. Independently verify ledger coverage, membership and collision pairs. Gate review-only integration on exact lineage; block product default, structural truth and semantic admission pending scope and correctness validation and explicit approval; no holdout use. No new candidate or source modifications. Synthetic controls and full prior regression."
+}
