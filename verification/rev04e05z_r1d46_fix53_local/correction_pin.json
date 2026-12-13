@@ -1,0 +1,8 @@
+{
+  "previous": "046907280f18423c9d7ef8e0517b49b00ad8744d",
+  "failure": "Anchor identity error on first live inference, no predictions emitted; native refs tuple while FIX52 expects JSON lists.",
+  "correction": "Serialize and deserialize neighborhood and attachment rows before calling unchanged FIX52 grammar. No inference threshold, truth, generator or score modification.",
+  "file": "verification/synthetic_2d_grammar.py",
+  "sha256": "159d51e2ea2e5c3dd7165b53e5626a20aecfa1a24a05efdcd62a498d90fa6027",
+  "tests": 10
+}
