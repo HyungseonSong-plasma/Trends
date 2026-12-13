@@ -1,0 +1,61 @@
+{
+  "revision": "R1D46-FIX10-OPERAND-ENDPOINTS",
+  "baseline": "8ab9a70236fd4c96a07e3a623c651e7ee33c5863",
+  "plan_commit": "8e91e852bbe7ee4068b4833bdc09c61231ffbd06",
+  "implementation_pin": "445fd5ae343219ae55205b99f101195bd61c8caf",
+  "replay_correction": "9f0df0c1e039a4860fefc3b86588f5b7af1d2168",
+  "counts": {
+    "pages": 316,
+    "anchors": 87,
+    "baseline_candidates": 40486,
+    "added": 8,
+    "nonroot_anchors": 51,
+    "reextracted_pages": 13,
+    "endpoint_options": 0,
+    "typed_options": 79,
+    "unique_options": 137,
+    "edges": 26,
+    "components": 58,
+    "ambiguous_components": 11,
+    "maximal_choices": 71,
+    "incomplete_components": 0
+  },
+  "stop_counts": {
+    "BOUNDARY": 6,
+    "END_OF_LINE": 2,
+    "GAP_OR_BAND": 1,
+    "MISMATCHED_DELIMITER": 1,
+    "NO_LEADING_DELIMITER": 30,
+    "NO_PINNED_NEIGHBOR": 5,
+    "OPERATOR": 6
+  },
+  "verification": {
+    "local_tests": 466,
+    "batches": [
+      216,
+      222,
+      28
+    ],
+    "new_tests": 16,
+    "old_graph": "UNCHANGED",
+    "prior_artifacts": "HASH_VERIFIED",
+    "initial_replay": "FAILED_TUPLE_LIST_COMPARISON_CORRECTED_CANONICALLY",
+    "initial_regression": "TIMEOUT_RESUMED_REMAINING_SUITES",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "artifacts": {
+    "archive": "trends_r1d46_fix10_evidence.zip",
+    "archive_sha256": "cc6e4c9e6b2ac35ff903d03de9cebd26dce4400c09d02f627998263b6bff6cf5",
+    "matrix_sha256": "b3a77c6ea560a0236e4fe8a0263dcfd716084d5388dc52af79a98ce2a8f14823",
+    "bytes": 78063,
+    "library_upload": "PASS",
+    "library_roundtrip": "NOT_VERIFIED_VISIBILITY",
+    "fix09_library_roundtrip": "PASS"
+  },
+  "scope_completeness": "UNKNOWN",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "next": "Audit fragmented native-line and superscript/subscript attachment geometry before adding any endpoint hypothesis; retain abstention and original graph."
+}
