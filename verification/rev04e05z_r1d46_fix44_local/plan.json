@@ -1,0 +1,10 @@
+{
+  "baseline": "3cd865c6323d93f329a33cfb05b9ae0acd44cb8e",
+  "pins": {
+    "FIX42": "0fb2c7a03b6ffc2c314c1aafea7c9d3561fd3d7269ccd7ba56f0d57e9557b2a1",
+    "FIX43": "fadb676093baa08fea051f5b9920663e79debb15a57640a959068b7dc3cf618d",
+    "FIX39": "ef7546b7be56096a73bbff8cd8d577c2217841f246ce7e58089d0a372d534eff",
+    "FIX07": "32bdb66ab64646854919f24dce8c949de573a50c7d8063f02763040b7ebb3aa1"
+  },
+  "protocol": "FIX44: match mutual raw/trace relation links across ALL candidate font xrefs using unique PDFMiner origin/size/Unicode state. Require exact mapped trace GID and embedded resource corroboration for full resource admission, separate state-only result and abstain on ambiguity. Preserve relation veto. FIX45: replay three FIX42 transformed outlines; identify paired horizontal top edges from closed decomposed contours with coincident right endpoint, positive thickness, minimum horizontal extent and top alignment within existing tolerance .05pt; distinguish intrinsic stroke from exactly joined vector extension, no inferred overbar based on bbox alone. FIX46: construct review-only native token run only below uniquely supported continuous intrinsic plus optional vector bar extent, reuse FIX31 corridor/gap/coverage/whole-token/ordering rules, no skipped token and no other-root/typed ownership admission; conservatively abstain if no eligible run. No new candidate, no semantic scope/accuracy, no holdout or default changes. Exact source and vector inventory pins, repeat/permutation tests, full regression if feasible. Never export font bytes or raw contour points. All 13 PDF and 316 roster checks; selected pages only."
+}
