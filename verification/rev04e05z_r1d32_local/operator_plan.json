@@ -1,0 +1,32 @@
+{
+  "revision": "R1D32-OPERATOR-LAYOUT",
+  "baseline": "d1f78d5df579e7e8511b3ba537f9f3e701664208",
+  "structure_sha256": "a1f7c3d56bc0984a6555681c86adf2431bbf4373c8bffe23261b7239e6b90e3f",
+  "grouping_sha256": "1821f51397c4556c34c5396fe37d600f3eb1b657f06b746545c954b4c10d421b",
+  "vector_sha256": "60c1c4718c9ebb5b34a6c7156576ef6bc520e40b81a531f1ddd54c86c28a16df",
+  "hierarchy_sha256": "582608e244917440bb77e11e246a0655bec8553a979896e35963959a64b32a67",
+  "operators": {
+    "∫": "INTEGRAL",
+    "∬": "DOUBLE_INTEGRAL",
+    "∭": "TRIPLE_INTEGRAL",
+    "∮": "CONTOUR_INTEGRAL",
+    "∑": "SUM",
+    "∏": "PRODUCT",
+    "√": "SQUARE_ROOT",
+    "∛": "CUBE_ROOT",
+    "∜": "FOURTH_ROOT"
+  },
+  "scope": "All 756 retained R1D28 graphs, exact R1D31 replay. Also source-only inventory across 316 existing pages (13 papers, no holdout), select first page in registered paper/page order containing each supported operator family INTEGRAL/SUM/PRODUCT/ROOT; on those pages build local glyph windows from source-only native geometry, not equation annotations. Separate source-window diagnostics from retained-candidate pilot.",
+  "rules": "Exact native single-codepoint identities only; do not substitute Greek sigma or letter S, or normalize unknown font encodings. For integral/sum/product use small baseline-run fragments above/below the operator, with bounded horizontal proximity; report all qualifying groups and ambiguity, not accepted limits. For roots retain contiguous immediate right-hand native run prefix as neighbor evidence only; do not assert radicand extent without verified overbar. For all operators retain source refs, geometry, original candidate and fraction records; no accepted semantic tree, no fabricated glyphs, no raw text export.",
+  "geometry": {
+    "limit_size_ratio": 0.8,
+    "limit_min_shift": 0.12,
+    "limit_max_shift": 1.25,
+    "limit_x_margin": 0.8,
+    "limit_gap_height": 0.65,
+    "right_gap_height": 0.6,
+    "window_x_height": 4,
+    "window_y_height": 1.5
+  },
+  "validation": "Synthetic exact identity, Greek sigma rejection, missing bounds, ambiguous groups, root neighbor no scope, deterministic source membership; exact pilot replay and all 316 source inventory pages. No structural gold or independent accuracy claim. MuPDF dependency explicit; no product change, new PDF downloads or holdout."
+}
