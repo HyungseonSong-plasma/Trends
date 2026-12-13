@@ -1,0 +1,128 @@
+{
+  "plan": "5faab42644c3b459467adda9250078d51d797e40",
+  "implementation": "3d0d0900d9856431c41353babbb31d5033bc7fa8",
+  "pages_checked": 316,
+  "fresh_pages": 0,
+  "pdfs": 13,
+  "baseline_candidates": 40486,
+  "scope": "UNKNOWN",
+  "structure_accuracy": "NOT_EVALUATED",
+  "semantic_ast": "BLOCKED",
+  "holdout": "NOT_EVALUATED",
+  "default_changed": false,
+  "main_changed": false,
+  "execution": "Joint stored source-token replay, separate stage matrices, no fresh PDF extraction.",
+  "revision": "FIX52",
+  "baseline": "cafedb65290222b60e4e0cc8e0e2d53397976862",
+  "totals": {
+    "anchors": 87,
+    "potential_roles": 205,
+    "draft_known_roles": 0,
+    "accepted_roles": 0,
+    "synthetic_score_examples": 5,
+    "operand_evidence": 76,
+    "provisional_union": 78,
+    "missing": 11,
+    "root_evidence": 33,
+    "sum_evidence": 27,
+    "integral_evidence": 16
+  },
+  "tasks_sha256": "f020169455fa53287924f58bb4dce88ad64129f8d5d0361ed2307fad952c6b8f",
+  "verification": {
+    "local_tests": 635,
+    "passed": 635,
+    "new_tests": 16,
+    "batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      101
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_source_files_byte_identical": 981,
+    "prior_archived_python_files_byte_identical": 76,
+    "matrix_repeat": "BYTE_IDENTICAL",
+    "roundtrips": 4,
+    "draft_cli": "PASS_UNAUTHORIZED",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "completion": {
+    "revision_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "grammar_analysis": {
+      "done": 87,
+      "total": 87
+    },
+    "grammar_prefix_anchors": {
+      "done": 33,
+      "total": 87
+    },
+    "new_provisional": {
+      "done": 2,
+      "total": 11
+    },
+    "admitted_new": {
+      "done": 0,
+      "total": 11
+    },
+    "operand_evidence": {
+      "done": 76,
+      "total": 87
+    },
+    "provisional_union": {
+      "done": 78,
+      "total": 87
+    },
+    "reference_roles": {
+      "done": 0,
+      "potentially_applicable": 205
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "artifacts": {
+    "50": {
+      "sha256": "a9e531f3a8bd75793d3255f1825292188de14d0bf8792c8e19643d320496c9bd",
+      "matrix_sha256": "f5957e171b582ad9fa059292c27384087fc2101249335820935070a910294611",
+      "bytes": 36758,
+      "library_file_id": "file_0000000080a48209bb9566896c92736b",
+      "archive": "trends_r1d46_fix50_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "51": {
+      "sha256": "2792bb9413d91a3e57cc0df7dbd50d05c959fdd4a4f5eaa28946e5f0b5b6e7db",
+      "matrix_sha256": "e8cb561c93d6c3cf0bcb7f4a69c3ca9975f54d4d8f6e314102b75f4536a280b3",
+      "bytes": 29354,
+      "library_file_id": "file_00000000a3c082098e49bdf430321c07",
+      "archive": "trends_r1d46_fix51_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "52": {
+      "sha256": "1c884ef7a37205afb5907c4aa809c8d0260f3033c5c24b43512308535ae1caa8",
+      "matrix_sha256": "73547fb1a792d8ba3f0d6ecde24e490e5eca3e32596905b1546ee9ebbc105f01",
+      "bytes": 35667,
+      "library_file_id": "file_0000000092a08209bb581e5ba78b9328",
+      "archive": "trends_r1d46_fix52_evidence.zip",
+      "roundtrip": "BYTE_IDENTICAL"
+    },
+    "neutral": {
+      "archive": "trends_r1d46_fix52_neutral_review.zip",
+      "sha256": "45f6219378616f1d5da4b75dd8427d4e3def14a14a2cb008553815ba852626a6",
+      "bytes": 1911065,
+      "library_file_id": "file_000000007fc082098c8d3b97767cb393",
+      "roundtrip": "BYTE_IDENTICAL"
+    }
+  },
+  "limitations": "No real reference labels, trusted authorization or accuracy measurement. Draft validation checks source membership/status/topology traversal but not actual reviewer independence or semantic validity. CLI requires restored source and prior handoff; neutral package excludes predictions and raw PDFs. Synthetic scoring examples only. Thresholds and grammar conventional choices are exploratory. Source hashes and page roster verified, no fresh extraction. No candidate or product changes. GitHub stores plans/pins/results, executable overlays and logs in private Library.",
+  "next": "FIX53-55: create a pre-pinned programmatically generated synthetic PDF/AST benchmark with known role membership and topology across 2D operators, negative text cases, fonts and layout variations, separate generated truth from extraction input; implement bounded 2D grammar composition with explicit source attachments and alternatives; evaluate matched synthetic cases and report recall/precision/role/topology fidelity separately from real development evidence, keep genuine reference review workflow open. No holdout or automatic product promotion."
+}
