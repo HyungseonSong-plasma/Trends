@@ -1,0 +1,91 @@
+{
+  "baseline": "f9fe8350a6edb9c0f552560949ba8765b1a8c1f6",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "plan": "d6148c1c048c8d46e02d3a627ce5b9cba8dbbeac",
+  "implementation": "8f47bd954b7350e01752d1e049fbc48c15f1cd72",
+  "archive": {
+    "name": "trends_r1d46_fix95_97_evidence.zip",
+    "sha256": "c2afb2d71d87e806ff75a995d2bc4a42979b9e8c3fecfb0126911113bad278c3",
+    "bytes": 116719,
+    "file_id": "file_00000000e2b482099385b4386a2bd2bb",
+    "library_file_id": "libfile_698804016d48819191e83420af978f44",
+    "manifest_sha256": "b24388d81a018a4fc757c8c66fdb7224ab8c83e2b93b338f1ca8862900fc5ba7",
+    "manifest_members_verified": 47,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_EXPOSED_DEVELOPMENT_ONLY",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX97",
+  "parent": "0a734a79639ba41cd9f21ae28a9b58f4a34a316f",
+  "totals": {
+    "challenge_joint_any": "8/8",
+    "challenge_joint_unique": "6/8",
+    "operator_any": "26/26",
+    "operator_unique": "24/26",
+    "options_exact": "26/28",
+    "negative_fp": "0/4",
+    "legacy_screen_pages": 202,
+    "legacy_fresh_pages": 2,
+    "legacy_cohorts": 9,
+    "legacy_known_metrics": "UNCHANGED",
+    "legacy_unknown": "VERTICAL_ROOTS:1 remains UNKNOWN",
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 781,
+    "algorithm_passed": 781,
+    "quality_tests": 73,
+    "quality_passed": 73,
+    "total_passed": 854,
+    "new_tests": 17,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      247
+    ],
+    "quality_batches": [
+      9,
+      17,
+      6,
+      6,
+      14,
+      9,
+      6,
+      6
+    ],
+    "base_files_byte_identical": 981,
+    "prior_archived_python": 162,
+    "prior_target_python": 136,
+    "prior_quality_python": 26,
+    "challenge_prior_nonempty_preserved": 21,
+    "repeats": "BYTE_IDENTICAL_3_JSON",
+    "new_ci": "NOT_EVALUATED",
+    "post_inference_tests": {
+      "source/verification/test_radical_assembly.py": "ed98898c1504173b3f0b16d4d37a7d1315eab6b8c51c28415ffb82d0f0239e90",
+      "quality_ibr_fix95_97/test_assembly_projection.py": "4700df159c83253d7d84bc79bd4fa341370fb8405d9864ee3a26134a172e19d8"
+    }
+  },
+  "metrics_sha256": "1ba058af9420537895389921ef3b2af6acb3ffa464e93b6c8e4cd9b877f9fadf",
+  "integrity_sha256": "4d78cf3129c02c052718544ce72ec40add5d87263a6d80b30a85c4050884d071",
+  "score_sha256": "c03aa384bfd52b557ed58acc3fb59b210b5f3e3aa3951033e81c36597ed21894",
+  "legacy_screen_sha256": "815ba952189b6d8b0052f1c2b6350e12505a80988a98015f95c992b1858b41dc",
+  "completion": {
+    "scoped_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "Evaluation-only logical projection uses inherited source-evidence normalization marker but no raw Unicode agreement. Source pieces retained in separate audit. Same-author exposed challenge; no new generalization cohort. Test controls added after first comparison. Legacy screen checks literal Type1 Encoding resource names in frozen known PDFs, not universal eligibility or full re-extraction. No HCA closure, independent reference, real corpus rerun, official IBR, code coverage, CI, holdout or default promotion. Executable artifacts in private Library. Next proposed scope: prospective varied extender counts/fonts and competing piece chains, address multi-glyph projection contract and independently specified scope ambiguity, audit prior guards only within authorized scope.",
+  "next_status": "PROPOSED_NOT_ASSIGNED"
+}
