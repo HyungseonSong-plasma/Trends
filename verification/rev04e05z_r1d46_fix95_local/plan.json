@@ -1,0 +1,5 @@
+{
+  "baseline": "f9fe8350a6edb9c0f552560949ba8765b1a8c1f6",
+  "scope": "development-only, FIX94 exposed failure",
+  "protocol": "Inspect Type1 pieces with explicit encoding Differences, omitted Unicode, unique mutual trace and content state, embedded glyph identity and upright unit transform. Preserve raw glyphs, use separate logical assembly record with top/zero-or-more middle/bottom and unique common stem strip from unhinted outline points; require overlapping adjacent vertical ranges, unique vector top join, no duplicate parts. New parent fraction review only when exactly two child roots with verified independent bars and disjoint source-owned operands, one divider, whole local token partition. Never treat piece as independent root or mutate original evidence. Scoring uses explicit logical projection in separate copy, no source mutation. Same-author previously exposed benchmark, no independent acceptance. Existing baseline results untouched. Report partial completion if time limited; no default/main/holdout. Source inspection before pin disclosed."
+}
