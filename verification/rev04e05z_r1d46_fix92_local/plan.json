@@ -1,0 +1,6 @@
+{
+  "baseline": "126d4f31c278339e3f35138072a1f220d4ac8216",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "FIX92 generalize sibling root-only partition to connected component of verified local corridors. Require pairwise disjoint source bar/ink intervals, each gap exactly one source-verified infix connector, whole tokens, common baseline, no extra bars, preserve prior options. FIX93 fraction under outer root with two children: unique divider between disjoint child ink+bar extents; exact whole-token and source-role membership, child bar and parent enclosure checks, no guessing other layouts. Independent declared occurrence correspondence with prefix x then remaining y for outer plus vertical child anchors; same-author development not official IBR; ambiguity abstains. Freeze new source-authored TeX cohort and reference before inference. FIX94 explicit file/page hash, source identity and proposal reference validation, including optimized Python guard probe; no historic assert edits or claim independent AUD closure. Compare old and new using same scorer. Preserve legacy source and options; targeted cache replay distinct from full inference. No real accuracy, holdout, main/default or governance changes."
+}
