@@ -1,0 +1,25 @@
+{
+  "plan": "a47487085dab6bc1cdbeba5fd2ce990aed8ca414",
+  "files": {
+    "source/verification/component_radical_layout.py": "1bf5b986dfd3afb98e7abdc4be8a5e70cf107c535d3efdd55e5ea5cea7b7ed7c",
+    "source/verification/component_radical_matrix.py": "37a0f970078e30c7ba217326525ce753b5872b9f34bbd83ea4f9bee099b73412",
+    "source/verification/provenance_guard.py": "c71aee79ff69ac56e07aa61ebd66a7dfe8ca9f4010d1cf121a0246e70fe1e7af",
+    "quality_ibr_fix92_94/author.py": "3a3cf453c1c2416dad1d082f2698c6565065aa3fe54e69a4346bc4d634d9b097",
+    "quality_ibr_fix92_94/order_occurrence.py": "eca0f44a7edec0f742c20f715ed7e005a54b587713ded1dcf3f520025f5c1cf7"
+  },
+  "challenge": {
+    "pdf": "392ffc20cb2e39803087e7cc2ff69f3c304b9309fe1dae89b72d313073560854",
+    "truth": "50fde436c87ed567cb33fb6c2b3c30c5c94e1e5fa4687336401ed2783990c9be",
+    "render_manifest": "49995a61cd94ffdcd1e3645642ad942834619d6b0928d93b0e4f96f49c34ec9c",
+    "pages": 6,
+    "positive": 8,
+    "negative": 4
+  },
+  "pre_inference_tests": {
+    "algorithm": 12,
+    "quality": 6,
+    "passed": 18
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Same-author PDF development references; inspected exposed FIX90 vertical examples before design. Component only baseline sibling roots, fraction only two disjoint child roots; add alternative when prior child scope conflicts, no replacement. New guard checks actual PDF bytes at entry and exit, page digest and newly added option ownership; no historic assert fix."
+}
