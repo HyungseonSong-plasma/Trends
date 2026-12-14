@@ -1,0 +1,140 @@
+{
+  "revision": "IBR-HANDOFF-R13",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "parent": "IBR-HANDOFF-R12",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "23ee6ad244b5ad85025023c8a51cabdc5cf6de9c",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "NOT_APPLICABLE_NO_NEW_TRENDS_INFERENCE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r13.zip",
+    "file_id": "file_000000006a4082119babd721c8628488",
+    "library_file_id": "libfile_0e979734ba448191b29fe59254900421",
+    "sha256": "dfd8bfbc6614466d4db2851d2ca8264e850377cdd2c3c98afa239065ded162a9",
+    "bytes": 107243,
+    "members": 27,
+    "manifest_sha256": "aea8b0429350ed22b85f68eac2b771ca40bf323f434f18c8cdc22124638aec7d",
+    "verified_members": 26,
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R13-01",
+      "status": "SUBMITTED",
+      "scope": "declared DAG, maximal pairwise disjoint root sets, conservative shared lineage for four R12 readouts",
+      "limitations": "not causal or statistical independence proof"
+    },
+    {
+      "id": "R13-02",
+      "status": "SUBMITTED",
+      "source": "R12 archived evidence byte-identical to pinned parent ZIP",
+      "unique_source_groups": 15,
+      "paired_variants": 60,
+      "runs": 2,
+      "metric": "identifier inventory, ASCII and mathematical italic allowlist; coverage returned/n; selective risk wrong/returned; undefined at zero return",
+      "thresholds": [
+        {
+          "min_votes": 1,
+          "returned": 60,
+          "correct": 37,
+          "wrong": 23,
+          "abstained": 0
+        },
+        {
+          "min_votes": 2,
+          "returned": 60,
+          "correct": 37,
+          "wrong": 23,
+          "abstained": 0
+        },
+        {
+          "min_votes": 3,
+          "returned": 56,
+          "correct": 37,
+          "wrong": 19,
+          "abstained": 4
+        },
+        {
+          "min_votes": 4,
+          "returned": 41,
+          "correct": 37,
+          "wrong": 4,
+          "abstained": 19
+        }
+      ],
+      "two_declared_roots": {
+        "returned": 0,
+        "abstained": 60,
+        "risk": null
+      },
+      "paired_reference": {
+        "n": 45,
+        "returned": 26,
+        "correct": 26,
+        "wrong": 0,
+        "abstained": 19,
+        "scope": "privileged paired intact original, includes original itself, not deployable or independent benchmark"
+      },
+      "limits": "R12 archived extraction, no fresh inference, no calibrated confidence or generalization"
+    },
+    {
+      "id": "R13-03",
+      "status": "SUBMITTED",
+      "presentation_groups": 8,
+      "new_pdf_pages": 8,
+      "context_records": 16,
+      "closed_task_local_sets": 6,
+      "open_sets": 2,
+      "controlled_outputs": {
+        "first_only": {
+          "UNRESOLVED_UNIQUENESS": 8
+        },
+        "listed_set": {
+          "PASS_SET": 6,
+          "UNKNOWN_COMPLETENESS": 2
+        },
+        "overbroad_set": {
+          "FAIL": 6,
+          "UNKNOWN_COMPLETENESS": 2
+        },
+        "abstain": {
+          "ABSTAINED": 8
+        }
+      },
+      "first_only_given_context": "8/16",
+      "provided_meaning_control": "16/16",
+      "limits": "context descriptions separate JSON, labels supplied not inferred, closed relative to task vocabulary, not mathematical universal exhaustiveness"
+    }
+  ],
+  "verification": {
+    "unit_tests": "24/24",
+    "pre_run_hashes": "8/8",
+    "repeated_outputs": "5/5 BYTE_IDENTICAL",
+    "visual_review": "8/8 same author",
+    "test_timing": "after first experiment",
+    "archive_roundtrip": "BYTE_IDENTICAL"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_NO_LIVE_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "first_deliverables": 15,
+    "total": 18,
+    "scoped_pilots": 3,
+    "scoped_total": 3
+  },
+  "next_action": "Prospective work in existing IBR scope: validate independent evidence channels; context-linked reference design; source-group uncertainty and reporting. No product changes or acceptance rule changes.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
