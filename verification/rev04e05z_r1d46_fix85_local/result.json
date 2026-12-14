@@ -1,0 +1,83 @@
+{
+  "plan": "fb4bc13e01758eeb34e4ee550b347d281034f008",
+  "implementation": "9c379d4493c01ce9d96c096bf944d4473db79455",
+  "archive": {
+    "name": "trends_r1d46_fix83_85_evidence.zip",
+    "sha256": "54f280a8c2e6f97d523e4321bea1748418f617a685bf96eff727559c90102514",
+    "bytes": 146826,
+    "file_id": "file_00000000a8fc8209bd0b8fa4c5cff606",
+    "library_file_id": "libfile_f0468567e55481919e6d17f03cd01580",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "3b1b4ef15d1f864c41d6d0d8c8b4ccef3cfbcdadf195239c67fb0f6db81f6912"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX85",
+  "baseline": "55a27b065455f4de9727ec2a38845a0fa581c5e3",
+  "faults": {
+    "scope": "OUTPUT_FAULT_INJECTION_NOT_CODE_MUTATION",
+    "valid_detected": 288,
+    "valid_total": 288,
+    "malformed_rejected": 32,
+    "equivalent_preserved": 80,
+    "total_injected": 400,
+    "baseline_excluded": 0,
+    "score_sha256": "31f1894d945b3fad2813ff6094841c6f3e7c96ec8614ab3129d4a95cf75857ac"
+  },
+  "verification": {
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      205
+    ],
+    "algorithm_tests": 739,
+    "algorithm_passed": 739,
+    "quality_batches": [
+      9,
+      17,
+      6,
+      6
+    ],
+    "quality_tests": 38,
+    "quality_passed": 38,
+    "total_tests": 777,
+    "total_passed": 777,
+    "new_tests": 14,
+    "base_files_unchanged": 981,
+    "prior_target_python": 119,
+    "prior_quality_python": 10,
+    "prior_nonempty_anchors_preserved": 150,
+    "fresh_legacy_pages": 24,
+    "legacy_cohorts": 6,
+    "legacy_mode": "PINNED_CACHE_PLUS_EMPTY_ROOT_PAGE_REPLAY",
+    "new_cohorts_repeat": "BYTE_IDENTICAL",
+    "new_ci": "NOT_EVALUATED",
+    "post_inference_files": {
+      "source/verification/test_fenced_fraction_layout.py": "fc45cc329f56279f92fe1ee9a64c0f6dd17c6fbdcf35959ba2235550db3ca693",
+      "source/verification/fenced_fraction_incremental.py": "6eff5240abde923cfada743cf991ddea8da63bf32d8836bf06d783a6533a163b",
+      "quality_ibr_fix83_85/test_output_faults.py": "6be0a83800172ac71684a6fdf06c75487874310d40bceaff6637bee2f6ac77fb"
+    }
+  },
+  "metrics_sha256": "5f29d2854637adb959f59f2076df0d15a2b4738d3d73268988a348181448f9dc",
+  "integrity_sha256": "b8713471b71ac70998bf08b0df4f0b5921ff853cee4f27ee9d5e7c83c5f7feaa",
+  "completion": {
+    "revision_scoped_deliverables": {
+      "done": 2,
+      "total": 3,
+      "partial": "FIX83_RESEARCH_ACCESS"
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "prior_real_evidence": "76/87",
+  "prior_real_provisional": "78/87",
+  "independent_real_roles": "0/205",
+  "limitations": "Source-authored graph and TeX, no independent real truth or official IBR. IBR R06/R07 inaccessible; not applied. Fault operators predeclared, valid output changes only, no source-code mutation. Equivalent controls not errors; malformed controls separate. Eight blank pages have no eligible fault injection. New tests and incremental runner authored after first inference; pinned inference/fault logic unchanged. Legacy scores based on previous cached predictions with fresh 24-page new-path replay, not full extraction. New two cohort PDFs/truth/predictions/scores/faults repeated byte-identical. No real corpus, holdout, new CI, code coverage or semantic admission; main/default unchanged. Library executable archive verified; GitHub pins and reports only.",
+  "next": "FIX86-88: resolve repeated-glyph role reference alignment with source-authored instance identity and independently specified placement matching, no matching optimized on candidate topology; keep prior literal scorer frozen. Add distinct-position repeated-operand and nested-radical controls, bounded recursive radical composition using exact bar containment and nonoverlap, explicit abstentions on ambiguous nesting. Apply accessible IBR handoff text only if available, run frozen strata and new controls separately, evaluate code mutation of a temporary scorer copy if feasible, preserve all original sources."
+}
