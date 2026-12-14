@@ -1,0 +1,11 @@
+{
+  "baseline": "755c03e78ff2d3d60c737754b5d1a2c9d01ad92e",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "update": "UPD-001",
+  "exposure": "FIX88 source and failed sibling pages inspected before design. No blind cases.",
+  "plan": {
+    "FIX89": "Pair-only sibling root fallback on empty prior. Unique source-bound joins, disjoint ink/bar x spans, union of original local whole tokens; all nonanchor tokens partitioned into within-bar operands or exactly one explicit infix connector between left bar and right ink, consistent body baseline, no competing bars, parse existing grammar, prior successful options must match same proposed role and bar ownership. No whole-expression semantic claim; connector retained as evidence. Explicit raise not assert for mandatory checks.",
+    "FIX90": "Source author declares per-literal axis (x default, y only explicitly authored vertical ordering); exact multiplicity and finite source-agreed observations, minimum separation inherited .25pt, tied orders unresolved; no matching from predicted roles. Separate new TeX development cohort, two styles, sibling roots with alternate infix/same literal, fraction with vertically repeated literal, repeated root anchors in fraction as stress, empty and prose controls; freeze reference before inference. Re-score old FIX88 with old and new evaluator on same inputs, compare new path.",
+    "FIX91": "Two surviving mutants from FIX88: construct duplicate occurrence label across groups without changing coverage set, and wrong hash combined with malformed reference page to test fail-before-processing contract; test temporary scorer copy, exact original mutant strings, report if detected by stronger test or redundant end-to-end guard. Preserve original scorer and tests. Report post-inference vs pre-inference tests, cache legacy only with explicit applicable page replay, no changes to official IBR, no holdout/main/default. HCA02-03 noted mandatory assert risk in prior chain, no historical edits; new guards explicit. IBR R11 previously read-only replay, do not claim full independent metrics."
+  }
+}
