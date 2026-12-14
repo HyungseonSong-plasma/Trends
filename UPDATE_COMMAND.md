@@ -16,3 +16,6 @@ update_id, governance_sha, role, checkpoint_ref (repo/branch/full commit/path or
 
 ## Current release
 Read UPDATE_INDEX.json and the appropriate role packet. Acknowledge only relevant items. Research notes are informative, not executable.
+
+## Receipt routing (UPD-001)
+The designated shared receipt channel is [GitHub Issue #23](https://github.com/HyungseonSong-plasma/Trends/issues/23). On `업뎃`, after checking the applicable packet, post a sanitized receipt comment here and report the comment URL in chat. Check existing receipts first; link unchanged receipt instead of duplicate posting, and add a new correction when status changes. Never disclose restricted content. If writing is unavailable, report CHAT_ONLY with the actual receipt so OWNER can relay it. GOV checks actual comments, evidence references and policy alignment; self-reported APPLIED is not independently VERIFIED. No change to release packet content or task authority.
