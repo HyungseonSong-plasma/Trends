@@ -1,0 +1,106 @@
+{
+  "plan": "7f813c7dabfbab15b39fd47207529de942bfee6c",
+  "implementation": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "prospective_pin": "00cde3d07ae9f378994ccacd3a57220fbc0397c3",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "archive": {
+    "name": "trends_r1d46_fix101_103_evidence.zip",
+    "sha256": "480cfefd6e521d60357432360ecd641ac73331ca36f18fea9181d121807c9c22",
+    "bytes": 211325,
+    "file_id": "file_00000000876c8209889d4ef43d937d1e",
+    "library_file_id": "libfile_87f902cb5004819194c6a6dd09f792f0",
+    "manifest_sha256": "e73d4d88c4cab69e4b9b98e901eac9f4767d1f609dee9f7814f2c6738d56aaba",
+    "manifest_members_verified": 81,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_DEVELOPMENT_ONLY",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "revision": "FIX103",
+  "baseline": "ff64bf418da53b37500a4a92989659277c3131e0",
+  "totals": {
+    "frozen": {
+      "positive": 16,
+      "negative": 8,
+      "before": 6,
+      "after": 8,
+      "unique": 6,
+      "anchor_correspondence": "36/48",
+      "operator_exact": "24/48",
+      "negative_fp": 0
+    },
+    "prospective": {
+      "positive": 8,
+      "negative": 4,
+      "before": 0,
+      "after": 4,
+      "unique": 3,
+      "computer_modern_13": "4/4",
+      "mathpazo_13": "0/4",
+      "operator_exact": "12/24",
+      "anchor_correspondence": "18/24",
+      "negative_fp": 0,
+      "exact_options": "12/13",
+      "intrinsic": {
+        "new_single": 7,
+        "agreed_existing": 16,
+        "assembly_piece": 16
+      },
+      "rejected_assembly_chains": 2,
+      "prior_options_preserved": 1
+    },
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 796,
+    "quality_tests": 85,
+    "total_passed": 881,
+    "new_tests": 15,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      262
+    ],
+    "base_files_byte_identical": 981,
+    "prior_python_byte_identical": 171,
+    "prior_target_python": 140,
+    "prior_quality_python": 31,
+    "frozen_prior_options_preserved": 20,
+    "prospective_prior_options_preserved": 1,
+    "frozen_cohort_repeat_artifacts": 16,
+    "prospective_repeat_artifacts": 20,
+    "repeat_byte_identical": 36,
+    "test_file_sha256": "149ad15bec0a3ec3bbec1b00ef05d640fa3437840e28cae96aa63e0ec7ce0a18",
+    "new_ci": "NOT_EVALUATED"
+  },
+  "metrics_sha256": "6cf2960406298416a68bed632c4cad10c4bf375f2d979128ea6676a0bcbc26cb",
+  "integrity_sha256": "15763097ef401ad75a77822b983a8126cc7fb059b575a021332ddeef213b2a6c",
+  "scores": {
+    "lmodern10": "58ca9f026df51c80a3c5cb2cab067681094735e11703e94694d486673b36167b",
+    "lmodern17": "f9a838f21c7deb7c68169d887e6d64294f1b43a3b399f3b217f6aab6ed1d3857",
+    "mathpazo10": "05689ad1e1fad72d563cafef6b0d50ba97fa25167594f18c62aaaf98ade85c26",
+    "mathpazo17": "92e951f0f70fadb722329e8ef8e25669b2586d5c9fde2ec2f2be38de939d616c",
+    "computerModern13": "789e593a58ddbfaa43b7ecd480c81ffa018bf8bc8a3035c849b165520b39ee65",
+    "mathpazo13": "f58d4a32dcc98dc10dc456fa8478576fe4abcec9feaab6690d23f85eb56f0f63"
+  },
+  "completion": {
+    "scoped_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "universal_font_support": "NOT_ESTABLISHED",
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "New tests written after first exposed-cohort inference, before prospective inference. Prospective uses same authored structural families in new font/size settings; requested 13pt may be substituted by TeX. No independent gold or novel structural-family inference. Prior observation and source digests preserved, earlier raw normalization overlays retained. Inherited join tolerance unchanged; MathPazo remains failed despite intrinsic evidence. No other older cohort rerun, real paper evaluation, official IBR, CI, code coverage, HCA closure, holdout, semantic admission or default promotion. GitHub report pins and Library executable archive.",
+  "next": "PROPOSED_FIX104-106: investigate why design-outline/bar joins differ for MathPazo via actual font metrics, stroke geometry and exact content transformations; preserve uncertainty, no threshold widening to fit exposed gold. Independently predeclare new font/encoding or source geometry controls and broader nested composition. Keep all frozen references and prior options; no holdout or default promotion.",
+  "next_status": "PROPOSED_NOT_ASSIGNED"
+}
