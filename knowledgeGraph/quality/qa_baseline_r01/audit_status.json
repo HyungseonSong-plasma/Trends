@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "revision": "QA-BASELINE-R01",
+  "scope": "ADVISORY_HANDOFF_AND_EXISTING_QA_SELF_TESTS",
+  "date": "2026-12-14",
+  "baseline_main": "3177d15ae09843398cf9954395a0f2d49d25c907",
+  "source_receipts": {
+    "HCA26": "https://github.com/HyungseonSong-plasma/Trends/issues/23#issuecomment-7687492260",
+    "HCA28": "https://github.com/HyungseonSong-plasma/Trends/issues/23#issuecomment-7687849984",
+    "HCA30": "https://github.com/HyungseonSong-plasma/Trends/issues/23#issuecomment-7690941755"
+  },
+  "existing_framework": {
+    "cq_rev05a": "1cf7c0fc7b198704347ede7052a9a7886c6a3aa3",
+    "cq_rev05b": "769df97f8f377e99c9a926dd46400df97f3dbfff",
+    "cq_rev05c": "0b36f9096d908551948edff95274e50d170c4759",
+    "cq_rev05d": "75311b17475946112fb8986c4d2e2a3e807c631e",
+    "cq_rev05e": "e8026484351a5df0e434a2dc336e27be328e90f1",
+    "devpolicy": "6e75c96f8776fe209cc999fe9b37176a676fa76f",
+    "all_ancestors_of_baseline": true
+  },
+  "latest_audit": {
+    "revision": "HCA-30-R01",
+    "subject": "FIX111 experimental runtime derivative, not main or FIX124",
+    "runtime_sha256": "b4da85eea06097cfcccc7543c4e80e4b0b8a629129202730f003595d76eae808",
+    "evidence_status": "PUBLIC_RECEIPT_ONLY",
+    "archive_sha256_reported": "799ba6f69c0305b7885d3e1d4f80106e29f5572d9682bc97f404c7171de8c72a",
+    "raw_archive_access": "BLOCKED",
+    "reported_scoped_completed": 5,
+    "reported_scoped_total": 6,
+    "reported_open_groups": 22,
+    "reported_closed_groups": 0,
+    "reported_review_occurrences": 617,
+    "reported_function_cases": 18,
+    "reported_function_executions": 54,
+    "reported_cli_cases": 4,
+    "reported_cli_executions": 12,
+    "reported_execution_outcome": "EXPECTED_OUTCOMES_MET",
+    "independent_rerun": "NOT_EVALUATED"
+  },
+  "priority_proposals": [
+    {
+      "id": "HC-10",
+      "reported_priority": "P0_PROPOSED",
+      "summary": "Mandatory integrity checks",
+      "status": "OPEN_RECHECK_REQUIRED",
+      "owner_role": "DEV",
+      "verification_role": "AUD",
+      "next": "Pin applicable target and exact original audit evidence; determine which paths remain affected, propose scoped fix and regression including optimized Python; independently recheck exact repaired SHA before closure."
+    },
+    {
+      "id": "AUD-28",
+      "status": "BLOCKED",
+      "summary": "Targeted repair verification",
+      "next": "Supply immutable repaired candidate and changed-source/regression evidence."
+    }
+  ],
+  "remaining_issue_groups": {
+    "count_reported": 22,
+    "details": "See original authorized audit register; no fabricated list or disposition.",
+    "status": "RECONCILIATION_REQUIRED"
+  },
+  "baseline_ci": {
+    "suite": "existing code_quality/tests",
+    "purpose": "QA tool self-regression only",
+    "release_gate": "UNCHANGED",
+    "new_hca_scanner": "NOT_IMPORTED",
+    "new_hca_execution": "NOT_EVALUATED"
+  },
+  "constraints": [
+    "No product implementation changes or new acceptance thresholds",
+    "No confidential or project-only HCA source/fixtures copied to public repository",
+    "Do not apply FIX111 findings to main or FIX124 without exact-source reconciliation",
+    "No official IBR, release, or holdout claim",
+    "Governance branch never merged"
+  ]
+}
