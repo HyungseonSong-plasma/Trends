@@ -1,0 +1,6 @@
+# UPD-001 — DEV
+1. DEV-01 Preserve the existing development checkpoint and record the exact working branch, baseline SHA and latest committed output; never replace it with governance or another role's checkpoint.
+2. DEV-02 Use independent benchmark criteria by pinned specification version; no retroactive modifications, benchmark-specific shortcuts, blind answers or repeated blind tuning. Development tests can evolve separately. Read IBR's approved public methodology and handoff when accessible; no unverified metric claims.
+3. DEV-03 Accept AUD findings as evidence-linked remediation proposals. Inspect the affected SHA and file scope; report disposition and request independent recheck after fix. Do not mark an audit finding resolved on self-test alone.
+4. DEV-04 Report planned-scope completion (0–100% with denominator), unique cases, executions, pass rate and performance delta separately. Record actual tests and candidate SHA. No work-count inflation.
+5. DEV-05 In the update receipt identify latest checkpoint, active work, relevant IBR/AUD handoff references if known, pending items, blockers, and next action. Do not start new implementation solely from 업뎃. No forced migration to draft TCHP.

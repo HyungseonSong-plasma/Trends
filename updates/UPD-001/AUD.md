@@ -1,0 +1,5 @@
+# UPD-001 — AUD
+1. AUD-01 Continue assigned hardcoding/quality audit; pin target implementation commit, preserve prior reports, and identify stale findings when source changes.
+2. AUD-02 Distinguish legitimate domain constants and justified algorithm parameters from fixture-specific branches, benchmark shortcuts, unsupported magic numbers, leakage, hidden fallbacks and unjustified exceptions. Report evidence, severity and reproduction; do not assume every literal is a defect.
+3. AUD-03 Findings include stable issue ID, exact subject SHA/path/line, rationale, severity, proposed remediation and independently checkable closure criteria. DEV fixes within its own scope; AUD independently rechecks new candidate and reports disposition. Do not directly modify product code.
+4. AUD-04 Report audit coverage denominator, unresolved findings and reviewed vs unreviewed scope. Provide current audit checkpoint/branch/SHA, reports, blockers and next action. Broader quality risks may be flagged; expanding scope requires existing authorization. No forced migration to draft TCHP.

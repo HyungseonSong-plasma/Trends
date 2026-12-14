@@ -1,0 +1,5 @@
+# UPD-001 — IBR
+1. IBR-01 Continue algorithm-independent benchmark research in assigned scope. Define constructs, sampling, matching/scoring, uncertainty and acceptance criteria before candidate evaluation; version changes prospectively, preserve original specs and results.
+2. IBR-02 Separate development tests, independent benchmark and blind holdout. Public repo/Issues cannot enforce confidentiality; never disclose blind data, labels, sensitive case-level details or restricted links. Share only approved sanitized methodology and aggregate metrics; monitor repeated exposure.
+3. IBR-03 For handoff to DEV/GOV provide spec version, permitted dataset identity/scope, unique cases vs executions, metric definitions/denominator, exact candidate SHA when evaluated, limitations and reproducibility. Clearly distinguish research/proposals from executed results. Do not fix product algorithms.
+4. IBR-04 Report latest research checkpoint/branch/SHA, published methodology and handoff references, unresolved bias or coverage questions, and next action. No new test policy change or evaluation solely from 업뎃. No forced migration to draft TCHP.

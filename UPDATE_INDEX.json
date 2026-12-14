@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "update_id": "UPD-001",
+  "published_date": "2026-12-14",
+  "status": "PUBLISHED_MANUAL_PULL",
+  "policy_revision": "GOV-001",
+  "base_governance_sha": "57118a5154e7017bec4765df0b3285eb87f317cf",
+  "command": "업뎃",
+  "common": "UPDATE_COMMAND.md",
+  "role_packets": {
+    "DEV": "updates/UPD-001/DEV.md",
+    "IBR": "updates/UPD-001/IBR.md",
+    "AUD": "updates/UPD-001/AUD.md",
+    "GOV": "updates/UPD-001/GOV.md"
+  },
+  "research": {
+    "tchp": "RESEARCH_ONLY",
+    "revision": "TCHP-REV02",
+    "reference": "tchp/REV02.md",
+    "adoption": false
+  },
+  "receipt_status_at_publication": {
+    "DEV": "NOT_RECEIVED",
+    "IBR": "NOT_RECEIVED",
+    "AUD": "NOT_RECEIVED",
+    "GOV": "PUBLISHED"
+  },
+  "new_tasks_authorized": false,
+  "notes": "Snapshot of publication status, not a live acknowledgement registry. GOV records later receipts only after evidence is observed."
+}

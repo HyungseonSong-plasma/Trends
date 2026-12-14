@@ -13,3 +13,6 @@ Role-specific suffix:
 - AUD: inspect a pinned implementation snapshot; report issues, do not directly fix code.
 
 Every chat must verify current branch/commit, role and write scope. Never rely solely on conversational memory. A new chat is not automatically notified by a Git commit; the owner supplies this bootstrap or places the pointer in project instructions. A branch is not a confidentiality boundary.
+
+## Short update command
+`업뎃` means read the latest UPDATE_INDEX.json and UPDATE_COMMAND.md on governance, apply only the assigned role packet within existing scope, preserve the current checkpoint, and return a receipt. Pin the governance SHA and report conflicts rather than overwriting prior approved policies. No automatic notification or new work authorization. `ㄱㄱ` resumes authorized work.
