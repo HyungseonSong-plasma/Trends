@@ -1,0 +1,106 @@
+{
+  "revision": "IBR-HANDOFF-R35",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14 KST",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "4e387c119e6c23d614d5a49c3dacfa7d2c0f62c6",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX115 partial AST and FIX116 uncertainty review on exposed R34 archived integrated inputs; exact transport identities, not certified original workspace",
+  "subjects": {
+    "fix115_runtime_sha256": "ee439d7de1dd0abbe454b0c11ad344468df50d2b2023ec96b774d5cf40a10921",
+    "fix116_runtime_sha256": "7e1efaa4f89fc3941afa1635d10b0408964ffa8e50b8431dade894448ba97866",
+    "fix115_evidence_sha256": "4252dec3672b393713c0b638a5092e63252707663d41765c43dbafb1decce9c4",
+    "fix116_evidence_sha256": "8d6e660a3ea6ef8c8910a57444a13a89f705a0e18a34082d00c485623f114a14"
+  },
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r35.zip",
+    "sha256": "98c38f356e5c7784b070d4ef7d244793669b77e61d5b72a9a65b75d0bbd003ba",
+    "bytes": 839954,
+    "members": 58,
+    "verified_members": 57,
+    "manifest_sha256": "8b39c4714b49f7f8e441341804dda0728e44ce2e2da55f84c97b05778c82023b",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R35-01",
+      "status": "SUBMITTED",
+      "scope": "Eight R34 archived integrated documents, 161 page records per pass, two passes; FIX115 16 CLI executions,322 stage-page processings. All original 57 FIX114 Python files and78 nonmanifest members unchanged; no new PDF inference.",
+      "metrics": {
+        "supported": 143,
+        "unsupported": 18,
+        "alternatives": 196,
+        "empty": 107,
+        "nonempty": 89,
+        "multiple_alternative_pages": 43
+      },
+      "limits": "Independent graph checks compare root roster, recursive geometric side support and symbol anchors relative to upstream evidence, not every metadata field or original PDF semantics."
+    },
+    {
+      "id": "R35-02",
+      "status": "SUBMITTED",
+      "scope": "FIX116 16 CLI executions,322 stage-page processings, independent set union/intersection and context partition recomputation, digest and empty roster checks on same 161 page records; 58 existing FIX115 Python files and81 nonmanifest members unchanged.",
+      "metrics": {
+        "common_facts": 80,
+        "some_facts": 696,
+        "common_context": 38,
+        "optional_presence": 316,
+        "variable_context": 20,
+        "pages_with_common_facts": 36
+      },
+      "limits": "Pagewise fact incidence conditional on emitted alternatives including empty; neither probability nor correctness; no selection."
+    },
+    {
+      "id": "R35-03",
+      "status": "SUBMITTED",
+      "scope": "Existing R11 45 authored source IDs under two Unicode conditions; prior 1pt forced point-to-line correspondence; R30 15 source IDs under four conditions, separate producer 8 controls and3 MathPazo page records not assumed globally distinct.",
+      "metrics": {
+        "r11_each_condition": {
+          "ref_bars": "19/19",
+          "positive_pages": 17,
+          "any_exact_bar_set": "17/17",
+          "all_exact_bar_set": "0/17",
+          "exact_alternatives_positive_pages": "17/39",
+          "fraction_free_with_fraction_candidates": "0/28"
+        },
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_admission": "NOT_EVALUATED"
+      },
+      "limits": "Stroke-set proxy only, no claim complete semantic role/AST correctness, same-author exposed reference. No official threshold changes."
+    }
+  ],
+  "verification": {
+    "input_archives": "5/5 SHA256 and443/443 direct manifest entries",
+    "pre_post_pins": "5/5",
+    "post_run_runtime_members": "165/165",
+    "producer_replay": "8/8 BYTE_IDENTICAL",
+    "repeat": "16/16 sidecar outputs and1/1 summary BYTE_IDENTICAL",
+    "unit_tests": "12/12 distinct normal,-O,-OO, executed after both evaluations",
+    "manifest": "57/57",
+    "library": "BYTE_IDENTICAL",
+    "operational_failure": "Unsupported streaming invocation did not start process; sequential run succeeded.",
+    "fresh_pdf_inference": 0
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient confirmation pending",
+    "B03": "original exact workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Separately evaluate FIX117 optimization output equivalence and resource measurements with fixed inputs, no semantic promotion. Prioritize independent reviewer/custody and runtime certification.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
