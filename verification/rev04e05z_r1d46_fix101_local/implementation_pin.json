@@ -1,0 +1,9 @@
+{
+  "plan": "7f813c7dabfbab15b39fd47207529de942bfee6c",
+  "files": {
+    "source/verification/intrinsic_radical_review.py": "4a208fbe1b62416f1376ad983b92742edfaf26ccb75348481818f9b8fa909189",
+    "source/verification/intrinsic_radical_matrix.py": "df941bd5a24f6225c593dae6130dc42aca16deeb78f9f573467445c120ee8289"
+  },
+  "inference": "NOT_RUN",
+  "prior_diagnostics": "Exposed PDF map and glyph geometry inspected; strict scalar CMap, custom charmap and trace checks, recursive bar consumption; source observation in separate audit. No threshold tuning from new scores."
+}
