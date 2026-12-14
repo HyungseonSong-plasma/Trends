@@ -1,0 +1,87 @@
+{
+  "plan": "802c66c65b05e7980a58f61e91865bfb08fabf88",
+  "implementation": "8e9028c554561d7cd2cc67e965771dbd4474f66f",
+  "test_mutation_pin": "7ec7f5f64b2025d560b3b14972f3f3ed75ddf4cf",
+  "archive": {
+    "name": "trends_r1d46_fix86_88_evidence.zip",
+    "sha256": "7a63041b47df2dd7f366941d4fd983824e2ce51983921e16ee207536e0bb84ae",
+    "bytes": 176008,
+    "file_id": "file_0000000040d082099fa1bc9b1e3a20ea",
+    "library_file_id": "libfile_e775f6fe3e648191806114976acfce25",
+    "manifest_sha256": "b0656f72f0fab711b44bcc154d8443f4fcfb834435a2b85a32487671b292d8a9",
+    "manifest_members_verified": 60,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX88",
+  "baseline": "450defc1ed493ce0d37c0b44fff11c1d49f4597f",
+  "totals": {
+    "mutation": {
+      "selected_valid": 7,
+      "killed": 5,
+      "survived": 2,
+      "invalid": 0,
+      "equivalence_survivors": "NOT_PROVEN",
+      "survivors": [
+        "duplicate_reference_label_allowed",
+        "ignore_pdf_hash"
+      ],
+      "scope": "TEMPORARY_SCORER_COPY_NOT_PRODUCT"
+    },
+    "legacy": {
+      "cohorts": 6,
+      "fresh_pages": 12,
+      "preserved": 150,
+      "changes": 0
+    },
+    "original_deep_prior_preserved": 10,
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 748,
+    "algorithm_passed": 748,
+    "quality_tests": 52,
+    "quality_passed": 52,
+    "total_tests": 800,
+    "total_passed": 800,
+    "new_tests": 23,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      214
+    ],
+    "all_exit_codes": 0,
+    "base_files_unchanged": 981,
+    "prior_archived_python": 137,
+    "prior_target_python": 123,
+    "prior_quality_python": 14,
+    "fresh_cohorts_repeat": "BYTE_IDENTICAL_8_ARTIFACTS",
+    "mutation_repeat": "IDENTICAL_MUTANT_ID_HASH_STATUS",
+    "legacy_mode": "PINNED_CACHE_PLUS_ELIGIBLE_ROOT_PAGE_REPLAY",
+    "new_ci": "NOT_EVALUATED",
+    "incremental_runner_sha256": "903a77f124b6acd1299e4b8b2f71769a1c935dbe94a309ae3b806feca0d620fd"
+  },
+  "mutation_sha256": "d0ae32442610ea5120004f13c115b5604a91f41ebe288c860a587a33e93f0d44",
+  "metrics_sha256": "35881c57bf00d243424d408ad0d67a45d9a2c16547ecba56c52df1469ef0696a",
+  "integrity_sha256": "05e8054842b98faa8013c11d6d1918d5a0e10152ce124fe6402d26997f42d292",
+  "completion": {
+    "scoped_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "research_access": "BLOCKED_UNCHANGED",
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "Selected seven scorer source mutants, not comprehensive mutation adequacy or product mutation score. Two survivors may be redundant guards but equivalence unproven; preserve denominator. New unit tests after first inference, mutants pre-pinned before execution. Six old cohorts cached with fresh 12-page replay, not full end-to-end regression extraction. No independent real truth, IBR07+ access, real corpus rerun, holdout, CI or code coverage. GitHub results/pins, executable archive Library. Main/default unchanged.",
+  "next": "FIX89-91: predeclare source-bound sibling-root partition with nonoverlapping verified bar intervals and no omitted source tokens, keep competing scopes; add same-x repeated symbols and multi-line/relation controls with independent correspondence or explicit unresolved judgments; investigate two surviving scorer mutants using separate counterexamples, document redundant guard equivalence only if established. Broaden new development strata without tuning on already solved cases; no holdout/default promotion."
+}
