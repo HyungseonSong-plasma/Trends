@@ -1,0 +1,99 @@
+{
+  "revision": "IBR-HANDOFF-R26",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T13:09:08+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "8b84c415821d0fb7f1fe291af7ae56130e0fef2b",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX106 R01 DEVELOPMENT_TRANSPORT_DERIVATIVE; archive identity primary, not certified exact original workspace or a FIX106 Git implementation",
+  "historical_implementation_reference": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "historical_report_reference": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "evaluated_runtime_sha256": "8b4c4f692068ad9a85f4467eefe4213d53538bb10c4897db50ef19d919fb063b",
+  "baseline_runtime_sha256": "96fbb91a70d31eda77a405f8eeb9463446a80152a1f908f494eb1e3dee55029e",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r26.zip",
+    "sha256": "eb8a406b2e5e76587cccea0420756ad6ce505d405a1b2c975b21c26506fb89a4",
+    "bytes": 2843329,
+    "members": 119,
+    "verified_members": 118,
+    "manifest_sha256": "1a6b33c3c89541fdafe187c22ab643238d306d104bb91f99503eb62714fb6a02",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R26-01",
+      "status": "SUBMITTED",
+      "scope": "R01 runtime 49/49 members, R02 34/34, R03 36/36, R25 87/87, also pinned R11 and FIX103 parent bytes verified; companion report bytes match; declared three implementation changes corroborated; three wrapper changes, one runtime I/O helper added, one fixture generator removed, 37 unchanged source paths",
+      "environment": "recipient reran observed fingerprint: 890 installed distribution files and 38 native files matched, no errors; original wheel lock not established",
+      "limits": "R03 confinement evidence inspected but not reproduced; original exact workspace and independent fixture separation unverified"
+    },
+    {
+      "id": "R26-02",
+      "status": "SUBMITTED",
+      "scope": "all 12 R10 source IDs in two sizes and all 45 R11 IDs in two original engines, 57 cohort-qualified IDs, 114 pages each run, two FIX106 runs 228 completed page processings, 114 FIX103 stored baseline outputs rescored; original R25 evaluator and R23 adapter unchanged",
+      "metrics": {
+        "root_records": "40/40 both",
+        "page_count_exact": "114/114 both",
+        "local_any": "2/36 both",
+        "local_unique": "2/36 both",
+        "no_proposal": "34/36 both",
+        "local_nodes": "6/68 both",
+        "local_edges": "4/32 both",
+        "multi_root_unaligned": 2,
+        "whole_AST": "NOT_EVALUATED"
+      },
+      "baseline_output_comparison": "20/20 BYTE_IDENTICAL including four outputs and receipt for four documents",
+      "limits": "count proxy not spatial recall; no whole-tree or semantic contract, single-root local scope, exposed data, no new independent gold; does not establish equivalence outside tested inputs"
+    },
+    {
+      "id": "R26-03",
+      "status": "SUBMITTED",
+      "scope": "same-source paired and grouped evaluation",
+      "local_transitions": {
+        "both_correct": 2,
+        "both_failed": 34,
+        "gained": 0,
+        "lost": 0
+      },
+      "local_groups": {
+        "total": 18,
+        "all_correct": 0,
+        "some_correct": 2,
+        "none_correct": 16
+      },
+      "count_groups_all": "57/57",
+      "limits": "no statistical independence or release threshold; no tailoring to candidate failures"
+    }
+  ],
+  "verification": {
+    "pre_run": "48/48",
+    "unit_tests": "26/26 before inference (20 inherited,6 new)",
+    "repeated_outputs_receipts": "20/20 BYTE_IDENTICAL",
+    "repeated_evaluations": "2/2 BYTE_IDENTICAL",
+    "manifest": "118/118",
+    "library": "BYTE_IDENTICAL",
+    "preparation_correction": "initial R11 nested sha256 manifest not handled, preserved first script and corrected before inference; two unsupported tool invocation attempts, no process started"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full wheel lock/independent fixture separation and approved interface uncertified; observed installed fingerprint now recipient verified",
+    "B04": "reviewer, full exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Share paired result; continue reference-supported development-only research and B02-B04 coordination without promoting recovered transport or adapting tests to candidate failures.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
