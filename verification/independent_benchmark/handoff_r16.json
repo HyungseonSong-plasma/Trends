@@ -1,0 +1,85 @@
+{
+  "revision": "IBR-HANDOFF-R16",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "8dd5f4112dd63304ce3cbe7d521b0bac9818835a",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "f9fe8350a6edb9c0f552560949ba8765b1a8c1f6",
+  "subject_scope": "FIX94 source metadata and report, not live inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r16.zip",
+    "sha256": "8109491e2c4c37a66a741c651ec78e89ea8218803a4378690c568e000e4b1ac4",
+    "bytes": 1880765,
+    "members": 26,
+    "verified_members": 25,
+    "manifest_sha256": "d56f440bc744ae3e970de858a88a603cb72aaba1596e939233d57b492764f0f9",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "IBR02",
+      "status": "PARTIAL",
+      "scope": "11 original development evidence archives, 17 test files, 153 AST declarations (86 implementation, 67 evaluator); distinct tracked GitHub metadata census 140 files, 11 lexical source samples, 11/11 reported blob metadata matches; not full runner source census",
+      "archive_quality_replay": "67/67 across 7 archived suites; product tests not run",
+      "duplicate_bytes": {
+        "pdf_occurrences": 16,
+        "pdf_unique": 11,
+        "tex_occurrences": 12,
+        "tex_unique": 8
+      },
+      "limit": "exact file byte repetition does not prove leakage or structural equivalence; local development sources checked missing at four tracked paths; no full exposure audit"
+    },
+    {
+      "id": "IBR12",
+      "status": "BLOCKED",
+      "scope": "public PDF Parse Bench pinned de72a161a67a8e17afc7a413142fed340af4776b, formulas-only 100 PDF/JSON metadata pairs; 5 systematically chosen JSONs actually read, 130 nonempty formula strings (83 inline,47 display), 0 geometry annotations in sampled rows, 5/5 reported blob metadata match, no corresponding PDF bytes acquired this turn",
+      "real_document_candidate": "OmniDocBench public dataset card, proposed only; not acquired or approved; require per-document rights, coordinate/source match, exposure audit and independently reviewed labels",
+      "custody": "no restricted holdout or separate reviewer, public reserve never blind"
+    },
+    {
+      "id": "IBR15",
+      "status": "PARTIAL",
+      "scope": "prospective integrated CLI bridge for page presence only; 75 tracked runtime file Git blob pins, source inventory SHA256 a4d3404bd2b2a8c5fefb13aae3ca86f0b2b39d68867f22d038348ab3c838da63; strict source and manifest preflight; mock CLI errors retained as ERROR, not negatives",
+      "verification": "15/15 contract unit tests observed passing across final split runs; full final run timed out after 11 completed, remaining four rerun PASS; prior 12/12 full run before three pin tests added",
+      "runtime": "Python 3.13.5, PyMuPDF 1.26.7; Git clone DNS failure, binary download unavailable, missing runtime source preflight rejected; no actual Trends inference",
+      "limit": "tracked integrated parser is not equivalent to experimental local archived operator routes; no full dependency lock verification or isolation boundary; require trusted exact executable separately"
+    }
+  ],
+  "verification": {
+    "audit_repeat": "BYTE_IDENTICAL",
+    "quality_replay": "67/67",
+    "new_contract_tests": "15/15 split",
+    "manifest": "25/25",
+    "library": "BYTE_IDENTICAL"
+  },
+  "dev_report": {
+    "revision": "FIX94",
+    "commit": "f9fe8350a6edb9c0f552560949ba8765b1a8c1f6",
+    "path": "verification/rev04e05z_r1d46_fix94_local/result.json",
+    "reported_tests": "837/837 (770 algorithm,67 quality)",
+    "independent_real_roles": "0/205",
+    "scope": "reported only; FIX95 branch exists, report unavailable at checked path"
+  },
+  "completion": {
+    "scoped_diagnostic_deliverables": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "complete candidate source and dependency-locked runtime including exact experimental entrypoint",
+    "full test corpus and exposure ledger",
+    "separate reviewer and controlled holdout custody"
+  ],
+  "next_action": "Request OWNER/GOV coordination for reviewer and restricted evaluation; DEV to provide exact candidate runtime archive and full test/fixture inventory under existing handoff authority. Proposals only, no new task assignment or acceptance change.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
