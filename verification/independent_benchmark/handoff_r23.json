@@ -1,0 +1,93 @@
+{
+  "revision": "IBR-HANDOFF-R23",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T12:42:31+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "2632de0b567a080fb199095f00340f4ff87801c7",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_reference": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "subject_report_sha": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "evaluated_runtime_sha256": "96fbb91a70d31eda77a405f8eeb9463446a80152a1f908f494eb1e3dee55029e",
+  "subject_scope": "RECOVERED_EXPERIMENTAL_RUNTIME_NOT_CERTIFIED_ORIGINAL_WORKSPACE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r23.zip",
+    "sha256": "98b94160b7a457783eca9650232fefa0c3dc4a3ad091054366a1e29ff7fef98d",
+    "bytes": 556984,
+    "members": 83,
+    "verified_members": 82,
+    "manifest_sha256": "0e8e32d06fff6397099419c0d96d5b9ced1906ddaa70e8ae46018a7f9fe54dfb",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R23-01",
+      "status": "SUBMITTED",
+      "scope": "transport adapter for recovered fresh_pdf CLI; actual receipt, four output hashes, page roster, stage hashes, glyph roster, record anchor validation; no reference argument; not OS isolation",
+      "unit_tests": "10/10 prospective local scoring controls and duplicate key check; not full transport mutation coverage",
+      "limits": "candidate page digest compared not independently recomputed; no full candidate environment certification"
+    },
+    {
+      "id": "R23-02",
+      "status": "SUBMITTED",
+      "scope": "predeclared exposed IBR R07 and R11 original PDF bytes; four documents, 57 distinct authored source IDs, 114 page variants, two actual executions each, 228 total page processings; no statistical independence claim",
+      "transport": "4/4 documents and 114/114 page records each run",
+      "operator_counts": {
+        "ROOT": "29/30",
+        "SUM": "0/4",
+        "INTEGRAL": "0/4",
+        "all": "29/38",
+        "page_vector_exact": "105/114",
+        "target_positive_page_vector_exact": "27/36",
+        "zero_target_page_vector_exact": "78/78",
+        "negative_record_or_assembly_fp": "0/4",
+        "negative_proposal_fp": "0/4"
+      },
+      "limits": "count ratios only, not spatial occurrence matching or full equation detection; two source negatives, no assembly proposals; missing anchors observed as alternate extracted glyph characters, causal diagnosis not established"
+    },
+    {
+      "id": "R23-03",
+      "status": "SUBMITTED",
+      "scope": "single-root page count proxy and local operand ordered shape+labels; source AST reference, 12 source groups × 2 conditions; two nested-root page variants count only, no spatial occurrence gold; compare all emitted options, no inferred repair",
+      "local_any": "2/24",
+      "local_unique": "2/24",
+      "no_proposal": "22/24",
+      "classic": "0/12",
+      "unicode": "2/12",
+      "identifier_inventory": {
+        "classic": "42/45 raw ->45/45 final",
+        "unicode": "45/45 raw ->45/45 final"
+      },
+      "limits": "explicit ASCII/math italic allowlist; identifier inventory not style fidelity; within-run normalization not revision improvement; no entire AST or meaning evaluation; all proposals provisional, no semantic admission"
+    }
+  ],
+  "verification": {
+    "pre_run": "10/10",
+    "test_timing": "before candidate execution",
+    "output_and_receipt_repeat": "20/20 BYTE_IDENTICAL",
+    "aggregate_repeat": "3/3 BYTE_IDENTICAL",
+    "manifest": "82/82",
+    "library": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient confirmation pending except R11 reported replay",
+    "B03": "original exact workspace, dependency hashes, fixture separation and approved interface still uncertified",
+    "B04": "reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Prospective research within exposed scope: adapter validate additional operator/role reference coverage and transformations; GOV/DEV continue B02-B04; no tailoring criteria to observed failures or official independent promotion.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
