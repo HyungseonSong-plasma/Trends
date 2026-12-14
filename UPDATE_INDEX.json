@@ -26,5 +26,12 @@
     "GOV": "PUBLISHED"
   },
   "new_tasks_authorized": false,
-  "notes": "Snapshot of publication status, not a live acknowledgement registry. GOV records later receipts only after evidence is observed."
+  "notes": "Snapshot of publication status, not a live acknowledgement registry. GOV records later receipts only after evidence is observed.",
+  "receipt_channel": {
+    "type": "github_issue_comments",
+    "issue_number": 23,
+    "url": "https://github.com/HyungseonSong-plasma/Trends/issues/23",
+    "scope": "UPD-001 sanitized role acknowledgements only",
+    "public": true
+  }
 }
