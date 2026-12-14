@@ -1,0 +1,93 @@
+{
+  "revision": "IBR-HANDOFF-R37",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T17:38:04+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "a019b955afcefec7235bcfa7ec1619f6d947e77c",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX118-FULL-REVIEW-R01 exact development transport archive; exposed existing R30 controls, not certified original workspace",
+  "evaluated_runtime_sha256": "ab277d49d298a553dac75c611e329642c1191f9ed331a66c7ab290b1a34df5c6",
+  "producer_evidence_sha256": "e5a199d16047aadb00cc37c140020290a12534bfcef288ccc1c9d5c41641bc1e",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r37.zip",
+    "sha256": "11f3128a67025e2cc875444d8fe1e6cc2994492e023698097c4f90af6cff27a6",
+    "bytes": 5353430,
+    "members": 216,
+    "verified_members": 215,
+    "manifest_sha256": "c048466eb68ef6dd7d65a17395cdeeb9b43167f11e3070b7fca30047f6028b62",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R37-01",
+      "status": "SUBMITTED",
+      "scope": "Seven pinned archives including nested R36/R35/R34 parents and R33, 1131 direct manifest entries; 87/87 FIX117 nonmanifest members and 60/60 existing Python paths unchanged; one added full-review entrypoint. FIX118 runtime and evidence pinned by producer report, five installed package versions verified.",
+      "limits": "Not complete dependency lock, exact original workspace or OS isolation certification. FIX119–124 observed but not substituted."
+    },
+    {
+      "id": "R37-02",
+      "status": "SUBMITTED",
+      "scope": "All 15 preexisting R30 source IDs x four original R33 PDF variants,60 page instances per pass, two standard passes (8 outer CLI runs,120 completed main page processings); 15 archived output hashes per doc checked against R33/R34/R35. Outer and nested receipts, roster and hash chains checked, no reference argument.",
+      "metrics": {
+        "archived_output_matches": "120/120 across two passes",
+        "main_output_matches": "40/40",
+        "full_repeat": "64/64 including new outer receipts",
+        "supported_uncertainty_review": "45/60 per pass",
+        "classic_unsupported": "15/15; downstream partial/uncertainty abstain",
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_admission": "NOT_EVALUATED"
+      },
+      "limits": "Finite development regression only, same-source variants not independent; Unicode stage has font/observation records rather than page status; hash agreement not correctness."
+    },
+    {
+      "id": "R37-03",
+      "status": "SUBMITTED",
+      "scope": "Same normal Unicode document under predeclared max-work=1, two full runs (30 completed page processings); independent receipt/stage checks and three actual negative CLI probes.",
+      "metrics": {
+        "conflict_work_limit_abstain": "15/15 per pass",
+        "partial_abstain_unsupported_parent": "15/15",
+        "uncertainty_abstain_parent": "15/15",
+        "main_unchanged": "10/10 across two passes",
+        "budget_repeat": "16/16",
+        "conflict_work_limit": 1,
+        "partial_output_work_limit": 100000,
+        "uncertainty_logical_work_limit": 100000,
+        "negative_CLI_probes": "3/3 invalid pin, zero limit, existing directory preserved"
+      },
+      "limits": "Full-review max-work is not a universal pipeline cap; downstream stages retain their own limits, alignment/operator reviews still returned. No asymptotic or resource performance guarantee, no controlled timeout injection; invalid input probes after completed evaluation."
+    }
+  ],
+  "verification": {
+    "pre_post_pins": "9/9",
+    "runtime_post": "90/90",
+    "total_completed_outer_CLI": 10,
+    "total_completed_main_page_processings": 150,
+    "repeat": "80/80 output and receipt files",
+    "probes": "3/3",
+    "manifest": "215/215",
+    "library": "BYTE_IDENTICAL",
+    "operational_corrections": "One multi-document command timed out during removed input; incomplete directory preserved, separate rerun succeeded; excluded incomplete processing from counts. Unsupported invocation argument and streaming mode failed before process start. No change to fixed scorer or inputs."
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Separately pin FIX119–124 role-AST runtime; evaluate source role paths, candidate completeness and abstention with frozen exposed references, no semantic promotion or official criteria change; prioritize independent reviewer and custody.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
