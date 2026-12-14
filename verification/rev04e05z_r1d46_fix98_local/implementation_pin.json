@@ -1,0 +1,35 @@
+{
+  "plan": "5507f56bc9231a5311725d702fce0409319626bb",
+  "files": {
+    "quality_ibr_fix98_100/author.py": "96201f7b42f02ac8d61313c949364f08ef05875bccbdebf65dc75636e58bc29a",
+    "quality_ibr_fix98_100/logical_exchange.py": "242bfbcef34ee2652a7b1cd735dc346b994cb932411c596726b9ea8563c37ac9",
+    "quality_ibr_fix98_100/test_logical_exchange.py": "57ab9910270ecb1719a140b1855e0273e4cf4c1caaf9fc94f37ac630a51b6fd5"
+  },
+  "cohorts": {
+    "lmodern_10": {
+      "pdf": "01c8165696814a718111aec68a13c9bb536b2195f249664ffef9ce7c18fd11e8",
+      "truth": "c2ce0195c2d54b37c5a3813ba5f3bca08386a1be2a8a1e003487b50fafe0bef1"
+    },
+    "lmodern_17": {
+      "pdf": "7cdd3615421c593b13206947fbacbfa231c39d769294f6f44c8565e7506cf088",
+      "truth": "783d590cde74d2511d2f5c79ae4bee218b35eb21a8926ed8f609ab67ff966368"
+    },
+    "mathpazo_10": {
+      "pdf": "546873afa043b37b991ccf8fbc8147d23be879aa2f6db4b24641455cd1fd0271",
+      "truth": "5f836d67054f55119b2a5471e5e5fb98e97d3872f84c5a869fa60031c8dce262"
+    },
+    "mathpazo_17": {
+      "pdf": "95f0ba7552ba221d1dbcb7177bdb5247b0cd315364236d013c9b6e84411bf370",
+      "truth": "13f094d72f9b874b9a1305cb6b312dd7763e6c01c64a3e0018b0f9af4fd9c5d6"
+    }
+  },
+  "slots": 24,
+  "known_positive": 16,
+  "negative": 8,
+  "pre_inference_tests": {
+    "quality": 12,
+    "passed": 12
+  },
+  "inference": "NOT_RUN",
+  "limitations": "All four cohorts authored before prediction; visual montage inspected. Existing FIX97 inference unchanged; exchange checks serialized provenance and competing ownership, not exact painted contours or new source-chain inference. Inherited .05pt source identity tolerance. Legacy compatibility projection only in separate evaluation copy. No independent truth."
+}
