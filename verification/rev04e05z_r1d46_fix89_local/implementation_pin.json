@@ -1,0 +1,29 @@
+{
+  "plan": "2723bb6b03d03b38450e750477dfa6348613764d",
+  "files": {
+    "source/verification/sibling_radical_layout.py": "4de439b6f2a13debffe5a871a731a149e9aac7118c65eebb8de90986af6a8da6",
+    "source/verification/sibling_radical_matrix.py": "c0bc97827a2ba26fc7c36b1b8b1251a80d9a87828b44e4b7b498cf2a4cefb593",
+    "quality_ibr_fix89_91/author.py": "d8f5144dd9ff149dc1fade9bc9e17bf0b3c50addaf752832478d4c800ae8aaf0",
+    "quality_ibr_fix89_91/axis_occurrence.py": "5b3ea593db5dce61ffe7d2f267cc14670271649b39d98d378c2b2942228ca9d9",
+    "source/verification/test_sibling_radical_layout.py": "22f79b1f345ca82c37c8e1053fc2b19e22896e7ad2cd18132d087bccdcd58a42",
+    "quality_ibr_fix89_91/test_axis_occurrence.py": "2fd3af8dbff009a02bf73cbb05fa312487ea38607fb5ffc58bc1af04aa29355d",
+    "quality_ibr_fix89_91/test_survivors.py": "308a28200502c75984f3a4b6c5730d481f03a77ca03e7d27b1b678156191e15f"
+  },
+  "challenge": {
+    "pdf": "7ac0c6e8e8ada12f22add0100560bfbef578482dfde12aa84dcbd27a7ed6c2f0",
+    "truth": "98697a162fc8d512bde69277b226c5603ed719d011fe37cd9780262c1789d98e",
+    "render_manifest": "bea995b01faa44335d650b6ecb7e54c8f549a382d6799fcbbb84e61bf371b3b7",
+    "pages": 6,
+    "positive": 6,
+    "negative": 4,
+    "ambiguous": 2
+  },
+  "pre_inference_tests": {
+    "algorithm": 10,
+    "quality": 9,
+    "passed": 19
+  },
+  "inference": "NOT_RUN",
+  "mutation": "NOT_RUN",
+  "limitations": "Same author; vertical-root anchor order ambiguous predeclared separately, not counted as known. Inherited .25pt axis separation and existing source geometry. Prospective test of provenance failure precedence, not independent release criterion. No historical guard edits."
+}
