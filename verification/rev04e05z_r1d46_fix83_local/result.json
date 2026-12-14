@@ -1,0 +1,54 @@
+{
+  "plan": "fb4bc13e01758eeb34e4ee550b347d281034f008",
+  "implementation": "9c379d4493c01ce9d96c096bf944d4473db79455",
+  "archive": {
+    "name": "trends_r1d46_fix83_85_evidence.zip",
+    "sha256": "54f280a8c2e6f97d523e4321bea1748418f617a685bf96eff727559c90102514",
+    "bytes": 146826,
+    "file_id": "file_00000000a8fc8209bd0b8fa4c5cff606",
+    "library_file_id": "libfile_f0468567e55481919e6d17f03cd01580",
+    "roundtrip": "BYTE_IDENTICAL",
+    "manifest_sha256": "3b1b4ef15d1f864c41d6d0d8c8b4ccef3cfbcdadf195239c67fb0f6db81f6912"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "revision": "FIX83",
+  "baseline": "f92be07048301f36e8a9073efacdd63af26b95f6",
+  "status": "PARTIAL_RESEARCH_ACCESS_GRAPH_COMPLETED",
+  "research": {
+    "IBR01_06": "DRAFT_PARTIAL_APPLIED",
+    "IBR07_18": "UNAVAILABLE_OR_BLOCKED",
+    "handoff_R06_R07": "RAW_MATERIALIZATION_DENIED"
+  },
+  "graph": {
+    "pages": 48,
+    "blank_pages": 8,
+    "positive_symbol_pages": 40,
+    "families": 6,
+    "all_variants_exact": 6,
+    "axes": {
+      "font": 2,
+      "size": 2,
+      "translation": 2
+    },
+    "symbols": {
+      "tp": 96,
+      "fp": 0,
+      "fn": 0
+    },
+    "relations": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0
+    },
+    "pdf_sha256": "7613052aef4ce43c138252da75515bbb9be021d255ca6c58174440b7136bc9fb",
+    "truth_sha256": "fdc366a69aace94243a1cd35f9cc4f576981289c70d691e710efcee386b75dfc",
+    "prediction_sha256": "1f209550d2e18b75ce3287265dd0a3272010a22486845066a0d9d8d181c96396",
+    "score_sha256": "0615d783577e082f95587776cd01966753795193c19722e906d2642f4c3d2a6b"
+  },
+  "limitations": "Same six primitive authored families, factorial variants not independent samples. Actual PDF only in development; no real paper graph accuracy. Blank denominators undefined. Six first-variant pages visually inspected; primitive adapter unchanged."
+}
