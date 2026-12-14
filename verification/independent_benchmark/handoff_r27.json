@@ -1,0 +1,111 @@
+{
+  "revision": "IBR-HANDOFF-R27",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T13:24:54+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "921806f5d98b546eb3404039fee21a7910548695",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX107-CID-UNICODE-REVIEW-R01 development transport derivative; exact archive identity, not certified original workspace",
+  "evaluated_runtime_sha256": "64b0a54cb9f6fa025487fc48ab20bf2aed5fce0d5399a09ff7ff93333c688663",
+  "parent_runtime_sha256": "8b4c4f692068ad9a85f4467eefe4213d53538bb10c4897db50ef19d919fb063b",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r27.zip",
+    "sha256": "35748fc22f29515cc512698947b704811cbcee56e7c3989623f74b306e2feea0",
+    "bytes": 4071517,
+    "members": 126,
+    "verified_members": 125,
+    "manifest_sha256": "c5fa060d9a06f2799e8e755732128a5ed94d85f0142d058a4bcb0676d2e11b6e",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R27-01",
+      "status": "SUBMITTED",
+      "scope": "R12 existing 505 three-operator source ASTs, systematic one per five-case block rotating offset i mod 5 (81 chain,20 sibling), 101 sample pages; 101/101 RGB render equality at 144dpi; 13 representative thumbnails reviewed; no outcome-based sampling",
+      "verification": "4/4 archives,232/232 direct manifest members,44/44 existing Python files identical to FIX106; 2 new review files; inherited runtime.json identical to parent",
+      "limits": "nonprobability sample; no whole original PDF resource equivalence beyond pixels; no novel or blind corpus, inherited metadata not independent FIX107 identity"
+    },
+    {
+      "id": "R27-02",
+      "status": "SUBMITTED",
+      "scope": "101 higher-order pages processed twice, 202 completed main inference page processings; unchanged R25 local scorer and R23 adapter, separate depth and operand-complexity groups",
+      "metrics": {
+        "root_count_exact": "101/101",
+        "root_record_count": "42/42",
+        "identifier_inventory": "101/101",
+        "single_root_local": "0/26",
+        "no_proposal": 26,
+        "local_nodes": "0/64",
+        "local_edges": "0/38",
+        "multi_root_unaligned": 8,
+        "no_root": 67,
+        "operand_operator_counts": {
+          "0": "0/13",
+          "1": "0/7",
+          "2": "0/6"
+        },
+        "whole_tree_reference_nodes": 665,
+        "whole_tree_reference_edges": 564,
+        "whole_AST": "NOT_EVALUATED",
+        "conditional_option_precision": null
+      },
+      "limits": "count not spatial recall, identifier inventory not style fidelity, 0 returned local options, all single-root eligible pages chain; no sibling local accuracy comparison; depth and complexity confounded; no whole AST or semantic evaluation"
+    },
+    {
+      "id": "R27-03",
+      "status": "SUBMITTED",
+      "scope": "separate new FIX107 missing-trace Unicode review entrypoint, four existing R12 conditions x 15 source groups,60 page variants twice,120 sidecar page processings, no integration into original inference",
+      "metrics": {
+        "classic": {
+          "missing": 4,
+          "abstained": 4,
+          "candidates": 0
+        },
+        "unicode": {
+          "missing": 0,
+          "candidates": 0
+        },
+        "removed": {
+          "missing": 40,
+          "abstained": 40,
+          "candidates": 0
+        },
+        "corrupted": {
+          "missing": 0,
+          "candidates": 0
+        }
+      },
+      "limits": "removed CID-CFF lacks supported evidence; corrupt explicit map does not trigger missing trace review; prior R12 11/15 native identifier exact was archived baseline not new product score; no occurrence-level candidate gold, no accuracy or recovery claim; no OS isolation or semantic admission"
+    }
+  ],
+  "verification": {
+    "pre_run": "28/28",
+    "unit_tests": "30/30 before inference (20 inherited,10 new)",
+    "repeat": "20/20 outputs and receipts,4/4 sidecar outputs,4/4 evaluation files BYTE_IDENTICAL",
+    "manifest": "125/125",
+    "library": "BYTE_IDENTICAL",
+    "tool_corrections": "initial streaming invocation unsupported (no process started); first package assembly relative-path error corrected after experiment; no scorer or input changes"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Continue pre-existing exposed reference coverage and algorithm-agnostic assessment of multiple occurrence alignment and uncertainty. Coordinate B02-B04; no new official acceptance criterion.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
