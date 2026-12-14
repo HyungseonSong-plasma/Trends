@@ -1,0 +1,158 @@
+{
+  "revision": "TCHP-REV02",
+  "status": "RESEARCH_SIMULATION",
+  "baseline_commit": "c8c95e6cd9ea453227eec9a96b7f673583482225",
+  "execution": "JavaScript functions executed in tool runtime; same function bodies serialized to simulator.mjs. Node wrapper not executed.",
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "R02-01",
+      "name": "normal lifecycle with two independent reviews",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-02",
+      "name": "ACK does not advance task",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-03",
+      "name": "duplicate event is no-op",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-04",
+      "name": "same ID different payload quarantined",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-05",
+      "name": "missing causal event pending",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-06",
+      "name": "future revision pending",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-07",
+      "name": "DEV cannot close",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-08",
+      "name": "wrong candidate cannot certify",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-09",
+      "name": "unsupported protocol version",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-10",
+      "name": "required field missing",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-11",
+      "name": "missing evidence cannot submit",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-12",
+      "name": "unverified evidence cannot submit",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-13",
+      "name": "FAIL cannot become VERIFIED",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-14",
+      "name": "UNKNOWN cannot become VERIFIED",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-15",
+      "name": "missing independent review prevents verification",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-16",
+      "name": "wrong reviewer instance rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-17",
+      "name": "wrong specification rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-18",
+      "name": "old attempt cannot submit after reassignment",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-19",
+      "name": "same-branch takeover rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-20",
+      "name": "block and explicit unblock restore prior state",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-21",
+      "name": "invalid timestamp rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-22",
+      "name": "replay deterministic",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-23",
+      "name": "unauthenticated event rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-24",
+      "name": "stale revision rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-25",
+      "name": "direct assignment by DEV rejected",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-26",
+      "name": "no mutation on reject",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-27",
+      "name": "terminal cancellation cannot submit",
+      "result": "PASS"
+    },
+    {
+      "id": "R02-28",
+      "name": "NOT_EVALUATED cannot become VERIFIED",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "Synthetic in-memory fixtures; no live GitHub Issue delivery, role authentication, commit inspection, or concurrent ref writes tested.",
+    "Schema subset validator is not a general JSON Schema implementation; date-time uses restricted RFC3339 profile.",
+    "Independent reviewer not involved; implementation and tests authored by GOV.",
+    "Correction/replay supersedes, cross-task references, role-specific review applicability, retry/outbox and durable ledger not implemented; fail closed where unsupported.",
+    "Only DEV two-review workflow demonstrated. Verification requests stored on same task; separate verification task model pending."
+  ]
+}

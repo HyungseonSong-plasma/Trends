@@ -1,0 +1,8 @@
+# TCHP-REV02 — message/state simulation
+
+Status: RESEARCH ONLY. Draft protocol not adopted. Baseline c8c95e6cd9ea453227eec9a96b7f673583482225.
+
+Executed 28/28 synthetic assertions using JavaScript in tool runtime; results in `REV02_RESULTS.json`. Reproduce with Node.js: from governance root, `node tchp/run_rev02.mjs` (wrapper not executed in this session). No external dependencies. The simulator is a pure in-memory transition model, not a production service. Structural validation implements only the current schema's used keywords and a restricted date-time profile; it is not a conformant general JSON Schema validator. Authority, task registration, review policy and evidence are injected checks, mocked in this run. No credentials, actual product evidence, real tasks or Issues are modified. A verified state needs both configured independent PASS results on the pinned subject/spec; missing, FAIL, UNKNOWN and NOT_EVALUATED cannot certify. Reassignment uses a new isolated branch. Supersedes and cross-task causal relationships intentionally reject; production audit workflows and separate review tasks remain incomplete. Informational messages may reference historical revisions. No durable write/fencing, transport, disclosure filtering, or actual recovery exercised.
+
+## P01–P16 mapping
+P01, P02, P03, P06, P07, P08, P09, P13, P15: partial/synthetic evidence only; P12 deterministic replay component only. P04, P05, P10, P11, P14, P16 not executed. No end-to-end P scenario marked passed. REV03 should test durable recovery and concurrency using independent fixtures and a sandbox. Independent review required before adoption.
