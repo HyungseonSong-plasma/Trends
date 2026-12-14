@@ -1,13 +1,11 @@
-# Trends
+# Trends Project Governance
 
-Product modules live directly at the repository root: collection, core, document, reader, storage. The nested research_app package was removed. The code_quality directory contains temporary independent verification tools; its historical target paths need migration before reuse. It is excluded from product installation.
+Status: ACTIVE | Policy revision: GOV-001 | Effective: 2026-12-14 (KST)
 
-## Run
+This branch is the independent operational control plane of Trends. It contains governance records only, not application code, benchmark cases, answer keys, datasets, binaries or development checkpoints.
 
-```sh
-python -m pip install .
-python -m cli --help
-python -B -m unittest discover -s tests -v
-```
+**Never merge, rebase, squash or cherry-pick this branch into main or a development branch; never merge main into this branch.** Read development refs without changing them. Preserve main and all pre-existing branches. This repository is public; never store confidential data or blind-test content here. The branch is policy-isolated, not an access-control boundary.
 
-The installed command remains research-app. Imports under research_app.* and python -m research_app are no longer supported. This repository import is partial: additional tests, verification sources and historical records have not yet been uploaded. Original PDFs and generated databases are excluded. No commercial readiness or full quality gate is asserted.
+Start a new chat with [CHAT_BOOTSTRAP.md](CHAT_BOOTSTRAP.md) and the appropriate role in [ROLE_POLICY.md](ROLE_POLICY.md). Follow [WORKFLOW.md](WORKFLOW.md) and [REPORT_CONTRACT.md](REPORT_CONTRACT.md). See [PROJECT_STATE.json](PROJECT_STATE.json) for the initial state and [DECISIONS.md](DECISIONS.md) for the decision log.
+
+Only the governance role writes governance records; specialists communicate findings via role-owned branches or handoff reports. The project owner retains final authority. This policy does not automatically bind new chats: supply the branch and role explicitly, or add a short pointer to project instructions.

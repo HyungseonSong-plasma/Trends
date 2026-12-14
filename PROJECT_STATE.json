@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "policy_revision": "GOV-001",
+  "status": "ACTIVE",
+  "effective_date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "repository": "HyungseonSong-plasma/Trends",
+  "governance_branch": "governance",
+  "merge_policy": "NEVER_MERGE_WITH_PRODUCT_BRANCHES",
+  "observed_main_sha_at_initialization": "af5b2e12c07d699e5d45366fd76aa73d4db4c5b7",
+  "roles": {
+    "GOV": {
+      "status": "DESIGNATED",
+      "chat": "current governance chat"
+    },
+    "DEV": {
+      "status": "EXISTING_CHAT_REPORTED",
+      "assigned_tasks": []
+    },
+    "IBR": {
+      "status": "EXISTING_CHAT_REPORTED",
+      "assigned_tasks": []
+    },
+    "AUD": {
+      "status": "EXISTING_CHAT_REPORTED",
+      "assigned_tasks": []
+    }
+  },
+  "active_tasks": [],
+  "issue_register": [],
+  "release_gate": {
+    "status": "NOT_EVALUATED",
+    "candidate_sha": null
+  },
+  "notes": [
+    "Initial role design only. Existing specialist checkpoints, current tasks and actual progress have not been reconciled.",
+    "Main SHA is an observed initialization reference, not necessarily the current development candidate.",
+    "Public repository: no private blind benchmark content."
+  ]
+}
