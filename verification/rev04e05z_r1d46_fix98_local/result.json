@@ -1,0 +1,70 @@
+{
+  "plan": "5507f56bc9231a5311725d702fce0409319626bb",
+  "implementation": "4d077302b5b6ae384009408d99e0e9bb9d0ca3d2",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "archive": {
+    "name": "trends_r1d46_fix98_100_evidence.zip",
+    "sha256": "0dc4689fab967ded0d0ee9b146ff7f3b511df34cfccaa5b53c8e1f1fc2d6df2d",
+    "bytes": 464704,
+    "file_id": "file_00000000cb4c820988295add16387300",
+    "library_file_id": "libfile_aa4a3c8df650819182a000556680fa25",
+    "manifest_sha256": "dec3aacf449ef3f8b0a3b61d76a30e8f4e8ad04063d94bfb5525655005340b62",
+    "manifest_members_verified": 104,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "inference_code_changed": false,
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "revision": "FIX98",
+  "baseline": "c2c84ef3e21c19ad0fb9357bac931e6ffaf1d641",
+  "cohorts": {
+    "lmodern_10": {
+      "before": "2/4",
+      "after": "3/4",
+      "unique": "2/4",
+      "pieces": 7,
+      "assemblies": 1
+    },
+    "lmodern_17": {
+      "before": "0/4",
+      "after": "3/4",
+      "unique": "2/4",
+      "pieces": 28,
+      "assemblies": 4
+    },
+    "mathpazo_10": {
+      "before": "0/4",
+      "after": "0/4",
+      "unique": "0/4",
+      "pieces": 0,
+      "assemblies": 0
+    },
+    "mathpazo_17": {
+      "before": "0/4",
+      "after": "0/4",
+      "unique": "0/4",
+      "pieces": 0,
+      "assemblies": 0
+    }
+  },
+  "pages": 12,
+  "slots": 24,
+  "positives": 16,
+  "negatives": 8,
+  "assembly_lengths": [
+    7,
+    6,
+    6,
+    9,
+    7
+  ],
+  "assembly_fraction_review": "4/5",
+  "all_four_variants_exact_families": "0/4",
+  "font_audit_sha256": "e9af809a3cd65b880961524d94041f6a5e48051e008a38835b17ed5e6c7834ef",
+  "limitations": "All cohorts authored and rendered before inference; same author, not independent gold. Compare FIX94 component-only vs unchanged FIX97 assembled review; no new inference gain attributable to FIX98. MathPazo CMEX10/CMSY10 lack explicit Encoding; existing Differences-required route excludes them. This is an observed gate blocker, not exhaustive cause proof. No new font support or deeper fraction parser."
+}
