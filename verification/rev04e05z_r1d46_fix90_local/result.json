@@ -1,0 +1,52 @@
+{
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "2723bb6b03d03b38450e750477dfa6348613764d",
+  "implementation": "63424253f9802ebec4f8f8cf8dc8e1c2a4aa927b",
+  "archive": {
+    "name": "trends_r1d46_fix89_91_evidence.zip",
+    "sha256": "a75ef76404f651bdd02792ac2607d7207a1de1bf7062971e51f67a54a6cf5601",
+    "bytes": 252043,
+    "file_id": "file_00000000a3648211bf16bb1f99f0ed3e",
+    "library_file_id": "libfile_8d57c223012c8191bf6b91887a77dc16",
+    "manifest_sha256": "f8c74d5c61fa4b1fc8d9977f70d37d1e2415bd2bdf9cd60fa6028b54237d1375",
+    "manifest_members_verified": 72,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX90",
+  "baseline": "cdd0b2334a151b3e4f7872cde1f024f0ea1f5eed",
+  "totals": {
+    "new_challenge": {
+      "pages": 6,
+      "slots": 12,
+      "positive": 6,
+      "negative": 4,
+      "unknown": 2,
+      "old_algorithm_old_oracle": 0,
+      "old_algorithm_axis_oracle": 2,
+      "new_algorithm_old_oracle": 4,
+      "new_algorithm_axis_oracle": 6,
+      "new_unique": 6,
+      "operator_exact_before": 6,
+      "operator_exact_after": 10,
+      "operators": 10,
+      "roles_exact_before": 6,
+      "roles_exact_after": 10,
+      "roles": 10,
+      "negative_fp": 0
+    },
+    "known_positive_alignment_incomplete": 0,
+    "all_slots_alignment_incomplete": 1
+  },
+  "pdf_sha256": "7ac0c6e8e8ada12f22add0100560bfbef578482dfde12aa84dcbd27a7ed6c2f0",
+  "truth_sha256": "98697a162fc8d512bde69277b226c5603ed719d011fe37cd9780262c1789d98e",
+  "score_sha256": "3469151d043d5dd4e4139065087577add94bbb0d9972672c0c0acac5dd1a921c",
+  "limitations": "Declared per-literal x/y order, inherited 0.25pt minimum separation, same-author source reference and no topology-optimized alignment. Two vertical-root cases explicitly predeclared UNKNOWN, not successes. No general spatial correspondence, whole notation, verified IBR or actual paper accuracy."
+}
