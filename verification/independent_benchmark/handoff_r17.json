@@ -1,0 +1,105 @@
+{
+  "revision": "IBR-HANDOFF-R17",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "5b3d8fbe5eb507b1698b3051c8ffc872e497afda",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "c2c84ef3e21c19ad0fb9357bac931e6ffaf1d641",
+  "subject_scope": "FIX97 archival report and saved prediction evaluation only; no live candidate inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r17.zip",
+    "file_id": "file_0000000009ac8211820da8586928aa24",
+    "library_file_id": "libfile_d40fc8da087c8191b7b5747faba91acd",
+    "sha256": "c46276cd32e2a6c2f441fc32c443e81d4cd0e34fac80f27521e7b6a602838ed4",
+    "bytes": 3022158,
+    "members": 24,
+    "verified_members": 23,
+    "manifest_sha256": "ad90f78f72a7a15177c4218ed48e5d97b68c7288c54727acfca478409e201580",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R17-01",
+      "status": "SUBMITTED",
+      "scope": "14 development archives, 46 distinct source paths, no path-byte conflicts; static AST import walk from verification.assembled_fraction_matrix",
+      "available_reachable": 14,
+      "missing_internal": 8,
+      "missing": [
+        "math_engine.operator_local",
+        "math_engine.source",
+        "reader.glyph_evidence",
+        "verification.content_matrix_review",
+        "verification.differential_grammar",
+        "verification.ink_axis_layout",
+        "verification.synthetic_2d_grammar",
+        "verification.type1_operator_overlay"
+      ],
+      "tracked_runtime_paths_present_in_archived_source": "0/75",
+      "runtime_status": "BLOCKED",
+      "limits": "lower bound, no dynamic/resource closure or transitive inspection of missing modules; FIX65-67 raw access denied; no fabricated replacement code"
+    },
+    {
+      "id": "R17-02",
+      "status": "SUBMITTED",
+      "scope": "8 cohorts after exact truth-byte deduplication; 96 explicit known-positive formula rows; 33 distinct whitespace-stripped literals; R11 45 and R12 505 authored literals compared with no exact matches; no style/AST/semantic or full exposure check",
+      "fix94_fix97_reuse": "4/4 byte identical (PDF, TeX, occurrence truth, prior predictions)",
+      "limits": "no new independent source cohort in FIX97; no contamination inference from legitimate reuse; public/development-only"
+    },
+    {
+      "id": "R17-03",
+      "status": "SUBMITTED",
+      "scope": "original FIX97 archived scorer replay, 47/47 manifest hashes, original score byte identical; 6/6 original projection tests rerun",
+      "replayed_metrics": {
+        "joint_any": "6/8 -> 8/8",
+        "joint_unique": "5/8 -> 6/8",
+        "operator_any": "20/26 -> 26/26",
+        "option_precision": "20/22 -> 26/28",
+        "negative_fp": "0/4"
+      },
+      "prospective_preflight": {
+        "helper_boundary": "nine malformed unpinned in-memory variants accepted by direct original project() helper; separate shape checker rejects 9/9 and accepts intact control; not proof full scorer or actual candidate accepted them",
+        "actual_byte_pins": "4/4 changed artifact variants rejected",
+        "tests": "11/11 normal, -O and -OO",
+        "limits": "page digest syntax/equality only, no independent recomputation, archival pin specific, not an official acceptance rule"
+      }
+    }
+  ],
+  "verification": {
+    "repeat": "4/4 BYTE_IDENTICAL",
+    "original_quality_tests": "6/6",
+    "new_tests": "11/11 under each of 3 execution modes; not 33 unique tests",
+    "manifest": "23/23",
+    "library": "BYTE_IDENTICAL",
+    "tests_timing": "after initial archival replay; no change to original code or score"
+  },
+  "dev_report": {
+    "revision": "FIX97",
+    "commit": "c2c84ef3e21c19ad0fb9357bac931e6ffaf1d641",
+    "path": "verification/rev04e05z_r1d46_fix97_local/result.json",
+    "reported_tests": "854/854 (781 algorithm,73 quality)",
+    "independent_real_roles": "0/205",
+    "scope": "reported counts, not rerun except 6 selected archived quality tests; FIX98 result unavailable at checked path"
+  },
+  "completion": {
+    "scoped_diagnostics": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "complete exact candidate runtime including fresh input entrypoint and missing dependency closure",
+    "full test/fixture inventory and exposure audit",
+    "separate reviewer and restricted evaluator custody"
+  ],
+  "next_action": "PROPOSED, not assigned: OWNER/GOV coordinate restricted evaluation and reviewers; DEV provide complete immutable runtime and dependency manifest with no answer keys; IBR verify source and run fresh public development diagnostic only after actual runtime is available. Do not add more synthetic tests as substitute for independent evaluation.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
