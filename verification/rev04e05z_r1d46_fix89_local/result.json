@@ -1,0 +1,49 @@
+{
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "2723bb6b03d03b38450e750477dfa6348613764d",
+  "implementation": "63424253f9802ebec4f8f8cf8dc8e1c2a4aa927b",
+  "archive": {
+    "name": "trends_r1d46_fix89_91_evidence.zip",
+    "sha256": "a75ef76404f651bdd02792ac2607d7207a1de1bf7062971e51f67a54a6cf5601",
+    "bytes": 252043,
+    "file_id": "file_00000000a3648211bf16bb1f99f0ed3e",
+    "library_file_id": "libfile_8d57c223012c8191bf6b91887a77dc16",
+    "manifest_sha256": "f8c74d5c61fa4b1fc8d9977f70d37d1e2415bd2bdf9cd60fa6028b54237d1375",
+    "manifest_members_verified": 72,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX89",
+  "baseline": "755c03e78ff2d3d60c737754b5d1a2c9d01ad92e",
+  "totals": {
+    "existing_depth": {
+      "before": 6,
+      "after": 8,
+      "positive": 8,
+      "sibling_before": 0,
+      "sibling_after": 2,
+      "sibling_total": 2
+    },
+    "new_siblings": {
+      "before": 0,
+      "after": 4,
+      "positive": 4
+    },
+    "existing_and_new_siblings": {
+      "before": 0,
+      "after": 6,
+      "positive": 6
+    },
+    "original_deep_preserved": "8/8",
+    "negative_fp": "0/8 across old depth and new challenge"
+  },
+  "score_sha256": "e90c444cb632a1eb05aed5a36d231123c538a150569a55ef2e29402029192921",
+  "limitations": "Pair-only exact Type1 source joins and disjoint interval partition, baseline operand grammar, one explicit infix connector; all prior proposals preserved. Connector provenance retained, not a full expression AST. Exposed prior failures inspected; same-author development. New explicit mandatory guard, historical assert chain unchanged; HCA02-03 open, no independent audit closure."
+}
