@@ -1,0 +1,13 @@
+{
+  "plan": "d6148c1c048c8d46e02d3a627ce5b9cba8dbbeac",
+  "files": {
+    "source/verification/radical_assembly.py": "20f4ee8061f1102dc82020978da3cf7dc5867b4465d53ae11b9d377f4e6549b7",
+    "source/verification/assembled_fraction_review.py": "7825c2220faf8a019fedb8c4c93d91ded3b52e855959e7dab08441bf6ab0961d",
+    "source/verification/assembled_fraction_matrix.py": "f50ff5fe258dc7080dca00211b8079ae096500a2a928f3e294b38fb3e527d0a3",
+    "quality_ibr_fix95_97/assembly_projection.py": "64d0a2b164562c59bd9d6956f0443753d878e6dd89a421da9c06f01d72d733e6"
+  },
+  "pdf": "392ffc20cb2e39803087e7cc2ff69f3c304b9309fe1dae89b72d313073560854",
+  "prior": "28122e54e4f0821107007a30016d9928e7e9b3dbeba1d63ce7c08edaf501dd6a",
+  "disclosure": "Prior exposed failing page inspected, exploratory piece assembly confirmed on page 5 before pin; no fraction scoring run yet. Stem straight outline edges and adjacent design bbox overlap corroborate assembly, not exact painted contour intersection. Scoring-only logical projection uses inherited verified-evidence marker without claiming original Unicode agreement. New tests after first comparison. No raw mutation.",
+  "fraction_scoring": "NOT_RUN"
+}
