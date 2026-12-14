@@ -1,0 +1,115 @@
+{
+  "revision": "IBR-HANDOFF-R34",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T17:06:00+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "2dbf63dad43e82c9761218e84a9bd0c12ccabf5e",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX114-OPERATOR-EVIDENCE-R01 development sidecar on archived integrated outputs; exact transport identity, not certified original workspace",
+  "evaluated_runtime_sha256": "fb91501f1527ac939afb227aff69be32aefca8abf70f7de6ab0f3f750ca8371d",
+  "producer_evidence_sha256": "96c701042a709c176084ded37c248b0b676b9db84c6de9dfbda6843684d1fba2",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r34.zip",
+    "sha256": "1cbbd0b6883a464d4b31957a747b822768f8239f94f3558f2aea2ff6af662124",
+    "bytes": 435064,
+    "members": 236,
+    "verified_members": 235,
+    "manifest_sha256": "3198b3ab407c5fa57140c9bac283bbf10d455c5fe7b44047f9200a5313c2b74b",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R34-01",
+      "status": "SUBMITTED",
+      "scope": "Five pinned archives and direct member hashes, 56/56 existing FIX113 Python files unchanged, one new Python file; exact sidecar CLI on 8 archived integrated output directories, two passes,16 CLI runs,161 page records per pass,322 processings,143 supported and18 unsupported each pass. R11 45 and R30 15 cohort-qualified source IDs, separate producer 8 authored pages, MathPazo 3 page records not counted as new distinct source IDs.",
+      "metrics": {
+        "archive_members": "759/759",
+        "operator_contract_pages": "161/161",
+        "symbol_candidates": 42,
+        "existing_symbol_candidates": 42,
+        "new_symbol_candidates": 0,
+        "layout_candidates": 49,
+        "layout_alternatives": 53
+      },
+      "limits": "No fresh PDF inference; independently enumerated exact-origin singleton pairs and compatible states relative to upstream observed inputs, not independently verified mathematical truth."
+    },
+    {
+      "id": "R34-02",
+      "status": "SUBMITTED",
+      "scope": "Existing R11 45 ASTs and fraction reference points; R30 15 controls, three supported conditions, same-author references; producer 8-page kind sets separate.",
+      "metrics": {
+        "r11_mapped": {
+          "root_count": "14/14",
+          "fraction_bar_point_match": "19/19",
+          "layout_candidates": 20,
+          "unmatched_layout": 1
+        },
+        "r11_removed": {
+          "root_count": "0/14",
+          "fraction_bar_point_match": "19/19",
+          "layout_candidates": 20,
+          "unmatched_layout": 1
+        },
+        "r30_normal_and_corrupt": {
+          "root_count_each": "11/11",
+          "fraction_identifier_subset_scope_each": "2/2"
+        },
+        "r30_removed": {
+          "root_count": "0/11",
+          "fraction_identifier_subset_scope": "2/2"
+        },
+        "producer_control_kind_sets": "8/8",
+        "r11_fraction_free_candidate_pages_each": "0/28",
+        "r30_fraction_free_candidate_pages_each": "0/13"
+      },
+      "limits": "Point match at fixed 1pt and count/subset proxies, not semantic fraction precision or full AST. Producer SUM/INTEGRAL controls lack independent occurrence gold."
+    },
+    {
+      "id": "R34-03",
+      "status": "SUBMITTED",
+      "scope": "Re-evaluate R30 existing 23 identifier point references; declared provenance root dedup tests for same root, separate roots, unknown and conflict; no proposed forced admission threshold.",
+      "metrics": {
+        "normal_agreement_correct": "23/23",
+        "removed_noncomparable": "23/23",
+        "corrupt_agreement": "23/23",
+        "corrupt_agreement_but_wrong": "4/23",
+        "corrupt_reference_exact": "19/23",
+        "semantic_admission": "NOT_EVALUATED",
+        "whole_AST": "NOT_EVALUATED"
+      },
+      "limits": "Repeated R33 observation on same data; identifier errors not newly observed operator errors. Declared distinct roots not statistical independence or correctness. No semantic selection."
+    }
+  ],
+  "verification": {
+    "pre_post_pins": "179/179",
+    "unit_tests": "14/14 distinct normal,-O,-OO",
+    "producer_replay": "4/4 BYTE_IDENTICAL",
+    "repeat": "8/8 sidecar outputs and2/2 evaluation files BYTE_IDENTICAL",
+    "manifest": "235/235",
+    "library": "BYTE_IDENTICAL",
+    "environment": "observed Python and five package versions match producer; no full wheel/native lock",
+    "fresh_pdf_inference": 0
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "original exact workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Separately pin FIX115/116 partial-AST and uncertainty reviews, use existing references, preserve uncertainty and no criteria changes. Prioritize exact runtime certification, independent review and custody.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
