@@ -31,7 +31,21 @@
     "type": "github_issue_comments",
     "issue_number": 23,
     "url": "https://github.com/HyungseonSong-plasma/Trends/issues/23",
-    "scope": "UPD-001 sanitized role acknowledgements only",
+    "scope": "UPD-001 and UPD-001-R1 sanitized role acknowledgements",
     "public": true
-  }
+  },
+  "amendments": [
+    {
+      "id": "UPD-001-R1",
+      "path": "updates/UPD-001/REMEDIATION_R1.md",
+      "status": "EFFECTIVE_MANUAL_SYNC",
+      "roles": [
+        "DEV",
+        "IBR",
+        "AUD",
+        "GOV"
+      ],
+      "required_read": true
+    }
+  ]
 }
