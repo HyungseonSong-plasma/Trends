@@ -1,0 +1,144 @@
+{
+  "revision": "IBR-HANDOFF-R12",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "parent": "IBR-HANDOFF-R11",
+  "parent_research_commit": "40492d80e2a53f7952022803f6fc6430e78cb7f2",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "8888fc828ad84362ca23db9b490aa919cb087a7c",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "NOT_APPLICABLE_NO_TRENDS_INFERENCE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r12.zip",
+    "file_id": "file_00000000da4c821196f066031c6483ce",
+    "library_file_id": "libfile_7ac7fb56d9808191a6761b1a8dbfc4a2",
+    "sha256": "f3cf78b0ce8fb4994c54dcd9c98d58342cb5c49f05430f9fc4f999abfc959be3",
+    "bytes": 508512,
+    "members": 42,
+    "manifest_sha256": "13093a28296cc78049f5f645e6ee5408bf302a706644f55ef7256484475ea9c1",
+    "verified_members": 41,
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R12-01",
+      "status": "SUBMITTED",
+      "scope": "5 operators, exactly 3 operator nodes, 405 role chains + 100 binary sibling combinations",
+      "source_asts": 505,
+      "generated": 505,
+      "nonblank": 505,
+      "identifier_exact": {
+        "chain": "348/405",
+        "siblings": "100/100",
+        "total": "448/505"
+      },
+      "failures_by_parent": {
+        "ROOT": 38,
+        "ADD": 7,
+        "FRAC": 6,
+        "SUP": 3,
+        "SUB": 3
+      },
+      "scope_limit": "ASCII/math italic identifier inventory only; source grammar coverage, no prior-corpus novelty or full notation gold"
+    },
+    {
+      "id": "R12-02",
+      "status": "SUBMITTED",
+      "scope": "restricted scalar ToUnicode bfchar/bfrange for authored Type1 and Type0 Identity-H Tj/TJ; distinguish source code and glyph ID",
+      "r11_replay": {
+        "classic": {
+          "mapped": "181/192",
+          "complete": "38/45",
+          "native_exact": "42/45",
+          "poppler_exact": "42/45"
+        },
+        "unicode": {
+          "mapped": "192/192",
+          "complete": "45/45",
+          "native_exact": "45/45"
+        }
+      },
+      "controls": {
+        "classic": {
+          "complete": "11/15",
+          "native_exact": "11/15"
+        },
+        "unicode": {
+          "complete": "15/15",
+          "native_exact": "15/15"
+        },
+        "removed": {
+          "complete": "0/15",
+          "native_exact": "0/15",
+          "abstain": 15
+        },
+        "corrupted": {
+          "complete": "15/15",
+          "native_exact": "11/15",
+          "wrong_accepted": 4
+        }
+      },
+      "both_transforms": {
+        "pixel_equal": "15/15 each",
+        "source_code_sequence_equal": "15/15 each",
+        "glyph_id_sequence_equal": "15/15 each"
+      },
+      "scope_limit": "mapping trace agreement not independent corroboration; source and glyph association by order in controlled documents only; no arbitrary PDF parser"
+    },
+    {
+      "id": "R12-03",
+      "status": "SUBMITTED",
+      "scope": "15 authored controls, legitimate p/q/r and deliberate mapping loss/corruption; development-only diagnostic, not candidate-specific acceptance",
+      "unsafe_deletion": {
+        "r11_classic": "45/45",
+        "new_classic": "5/15",
+        "new_unicode": "5/15"
+      },
+      "corrupted_mapping": {
+        "reader_consensus_wrong": 4,
+        "accepted_wrong": 4
+      },
+      "lesson": "neither deleting suspect letters nor agreement of readers on same metadata proves correct recovery"
+    }
+  ],
+  "evaluation": {
+    "new_source_cases": 520,
+    "new_pages": 565,
+    "prior_pages_replayed": 90,
+    "total_page_evaluations_per_run": 655,
+    "runs": 2,
+    "metric": "identifier inventory exact: explicit ASCII/math italic allowlist, no style fidelity or semantic score",
+    "reader": "PyMuPDF 1.26.7, Poppler 25.06.0; pypdf 5.9.0 restricted source code read",
+    "candidate": "NOT_EVALUATED",
+    "official_ibr": "NOT_EVALUATED",
+    "real_accuracy": "NOT_EVALUATED",
+    "holdout": "NOT_EVALUATED"
+  },
+  "verification": {
+    "unit_tests": "15/15",
+    "repeat": "4/4 BYTE_IDENTICAL",
+    "pre_run": "11/11 including preserved initial scorer",
+    "corrected_scorer_hash": "PASS",
+    "frozen_new_pdf_hashes": "5/5",
+    "first_run_error": "NullObject ToUnicode was treated as present; failed execution, preserved original, corrected null handling only",
+    "test_timing": "after initial experiment",
+    "visual_review": "15 higher-order representative pages + 30 original control pages; all higher-order pages rendered nonblank, no full visual structural gold"
+  },
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_NO_LIVE_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "first_deliverables": 15,
+    "total": 18,
+    "scope": "existing IBR01-18; R12 scoped pilot outputs 3/3, not independent approval"
+  },
+  "next_action": "Within authorized IBR scope, strengthen independent evidence provenance and ambiguity scoring; preserve source cases and prospective rules; no product fix or acceptance change.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
