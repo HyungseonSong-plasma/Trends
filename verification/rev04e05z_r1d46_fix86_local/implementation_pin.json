@@ -1,0 +1,19 @@
+{
+  "plan": "802c66c65b05e7980a58f61e91865bfb08fabf88",
+  "files": {
+    "quality_ibr_fix86_88/author.py": "3648072472a54166c538f2cc71828dc05dadad10e8dcdb4cfa3019306a3472b3",
+    "quality_ibr_fix86_88/occurrence.py": "f3b20f7f987421bd38379a5b7e22fb5d2749faf05e82f25535f301a571b324b9",
+    "source/verification/nested_radical_layout.py": "288af8b00e3f7676fe84c3769d0a5475d67e504ab892b76df19d16a16bca41d9",
+    "source/verification/nested_radical_matrix.py": "8549e9c80e63a3af18fd3f7db432ddf7d72322fb1f66d60e8871da9463a54803"
+  },
+  "original_occurrence_truth": "4579babc1dfd6cb753ce5883f6bc33cd157b23ef9c3452d8f23a2b4b3e8a9a8e",
+  "challenge": {
+    "pdf": "0fc81970783d486e7664d454675fb7faeed47cfc75e5c9893afc18d606bfbfe5",
+    "truth": "a9e22246c0cfcd41ee808f48d0f5a732a224603b63528ed3beb6438bd7608769",
+    "pages": 6,
+    "positive": 8,
+    "negative": 4
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Exposed FIX85 examples explicitly annotated with occurrence order; no independent human review. New cohort visually inspected six pages. Gold used only in separate scorer. Literal x order restricted to declared distinct-x instances. Bottom-up child-dependent review, not independent confirmation."
+}
