@@ -1,0 +1,82 @@
+{
+  "revision": "IBR-HANDOFF-R09",
+  "parent": "IBR-HANDOFF-R08",
+  "parent_commit": "bc508c439c66b0eb6ff9fb3eb7f221efcece273f",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r09.zip",
+    "sha256": "313962cdf43d67bc280c196d494541519e9f547e5a56ec056e9543cdb6e72e02",
+    "bytes": 455315,
+    "members": 19,
+    "manifest_sha256": "eef1f0e9bf0e9c351abd3d2ae96e078dfaa62b157633b5c44907c4a70a09db7c",
+    "verified_members": 18,
+    "includes": [
+      "R08 original checkpoint",
+      "FIX80-82 original evidence archive"
+    ],
+    "distribution": "PROJECT_ONLY; attach verified ZIP if unavailable across chats"
+  },
+  "graph_contract": {
+    "scope": "rooted typed ordered role tree, not arbitrary spatial graph or DAG",
+    "invariants": [
+      "IDs and serialization order irrelevant",
+      "unique nodes, rooted connected tree, no cycles or shared children",
+      "operator-specific role completeness, preserve order and leaf identities"
+    ],
+    "controlled_results": {
+      "same_structure": "12/12",
+      "wrong_tree_rejected": "10/10"
+    },
+    "source": "R08 authored trees, synthetic transformations; no PDF inference"
+  },
+  "binding": {
+    "scope": "explicit SUM variable declaration, body-only lexical scope, bounds evaluated in outer scope, nearest binder shadows; single-letter identifiers and integer literals; explicit convention, not universal semantic inference",
+    "tests": "9/9",
+    "r08_supported": "12/12",
+    "shape_candidate_pairs": 2,
+    "free_names_preserved_default": true,
+    "optional_free_rename": "grouping only, not semantic equivalence"
+  },
+  "adapter": {
+    "source": "FIX82 archived primitive graph predictions, no new inference",
+    "source_sha256": "d6d484a0aa249f6763d0f2acba874dd66c344d530bbde1273437820105dd1b63",
+    "pages": 12,
+    "eligible_single_expression": 8,
+    "exact": 8,
+    "separated_unsupported": 2,
+    "blank_no_expression": 2,
+    "source_groups": 6,
+    "eligible_source_groups": 4,
+    "scope": "explicit single plus chain or one base sub/sup, no arbitrary spatial graph parser; source-bound archive hash check, no gold input to adapter; references from original generator family design",
+    "losses": [
+      "geometry",
+      "style",
+      "original glyph occurrence IDs"
+    ],
+    "product_accuracy": "NOT_EVALUATED"
+  },
+  "verification": {
+    "tests": "25/25",
+    "repeat": "4/4 files byte identical; additional rerun from bundled inputs",
+    "pre_run_hash": "PASS",
+    "limitations": "same author, selected controlled cases, no independent reviewer"
+  },
+  "adoption": [
+    "Use typed role graph as independent interface only when explicit roles are available; do not mandate internal product graph layout.",
+    "Record original evidence and separate L0-L2 from L3 conversion; adapter losses cannot be claimed accurate.",
+    "Report eligible cases and all out-of-scope cases separately; no general structure claim from primitive cases.",
+    "Binding signature is for candidate grouping; alpha-renaming and free-variable renaming remain separate, no automatic deduplication."
+  ],
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_ARCHIVED_ONLY",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "pilot_deliverables": 15,
+    "total": 18
+  },
+  "product_changes": false,
+  "main_merge": false
+}

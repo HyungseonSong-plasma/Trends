@@ -1,0 +1,134 @@
+{
+  "revision": "IBR-HANDOFF-R33",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T16:56:45+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "77e57ebc226d7ef6e68d8f1b6c502e5289002bfe",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX112 integrated review and FIX113 observation alignment, separately pinned development runtime derivatives; exposed R30 controls and producer archived results; not certified original workspace",
+  "subjects": {
+    "fix112_runtime_sha256": "59937aaacc84f74f6b7225c3c2aa340c738f74e387388d6f0fb63a5a2fdd3360",
+    "fix113_runtime_sha256": "72c5b0166556bc265731ed8fcca6c5255b490c00677329b2988910c0133591b7",
+    "fix112_evidence_sha256": "6ddc5ad16ab68f2f5fea913ae1f906c2f14a664b4bcbb3b0941c3fb4e5f1c842",
+    "fix113_evidence_sha256": "1b3e02d93e9e9a3a79c7c9ccb853d1bc84c5e4b45b3c19cc39bbb06436e82014"
+  },
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r33.zip",
+    "sha256": "3138286adcdfca2d6ca1c710a4b2f053b127280837e7a6c7703fb9e77f0a23ca",
+    "bytes": 3507433,
+    "members": 389,
+    "verified_members": 388,
+    "manifest_sha256": "733e483fab97380a21608653b3b548f766963cadac267738349da22b53ecc6f0",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R33-01",
+      "status": "SUBMITTED",
+      "scope": "all 15 exposed R30 source IDs x four original PDF conditions; 4 standalone main runs (60 pages), 8 integrated FIX112 runs (120 page processings). No selection based on observed outcomes.",
+      "metrics": {
+        "parent_preservation": "FIX111 69/69 nonmanifest members,54/54 Python; FIX112 72/72,55/55 Python; one new entrypoint each",
+        "main_file_matches": "40/40",
+        "integrated_repeat": "44/44",
+        "archived_R32_sidecar_matches": "12/12"
+      },
+      "limits": "not full regression, exact original workspace or OS isolation; FIX114 observed not evaluated"
+    },
+    {
+      "id": "R33-02",
+      "status": "SUBMITTED",
+      "scope": "FIX113 on 4 new FIX112 and 3 producer archived result directories twice,14 CLI runs,153 page records per pass,306 record processings; independent direct-pair mutual singleton exact-coordinate oracle plus inherited R32 forest check of memberships; no label disambiguation",
+      "metrics": {
+        "checked": "153/153 per pass",
+        "fresh_repeat": "4/4",
+        "producer_repeat": "3/3",
+        "each_supported_fresh_condition": {
+          "nodes_unique": "40/40",
+          "edges_both_unique": "30/30"
+        },
+        "archived_mapped": {
+          "nodes": "192/192",
+          "edges": "294/294",
+          "main_records": "14/14",
+          "records_with_membership": 2
+        },
+        "archived_removed": {
+          "nodes": "192/192",
+          "edges": "294/294",
+          "main_records": 0
+        },
+        "archived_mathpazo": {
+          "unsupported_pages": 3,
+          "unsupported_records": 8
+        },
+        "fresh_classic": {
+          "unsupported_pages": 15,
+          "unsupported_records": 11
+        }
+      },
+      "limits": "same-backend origin correspondence proxy not independently verified occurrence identity; geometric membership not semantic role; archived producer variants not independent"
+    },
+    {
+      "id": "R33-03",
+      "status": "SUBMITTED",
+      "scope": "unchanged R30 manual raster identifier points, 0pt matching and ASCII/math-italic allowlist; 23 identifiers and 9 relation references in each of three Unicode conditions; R32 subset scope check",
+      "metrics": {
+        "normal": {
+          "position": "23/23",
+          "raw_final_trace_exact_each": "23/23",
+          "raw_trace_equal": "23/23"
+        },
+        "removed": {
+          "position": "23/23",
+          "raw_final_trace_exact_each": "0/23",
+          "noncomparable": "23/23"
+        },
+        "corrupted": {
+          "position": "23/23",
+          "raw_final_trace_exact_each": "19/23",
+          "raw_trace_equal": "23/23",
+          "equal_but_wrong": "4/23"
+        },
+        "each_unicode_condition": {
+          "spatial_reference_relations": "9/9",
+          "fraction_identifier_subset_scope": "2/2",
+          "nonfraction_nonempty": "0/13"
+        },
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_admission": "NOT_EVALUATED"
+      },
+      "limits": "same-author exposed gold, label identity not style; common corrupted mapping known from designed control, not causal conclusion from agreement alone; geometry not full semantic selection"
+    }
+  ],
+  "verification": {
+    "input_archives": "8/8 SHA256 and 748/748 direct manifest members including nested parents",
+    "pre_post_pins": "217/217",
+    "unit_tests": "9/9 distinct normal,-O,-OO",
+    "repeat_evaluation": "2/2 BYTE_IDENTICAL",
+    "manifest": "388/388",
+    "library": "BYTE_IDENTICAL",
+    "procedural_limit": "verify.py aggregate comparison created after runs, inputs and scoring unchanged; two unsupported tool invocation forms failed before process start, switched to sequential ordinary commands"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "original exact workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Evaluate separately versioned FIX114 operator evidence if continued; distinguish provenance dependence from independent correctness, preserve existing references and separate semantic admission. Prioritize exact runtime certification and independent review/custody.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

@@ -1,0 +1,117 @@
+{
+  "revision": "IBR-HANDOFF-R30",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T14:10:29+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "3638f01df09b2bb65c5ba4b1b90e0f259f3fb6c2",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX109-CFF-SPATIAL-REVIEW-R01 separate development review sidecar; exact archive identity, not certified original workspace; no main inference",
+  "evaluated_runtime_sha256": "175a64450bf65d317ff2526ead0425e00dd50496510986b4c3cc95b2a8e3b97d",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r30.zip",
+    "sha256": "ef4a2380de9437dab5562b5dea60571b79ae41cf217422e3bf57b0a3863564a3",
+    "bytes": 854812,
+    "members": 66,
+    "verified_members": 65,
+    "manifest_sha256": "2c03ffdb571e792abaf729b38f1b55b58fe79d28b74a6d21f00b87775bd7a41b",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R30-01",
+      "status": "SUBMITTED",
+      "scope": "All 15 previously authored R12 controls across 4 conditions. Same-author raster-only point annotation on 15 normal Unicode images at 288 DPI, 23 identifier anchors, 7 ADD-order left-of pairs, 2 FRAC numerator/denominator above pairs. Points snapped to nearest dark pixel within 8px; max 4.472px. No candidate coordinates used; plan, gold and scorer pinned before execution.",
+      "gold_sha256": "accdfa3552d78a142b58c31be2707d216509183c7330a5e1ff51a323a0a0c676",
+      "pixels": "15/15 equal for normal vs removed,15/15 normal vs corrupted; 0/15 classic vs Unicode",
+      "limits": "single same-author review, exposed source, selected spatial relation gold not full graph or all glyphs, no complete bbox gold or independent role review"
+    },
+    {
+      "id": "R30-02",
+      "status": "SUBMITTED",
+      "scope": "Forced injective point-in-box correspondences across optimum assignments, 0pt primary with 1/2pt sensitivity. Explicit ASCII/math-italic identifier mapping. Separate geometric predicate from semantic role; layout scope evaluated only on annotated identifier subset.",
+      "metrics": {
+        "normal": {
+          "position": "23/23",
+          "label": "23/23",
+          "left_of": "7/7",
+          "baseline_above": "2/2",
+          "box_above": "2/2",
+          "fraction_identifier_scope": "2/2",
+          "nonfraction_layout_pages": "0/13"
+        },
+        "removed": {
+          "position": "23/23",
+          "label": "0/23",
+          "left_of": "7/7",
+          "baseline_above": "2/2",
+          "box_above": "2/2",
+          "fraction_identifier_scope": "2/2",
+          "nonfraction_layout_pages": "0/13"
+        },
+        "corrupted": {
+          "position": "23/23",
+          "label": "19/23",
+          "left_of": "7/7",
+          "baseline_above": "2/2",
+          "box_above": "2/2",
+          "fraction_identifier_scope": "2/2",
+          "nonfraction_layout_pages": "0/13"
+        },
+        "classic": "15/15 abstained ODD_IDENTITY_H_BYTE_LENGTH; coordinates NOT_EVALUATED",
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_roles": "NOT_EVALUATED"
+      },
+      "limits": "point inclusion not box IoU; identifier identity not style; geometric edges not AST role accuracy; no full-edge precision or full fraction scope claim, matching enumerator only small graphs"
+    },
+    {
+      "id": "R30-03",
+      "status": "SUBMITTED",
+      "scope": "FIX109 sidecar 4 documents x 15 pages x 2 runs, 120 completed page processings, 15 source IDs. No main inference execution. Geometry payload equality excludes Unicode trace and status fields, includes other node metadata, edge, stroke, layout and page status.",
+      "metrics": {
+        "review_pages": "45/60 per run",
+        "normal_removed_geometry": "15/15",
+        "normal_corrupted_geometry": "15/15",
+        "each_unicode_condition": {
+          "nodes": 40,
+          "edges": 30,
+          "strokes": 13,
+          "layout_candidates": 2
+        },
+        "repeat": "4/4 sidecar outputs and 2/2 evaluation files BYTE_IDENTICAL"
+      },
+      "limits": "same source variants not independent; preservation of geometry is not recovery of missing/mis-mapped labels; FIX110 observed but not evaluated"
+    }
+  ],
+  "verification": {
+    "input_archives": "4/4 SHA256 and 152/152 direct manifest entries",
+    "pre_run": "12/12 pinned files rechecked",
+    "unit_tests": "12/12 normal,-O,-OO (12 distinct)",
+    "runtime_post_run": "61/61",
+    "environment": "5/5 producer-recorded distribution versions match; observed Python 3.13.5; full wheel/native lock not established",
+    "manifest": "65/65",
+    "library": "BYTE_IDENTICAL",
+    "procedural_limit": "run.py created after scorer/gold pre-run pins and before execution; no independent OS isolation"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Version separate FIX110 sidecar evaluation if authorized; inspect hierarchy/role claims against fixed source references, not geometric proxies. Prioritize real independent review and custody; no official acceptance changes.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

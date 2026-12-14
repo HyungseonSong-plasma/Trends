@@ -1,0 +1,111 @@
+{
+  "revision": "IBR-HANDOFF-R07",
+  "parent": "IBR-HANDOFF-R06",
+  "parent_commit": "84d280b5b4f816a3253bbd460d8690e1cd18f188",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r07.zip",
+    "file_id": "file_0000000035ec82118639c104906ef988",
+    "sha256": "408f210a06f41561e7fb9d450ab29c83a5b3368b1c183e0e69512c2b2e2e60c9",
+    "bytes": 45636,
+    "members": 28,
+    "manifest_sha256": "e5bf7cd80964473f88e13b7f123a10bdb7bba0811e649e5c62b535c52f446011",
+    "verified_members": 27,
+    "parent_archive_sha256": "3cde59e4de885659f266b2045086e18733e717f0815623e184ff801992e0f739",
+    "distribution": "PROJECT_ONLY; use ZIP pinned PDF, no public archive upload"
+  },
+  "graph_pilot": {
+    "scope": "ReportLab author-positioned isolated glyphs, DEVELOPMENT_ONLY",
+    "pages": 24,
+    "source_cases": 8,
+    "eligible_pages": 21,
+    "eligible_sources": 7,
+    "ambiguity_control_pages": 3,
+    "ambiguity_controls_unresolved": 3,
+    "eligible_unresolved": 0,
+    "symbol_instances": 84,
+    "relations": 63,
+    "variants": [
+      "normal",
+      "reverse paint order",
+      "scale and translation"
+    ],
+    "reference": "source-authored origin and directed relation before PDF extraction",
+    "alignment": "geometry-only one-to-one, max cardinality then minimum squared distance, 2pt radius, integer millipoints, <=12 nodes per side; ties unresolved; symbol identity evaluated after alignment",
+    "results": {
+      "content_order_RIGHT": {
+        "symbol_tp": 84,
+        "symbol_fp": 0,
+        "symbol_fn": 0,
+        "relation_tp": 20,
+        "relation_fp": 43,
+        "relation_fn": 43,
+        "f1": 0.31746031746031744,
+        "normal": 0.47619047619047616,
+        "reverse": 0,
+        "scale_shift": 0.47619047619047616
+      },
+      "geometry_neighbor": {
+        "symbol_tp": 84,
+        "symbol_fp": 0,
+        "symbol_fn": 0,
+        "relation_tp": 63,
+        "relation_fp": 0,
+        "relation_fn": 0,
+        "f1": 1
+      }
+    },
+    "limitations": "single font, regular authored spacing, no style or full structure/meaning metric, no negative background or real documents; toy routes not product"
+  },
+  "overlap": {
+    "method": "positive-only conservative TeX lexical pattern, first-occurrence single-letter renaming, preserve d, multi-letter tokens, macros and numeric literals; unsupported syntax omitted",
+    "unique_positive_literals_by_cohort": {
+      "IBR07": 10,
+      "FIX59": 9,
+      "FIX73": 4,
+      "FIX74": 5,
+      "FIX79": 2
+    },
+    "supported": 28,
+    "available": 30,
+    "FIX53": "NO_LITERAL",
+    "shape_only_pairs": 4,
+    "exact_pairs": 2,
+    "shape_pairs_by_cohort": {
+      "FIX59-FIX73": 3,
+      "FIX59-FIX74": 1
+    },
+    "interpretation": "candidate review, not AST equivalence, alpha-equivalence of binders or proof of contamination; not a full overlap audit"
+  },
+  "fix82_audit": {
+    "source_branch": "rev04e05z-r1d46-fix82-display-ink-height",
+    "archive_sha256": "d6d484a0aa249f6763d0f2acba874dd66c344d530bbde1273437820105dd1b63",
+    "reported_regressions": "731 algorithm +32 quality =763",
+    "replayed_graph_pages": 12,
+    "symbols": "24/24",
+    "relations": "12/12",
+    "counts_equal": true,
+    "scope": "archived predictions only; explicit label aliases BASELINE/RIGHT, SUBSCRIPT/SUB, SUPERSCRIPT/SUP, no style score, 2pt vs original 0.25pt tolerance, not exact evaluator equivalence"
+  },
+  "verification": {
+    "tests": "21/21",
+    "repeat": "4 output files byte-identical",
+    "pdf_hash": "fc1f0c825d987ed64989b6ddf953825cab49e71ec664b199469a6f09ec03ab51",
+    "pdf_export_issue": "standalone PDF hash changed after export; rejected, exact deterministic generator bytes recovered and archived, original gold hash unchanged"
+  },
+  "adoption": [
+    "Use R07 as development-only primitive relation diagnostic; keep source variants grouped.",
+    "Do not map repeated symbols by character identity alone or confuse painting order with reading/spatial structure.",
+    "Report geometry-only and joint identity-edge scores independently; unresolved alignment and excluded ambiguity controls remain explicit.",
+    "Treat lexical shape overlap as review candidates; do not declare structural equivalence or remove cases automatically.",
+    "FIX82 output crosscheck scoped only; new product inference remains NOT_EVALUATED."
+  ],
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED",
+    "IBR15": "PARTIAL_ARCHIVED_OUTPUT_ONLY",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "product_changes": false,
+  "main_merge": false
+}

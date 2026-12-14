@@ -1,0 +1,90 @@
+{
+  "revision": "IBR-HANDOFF-R02",
+  "parent": "IBR-HANDOFF-R01",
+  "parent_commit": "c0550c500ca30eec2d4502c0eac502d0841355d5",
+  "status": "DRAFT_WITH_EXECUTED_PILOTS",
+  "checkpoint": {
+    "filename": "trends_ibr_07_09_r01.zip",
+    "file_id": "file_0000000026088209bbedabc0a4e2da83",
+    "sha256": "036770f88142b84e0975786d5c148b9caa82b64b6638b39020f366931243ab87",
+    "bytes": 380549,
+    "manifest_sha256": "c769d80de8f28cee2facac8ecdd669d7653342e327027806a122c073d3f483ee",
+    "archive_members": 32,
+    "hash_verification": "PASS"
+  },
+  "generator": {
+    "engines": [
+      "pdfLaTeX",
+      "LuaLaTeX"
+    ],
+    "sizes_pt": [
+      12,
+      18
+    ],
+    "unique_sources": 12,
+    "positive_sources": 10,
+    "negative_sources": 2,
+    "pages": 48,
+    "positive_pages": 40,
+    "negative_pages": 8,
+    "nonblank_pages": 48,
+    "native_text_pages": 48,
+    "engine_pairs": 24,
+    "native_text_different_pairs": 0,
+    "font_inventory_different_pairs": 20,
+    "taxonomy_families_present": 13,
+    "taxonomy_families_total": 18,
+    "role": "DEVELOPMENT_ONLY",
+    "geometry_gold": "NOT_AVAILABLE",
+    "product_accuracy": "NOT_EVALUATED"
+  },
+  "isolation": {
+    "fixtures_passed": 18,
+    "fixtures_total": 18,
+    "actual_development_manifest_rows": 48,
+    "manifest_issues": 0,
+    "near_duplicate_groups": "MANUALLY_ASSIGNED_ONLY",
+    "blind_holdout": "NOT_ESTABLISHED"
+  },
+  "oracle": {
+    "baseline_probes_passed": 14,
+    "baseline_probes_total": 14,
+    "behavioral_mutants_killed": 14,
+    "behavioral_mutants_total": 14,
+    "parent_unittest_passed": 10,
+    "strict_unittest_passed": 10,
+    "strict_unittest_total": 10,
+    "gaps": [
+      "unknown output status silently accepted",
+      "verified empty alternatives treated as mismatch",
+      "abstained output carrying payload accepted"
+    ],
+    "mitigation": "Opt-in strict input validation; parent oracle unchanged. Invalid input rejected; no product integration."
+  },
+  "developer_adoption": [
+    "Use 48-page paired generator only for development diagnostics; preserve original case groups and template as one role, no splitting variants across evaluation roles.",
+    "Treat native text equality as reader observation, not structure recognition accuracy. Two engines share TeX macros; actual diversity remains limited.",
+    "Use isolation guard for manifest preflight; independently establish groups, exposure, and custody before claiming held-out performance.",
+    "Use strict oracle for aligned abstract input validation; invalid reference/report contracts must not turn into accuracy outcomes. No geometry or semantic parser claimed.",
+    "For IBR-10 implement independent adapter and report harness without access to gold; compare frozen baseline/candidate with identical case set."
+  ],
+  "limitations": [
+    "Same-author pilot; no independent second reviewer",
+    "No actual Trends run, external corpus overlap audit, or held-out result",
+    "Selected behavioral mutants only; no exhaustive mutation analysis",
+    "No product or CI changes; existing release gate unchanged"
+  ],
+  "next": [
+    "IBR-10 independent evaluator and adapter",
+    "IBR-11 differential algorithm comparison",
+    "IBR-12 independent evaluation"
+  ],
+  "completion": {
+    "first_draft_deliverables_done": 8,
+    "total": 12,
+    "partial": [
+      "IBR-02"
+    ],
+    "note": "Draft/pilot output count, not final validated completion"
+  }
+}

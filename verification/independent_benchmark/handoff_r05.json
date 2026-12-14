@@ -1,0 +1,124 @@
+{
+  "revision": "IBR-HANDOFF-R05",
+  "parent": "IBR-HANDOFF-R04",
+  "parent_commit": "1f956bec645dce2b56a37d9c0611f890ae4c19d7",
+  "status": "EXECUTED_PROVISIONAL_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_16_18_r01.zip",
+    "file_id": "file_0000000093708209958f3b3c497e11ec",
+    "sha256": "7aa1d6c2552703608f386613959782437521e6a7a732a5d746a0fc7c38026ea7",
+    "bytes": 33693,
+    "members": 24,
+    "manifest_sha256": "02b80fd9182a0083c7244ba72955312a296fe8908db5b05a85e02e3bc2fec47d",
+    "gold_sha256": "7271a3905a82ad7b1ccc16c7cd8277400a53218e3f36d5b6cc1c3fa6df44ec5c",
+    "report_sha256": "34a49a16495f3a6430c0911b38dd282acba5c811d8d938305d537232ee4ce6b4",
+    "verified_member_hashes": 23,
+    "raw_pdf_and_renders_included": false
+  },
+  "real_paper_pilot": {
+    "papers": [
+      {
+        "arxiv": "1904.13092",
+        "pages": [
+          4,
+          5
+        ],
+        "regions": 10
+      },
+      {
+        "arxiv": "2210.16608",
+        "pages": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "regions": 6
+      }
+    ],
+    "pages": 6,
+    "positive_pages": 3,
+    "negative_pages": 3,
+    "regions": 16,
+    "role": "DEVELOPMENT",
+    "gold": "SINGLE_VISUAL_REVIEW_PROVISIONAL; separately numbered display equation/reaction row, normalized rendered-page bbox; excludes inline, table/figure, equation labels and text-led definitions",
+    "selection": "Initial fixed pages 4/5 both papers, enrichment pages 6/7 of second paper after reference review before predictions; not representative; prior exposure unknown",
+    "predictions": "same previous all-text and math-font page envelope plus math-font per-line envelope, no merging",
+    "thresholds": [
+      0.5,
+      0.75
+    ],
+    "results_at_both": {
+      "all_text": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 16,
+        "f1": 0
+      },
+      "math_font_text": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 16,
+        "f1": 0
+      },
+      "math_font_line": {
+        "tp": 0,
+        "fp": 159,
+        "fn": 16,
+        "f1": 0
+      }
+    },
+    "repeat": "TWO_RUNS_BYTE_IDENTICAL",
+    "product_accuracy": "NOT_EVALUATED",
+    "real_generalization": "NOT_EVALUATED"
+  },
+  "crosscheck": {
+    "exact_rational_enumeration_passed": 550,
+    "total": 550,
+    "seeded": 500,
+    "targeted": 50,
+    "scope": "small grid assignments <=4x4; match cardinality, summed IoU, ambiguity",
+    "findings": [
+      "structure.summary silently accepts unknown outcome",
+      "region.score accepts duplicate row ID"
+    ],
+    "correction": "new strict wrappers reject invalid status and duplicate IDs; restrict pilot thresholds .5/.75; original evaluator files unchanged",
+    "parent_tests": "24/24",
+    "new_gate_tests": "18/18"
+  },
+  "revision_preflight": {
+    "schema": "IBR-REVISION-REPORT-PILOT-R01",
+    "command": "python -B report_gate.py revision_report.json .",
+    "result": "PASS_SCHEMA_HASH_AND_RECOMPUTED_METRICS",
+    "promotion": "NOT_AUTHORIZED",
+    "scope": "fixed pilot artifact and method validation; not generic production or CI gate",
+    "checks": [
+      "hashes and required provenance",
+      "cohort/ID alignment",
+      "both thresholds",
+      "recompute metrics from archived predictions and gold",
+      "reject blind/generalization/product claims",
+      "reject invalid structure status and duplicate rows"
+    ]
+  },
+  "statuses": {
+    "IBR16": "PROVISIONAL_REAL_PAPER_DISPLAY_REGION_PILOT",
+    "IBR17": "CROSSCHECK_PILOT_COMPLETE",
+    "IBR18": "LOCAL_REPORT_PREFLIGHT_PILOT",
+    "IBR15": "PARTIAL_ARCHIVED_OUTPUT_ADAPTER",
+    "IBR12": "BLOCKED",
+    "IBR02": "PARTIAL"
+  },
+  "adoption": [
+    "Use these annotated pages as development only; do not use for blind evaluation.",
+    "Compare display-region metrics only under matching scope; inline/table/figure predictions out of scope are FP here, not inherently nonmath.",
+    "Do not infer product accuracy from baseline controls; obtain executable Trends adapter.",
+    "Run report preflight with pinned hashes; PASS only validates scoped report, not product promotion.",
+    "Next establish second-review annotation, overlap and exposure audit, mixed-page source/geometry reference; connect actual Trends candidate."
+  ],
+  "limitations": [
+    "Same-author provisional geometry; no independent second reviewer, native full structure gold or real blind dataset.",
+    "No new Trends product inference, no main merge, no CI enforcement, no raw paper redistribution.",
+    "Numerical results are selected development pilot, not representative."
+  ]
+}

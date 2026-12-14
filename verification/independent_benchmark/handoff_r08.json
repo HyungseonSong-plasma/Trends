@@ -1,0 +1,93 @@
+{
+  "revision": "IBR-HANDOFF-R08",
+  "parent": "IBR-HANDOFF-R07",
+  "parent_commit": "72be6e8c1ef6e8742108ce4dd26163e6cd6b53c0",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r08.zip",
+    "file_id": "file_00000000284482099453a7c91c988093",
+    "sha256": "8b10f7e498790b43b664886daf0c7a97a06b05dd81268519a634d2f3df31cdda",
+    "bytes": 200569,
+    "members": 34,
+    "manifest_sha256": "cce1546cf182649c282fe503ff2cebd0f1db62fd3eb3aa4077953af15a4f215b",
+    "verified_members": 33,
+    "parent_archive_sha256": "408f210a06f41561e7fb9d450ab29c83a5b3368b1c183e0e69512c2b2e2e60c9",
+    "distribution": "PROJECT_ONLY; attach verified ZIP for cross-chat access"
+  },
+  "tex": {
+    "engine": "pdfLaTeX",
+    "sizes_pt": [
+      12,
+      18
+    ],
+    "sources": 12,
+    "pages": 24,
+    "visually_reviewed_pages": 24,
+    "glyph_annotated_pages": 4,
+    "role": "DEVELOPMENT_ONLY",
+    "reference": "same-author source notation trees; hand-delineated 144dpi rendered glyph ink boxes on N03/N10 only; reference frozen before extraction"
+  },
+  "tree_experiment": {
+    "scope": "controlled output corruption, NOT PDF-to-tree inference",
+    "wrong_outputs": 20,
+    "correct_controls": 4,
+    "operator_inventory_exact": 16,
+    "local_typed_role_multiset_exact": 8,
+    "ordered_tree_exact": 4,
+    "total": 24,
+    "lesson": "Role multiset lacks instance-to-parent correspondence; compare rooted ordered tree separately. Do not claim product structure performance."
+  },
+  "glyph_experiment": {
+    "scope": "four actual nested superscript pages, 2 sources x 2 sizes",
+    "alignment": "geometry-only ink center vs extracted bbox center, 4pt radius; R07 scorer",
+    "symbols": 12,
+    "relations": 8,
+    "flat": {
+      "symbol_tp": 12,
+      "relation_tp": 4,
+      "relation_fp": 4,
+      "relation_fn": 4,
+      "f1": 0.5
+    },
+    "chain": {
+      "symbol_tp": 12,
+      "relation_tp": 8,
+      "relation_fp": 0,
+      "relation_fn": 0,
+      "f1": 1
+    },
+    "unresolved": 0,
+    "limitations": "regular ascending script only, toy routes, not Trends; partial geometry gold"
+  },
+  "overlap": {
+    "scope": "authored AST only; no TeX parser or semantic equivalence; global first-occurrence identifier renaming, recurrence and ordered roles preserved; SUM binders rejected",
+    "supported": 10,
+    "total": 12,
+    "candidate_pairs": 2,
+    "interpretation": "review candidates, not exact notation equivalence; do not delete automatically"
+  },
+  "validation": {
+    "unit_tests": "17/17",
+    "selected_source_mutants_killed": "10/10",
+    "repeated_output_files": "6/6 BYTE_IDENTICAL",
+    "timing": "tests authored after initial inference and before mutation runs; source references and scoring rules pinned before extraction"
+  },
+  "adoption": [
+    "Separate operator inventory, local role multiset, full ordered tree and semantic evaluation; partial successes are not full structure passes.",
+    "Require occurrence-to-parent mapping, especially repeated glyphs in nested superscripts.",
+    "Use AST shape candidates to group related source families before split; binder-aware normalization and actual parser still needed.",
+    "Use R08 glyph fixture as development diagnostic only, not blind benchmark."
+  ],
+  "open": {
+    "IBR02": "PARTIAL_SOURCE_AUDIT",
+    "IBR12": "BLOCKED_NO_INDEPENDENT_HOLDOUT",
+    "IBR15": "PARTIAL_NO_LIVE_TRENDS_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "pilot_deliverables": 15,
+    "total": 18
+  },
+  "product_changes": false,
+  "main_merge": false
+}

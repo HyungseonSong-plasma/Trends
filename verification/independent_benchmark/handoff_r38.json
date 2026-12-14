@@ -1,0 +1,170 @@
+{
+  "revision": "IBR-HANDOFF-R38",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T17:44:42+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "ecbda5a1e3a72bfc55f4dcaf1fe08ba867f3b43c",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX119-124-R01 role AST development sidecar, exact transport archive, no fresh PDF inference or original workspace certification",
+  "evaluated_runtime_sha256": "f39c9bb6d1cb99152d69c7789a837c73e47b92ad800556e529eeb82644d6c61c",
+  "producer_evidence_sha256": "f989d6fc15478888b1ac4abbfe6a173e26bdf2b4be1bbd93a9b75033a1ccbec2",
+  "producer_report_sha256": "65bfff1f0cdb1548970ed157deb0c3d06d1e20da560cea114ecb0a912d9c3fbd",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r38.zip",
+    "sha256": "75e5b284a9273c2cecef74800ed7539600c9f7518b29c3c0d9e88868c2026bc2",
+    "bytes": 7647220,
+    "members": 478,
+    "verified_members": 477,
+    "manifest_sha256": "c85096bbc30c6e497d4bab1b4af6ffb43e0a87ea4f8db2ddcaa1412a225b87e1",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R38-01",
+      "status": "SUBMITTED",
+      "scope": "All 10 archived documents per pass, 189 page records/pass, 20 CLI runs,378 processings. R11 45 and R12 15 cohort-qualified source IDs, producer 13 authored pages (11 known,2 outside target), separate 8 producer and3 MathPazo records without independent references; exact original PDF hashes for R11/R12/DEV13 matched parent receipts. 90/90 existing FIX118 nonmanifest files,61/61 Python unchanged; one added role AST Python file.",
+      "limits": "Development exposed data, archived upstream results, not independent holdout or fresh end-to-end inference."
+    },
+    {
+      "id": "R38-02",
+      "status": "SUBMITTED",
+      "scope": "Strict ordered typed tree, role paths, leaf values, parent-child edge facts. No algebraic flattening, commutation or style accuracy claim. Best node/edge intersections over complete returned candidates separately, absent candidates zero coverage.",
+      "metrics": {
+        "r11_mapped": {
+          "known": 45,
+          "exact_any": 4,
+          "complete_pages": 4,
+          "no_complete_reviewed": 41,
+          "all_complete_exact": 4,
+          "all_alternatives_exact": 0,
+          "node_recall": [
+            18,
+            211
+          ],
+          "edge_recall": [
+            14,
+            166
+          ],
+          "parent_strata": {
+            "ADD": "0/10",
+            "FRAC": "4/10",
+            "SUP": "0/10",
+            "SUB": "0/10",
+            "ROOT": "0/5"
+          }
+        },
+        "r11_removed": {
+          "known": 45,
+          "exact_any": 0,
+          "complete_pages": 0,
+          "no_complete_reviewed": 45,
+          "node_recall": [
+            0,
+            211
+          ],
+          "edge_recall": [
+            0,
+            166
+          ]
+        },
+        "r12_normal": {
+          "known": 15,
+          "exact_any": 11,
+          "complete_pages": 11,
+          "wrong_only": 0,
+          "no_complete_reviewed": 4,
+          "nodes": [
+            27,
+            41
+          ],
+          "edges": [
+            16,
+            26
+          ]
+        },
+        "r12_corrupted": {
+          "known": 15,
+          "exact_any": 9,
+          "complete_pages": 11,
+          "wrong_only": 2,
+          "no_complete_reviewed": 4,
+          "nodes": [
+            25,
+            41
+          ],
+          "edges": [
+            14,
+            26
+          ]
+        },
+        "r12_removed": {
+          "known": 15,
+          "exact_any": 0,
+          "no_complete_reviewed": 15
+        },
+        "r12_classic": {
+          "known": 15,
+          "unsupported": 15
+        },
+        "r12_budget": {
+          "known": 15,
+          "unsupported": 15
+        },
+        "dev13": {
+          "known": 11,
+          "exact_any": 8,
+          "no_complete_reviewed": 3,
+          "outside_target": 2,
+          "outside_complete": 0
+        }
+      },
+      "limits": "Same-author source references; R12 unparenthesized triple ADD represented n-ary prospectively, strict grouped R11 preserved. Separate producer controls not independent. Complete restricted grammar does not mean true source completeness, semantic selection or whole-product correctness."
+    },
+    {
+      "id": "R38-03",
+      "status": "SUBMITTED",
+      "scope": "Parent hash and alternative index roster, full observed Glyph coverage for complete AST, child ownership and arity checks; exact any vs all complete vs all alternatives exact separated; 10 evaluator tests before role runs in normal/-O/-OO.",
+      "metrics": {
+        "r11_normal_all_alternatives_exact": "0/45",
+        "r12_normal_all_alternatives_exact": "11/15",
+        "r12_corrupt_wrong_complete": "2/11",
+        "r12_budget_unsupported": "15/15",
+        "semantic_selection": "NOT_EVALUATED"
+      },
+      "limits": "Observed glyph coverage and structural validation not proof of segmentation, source labels or semantic roles. Outside target null reference not counted as false-positive truth."
+    }
+  ],
+  "verification": {
+    "input_archives": "7/7 SHA256 and794/794 direct members",
+    "pre_post_pins": "422/422",
+    "producer_replay": "10/10 BYTE_IDENTICAL",
+    "repeat": "10/10 role JSON and2/2 evaluation JSON BYTE_IDENTICAL",
+    "unit_tests": "10/10 distinct normal,-O,-OO",
+    "environment": "Python and five installed package versions equal producer, full lock not established",
+    "manifest": "477/477",
+    "library": "BYTE_IDENTICAL",
+    "fresh_pdf_inference": 0
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Evaluate role-AST error strata and complete-candidate correctness under controlled typography/segmentation without tailoring inputs to candidate outcomes; preserve original reference and uncertainty. Prioritize actual reviewer and custody.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

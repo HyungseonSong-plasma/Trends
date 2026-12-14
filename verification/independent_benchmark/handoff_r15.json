@@ -1,0 +1,115 @@
+{
+  "revision": "IBR-HANDOFF-R15",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "d50255dcf868ea30686be9a373e98b3556753617",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "NOT_APPLICABLE_NO_TRENDS_INFERENCE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r15.zip",
+    "file_id": "file_00000000a9dc8211ae3e080090069577",
+    "library_file_id": "libfile_ee3556242c4c81918fa876cbd1c8d68b",
+    "sha256": "f96722bcb1cb7c8df37ae6b9428fe1b4ceccd41fd83c051674d637df34ea8676",
+    "bytes": 56325,
+    "members": 24,
+    "verified_members": 23,
+    "manifest_sha256": "5468087dba013fa7a571280a428486c6e6a28fb0e1475780c996ade4e87a6954",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R15-01",
+      "status": "SUBMITTED",
+      "scope": "12 same-author mock review records; declared lineages, review source hash string agreement, conservative unanimity and closed task-local vocabulary",
+      "expected_status_match": "12/12",
+      "provisional_agreement": 1,
+      "insufficient_diversity": 2,
+      "conflict": 2,
+      "unresolved": 2,
+      "unknown_completeness": 1,
+      "invalid": 4,
+      "limits": "not actual human review, declared identities and hash strings not independent evidence or source-byte validation; cannot promote to verified gold"
+    },
+    {
+      "id": "R15-02",
+      "status": "SUBMITTED",
+      "scope": "8 notation presentation groups x 4 layouts, 32 generated ReportLab PDF pages, 64 target occurrences, 48 known and 16 unresolved; explicit source-authored equation and definition IDs, plain-text notation and semantic labels; no natural-language interpretation",
+      "methods": {
+        "paint_order": {
+          "correct": 40,
+          "wrong": 0,
+          "known_abstain": 8,
+          "unresolved_return": 16
+        },
+        "nearest_vertical": {
+          "correct": 32,
+          "wrong": 16,
+          "known_abstain": 0,
+          "unresolved_return": 16
+        },
+        "explicit_id": {
+          "correct": 48,
+          "wrong": 0,
+          "known_abstain": 0,
+          "unresolved_abstain": 16
+        }
+      },
+      "limits": "known denominator 48, unresolved 16; 8 source groups, related layout variants; no general context or product inference claim"
+    },
+    {
+      "id": "R15-03",
+      "status": "SUBMITTED",
+      "scope": "readiness inventory, not approved new acceptance policy; exact SHA, CRC and direct manifest verification of R06-R14",
+      "archives": "9/9",
+      "manifest_entries": "276/276",
+      "nested_archives": "outer member bytes checked, not recursive",
+      "readiness": {
+        "PASS": 1,
+        "PARTIAL": 3,
+        "BLOCKED": 3,
+        "NOT_EVALUATED": 2
+      },
+      "gate_status": "BLOCKED",
+      "dev_report": {
+        "revision": "FIX91",
+        "commit": "126d4f31c278339e3f35138072a1f220d4ac8216",
+        "path": "verification/rev04e05z_r1d46_fix91_local/result.json",
+        "reported_tests": "819/819 (758 algorithm,61 quality)",
+        "selected_mutation": "7/7 vs previous 5/7; temporary scorer copy, no comprehensive mutation claim",
+        "independent_real_roles": "0/205",
+        "official_ibr": "NOT_EVALUATED",
+        "scope": "reported only, no rerun; FIX92 branch exists, result at checked path unavailable"
+      }
+    }
+  ],
+  "verification": {
+    "unit_tests": "19/19",
+    "pre_run_hashes": "9/9",
+    "repeated_results": "4/4 BYTE_IDENTICAL",
+    "visual_review": "4 representative PDF pages rendered with Poppler",
+    "test_timing": "after initial experiments"
+  },
+  "open": {
+    "IBR02": "PARTIAL_FULL_TEST_AND_EXPOSURE_AUDIT",
+    "IBR12": "BLOCKED_NO_RESTRICTED_INDEPENDENT_HOLDOUT_OR_REVIEWER",
+    "IBR15": "BLOCKED_LIVE_RUNTIME_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "first_deliverables": 15,
+    "total": 18,
+    "scoped_pilots": 3,
+    "scoped_total": 3
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Prioritize actual readiness blockers: full pinned test tree and exposure audit; OWNER/GOV approval of independent sampling and separate reviewer/restricted evaluator; pinned candidate executable/dependency lock and live black-box adapter. Do not create more synthetic cases as substitute for independent evaluation; no new policy or product changes.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

@@ -1,0 +1,143 @@
+{
+  "revision": "IBR-HANDOFF-R11",
+  "parent": "IBR-HANDOFF-R10",
+  "parent_commit": "cc09b33ebbb8266fcc61003eefd52b4f81027d60",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r11.zip",
+    "file_id": "file_000000002f2c8211a3c924130a4a21f7",
+    "library_file_id": "libfile_76800855fcc081918fc45e8173c3c79b",
+    "sha256": "321fd41615b7afa4e551d3e98bfc234b6247bf6f18253f9adb0de77b653f7bc9",
+    "bytes": 460684,
+    "members": 34,
+    "manifest_sha256": "dcfef7fde1c88f9813bb4aec723e90e23df418315714b7e6db26f326983c2c9b",
+    "verified_members": 33,
+    "parent_sha256": "2e81dce22861be391f4f565fcdc6aac23056e7303085f5d7addd4ad81149c87d",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "coverage": {
+    "operators": [
+      "ADD",
+      "FRAC",
+      "SUP",
+      "SUB",
+      "ROOT"
+    ],
+    "parent_roles": 9,
+    "possible_single_transitions": 45,
+    "generated": 45,
+    "source_cases": 45,
+    "pdf_pages": 225,
+    "role": "DEVELOPMENT_ONLY",
+    "limit": "source grammar coverage only; invisible grouping braces can make composite script bases ambiguous; not visual structure gold, no multi-child or deeper coverage"
+  },
+  "encoding": {
+    "reader": "PyMuPDF 1.26.7",
+    "classic": {
+      "engine": "pdfLaTeX",
+      "font_subtype": "Type1",
+      "font_resources": 8,
+      "tounicode_present": 8,
+      "ascii_exact": 42,
+      "allowlist_exact": 42
+    },
+    "unicode": {
+      "engine": "LuaLaTeX",
+      "font": "Latin Modern Math",
+      "font_subtype": "Type0",
+      "font_resources": 3,
+      "tounicode_present": 3,
+      "ascii_exact": 0,
+      "allowlist_exact": 45
+    },
+    "removed_tounicode": {
+      "font_resources": 3,
+      "tounicode_present": 0,
+      "ascii_exact": 0,
+      "allowlist_exact": 0
+    },
+    "denominator": 45,
+    "metric": "identifier multiset only; ASCII and explicit mathematical italic alphabet allowlist, no full glyph fidelity; font and engine factors confounded",
+    "classic_failures": [
+      {
+        "id": "C41",
+        "source": "sqrt(x+y)",
+        "extra": "p"
+      },
+      {
+        "id": "C42",
+        "source": "sqrt(frac(x,y))",
+        "extra": "r"
+      },
+      {
+        "id": "C45",
+        "source": "sqrt(sqrt(x))",
+        "extra": "q"
+      }
+    ]
+  },
+  "metamorphic": {
+    "paired_cases_each": 45,
+    "render": "exact RGB 144dpi within PyMuPDF renderer; not universal rendering equivalence",
+    "text": "whitespace-stripped native text",
+    "pairs": [
+      {
+        "pair": "classic vs unicode",
+        "pixels_equal": 0,
+        "text_equal": 0,
+        "inventory_equal": 42,
+        "both_correct": 42
+      },
+      {
+        "pair": "classic vs recompressed",
+        "pixels_equal": 45,
+        "text_equal": 45,
+        "inventory_equal": 45,
+        "both_correct": 42
+      },
+      {
+        "pair": "classic vs reversed",
+        "pixels_equal": 45,
+        "text_equal": 45,
+        "inventory_equal": 45,
+        "both_correct": 42
+      },
+      {
+        "pair": "unicode vs no ToUnicode",
+        "pixels_equal": 45,
+        "text_equal": 0,
+        "inventory_equal": 0,
+        "both_correct": 0,
+        "lost_correct": 45
+      }
+    ],
+    "warning": "ToUnicode removal deliberately destroys extraction evidence; not a benign transform or expectation of recovery. Keep evidence-dependent abstention explicit."
+  },
+  "verification": {
+    "unit_tests": "14/14",
+    "pre_run_hashes": "6/6",
+    "frozen_pdf_hashes": "5/5",
+    "repeated_output_files": "5/5 BYTE_IDENTICAL",
+    "render_review": "90 source pages contact sheets reviewed; transformed pages pixel matched",
+    "test_timing": "after first extraction, evaluation plan and source frozen beforehand"
+  },
+  "adoption": [
+    "Record combination coverage by declared grammar denominator; not mathematical universe coverage.",
+    "Treat matching render as insufficient evidence of matching text; explicitly track ToUnicode and source font evidence; never map p/r/q by font name alone.",
+    "Use whitespace-stripped text stability, identifier correctness and source-group robustness independently.",
+    "Separate supported identifier normalization from exact visual glyph/style fidelity.",
+    "Do not treat related PDF transformations as independent samples."
+  ],
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_NO_LIVE_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "pilot_deliverables": 15,
+    "total": 18
+  },
+  "product_changes": false,
+  "main_merge": false
+}

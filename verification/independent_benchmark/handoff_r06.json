@@ -1,0 +1,78 @@
+{
+  "revision": "IBR-HANDOFF-R06",
+  "parent": "IBR-HANDOFF-R05",
+  "parent_commit": "273d891920258b2b1542525a386a5c70849e8eb1",
+  "status": "PARTIAL_CLOSURE_AUDIT_AND_PORTABLE_HANDOFF",
+  "bundle": {
+    "filename": "trends_ibr_handoff_bundle_r06.zip",
+    "sha256": "3cde59e4de885659f266b2045086e18733e717f0815623e184ff801992e0f739",
+    "bytes": 2113973,
+    "members": 27,
+    "manifest_sha256": "142a4fd0721968cda7dca380f1a20c687bb31c10b9084ab6652faa8a5f0737d0",
+    "verified_members": 26,
+    "research_checkpoints_preserved": 6,
+    "development_evidence_archives": 6,
+    "distribution": "PROJECT_ONLY; attach explicitly if cross-chat access blocked; no archive or raw source published to public repo"
+  },
+  "source_audit": {
+    "algorithm_checkpoint": "FIX79",
+    "archived_methods": 67,
+    "algorithm_implementation_contract": 33,
+    "internal_metric_contract": 8,
+    "quality_evaluator": 26,
+    "quality_tests_rerun": "26/26",
+    "algorithm_methods_rerun": "NOT_EVALUATED_BASELINE_SOURCE_CLOSURE_UNAVAILABLE",
+    "full_source_audit": "PARTIAL",
+    "prior_reported_algorithm_methods": 725
+  },
+  "overlap": {
+    "method": "whitespace-stripped literal comparison; not mathematical equivalence",
+    "cohorts": 6,
+    "literal_comparable_cohorts": 5,
+    "fix79_unique_literals_shared_with_fix74": "4/4",
+    "fix79_role": "DEVELOPMENT_VARIANTS_NOT_INDEPENDENT",
+    "missing": [
+      "FIX56 truth",
+      "FIX53 literal source",
+      "external reserve and real-paper overlap audit"
+    ],
+    "blind": "NOT_ESTABLISHED"
+  },
+  "replay": {
+    "fix74_challenge": "7/10 -> 10/10",
+    "fix79_variants": "1/4 -> 3/4",
+    "graph_abstract_cases": 12,
+    "output_files_byte_identical": "3/3",
+    "scope": "archived prediction scoring only; no new inference or full formula claims"
+  },
+  "preflight": {
+    "probes": 7,
+    "valid_controls": 2,
+    "unit_tests": "9/9",
+    "findings": [
+      "empty positive operator reference yields vacuous success",
+      "out-of-range slot",
+      "negative page index",
+      "nonboolean eligibility",
+      "unsupported graph with payload",
+      "duplicate batch case ID",
+      "invalid hash syntax"
+    ],
+    "mitigation": "opt-in scoped guard; original scorers unchanged; no automatic product enforcement"
+  },
+  "adoption": [
+    "FIX79 report confirms partial use of IBR research, but cross-chat raw attachment access failed; retrieve consolidated bundle with verified SHA256 before claiming research use.",
+    "Use archived research specs and code only within authorized project. Public GitHub handoff contains summary, not private source or labels.",
+    "Run archived standalone quality tests and strict preflight; report any unavailable file as BLOCKED. No substitution from memory.",
+    "Keep graph abstract scores and operator role proxies distinct from verified M04/M05 and full notation.",
+    "Do not count new typography variants as independent observations; keep same source/template family grouped."
+  ],
+  "open": {
+    "IBR02": "PARTIAL_SOURCE_AUDIT",
+    "IBR15": "PARTIAL_ARCHIVED_REPLAY_ONLY",
+    "IBR12": "BLOCKED_NO_VERIFIED_BLIND_SET",
+    "IBR18": "LOCAL_PILOT_NO_CI_ENFORCEMENT"
+  },
+  "product_changes": false,
+  "main_merge": false
+}

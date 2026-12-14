@@ -1,0 +1,90 @@
+{
+  "revision": "IBR-HANDOFF-R18",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "3625412f27dfaea00c2dc00081d74d9292136ddf",
+  "output_branch": "ibr-handoff-r01",
+  "subject_report_sha": "52d5c89434c3207836f117ddffb76ecf3b3488a0",
+  "subject_implementation_sha": "4d077302b5b6ae384009408d99e0e9bb9d0ca3d2",
+  "subject_scope": "FIX100 archival comparison; no live inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r18.zip",
+    "sha256": "37d4993f8c5bf296fc120f26e14c32d9270c955057e66764c2fa542333ec2cf9",
+    "bytes": 3509289,
+    "members": 25,
+    "verified_members": 24,
+    "manifest_sha256": "d1cc962f2fa0bacecb46b87b595154f88ddb18b1962e411e25a2252d6d1a5d26",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R18-01",
+      "status": "SUBMITTED",
+      "scope": "exact implementation Git tree 1433 entries, not truncated; 2/8 prior missing paths tracked, 6/8 absent; 0/2 experimental entrypoints tracked",
+      "runtime": "BLOCKED",
+      "limit": "metadata only, no assertions about DEV local workspace; no new source bytes"
+    },
+    {
+      "id": "R18-02",
+      "status": "SUBMITTED",
+      "scope": "FIX100 archived exchange and scorer execution, 4 source families × 4 font-size variants, 16 positive slots and 8 negative slots; same-author development only",
+      "original_manifest": "104/104",
+      "replayed_exchange_score": "8/8 BYTE_IDENTICAL",
+      "archived_repeat": "24/24 BYTE_IDENTICAL",
+      "original_quality_tests": "12/12",
+      "metrics": {
+        "joint_any": "2/16 -> 6/16",
+        "joint_unique": "1/16 -> 4/16",
+        "operator_any": "6/48 -> 18/48",
+        "negative_fp": "0/8 -> 0/8",
+        "paired_any": "4 improved, 2 retained successes, 10 retained failures",
+        "latin_modern": "6/8",
+        "mathpazo": "0/8",
+        "nested_fraction": "0/4",
+        "all_four_variants": "0/4 both"
+      },
+      "limit": "same-author reference and stored predictions; no independent evaluation or new inference"
+    },
+    {
+      "id": "R18-03",
+      "status": "SUBMITTED",
+      "scope": "proposed transport package and page-presence protocol preflight; external archive and implementation pins, exact member hashes, ZIP path, duplicate and symlink rejection, explicit return/error/missing",
+      "tests": "24/24 normal, -O, -OO (24 distinct tests)",
+      "limit": "mock only, INTEGRITY_ONLY, no executable trust, dependency closure or answer-key absence proof, no isolation, not operator/AST scoring or approved acceptance criteria"
+    }
+  ],
+  "verification": {
+    "parent_manifest": "23/23",
+    "new_manifest": "24/24",
+    "repeated_summary": "BYTE_IDENTICAL",
+    "library_roundtrip": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_diagnostics": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "exact immutable fresh-input experimental runtime with dependencies and resource lock",
+    "full test and fixture exposure inventory",
+    "independent reviewer and controlled holdout custody"
+  ],
+  "handoff_proposal": {
+    "status": "PROPOSED_NOT_ASSIGNED",
+    "DEV": "provide complete exact runtime and full test inventory separately; no answer keys",
+    "GOV_OWNER": "coordinate reviewer and custody",
+    "IBR": "validate pins and closure, then fresh public-development smoke diagnostic only when trusted runtime provided",
+    "AUD": "review boundary controls in authorized scope"
+  },
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

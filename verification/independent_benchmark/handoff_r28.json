@@ -1,0 +1,99 @@
+{
+  "revision": "IBR-HANDOFF-R28",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T13:34:28+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "c780a48974289cb47d9b4b2ea5238d1d83d863df",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "Retrospective archived FIX107-CID-UNICODE-REVIEW-R01 development transport derivative; no new inference or original workspace certification",
+  "evaluated_runtime_sha256": "64b0a54cb9f6fa025487fc48ab20bf2aed5fce0d5399a09ff7ff93333c688663",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r28.zip",
+    "sha256": "0ec193e8ff36538953b93d8a11313905c7cdd422b96d7fe9a221d32c5acd9827",
+    "bytes": 5367969,
+    "members": 52,
+    "verified_members": 51,
+    "manifest_sha256": "c2f6b8d8f61f82ee68b53e118484444334373303ef331706fc8be7c018a3731c",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R28-01",
+      "status": "SUBMITTED",
+      "scope": "all 101 existing R27 pages, 34 root-positive and 67 root-free (not equation negatives); 42 manual 288-DPI raster-only trough points assigned to source AST occurrence paths without using candidate coordinates; 101/101 reviewed; 8 multi-root pages",
+      "gold_sha256": "7e4df97075de5ca5887ac4c2f767ad4e8dbf1ca869d2bedd05ec6420cad04dd7",
+      "limits": "single same-author reviewer, retrospective exposed dataset and prior aggregate known, no bbox IoU or independent gold; 41/42 points min RGB<128, remaining anti-aliased 141; all <200"
+    },
+    {
+      "id": "R28-02",
+      "status": "SUBMITTED",
+      "scope": "record ROOT kind, point inclusion in emitted ink_geometry bbox, maximum-cardinality one-to-one matching, ambiguous optimum not resolved by favorable option, fixed pad 0/1/2 pt; actual two archived runs evaluated separately",
+      "metrics": {
+        "root_records": 42,
+        "reference_occurrences": 42,
+        "confirmed_by_pad": {
+          "0": "42/42",
+          "1": "42/42",
+          "2": "42/42"
+        },
+        "multiple_root_occurrences": "16/16",
+        "matched_label_agreement": "42/42",
+        "ambiguous_matching_pages": 0,
+        "missing_geometry": 0,
+        "unconfirmed_records": 0,
+        "unconfirmed_references": 0,
+        "negative_root_record_pages": "0/67",
+        "assemblies": 0,
+        "local_exact": "0/42",
+        "no_proposal": 41,
+        "wrong_valid_proposal": 1,
+        "node_match": "0/92",
+        "edge_match": "0/50",
+        "conditional_exact_option_rate": "0/1",
+        "single_root_conditional_rate": null,
+        "whole_AST": "NOT_EVALUATED"
+      },
+      "limits": "point inclusion not full geometry fidelity or general detection recall; inherited local parser not arbitrary nested ROOT, no returned such option; exact reference operand scope, no repair; no fresh candidate evaluation"
+    },
+    {
+      "id": "R28-03",
+      "status": "SUBMITTED",
+      "scope": "8 controlled abstract option-set cases plus competing assignments; distinguish no proposal, invalid/unsupported, wrong valid, unique exact, mixed exact, duplicate exact; node/edge TP bounds across raw options; no semantic uniqueness/completeness claim",
+      "tests": "15/15 before archived scoring; same 15/15 in -O and -OO afterward",
+      "independent_algorithm_crosscheck": "640/640 small bipartite graphs vs exhaustive enumeration after scoring; not independent data reviewer",
+      "limit": "abstract controls separate from actual candidate metrics; no official acceptance change"
+    }
+  ],
+  "verification": {
+    "parent": "125/125 direct manifest entries, SHA256 and CRC",
+    "pre_score_pins": "12/12",
+    "repeat": "3/3 BYTE_IDENTICAL across archived runs",
+    "new_candidate_executions": 0,
+    "archived_runs_rescored": 2,
+    "manifest": "51/51",
+    "library": "BYTE_IDENTICAL",
+    "initial_error": "negative sheet cell too small; original rendering script preserved, layout-only correction before annotation and scoring"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Prospective independent review protocol for raster occurrence gold and broader role-path coverage on existing exposed benchmarks; exact runtime and reviewer/custody coordination remains priority. No criteria tailoring or product changes.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

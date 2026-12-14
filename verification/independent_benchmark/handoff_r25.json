@@ -1,0 +1,126 @@
+{
+  "revision": "IBR-HANDOFF-R25",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T13:01:10+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "9bde0e41391e66d5fa033606cb9f6ef68d4cedaf",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_reference": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "subject_report_sha": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "evaluated_runtime_sha256": "96fbb91a70d31eda77a405f8eeb9463446a80152a1f908f494eb1e3dee55029e",
+  "subject_scope": "RECOVERED_EXPERIMENTAL_RUNTIME_NOT_CERTIFIED_ORIGINAL_WORKSPACE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r25.zip",
+    "sha256": "e33424aaa47d09ea92685a996354777a5edf291ac1c663e46b4e845cdcf45d94",
+    "bytes": 1884186,
+    "members": 88,
+    "verified_members": 87,
+    "manifest_sha256": "c0596c6b315663d0cd0f4d2702563d44bd7593639c04b4794a78e3bff98356c2",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R25-01",
+      "status": "SUBMITTED",
+      "scope": "original R10 and R11 source AST; 57 distinct cohort-qualified source IDs, not global novelty, 249 variant rows (225 archived R11,24 fresh R10); strict role-address labeled node/edge metric, unchanged R23 parser, per-option comparison and bounds; plan/tests frozen before new inference",
+      "reference_scope": {
+        "whole_nodes": 1155,
+        "whole_edges": 906,
+        "eligible_local_operand_nodes": 128,
+        "eligible_local_operand_edges": 56,
+        "local_pages": 72,
+        "multi_root_unaligned": 5,
+        "no_root": 172,
+        "whole_AST": "NOT_EVALUATED"
+      },
+      "limits": "single-root page count proxy not verified spatial matching; multiple roots unaligned; no whole AST contract or semantic score; retrospective R11 analysis not prospective independent validation"
+    },
+    {
+      "id": "R25-02",
+      "status": "SUBMITTED",
+      "scope": "all existing R10 12 source IDs x two original sizes; 24 fresh pages per run, two runs,48 completed page processings; both docs returned",
+      "fresh": {
+        "root_records": "12/12",
+        "page_count_exact": "24/24",
+        "local_exact": "0/12",
+        "no_proposal": 12
+      },
+      "combined": {
+        "root_records": "68/82",
+        "page_count_exact": "236/249",
+        "local_exact": "2/72",
+        "local_unique": "2/72",
+        "no_proposal": 58,
+        "anchor_missing": 12,
+        "node_match": "6/128",
+        "edge_match": "4/56",
+        "valid_returned_options": "2/2 exact",
+        "local_candidate_bounds": "min=max for observed options",
+        "whole_AST": "NOT_EVALUATED"
+      },
+      "limits": "root record count not detection recall; conditional match on two valid options not all-case precision; no new independent gold"
+    },
+    {
+      "id": "R25-03",
+      "status": "SUBMITTED",
+      "scope": "all-success grouped robustness, same-source variants not independent",
+      "groups": {
+        "r10_sizes": {
+          "count_all": "12/12",
+          "local_all": "0/6",
+          "local_none": 6
+        },
+        "r11_benign": {
+          "count_all": "45/45",
+          "local_all": "0/12",
+          "local_none": 12
+        },
+        "r11_cross_engine": {
+          "count_all": "45/45",
+          "local_all": "0/12",
+          "local_some": 2,
+          "local_none": 10
+        },
+        "r11_all_five": {
+          "count_all": "32/45",
+          "local_all": "0/12",
+          "local_some": 2,
+          "local_none": 10
+        }
+      },
+      "limit": "mapping removal destructive evidence loss separate from benign transformation; identical failures not robustness"
+    }
+  ],
+  "verification": {
+    "parents": "4/4 SHA256, 217/217 direct manifest entries",
+    "visual_review": "24/24 R10 thumbnails",
+    "pre_run": "38/38",
+    "unit_tests": "20/20 (10 inherited,10 new) before inference",
+    "repeat": "10/10 outputs and receipts,2/2 evaluation files BYTE_IDENTICAL",
+    "preparation_correction": "two preparation attempts failed on historical archive manifest path/schema; original and intermediate scripts preserved; corrected before inference",
+    "manifest": "87/87",
+    "library": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace, full lock, fixture separation and approved interface uncertified",
+    "B04": "reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Continue algorithm-agnostic existing exposed reference coverage, separate partial recovery from whole-tree support; prioritize approved exact runtime and independent reviewer/custody for official evaluation. No criteria tailoring or product change.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

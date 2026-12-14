@@ -1,0 +1,124 @@
+{
+  "revision": "IBR-HANDOFF-R36",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T17:25:45+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "53da411eba58be957c1553a744ea98c7fac7bad2",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX117 alternate uncertainty sidecar compared with FIX116; exact development transport identities, not certified original workspace",
+  "subjects": {
+    "fix116_runtime_sha256": "7e1efaa4f89fc3941afa1635d10b0408964ffa8e50b8431dade894448ba97866",
+    "fix117_runtime_sha256": "8a633a073cedeb9497434e3d2bd50f87f575965c94811d701b87b02d6918cf7f",
+    "fix117_evidence_sha256": "61029437308ae0b1675dd0dd514efec2cf95bf8f12928349c97cd1447cfd3cdf"
+  },
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r36_complete.zip",
+    "sha256": "618b0ae5606065b1151970614478f827191c686924288f712acf2c130f326828",
+    "bytes": 1165563,
+    "members": 97,
+    "verified_members": 96,
+    "manifest_sha256": "47cd4821ea53ee043af71c2f88b669ada625c63ad97840605e3b67866d79dbf3",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY",
+    "supersedes": "trends_ibr_handoff_r36.zip (initial archive omitted original inputs; measurements unchanged)"
+  },
+  "tasks": [
+    {
+      "id": "R36-01",
+      "status": "SUBMITTED",
+      "scope": "All eight R35 archived inputs, 161 page records per pass, 2 versions x 2 passes; 32 CLI executions and 644 stage-page processings, no new PDF inference; 45 R11 and 15 R30 cohort-qualified source IDs plus 8 producer and 3 MathPazo page records not assumed globally distinct.",
+      "metrics": {
+        "parent_members": "84/84 unchanged",
+        "parent_python": "59/59 unchanged",
+        "new_python": 1,
+        "cli_matches": "32/32 byte identical to R35",
+        "producer_stored_matches": "8/8",
+        "differential_controls": "113/113 normal,-O,-OO (113 distinct; optimized Python modes after main evaluation)"
+      },
+      "limits": "Finite differential coverage; controls include simple glyph alternatives and malformed cases, not complete equivalence proof. Existing output agreement not accuracy."
+    },
+    {
+      "id": "R36-02",
+      "status": "SUBMITTED",
+      "scope": "Aggregate eight parsed documents, one warmup, seven alternating elapsed samples and three separate tracemalloc samples; separate actual CLI subprocess elapsed and GNU time RSS, 16 runs per version. Same local host, no timing guarantee.",
+      "metrics": {
+        "function_median_ms": [
+          15.269738,
+          10.443547
+        ],
+        "function_median_traced_peak_bytes": [
+          2311036,
+          2311257
+        ],
+        "cli_median_ms": [
+          802.899467,
+          814.0558785
+        ],
+        "cli_total_ms": [
+          13132.507746,
+          13069.336124
+        ],
+        "cli_median_max_rss_kib": [
+          96656,
+          96656
+        ]
+      },
+      "limits": "Approximately 31.6% lower function median elapsed; no observed CLI median improvement, no PDF performance result. Traced allocations differ from total RSS, local scheduling/startup overhead."
+    },
+    {
+      "id": "R36-03",
+      "status": "SUBMITTED",
+      "scope": "Synthetic six glyph nodes per alternative, no hierarchy edges; 1,10,50,100,250,500 alternatives with shared or disjoint IDs; 12 conditions, seven elapsed and three memory samples per version, no thresholds.",
+      "metrics": {
+        "shared_500": {
+          "median_ms": [
+            50.579764,
+            17.156675
+          ],
+          "logical_work": 27518
+        },
+        "disjoint_100": {
+          "median_ms": [
+            15.530415,
+            10.446887
+          ],
+          "logical_work": 66700
+        },
+        "disjoint_250": "both ABSTAIN_LOGICAL_WORK_LIMIT",
+        "disjoint_500": "both ABSTAIN_LOGICAL_WORK_LIMIT",
+        "measured_conditions": 13
+      },
+      "limits": "Time-to-abstention not completion; work charge is abstract count; no asymptotic proof, forest generation not measured."
+    }
+  ],
+  "verification": {
+    "input_archives": "4/4 SHA256,248/248 direct manifest entries",
+    "post_runtime_members": "171/171",
+    "pre_post_pins": "23/23",
+    "fresh_pdf_inference": 0,
+    "manifest": "96/96",
+    "library": "BYTE_IDENTICAL",
+    "operational_corrections": "Preparation originally compared uncertainty bytes to partial input path, corrected before run. Unsupported streaming invocation did not start. Initial aggregate benchmark timed out; completed controls and CLI preserved, abandoned timing samples excluded. Frozen measurement function reused in separate runner for all 13 conditions. Initial archive omitted four original inputs by relative path; complete archive includes them, original preserved."
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "whole_AST": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Evaluate FIX118 full review separately with exact runtime and fixed exposed inputs; audit evidence and resource budget preservation; prioritize independent review and runtime certification.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}

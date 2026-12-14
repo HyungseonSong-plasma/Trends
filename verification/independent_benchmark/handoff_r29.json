@@ -1,0 +1,139 @@
+{
+  "revision": "IBR-HANDOFF-R29",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T13:45:34+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "0fcd99169690f846ca696ffa2c712ea894108f75",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "Retrospective archived FIX107 development transport derivative, no new inference; FIX109 intake only, not evaluated",
+  "evaluated_runtime_sha256": "64b0a54cb9f6fa025487fc48ab20bf2aed5fce0d5399a09ff7ff93333c688663",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r29.zip",
+    "sha256": "e0ccf9fcbaba54e34770e274c3d760244e7f53e47a4f2deee7e1b283fa62679d",
+    "bytes": 5968144,
+    "members": 31,
+    "verified_members": 30,
+    "manifest_sha256": "be71361ee2901dba9e6739d4730dc160a3ad34d6e4d2c42d820c95eb6796c748",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "reviewer_packet": {
+    "filename": "trends_ibr_r29_reviewer_packet.zip",
+    "sha256": "cf28890b43469ca548162ea5734cb41e11e18a5463014866c66d4451cd3b7ace",
+    "bytes": 432657,
+    "members": 105,
+    "verified_members": 104,
+    "manifest_sha256": "dbb4860cd325c0c6396d22e3430f1be4bb4c759763ebc38ca907cce19dfff495",
+    "roundtrip": "BYTE_IDENTICAL",
+    "disclosure": "EXPOSED_DEVELOPMENT_ONLY; separate from evaluator key and prior outputs"
+  },
+  "tasks": [
+    {
+      "id": "R29-01",
+      "status": "SUBMITTED",
+      "scope": "candidate-free prospective reviewer transport for existing R28 cohort, 101 native 288 DPI crops, 101/101 original raster hash equality, opaque IDs, hash roster and blank template, no source AST/expected counts/old marks/candidate outputs. Two declarations and 4px point matching with unresolved/ambiguity checks",
+      "simulation": {
+        "identical_copy": "101/101 agreement",
+        "omission_unresolved": {
+          "agreement": 99,
+          "disagreement": 1,
+          "pending": 1
+        },
+        "abstract": "near/far/ambiguous correct"
+      },
+      "limits": "simulations copied same-author gold, no actual second reviewer, no authenticated identity, no custody or blindness certification, ink pixel plausibility not label correctness; deterministic IDs not confidentiality boundary"
+    },
+    {
+      "id": "R29-02",
+      "status": "SUBMITTED",
+      "scope": "same 101 source IDs, reference-side role paths and forced R28 alignments at 1pt; 303 operator occurrences",
+      "operator_ref": {
+        "ADD": 66,
+        "FRAC": 65,
+        "SUP": 65,
+        "SUB": 65,
+        "ROOT": 42
+      },
+      "root_evaluated": 42,
+      "other_not_evaluated": 261,
+      "parent_roles": {
+        "top": 9,
+        "ADD": 8,
+        "FRAC_numerator": 4,
+        "FRAC_denominator": 3,
+        "SUP": 8,
+        "SUB": 8,
+        "ROOT_operand": 2
+      },
+      "location_all": "42/42",
+      "exact_all": "0/42",
+      "local_reference_occurrences": {
+        "nodes": 92,
+        "edges": 50
+      },
+      "deduplicated_absolute_source_path_union": {
+        "nodes": 86,
+        "edges": 48
+      },
+      "limit": "role strata reference-side only, no claim of candidate parent role correctness; overlapping local subtrees not whole-tree metric; no whole AST or semantic score"
+    },
+    {
+      "id": "R29-03",
+      "status": "SUBMITTED",
+      "scope": "observed stage attrition of two archived runs, no causal attribution",
+      "flow": {
+        "reference": 42,
+        "point_aligned": 42,
+        "label_agree": 42,
+        "raw_candidate": 1,
+        "valid_candidate": 1,
+        "any_exact": 0,
+        "unique_exact": 0,
+        "no_proposal": 41,
+        "wrong_valid": 1
+      },
+      "conditional_candidate_given_location": "1/42",
+      "conditional_exact_given_valid": "0/1",
+      "limit": "only same-author exposed records; no inference about internal failure mechanism"
+    }
+  ],
+  "separate_fix109_intake": {
+    "runtime_sha256": "175a64450bf65d317ff2526ead0425e00dd50496510986b4c3cc95b2a8e3b97d",
+    "evidence_sha256": "ecd09863efdde3af21a0e10584cfdffdd773a2ed56523b2fea5ef486b54d1e95",
+    "manifest": "61/61 runtime + 20/20 evidence",
+    "fix107_python_paths": "46/46 unchanged",
+    "added_sidecar_files": 4,
+    "archived_repeat_pairs": "5/5 BYTE_IDENTICAL",
+    "scope": "producer-report pin and stored evidence inspection; no fresh execution or new accuracy claim, no subject substitution"
+  },
+  "verification": {
+    "parents": "3/3 SHA256, 132/132 direct manifest entries",
+    "pre_score": "12/12",
+    "unit_tests": "18/18 before retrospective score; 18/18 under -O and -OO after",
+    "repeat": "4/4 BYTE_IDENTICAL from two archived runs",
+    "new_candidate_executions": 0,
+    "manifest": "30/30 main,104/104 reviewer",
+    "library_roundtrip": "both BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Obtain authorized independent reviewer for reviewer packet; do not send evaluator key. Extend prospective role/geometry evaluation on already exposed data only if needed, keep FIX109 review separate from main inference. No criterion change.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
