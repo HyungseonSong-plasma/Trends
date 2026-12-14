@@ -1,0 +1,96 @@
+{
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "a47487085dab6bc1cdbeba5fd2ce990aed8ca414",
+  "implementation": "6aa363eb57a80da39c125b119dbbaaecb8b63213",
+  "archive": {
+    "name": "trends_r1d46_fix92_94_evidence.zip",
+    "sha256": "bc040e30add433abe1c2f32bde197c3e2b058898dc2122aff5b07c3b224cdb6e",
+    "bytes": 284870,
+    "file_id": "file_0000000047248209aa236824254ae6d1",
+    "library_file_id": "libfile_9e93c4f25e6c81918b02b5e38436b3c5",
+    "manifest_sha256": "82a20d23f45cf5750bdcc1527801f12757822bed9c49130a90ad163b417dd57a",
+    "manifest_members_verified": 67,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX94",
+  "baseline": "2e0568df91382b898b313f727c1160cc37ac4fbb",
+  "totals": {
+    "new_challenge": "6/8 any, 5/8 unique, 0/4 negative proposals",
+    "legacy": {
+      "cohorts": 9,
+      "fresh_pages": 20,
+      "preserved_nonempty": 190,
+      "known_metrics": "UNCHANGED",
+      "unknown_change": "FIX90 VERTICAL_ROOTS:0 remains UNKNOWN; three records changed including one added alternative"
+    },
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 770,
+    "algorithm_passed": 770,
+    "quality_tests": 67,
+    "quality_passed": 67,
+    "total_tests": 837,
+    "total_passed": 837,
+    "new_tests": 18,
+    "pre_inference_tests": 18,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      236
+    ],
+    "quality_batches": [
+      9,
+      17,
+      6,
+      6,
+      14,
+      9,
+      6
+    ],
+    "all_exit_codes": 0,
+    "base_files_unchanged": 981,
+    "prior_archived_python": 154,
+    "prior_target_python": 131,
+    "prior_quality_python": 23,
+    "prior_nonempty_preserved": 190,
+    "repeat_artifacts_byte_identical": 5,
+    "new_ci": "NOT_EVALUATED",
+    "new_guard_wrong_pdf_rejected_under": [
+      "normal",
+      "-O",
+      "-OO"
+    ],
+    "post_inference_driver_sha256": "e1a5d43e0266cbba27dca9555b7b3526603db04ab740ab128e988a850d578cb8",
+    "test_source_sha256": "115f55ed47c8c4cf0c34083b241b490125f544268e482e322fd772e3db9b8bcb",
+    "quality_test_sha256": "ba7321f908770f90873f8c6648e312c39f7c40ec8322da121c39bf53d4c15f0d"
+  },
+  "metrics_sha256": "ebb9f42435d7901b453516b9f9c94247d0c7f0062c18557e7494b8a1fd10df1c",
+  "integrity_sha256": "f655a550b7858f8e7f4e05d8f7d3f607d6249fa05b8ffda7f1af4e610beb4a05",
+  "completion": {
+    "scoped_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "fraction_success": {
+      "done": 2,
+      "total": 4
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "New guards explicitly check PDF bytes before/after, page digest and ownership of newly added options. Not proof against concurrent adversarial rewrite, not replacement of historical assert checks. HCA02-03 open, no independent AUD closure. Legacy nine cohorts use pinned cache and twenty eligible-page replays, not fresh end-to-end inference. New cohort source-authored same author, inspected prior vertical failures before design; no verified official IBR, real-corpus rerun, holdout, new CI, code coverage or semantic admission. Two display failures from multipart radicals remain. Main/default/governance unchanged. Proposed future work: source-confirmed assembly of extensible multipart radicals, glyph encoding controls and independent reference alignment; no promotion.",
+  "next_status": "PROPOSED_NOT_ASSIGNED"
+}
