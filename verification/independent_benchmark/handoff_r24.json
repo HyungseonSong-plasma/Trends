@@ -1,0 +1,135 @@
+{
+  "revision": "IBR-HANDOFF-R24",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T12:48:45+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "4d81ce4758ba13b1cb6493ad934b7fa5828dfc34",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_reference": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "subject_report_sha": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "evaluated_runtime_sha256": "96fbb91a70d31eda77a405f8eeb9463446a80152a1f908f494eb1e3dee55029e",
+  "subject_scope": "RECOVERED_EXPERIMENTAL_RUNTIME_NOT_CERTIFIED_ORIGINAL_WORKSPACE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r24.zip",
+    "sha256": "4dd234d1bfcbd1a0e6235fb814408852ebb55ed1dce325ad79c477cb2f420ae0",
+    "bytes": 447629,
+    "members": 77,
+    "verified_members": 76,
+    "manifest_sha256": "9283181e5f06a18ee83f1cc43f98c4ac0c04cf9c8c04d52747e6a4b2ee2f621a",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R24-01",
+      "status": "SUBMITTED",
+      "scope": "frozen existing R11 exposed case references and transformation variants; R23 exact archive 90 baseline scores; original scorer and adapter byte-identical; pair by source ID rather than page number; 45 distinct source groups, 225 variant rows, 135 fresh pages per pass",
+      "render_equality_144dpi": {
+        "recompression": "45/45",
+        "page_reverse": "45/45",
+        "removed_mapping": "45/45",
+        "cross_engine": "0/45"
+      },
+      "limits": "removed ToUnicode is destructive evidence loss, not benign invariance demand; 15 representative thumbnails reviewed; same-source variants not independent"
+    },
+    {
+      "id": "R24-02",
+      "status": "SUBMITTED",
+      "scope": "3 existing R11 transformed PDF documents actually processed twice each (270 completed page processings); incomplete interrupted work excluded; 90 baseline pages reused not rerun",
+      "metrics": {
+        "denominators": {
+          "pages_each": 45,
+          "root_records_each": 14,
+          "local_single_root_each": 12
+        },
+        "classic": {
+          "root_records": 14,
+          "count_exact": 45,
+          "final_identifier_exact": 45,
+          "local_any": 0
+        },
+        "unicode": {
+          "root_records": 14,
+          "count_exact": 45,
+          "final_identifier_exact": 45,
+          "local_any": 2
+        },
+        "recompressed": {
+          "root_records": 14,
+          "count_exact": 45,
+          "final_identifier_exact": 45,
+          "local_any": 0
+        },
+        "reversed": {
+          "root_records": 14,
+          "count_exact": 45,
+          "final_identifier_exact": 45,
+          "local_any": 0
+        },
+        "no_tounicode": {
+          "root_records": 0,
+          "count_exact": 32,
+          "final_identifier_exact": 0,
+          "local_any": 0
+        }
+      },
+      "limits": "count proxy not spatial recall; identifier allowlist not style fidelity; all local options provisional; no whole AST or semantic score"
+    },
+    {
+      "id": "R24-03",
+      "status": "SUBMITTED",
+      "scope": "prospective paired status evaluation, distinguish both correct, both failed, gained and lost; no credit for absent proposals",
+      "pairs": {
+        "classic_recompressed": {
+          "count_both_correct": 45,
+          "local_both_failed": 12
+        },
+        "classic_reversed": {
+          "count_both_correct": 45,
+          "local_both_failed": 12
+        },
+        "unicode_removed": {
+          "count_lost": 13,
+          "identifier_lost": 45,
+          "local_lost": 2,
+          "local_both_failed": 10
+        },
+        "classic_unicode": {
+          "local_gained": 2,
+          "local_both_failed": 10
+        }
+      },
+      "limit": "successful structure robustness not established by identical failures; no new acceptance rule"
+    }
+  ],
+  "verification": {
+    "pre_run": "15/15",
+    "unit_tests": "16/16 (10 existing,6 new) before inference",
+    "output_receipt_repeat": "15/15 BYTE_IDENTICAL",
+    "scores_summary_repeat": "2/2 BYTE_IDENTICAL",
+    "repeat_execution_limit": "second attempt interrupted by tool timeout after two documents completed; third document separately rerun with same pinned subset; preserved interrupted outputs; two tool invocation errors before first execution",
+    "manifest": "76/76",
+    "library": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "exact original workspace and full lock, fixture separation and approved interface uncertified",
+    "B04": "reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Prospective existing exposed development benchmarks only; expand reference-supported role evaluation without tailoring tests to observed candidate failures; continue B02-B04 coordination; no independent promotion.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
