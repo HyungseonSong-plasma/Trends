@@ -1,0 +1,93 @@
+{
+  "revision": "IBR-HANDOFF-R20",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "53acbbab785746b2b4f66eda4b113d88d64221d8",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_sha": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "subject_report_sha": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "subject_scope": "FIX103 archive and source metadata only; no fresh candidate inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r20.zip",
+    "file_id": "file_00000000a17c82098f943e91e9da7aeb",
+    "library_file_id": "libfile_5784b959c74c8191aa0535b7db02d5e1",
+    "sha256": "72299d1f7788f8cbb2e7e1739b2c1e4d6a78225f746443df12fa4fcfa0338cf4",
+    "bytes": 3739016,
+    "members": 23,
+    "verified_members": 22,
+    "manifest_sha256": "32c556604119141e0fb6d6712bed80ad72c7cafc44d460fb69544f612b0fadfd",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R20-01",
+      "status": "SUBMITTED",
+      "scope": "16 pinned or parent-contained development evidence archives, 49 distinct source paths, static AST of three actual prospective script stages, 17 reachable modules and 8 missing, no conflicting source path bytes in inventory",
+      "stage_modules": [
+        "verification.component_radical_matrix",
+        "verification.assembled_fraction_matrix",
+        "verification.intrinsic_radical_matrix"
+      ],
+      "script_observation": "3 inference commands have no explicit truth.json argument; 2 scoring commands do; later inference uses prior outputs; no proof of absence of indirect reads",
+      "tree": "15 specified paths inspected at implementation, 2 tracked; metadata only",
+      "limits": "mixed-revision static inventory; missing paths transitive dependencies unknown; no executable reconstruction"
+    },
+    {
+      "id": "R20-02",
+      "status": "SUBMITTED",
+      "scope": "R18 integrity preflight extended with explicit entrypoint static imports, package initializers, syntax and selected dynamic markers, locked Python/platform/distribution metadata",
+      "tests": "20/20 normal, -O, -OO (20 distinct)",
+      "actual_evidence_zip": "REJECTED unexpected runtime path",
+      "limits": "mock packages only; caller-provided module mapping, no native ABI, resource closure, isolation, or proof of answer absence; no official acceptance changes"
+    },
+    {
+      "id": "R20-03",
+      "status": "BLOCKED",
+      "scope": "exact fresh-input runtime not acquired in inspected Library and repository scope; request proposal preserved in runtime_request.json",
+      "next": "DEV full immutable runtime and separate fixture inventory; GOV/OWNER reviewer/custody coordination; no task assignment or receipt claimed"
+    }
+  ],
+  "verification": {
+    "latest_archive": "81/81",
+    "nested_parent_manifests": [
+      24,
+      23,
+      25
+    ],
+    "repeat": "2/2 byte-identical",
+    "new_manifest": "22/22",
+    "pre_run_corrected": "7/7",
+    "initial_error": "R16 manifest nested files map unsupported by initial audit; preserved source and corrected parser; no changed candidate data",
+    "library": "BYTE_IDENTICAL"
+  },
+  "dev_report": {
+    "revision": "FIX103",
+    "path": "verification/rev04e05z_r1d46_fix103_local/result.json",
+    "reported_total_tests": 881,
+    "frozen_any": "6/16 -> 8/16",
+    "prospective_any": "0/8 -> 4/8",
+    "independent_real_roles": "0/205",
+    "scope": "reported only, not rerun"
+  },
+  "completion": {
+    "scoped_goals_completed": 2,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "exact runtime and dependency lock",
+    "complete fixture exposure inventory",
+    "separate reviewer and restricted custody"
+  ],
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
