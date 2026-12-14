@@ -1,0 +1,19 @@
+{
+  "implementation": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "generator": "5ae305567eb019aaaf56e4c2346c733d29790dd5cbb1307ef71183574e482322",
+  "cohorts": {
+    "computer_modern_13": {
+      "pdf": "a0e028151f626c9ef5ce19cef647535d5110802f2be2089c932eb08ead7fc05d",
+      "truth": "26b97e335b514ca5e2d0a8725bbf548f8c229094d6a1effd87eb6f2b90a3e00b"
+    },
+    "mathpazo_13": {
+      "pdf": "8f2166924017e353ee4860530ff359c7a7d3b3f8bb81b2cdd71f0007c2adb70d",
+      "truth": "4a96a4f54cdb5efc962c4ca15ee9260d6eb4a48d3bbfb280e5e8f82302f9e336"
+    }
+  },
+  "slots": 12,
+  "positive": 8,
+  "negative": 4,
+  "scope": "Same-author transfer of FIX100 families, 13pt requested size (TeX may substitute); no independent gold or new structural families. Authored after exposed FIX100 comparison, before own inference; algorithm unchanged. Six rendered pages inspected.",
+  "inference": "NOT_RUN"
+}
