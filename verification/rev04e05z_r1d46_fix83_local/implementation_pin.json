@@ -1,0 +1,24 @@
+{
+  "plan": "fb4bc13e01758eeb34e4ee550b347d281034f008",
+  "graph": {
+    "pdf": "7613052aef4ce43c138252da75515bbb9be021d255ca6c58174440b7136bc9fb",
+    "truth": "fdc366a69aace94243a1cd35f9cc4f576981289c70d691e710efcee386b75dfc",
+    "pages": 48
+  },
+  "tex": {
+    "pdf": "92e02fd7f505be4df08f75adccbd8d0b746ec9fc1a8e285dbafa9fabe88c416e",
+    "truth": "d2e4581a011f588502ea407bea5d4f68bc27053eaaad3d915a389eb2ac2ff29f",
+    "pages": 6,
+    "positive": 8,
+    "negative": 4
+  },
+  "files": {
+    "quality_ibr_fix83_85/deep_tex.py": "3e62d8ffebdc3aeefaf43d5cd735d0e8bb6b02ce690ee48a2ce6acf5d9b6b2e0",
+    "quality_ibr_fix83_85/factorial_graph.py": "023f9f296f8907e55aff5bc09599676480e735430beef675ae3400cf3de6afdb",
+    "quality_ibr_fix83_85/output_faults.py": "9c2d914659e9b72f0b1c3a1d388b82392999e45298c488a59b98b356a6b7e0e7",
+    "source/verification/fenced_fraction_layout.py": "4e5806a5ea19727be7d5adb4f9b8d8978a9f53a692a8ad5354b442564e55e0fa",
+    "source/verification/fenced_fraction_matrix.py": "4fb9185a72e865028c05f882c26549e41ad33bacdd2404123dbeaab7fa361e8a"
+  },
+  "inference": "NOT_RUN",
+  "limitations": "Existing literal role scorer cannot resolve repeated characters/anchors; score as nonmatches, separate unsupported alignment. Output faults are not source code mutants. Only exact primitive graph baseline pages eligible, report exclusions."
+}
