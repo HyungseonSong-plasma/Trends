@@ -1,0 +1,122 @@
+{
+  "revision": "IBR-HANDOFF-R14",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "32bba2c0c43458a33f6fadfded8766ccdb19665d",
+  "output_branch": "ibr-handoff-r01",
+  "subject_sha": "NOT_APPLICABLE_NO_TRENDS_INFERENCE",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r14.zip",
+    "file_id": "file_0000000006948211870cb8ef853e4edc",
+    "library_file_id": "libfile_1e37cfb58b1481918052ce2eed987b9a",
+    "sha256": "8bc655d68734463f022990daf1fe0a2029af5875e44a974088a75099ab45f5c7",
+    "bytes": 488349,
+    "members": 47,
+    "verified_members": 46,
+    "manifest_sha256": "5332acbad696f5bc0ffe4d23a518850fa4e4433defa3920dc657939b951ab909",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R14-01",
+      "status": "SUBMITTED",
+      "scope": "raster-only fixed normalized mask distance and margin; separately generated 8 templates, 48 source test pages, 3 mapping conditions =144 test-page evaluations/run; 32 supported and 16 out-of-vocabulary/blank per condition",
+      "native_correct": [
+        32,
+        32,
+        24
+      ],
+      "visual_correct_each": 24,
+      "visual_wrong_known_each": 0,
+      "visual_abstain_known_each": 8,
+      "visual_oov_false_accept_each": 4,
+      "render_equal_each": 48,
+      "corrupted_native_errors": {
+        "correct_visual": 6,
+        "abstained_visual": 2
+      },
+      "font_results": {
+        "sans": "16/16",
+        "serif": "8/16"
+      },
+      "limits": "same-author isolated symbols, font overlap, no causal/statistical independence claim or general OCR; simple font native extraction survives ToUnicode removal"
+    },
+    {
+      "id": "R14-02",
+      "status": "SUBMITTED",
+      "scope": "8 presentation groups x 4 authored contexts in actual generated PDFs, not real papers; literal phrase registry and explicit target scope marker, no semantic inference",
+      "whole_page": {
+        "known": 16,
+        "correct": 0,
+        "abstain": 16,
+        "unresolved": 16,
+        "unresolved_returns": 9
+      },
+      "scoped": {
+        "known": 16,
+        "correct": 16,
+        "unresolved": 16,
+        "unresolved_returns": 1,
+        "unresolved_abstain": 15
+      },
+      "observed_failure": "hyphenated line break prevented literal cue match for contradictory definition; preserved"
+    },
+    {
+      "id": "R14-03",
+      "status": "SUBMITTED",
+      "scope": "R13 stored 15 source groups x 4 conditions; seeded 10000 percentile bootstrap; compare naive rows, cluster groups, duplicated rows x10",
+      "four_vote": {
+        "risk": 0.0975609756097561,
+        "coverage": 0.6833333333333333,
+        "naive_risk_interval": [
+          0.022727272727272728,
+          0.2
+        ],
+        "group_risk_interval": [
+          0.023255813953488372,
+          0.19047619047619047
+        ],
+        "naive_10x_risk_interval": [
+          0.06954436450839328,
+          0.1276595744680851
+        ],
+        "group_10x_risk_interval": [
+          0.023255813953488372,
+          0.19047619047619047
+        ]
+      },
+      "limits": "conditional resampling sensitivity, convenience sample; no population or independent holdout claim"
+    }
+  ],
+  "verification": {
+    "unit_tests": "20/20",
+    "repeat": "6/6 BYTE_IDENTICAL",
+    "pre_run_hashes_corrected": "14/14",
+    "correction": "initial alphabet string membership treated blank as supported; fixed four labels and generator membership only, initial source/gold/results preserved, thresholds and PDFs unchanged",
+    "test_timing": "after initial experiment",
+    "visual_review": "16 representative thumbnails"
+  },
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_NO_LIVE_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "first_deliverables": 15,
+    "total": 18,
+    "scoped_pilots": 3,
+    "scoped_total": 3
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Prospective IBR scope: reference adjudication and evidence conflict tests, context target linkage controls, practical dataset and adapter readiness audit.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
