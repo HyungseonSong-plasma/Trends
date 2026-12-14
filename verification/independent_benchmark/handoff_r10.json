@@ -1,0 +1,92 @@
+{
+  "revision": "IBR-HANDOFF-R10",
+  "parent": "IBR-HANDOFF-R09",
+  "parent_commit": "e06da523ab508313641032ac4172f656500f52bb",
+  "status": "EXECUTED_DEVELOPMENT_PILOT",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r10.zip",
+    "file_id": "file_000000002a788209a6c3fc8c9b68af1b",
+    "library_file_id": "libfile_756d81c522d08191893c71bfd054329a",
+    "sha256": "2e81dce22861be391f4f565fcdc6aac23056e7303085f5d7addd4ad81149c87d",
+    "bytes": 184776,
+    "members": 27,
+    "manifest_sha256": "0b7952bfdd50e41b655260fbafa82306f93437d2be571d5853392e1a6e6a61d1",
+    "verified_members": 26,
+    "parent_sha256": "313962cdf43d67bc280c196d494541519e9f547e5a56ec056e9543cdb6e72e02",
+    "distribution": "PROJECT_LIBRARY_ONLY; no raw files on public repo"
+  },
+  "alignment": {
+    "scope": "strict role-address alignment, not optimal tree edit distance or spatial alignment",
+    "node_key": "path,type,value",
+    "edge_key": "parent path,role,parent label,child label",
+    "exact": "ordered tree comparison",
+    "undefined": "null",
+    "missing": "explicit MISSING and false negatives"
+  },
+  "mutation": {
+    "records": 44,
+    "leaf_substitution": 28,
+    "role_swap": 16,
+    "exact_mismatches": 44,
+    "leaf_depth_mean_node_f1": {
+      "1": 0.7134615384615384,
+      "2": 0.775,
+      "3": 0.875,
+      "4": 0.875
+    },
+    "role_swap_root": {
+      "n": 9,
+      "mean_node_f1": 0.24722222222222218,
+      "mean_edge_f1": 0
+    },
+    "scope": "controlled synthetic errors, not product extraction"
+  },
+  "composition": {
+    "role": "DEVELOPMENT_ONLY",
+    "engine": "pdfLaTeX",
+    "source_count": 12,
+    "pages": 24,
+    "control_sources": 6,
+    "composition_sources": 6,
+    "sizes": [
+      12,
+      18
+    ],
+    "new_operator_types": 0,
+    "new_typed_transitions": 7,
+    "definition": "absent from six declared controls, not entire prior corpus",
+    "native_ascii_leaf_inventory": {
+      "control": "12/12",
+      "composition": "10/12",
+      "total": "22/24"
+    },
+    "failure": "N03 sqrt of fraction at 12 and 18 pt; PyMuPDF 1.26.7 raw glyph at radical position returned r in CMEX10, no correction applied",
+    "full_tree": "NOT_EVALUATED",
+    "trends": "NOT_EVALUATED"
+  },
+  "verification": {
+    "unit_tests": "14/14",
+    "run_outputs": "5/5 byte identical",
+    "pre_run_hash": "7/7 PASS",
+    "render_review": "24/24 by same author",
+    "tests_timing": "after initial experiment"
+  },
+  "adoption": [
+    "Record role-address node and edge metrics alongside exact match; no optimal remapping claim.",
+    "Treat compositional novelty relative to declared controls only; group source variants and audit previous corpus exposure.",
+    "Use CMEX10 observation as development diagnostic, not a font-name-only substitution rule.",
+    "Keep native ASCII leaf inventory distinct from full glyph and structure metrics; no product claims."
+  ],
+  "open": {
+    "IBR02": "PARTIAL",
+    "IBR12": "BLOCKED_NO_BLIND_SET",
+    "IBR15": "PARTIAL_NO_LIVE_ADAPTER",
+    "IBR18": "LOCAL_PILOT_NO_CI"
+  },
+  "completion": {
+    "pilot_deliverables": 15,
+    "total": 18
+  },
+  "product_changes": false,
+  "main_merge": false
+}
