@@ -1,0 +1,32 @@
+{
+  "baseline": "f9fe8350a6edb9c0f552560949ba8765b1a8c1f6",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "plan": "d6148c1c048c8d46e02d3a627ce5b9cba8dbbeac",
+  "implementation": "8f47bd954b7350e01752d1e049fbc48c15f1cd72",
+  "archive": {
+    "name": "trends_r1d46_fix95_97_evidence.zip",
+    "sha256": "c2afb2d71d87e806ff75a995d2bc4a42979b9e8c3fecfb0126911113bad278c3",
+    "bytes": 116719,
+    "file_id": "file_00000000e2b482099385b4386a2bd2bb",
+    "library_file_id": "libfile_698804016d48819191e83420af978f44",
+    "manifest_sha256": "b24388d81a018a4fc757c8c66fdb7224ab8c83e2b93b338f1ca8862900fc5ba7",
+    "manifest_members_verified": 47,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_EXPOSED_DEVELOPMENT_ONLY",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX95",
+  "totals": {
+    "pieces": 8,
+    "logical_assemblies": 2,
+    "raw_rewritten": 0,
+    "challenge_pages": 6
+  },
+  "audit_sha256": "eaf7bda3cd9f3b27d933c41a165f7d1ac9e80629ca0bb1de1fcb388a7792b76b",
+  "limitations": "Exploratory assembly on exposed page before code pin. Verify font resource and glyph identity, omitted Unicode, common straight stem edges, adjacent outline bbox overlap and unique top vector join. Not exact rendered contour intersection, broad encoding coverage, or semantic admission. Assembly is a separate logical record."
+}
