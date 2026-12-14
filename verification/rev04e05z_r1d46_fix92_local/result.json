@@ -1,0 +1,37 @@
+{
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "a47487085dab6bc1cdbeba5fd2ce990aed8ca414",
+  "implementation": "6aa363eb57a80da39c125b119dbbaaecb8b63213",
+  "archive": {
+    "name": "trends_r1d46_fix92_94_evidence.zip",
+    "sha256": "bc040e30add433abe1c2f32bde197c3e2b058898dc2122aff5b07c3b224cdb6e",
+    "bytes": 284870,
+    "file_id": "file_0000000047248209aa236824254ae6d1",
+    "library_file_id": "libfile_9e93c4f25e6c81918b02b5e38436b3c5",
+    "manifest_sha256": "82a20d23f45cf5750bdcc1527801f12757822bed9c49130a90ad163b417dd57a",
+    "manifest_members_verified": 67,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX92",
+  "baseline": "126d4f31c278339e3f35138072a1f220d4ac8216",
+  "totals": {
+    "triple_before": 0,
+    "triple_after": 2,
+    "triple_total": 2,
+    "quadruple_before": 0,
+    "quadruple_after": 2,
+    "quadruple_total": 2,
+    "component_joint_before": 0,
+    "component_joint_after": 4,
+    "component_joint_total": 4
+  },
+  "limitations": "Connected root components use inherited bounded local corridors, exact joins, disjoint root intervals, single infix per gap, baseline and whole-token constraints; cap 32 glyphs. Does not prove full expression AST. Only 3/4-root families tested. Same-author development only."
+}
