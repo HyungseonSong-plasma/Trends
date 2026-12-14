@@ -1,0 +1,12 @@
+{
+  "implementation": "8e9028c554561d7cd2cc67e965771dbd4474f66f",
+  "files": {
+    "quality_ibr_fix86_88/test_occurrence.py": "e5b655d6e60c22f8ef883f87253e235e99ced2133b2d76ca2c19eefeacf3b4b6",
+    "quality_ibr_fix86_88/mutation.py": "82fc08f2c555c9d224432beb39b7a0ed2e59092df45b9f753fd886bdd6d3b765",
+    "source/verification/test_nested_radical_layout.py": "9938617b7df9477eea1ab299d718b3198b350cc2844847032160b02b0cc92efb"
+  },
+  "tests": 23,
+  "unit_tests": "PASS",
+  "timing": "Tests authored after initial inference, mutation operators frozen before mutation execution. Seven selected mutants; two potentially redundant guard removals; no equivalence claim from survival.",
+  "mutation": "NOT_RUN"
+}
