@@ -1,0 +1,107 @@
+{
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "policy": "UPD-001",
+  "plan": "2723bb6b03d03b38450e750477dfa6348613764d",
+  "implementation": "63424253f9802ebec4f8f8cf8dc8e1c2a4aa927b",
+  "archive": {
+    "name": "trends_r1d46_fix89_91_evidence.zip",
+    "sha256": "a75ef76404f651bdd02792ac2607d7207a1de1bf7062971e51f67a54a6cf5601",
+    "bytes": 252043,
+    "file_id": "file_00000000a3648211bf16bb1f99f0ed3e",
+    "library_file_id": "libfile_8d57c223012c8191bf6b91887a77dc16",
+    "manifest_sha256": "f8c74d5c61fa4b1fc8d9977f70d37d1e2415bd2bdf9cd60fa6028b54237d1375",
+    "manifest_members_verified": 72,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "revision": "FIX91",
+  "baseline": "0b65d6913653a6653775a37ee63e0089e576593f",
+  "totals": {
+    "mutation": {
+      "same_selected_mutants": 7,
+      "prior_killed": 5,
+      "new_killed": 7,
+      "survived": 0,
+      "invalid": 0,
+      "scope": "TEMPORARY_FIX88_SCORER_COPY",
+      "new_contract": "Duplicate cross-literal alias must reject even when coverage unchanged; reject wrong PDF hash before invalid page access"
+    },
+    "legacy": {
+      "cohorts": 6,
+      "fresh_pages": 12,
+      "preserved_nonempty": 150,
+      "changes": 0
+    },
+    "recent_fresh_cohorts": {
+      "fix84": "8/8 retained",
+      "fix87": "6/8 to 8/8",
+      "preserved_nonempty": 26
+    },
+    "new_challenge": "6/6 known positive, 4 negatives, 2 unknown",
+    "prior_real_evidence": "76/87",
+    "prior_real_provisional": "78/87",
+    "independent_real_roles": "0/205"
+  },
+  "verification": {
+    "algorithm_tests": 758,
+    "algorithm_passed": 758,
+    "quality_tests": 61,
+    "quality_passed": 61,
+    "total_tests": 819,
+    "total_passed": 819,
+    "new_tests": 19,
+    "pre_inference_tests": 19,
+    "algorithm_batches": [
+      91,
+      101,
+      70,
+      85,
+      187,
+      224
+    ],
+    "quality_batches": [
+      9,
+      17,
+      6,
+      6,
+      14,
+      9
+    ],
+    "all_exit_codes": 0,
+    "base_files_unchanged": 981,
+    "prior_archived_python": 145,
+    "prior_target_python": 127,
+    "prior_quality_python": 18,
+    "prior_nonempty_preserved": 176,
+    "repeat_artifacts_byte_identical": 8,
+    "mutation_repeat": "SAME_IDS_HASHES_STATUSES",
+    "new_ci": "NOT_EVALUATED",
+    "post_inference_drivers": {
+      "source/verification/sibling_radical_incremental.py": "29ea1a5292b2309495605b80b66c94d461a10a27bb96e0c10398477d2e1a92ff",
+      "quality_ibr_fix89_91/mutation_followup.py": "f917fb6154d5f967e43cccf8c17b8cba16d56d3975123ab560f0ccd7b03e7c6c"
+    }
+  },
+  "metrics_sha256": "cf1e35d0c9a1aab9d83584514e99bbf35d77a980544ba001a170d9aad1f7c974",
+  "integrity_sha256": "a9968875caad5265500afb121ea8e931fbf01ea8e8f2041428400a8b94ad07a2",
+  "mutation_sha256": "656fe3d14463467d9d297b047e9df7b131d8878570d295465d9f98a678886084",
+  "scores": {
+    "prior_depth": "e90c444cb632a1eb05aed5a36d231123c538a150569a55ef2e29402029192921",
+    "new": "3469151d043d5dd4e4139065087577add94bbb0d9972672c0c0acac5dd1a921c",
+    "fix84": "e80455c12f911c9477e210b124ac61daa981eed539784dd13edcf5a1e35abaaf"
+  },
+  "completion": {
+    "scoped_deliverables": {
+      "done": 3,
+      "total": 3
+    },
+    "overall_project_percent": "NOT_DEFINED"
+  },
+  "limitations": "Seven selected mutants only; wrong hash mutant detected via prospective fail-before-processing contract, not evidence prior malformed prediction accepted. New tests pinned before inference; followup driver authored later. Six legacy cohorts pinned cache plus twelve eligible source-page replays, not full fresh inference. Three recent cohorts freshly inferred; two repeated (eight artifacts). No official independent reference or real-paper rerun, holdout, CI, code coverage or semantic approval. IBR R11 development methodology previously read; not independent evaluation. HCA02-03 historical asserts and other HCA findings remain open, new mandatory checks explicit; no audit closure. No main/default or governance changes. Proposed follow-up only: general multi-root partition, independent vertical occurrence reference geometry, source provenance validation; broader audit hardening subject to applicable owner/GOV scope.",
+  "next_status": "PROPOSED_NOT_ASSIGNED"
+}
