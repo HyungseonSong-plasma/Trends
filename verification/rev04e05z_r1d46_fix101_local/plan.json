@@ -1,0 +1,6 @@
+{
+  "baseline": "52d5c89434c3207836f117ddffb76ecf3b3488a0",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "scope": "Existing DEV continuation; same-author exposed development cohorts only",
+  "plan": "Read embedded Adobe Custom charmap only for absent PDF Encoding, unique resource/content state, matching trace gid and name; strict explicit one-byte CMap scalar bfchar/bfrange, absent or agreeing Unicode, no conflicting map, no name-based font routing. Preserve original raw evidence in audit. Reuse existing explicit mapping, outline joins and assembly review. Recursive fraction review only under independently verified outer/child radical joins, unique disjoint divider separating two child radical boxes, independently consume child fraction bars and whole source tokens, preserve old alternatives and abstain on competing membership. Use frozen FIX100 PDFs/truth and cached predictions with source reobservation, same scoring adapter. Test mapping conflicts and nested partition, separate old and new scores. Generalization on new font not established by exposed development. No product/default/main/holdout, no independent audit closure. Exploratory inspection of prior failures and font maps before plan."
+}
