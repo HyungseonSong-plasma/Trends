@@ -1,0 +1,107 @@
+{
+  "revision": "IBR-HANDOFF-R32",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14 KST",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "bdad7063ea349a3e74cb8c26158d53791c5f0791",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX111-CFF-CONFLICT-REVIEW-R01 development hierarchy-evidence sidecar, exact archive identity not certified original workspace",
+  "evaluated_runtime_sha256": "b4da85eea06097cfcccc7543c4e80e4b0b8a629129202730f003595d76eae808",
+  "producer_evidence_sha256": "8e6b0990105338558092b1a425ef48bb458988ada734c5ebda329664672e2b6d",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r32.zip",
+    "sha256": "55e8efdd506e6218b865e75819a4e59e6c6723f1f8db8032ed180703794ac5f7",
+    "bytes": 2242772,
+    "members": 142,
+    "verified_members": 141,
+    "manifest_sha256": "142a96574e4b88e8b65c13e949ad6112a1bb278f179cd5c09cc27b5601cdb6e8",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R32-01",
+      "status": "SUBMITTED",
+      "scope": "R31 and FIX111 runtime/evidence pins verified, 274 direct manifest entries plus nested FIX110 parent 65 verified. Parent 65 members/52 Python paths unchanged, 2 new Python paths. Nine existing hierarchy and spatial documents, inherited same-author references, no new PDF inputs. Producer input pins match.",
+      "limits": "Not original exact workspace certification, FIX112/113 observed only, no substitution."
+    },
+    {
+      "id": "R32-02",
+      "status": "SUBMITTED",
+      "scope": "Exact FIX111 CLI twice on 9 archived hierarchy documents, 200 page records per pass (140 reviewed,60 parent unsupported), 400 completed record processings,18 CLI runs. Independent Cartesian-assignment oracle checks exact forest sets and incidence counts against stated geometric compatibility rules, not semantic validity.",
+      "metrics": {
+        "page_records_checked": "200/200 per pass",
+        "forests": 190,
+        "nonempty_forests": 50,
+        "empty_forests": 140,
+        "incompatible_pair_occurrences": 10,
+        "possible_pair_occurrences": 4
+      },
+      "tests": "15/15 normal,-O,-OO; 1000/1000 labeled raw-state triples of pair supports on five symbols, plus nested/restricted/overlap, mutation and budget controls",
+      "limits": "not exhaustive arbitrary hierarchy graphs; source geometry assumed; deterministic empty forest is permitted and no choice made; limits not system resource guarantee."
+    },
+    {
+      "id": "R32-03",
+      "status": "SUBMITTED",
+      "scope": "Existing R11 forced point-to-bar matching at 1pt, simultaneous reference stroke coverage without extras, nearest reference fraction ancestor/side, nested identifier subset scope. R30 existing two-identifier scope. R11 45 and R30 15 cohort-qualified source IDs; mixed 5 page records not counted as new distinct source IDs.",
+      "metrics": {
+        "r11_each_unicode_condition": {
+          "bars": "19/19",
+          "fraction_positive_pages": 17,
+          "has_joint_reference_strokes": "17/17",
+          "has_exact_bar_role_forest": "17/17",
+          "nested_scope": "2/2",
+          "nonempty_forests": 22,
+          "bar_role_proxy_exact_forests": 17,
+          "other_nonempty_forests": 5,
+          "single_nonempty_positive_pages": 14,
+          "multiple_nonempty_positive_pages": 3,
+          "fraction_free_nonempty": "0/28",
+          "selected_forest": "NONE"
+        },
+        "r30_each_unicode_condition": {
+          "identifier_subset_scope": "2/2",
+          "fraction_free_nonempty": "0/13"
+        },
+        "invariance": {
+          "r11": "45/45",
+          "r30_removed": "15/15",
+          "r30_corrupt": "15/15"
+        },
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_selection": "NOT_EVALUATED"
+      },
+      "limits": "bar/role proxy not full mathematical operator/AST precision; 2 nested source cases only; same-source variants not independent; empty forest not semantic truth; no ranking or probability; single same-author prior annotations."
+    }
+  ],
+  "verification": {
+    "pre_post_pins": "86/86",
+    "producer_replay": "5/5 BYTE_IDENTICAL",
+    "repeat": "9/9 sidecar outputs and 2/2 evaluations BYTE_IDENTICAL",
+    "manifest": "141/141",
+    "library": "BYTE_IDENTICAL",
+    "fresh_pdf_inference": 0,
+    "operational_error": "Initial Library upload path did not locate file; copied exact already verified archive to requested path, reuploaded and byte compared; no evaluation change."
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "original exact workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Separate FIX112 integrated review and FIX113 observation alignment validation if continued; compare fixed references and preserve ambiguity; prioritize real independent reviewer/custody and exact candidate certification.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
