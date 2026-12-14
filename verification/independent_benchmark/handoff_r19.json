@@ -1,0 +1,110 @@
+{
+  "revision": "IBR-HANDOFF-R19",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "536bbc7eb947725df809068f5027292eccfee0d5",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_sha": "4d077302b5b6ae384009408d99e0e9bb9d0ca3d2",
+  "subject_report_sha": "52d5c89434c3207836f117ddffb76ecf3b3488a0",
+  "subject_scope": "Tracked source lexical census and historical exposure; no fresh inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r19.zip",
+    "file_id": "file_000000001a648211bd3a856a9b444fc6",
+    "library_file_id": "libfile_30c4584556608191bbd1335690a614c4",
+    "sha256": "2e030949a60a7d228bb1a7477e231b5d1c7f4dc8079df17d86ddfd98fe3c0c0d",
+    "bytes": 14861,
+    "members": 8,
+    "verified_members": 7,
+    "manifest_sha256": "d77d853b3e368c6e5f5ce235ca4446f169f1e5ff41b0de0b8f279a28bc0f666b",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R19-01",
+      "status": "SUBMITTED",
+      "tracked_sources_read": 140,
+      "reported_blob_metadata_match": 140,
+      "lexical_test_declarations": 955,
+      "by_group": {
+        "tests": {
+          "files": 47,
+          "declarations": 372
+        },
+        "verification": {
+          "files": 79,
+          "declarations": 411
+        },
+        "code_quality": {
+          "files": 12,
+          "declarations": 165
+        },
+        "execution": {
+          "files": 2,
+          "declarations": 7
+        }
+      },
+      "marker_files": {
+        "cross_test_import": 25,
+        "mock_patch": 27,
+        "pdf": 18,
+        "gold_truth_reference": 9,
+        "named_external_dataset_word": 0
+      },
+      "limits": "Filename selection and regex only; no dynamic discovery/execution, no substantive finding of bias, no full local tests/fixture closure; marker absence not no exposure. Transcribed table path/blob ordered FNV32 matched remote; not independent SHA1 of source bytes."
+    },
+    {
+      "id": "R19-02",
+      "status": "SUBMITTED",
+      "source_pdfs_checked": 2,
+      "confirmed_development_byte_match": 1,
+      "unknown_exposure": 1,
+      "historical_manifest_roles": {
+        "regression": 3,
+        "development": 4,
+        "historically_named_public_holdout": 2
+      },
+      "evidence_blob_refs": [
+        "b67c7d642c7e33ccdd9f0f6da5f454a5c25b99f0",
+        "7f7ec80dabb61b5f81c1536fcb075028e2796bd0",
+        "b8f88ce852a25b9df8d4846653ddddef3b97e70b"
+      ],
+      "disposition": "Retain previous DEVELOPMENT_ONLY scores; confirmed exposed source ineligible for prospective independent generalization sampling. Unknown exposure not unseen. Historic publicly named holdout is not restricted blind; no inference of actual tuning or gold disclosure. No identities of historical holdout included."
+    },
+    {
+      "id": "R19-03",
+      "status": "BLOCKED",
+      "scope": "latest 100 Library entries filename search, attempted public archive download failed; verified FIX100 evidence ZIP actual SHA256/CRC and 105 members, not the proposed runtime archive. No complete exact experimental runtime supplied or acquired in inspected scope; no fresh inference.",
+      "next": "DEV immutable executable and full dependency/fixture/exposure inventory; GOV/OWNER independent reviewer and restricted custody. Proposed, not assigned."
+    }
+  ],
+  "verification": {
+    "remote_tree_path_blob_checksum": "2ebd1f6a FNV1a32 matched local table",
+    "reaggregation": "2/2 byte identical with actual source inputs",
+    "actual_pdf_hashes": "2/2 verified",
+    "manifest": "7/7",
+    "library_roundtrip": "BYTE_IDENTICAL",
+    "candidate_tests_run": 0
+  },
+  "completion": {
+    "scoped_goals_completed": 2,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "exact runtime",
+    "complete fixture/exposure inventory",
+    "independent reviewer and restricted custody"
+  ],
+  "next_action": "Stop repeated synthetic or archival diagnostics as substitute for missing runtime. Owner/GOV coordination requested by proposal in R18 and R19 handoff; no assignment or receipt claimed.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
