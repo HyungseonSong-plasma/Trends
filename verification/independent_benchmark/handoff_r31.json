@@ -1,0 +1,106 @@
+{
+  "revision": "IBR-HANDOFF-R31",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "timestamp": "2026-12-14T16:28:51+09:00",
+  "governance_sha": "855c5591d991ab7be1ddff57e63790749e40cd01",
+  "amendment_id": "UPD-001-R1",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "b632a608baa5949e2c7639a87be62c7fadf22ba6",
+  "output_branch": "ibr-handoff-r01",
+  "subject_scope": "FIX110-CFF-HIERARCHY-REVIEW-R01 development geometry sidecar; exact transport archive identity; no fresh PDF inference, not certified original workspace",
+  "evaluated_runtime_sha256": "a34457c82ca31d2d86703c33cdda604f84f9cf191753e73a98ea5ec0c0893dfe",
+  "producer_evidence_sha256": "20f5363d3e51d2f0b04bb48b42b2414e4cadcd38c36e9f0ee6c9c2c9c645fb24",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r31.zip",
+    "sha256": "541c0e38ae3a24a35f1c2093cebd696801dd00d24db5f27b4f7a9d3bd3b070b4",
+    "bytes": 1920176,
+    "members": 185,
+    "verified_members": 184,
+    "manifest_sha256": "781ab80094b71ea0147df3e88f11a53a284fc085c2c2324f85d92fc169f680ad",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "AUTHORIZED_PROJECT_CHANNEL_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R31-01",
+      "status": "SUBMITTED",
+      "scope": "All existing R11 45 source ASTs, 17 fraction-positive pages; raster-only 288 DPI horizontal run proposals visually selected 19 fraction bars and six manual nested fraction leaf anchors, no candidate coordinates used; existing R30 15-case gold unchanged; exposed data only",
+      "gold_sha256": "56fcebc713fdf53e44df7d869936319ae70761349cd4d3b042214391da4d7ca5",
+      "pixel_equality": "45/45 R11 Unicode and removed ToUnicode",
+      "limits": "single same-author review, no independent gold, source count selection not candidate dependent, 28 fraction-free pages not equation negatives"
+    },
+    {
+      "id": "R31-02",
+      "status": "SUBMITTED",
+      "scope": "Exact FIX110 CLI on all 5 producer archived geometry inputs plus 4 R30 inputs; 9 documents, 200 page records per pass, 18 CLI executions, 400 completed record processings; R11 45 and R30 15 cohort-qualified source IDs, 5 mixed page records separate unknown unique IDs",
+      "metrics": {
+        "r11_each_unicode_condition": {
+          "reference_bars": 19,
+          "raw_geometric_states": 20,
+          "bar_match": "19/19",
+          "unmatched_raw": 1,
+          "fraction_free_candidate_pages": "0/28",
+          "states": 22,
+          "edges": 2,
+          "nested_edge": "2/2",
+          "nested_identifier_scope": "2/2",
+          "nested_identifier_alignment": "6/6",
+          "pad_sensitivity_pt": {
+            "0": "0/19",
+            "1": "19/19",
+            "2": "19/19",
+            "0.5": "19/19"
+          }
+        },
+        "r11_hierarchy_invariance": "45/45",
+        "r30_each_unicode_condition": {
+          "identifier_scope": "2/2",
+          "nonfraction_candidates": "0/13",
+          "states": 2,
+          "edges": 0
+        },
+        "r30_invariance_removed_corrupted": "15/15 each",
+        "classic": "60/60 abstain",
+        "whole_AST": "NOT_EVALUATED",
+        "semantic_roles": "NOT_EVALUATED"
+      },
+      "limits": "line point alignment not full geometry or semantic operator precision; 1 extra raw state on fraction-positive page not a confirmed semantic false positive; identifier subset scope not full glyph scope; no new original PDF inference"
+    },
+    {
+      "id": "R31-03",
+      "status": "SUBMITTED",
+      "scope": "Independent fixed-point calculation of geometric state and edge closure relative to parent spatial input, raw roots, depth and scope checks; 200/200 page records validated each run; negative controls wrong side, child, support, missing edge/root, duplicate state, cycle, unjustified admission, ambiguous alignment",
+      "tests": "14/14 distinct normal,-O,-OO",
+      "limits": "not correctness of all upstream candidates, not independent proof of semantic tree or alternative metadata completeness; initial manual test fixture allowed unintended reverse nesting, corrected narrower child before actual evaluation, original/log preserved; scorer unchanged"
+    }
+  ],
+  "verification": {
+    "archives": "6/6 SHA256 and 267/267 direct manifest members across four top-level and two nested archives",
+    "parent_members": "61/61 unchanged except manifest itself not counted",
+    "pre_post_pins": "78/78",
+    "producer_replay": "5/5 BYTE_IDENTICAL",
+    "repeat": "9/9 hierarchy and 2/2 evaluation files BYTE_IDENTICAL",
+    "fresh_pdf_inference": 0,
+    "manifest": "184/184",
+    "library": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_pilots": 3,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "blockers": {
+    "B02": "DEV recipient verification pending",
+    "B03": "original workspace/full lock/approved interface/independent separation uncertified",
+    "B04": "actual independent reviewer, exposure inventory, restricted custody and CI pending"
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "next_action": "Evaluate FIX111 conflict review as separately versioned development-only sidecar if needed, using existing references; prioritize independent reviewer and restricted custody; no criteria change or product edits.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
