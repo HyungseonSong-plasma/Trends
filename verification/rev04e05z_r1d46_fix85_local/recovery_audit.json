@@ -1,0 +1,26 @@
+{
+  "reason": "User-visible response interrupted. Reinspection confirmed completed FIX83-85 result records and archived evidence. Attempt to create existing result was rejected; no existing result replaced.",
+  "archive_sha256": "54f280a8c2e6f97d523e4321bea1748418f617a685bf96eff727559c90102514",
+  "manifest_sha256": "3b1b4ef15d1f864c41d6d0d8c8b4ccef3cfbcdadf195239c67fb0f6db81f6912",
+  "archive_members": 53,
+  "manifest_member_checks": "PASS",
+  "library_roundtrip": "BYTE_IDENTICAL",
+  "metadata_correction": {
+    "field": "integrity_sha256",
+    "reported": "b8713471b71ac70998bf08b0df4f0b5921ff853cee4f27ee9d5e7c83c5f7feaa",
+    "actual_archived": "35fcefd30ea13c3e298b0731bd668b80d686bc0288c3c0bdc9cc659fa8b805a0",
+    "detail": "Archived integrity JSON was independently recomputed during response recovery, including per-cohort replay SHA-256 checks. Use actual archive member digest, not earlier result metadata. Archive and manifest hashes match original GitHub result. No alteration to inference, truth or score files."
+  },
+  "verified": {
+    "algorithm_tests": 739,
+    "quality_tests": 38,
+    "total_passed": 777,
+    "base_files_byte_identical": 981,
+    "prior_python_byte_identical": 129,
+    "legacy_nonempty_preserved": 150,
+    "legacy_fresh_pages": 24,
+    "new_graph_and_deep_repeat": "BYTE_IDENTICAL",
+    "output_fault_repeat": "BYTE_IDENTICAL"
+  },
+  "limitations": "No diagnosis of underlying UI interruption; no new full legacy inference or independent real accuracy, holdout, CI, product promotion. Research access remains blocked."
+}
