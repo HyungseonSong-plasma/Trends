@@ -1,0 +1,24 @@
+name: QA baseline inspector regression
+on:
+  push:
+    branches: [main, qa-baseline-r01]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspector-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: code_quality
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run existing QA self-tests
+        run: python -B -m unittest discover -s code_quality/tests -p 'test_*.py' -v
