@@ -1,0 +1,43 @@
+{
+  "plan": "5507f56bc9231a5311725d702fce0409319626bb",
+  "implementation": "4d077302b5b6ae384009408d99e0e9bb9d0ca3d2",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "archive": {
+    "name": "trends_r1d46_fix98_100_evidence.zip",
+    "sha256": "0dc4689fab967ded0d0ee9b146ff7f3b511df34cfccaa5b53c8e1f1fc2d6df2d",
+    "bytes": 464704,
+    "file_id": "file_00000000cb4c820988295add16387300",
+    "library_file_id": "libfile_aa4a3c8df650819182a000556680fa25",
+    "manifest_sha256": "dec3aacf449ef3f8b0a3b61d76a30e8f4e8ad04063d94bfb5525655005340b62",
+    "manifest_members_verified": 104,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_SYNTHETIC_DEVELOPMENT_ONLY",
+  "inference_code_changed": false,
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "revision": "FIX99",
+  "baseline": "9cea78035ed9d247968c0c4d978e3a91e99e20b7",
+  "implementation_files": [
+    "quality_ibr_fix98_100/logical_exchange.py",
+    "quality_ibr_fix98_100/test_logical_exchange.py"
+  ],
+  "logical_operator_roster": {
+    "lmodern_10": 13,
+    "lmodern_17": 13,
+    "mathpazo_10": 8,
+    "mathpazo_17": 8,
+    "total": 42,
+    "assembled": 5
+  },
+  "tests_passed": 12,
+  "tests_total": 12,
+  "raw_observations_preserved": true,
+  "prior_score_sha256": "61ea8fc5f847243b8ddd87d94c4d33f3a9083a5fdbe4adc7dbbee26857f003af",
+  "prior_baseline_and_assembled_score_objects_equal": true,
+  "limitations": "Logical exchange is a source-reference identity/provenance roster, with role proposals in prior/audit payloads. Not full canonical AST; no independent raw PDF paint verification. Validates serialized consistency, duplicate ownership, bar conflicts, font provenance, and dangling role refs; explicit errors. Existing compatibility scorer synthesizes marker only in evaluation copy, not raw agreement. No source-chain routing change or independent AUD closure."
+}
