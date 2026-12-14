@@ -1,0 +1,38 @@
+{
+  "plan": "7f813c7dabfbab15b39fd47207529de942bfee6c",
+  "implementation": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "prospective_pin": "00cde3d07ae9f378994ccacd3a57220fbc0397c3",
+  "governance": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "archive": {
+    "name": "trends_r1d46_fix101_103_evidence.zip",
+    "sha256": "480cfefd6e521d60357432360ecd641ac73331ca36f18fea9181d121807c9c22",
+    "bytes": 211325,
+    "file_id": "file_00000000876c8209889d4ef43d937d1e",
+    "library_file_id": "libfile_87f902cb5004819194c6a6dd09f792f0",
+    "manifest_sha256": "e73d4d88c4cab69e4b9b98e901eac9f4767d1f609dee9f7814f2c6738d56aaba",
+    "manifest_members_verified": 81,
+    "roundtrip": "BYTE_IDENTICAL"
+  },
+  "scope": "SAME_AUTHOR_DEVELOPMENT_ONLY",
+  "main_changed": false,
+  "default_changed": false,
+  "governance_changed": false,
+  "holdout": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "official_ibr": "NOT_EVALUATED",
+  "revision": "FIX101",
+  "baseline": "52d5c89434c3207836f117ddffb76ecf3b3488a0",
+  "frozen": {
+    "mathpazo_single_new": 6,
+    "existing_agreed": 16,
+    "assembly_pieces": 20,
+    "observations": 42,
+    "assembly_chains_rejected": 4,
+    "mathpazo_alignment_before": 0,
+    "mathpazo_alignment_after": 12,
+    "mathpazo_operator_refs": 24,
+    "mathpazo_exact": 0,
+    "mathpazo_positive": 8
+  },
+  "limitations": "Absent PDF Encoding only; embedded Adobe Custom charmap, unique content state and trace gid, unique glyph name, scalar one-byte CMap bfchar and bfrange with no conflicting mapping. Same-author exposed PDF inspected before pin. Projection marker in copy is not raw Unicode agreement. Prior serialized roster preserved, may already contain earlier normalization overlays. MathPazo joins not supported, no complete structure claim."
+}
