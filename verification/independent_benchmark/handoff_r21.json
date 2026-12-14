@@ -1,0 +1,70 @@
+{
+  "revision": "IBR-HANDOFF-R21",
+  "role": "IBR",
+  "status": "SUBMITTED",
+  "date": "2026-12-14 KST",
+  "governance_sha": "78b35662e72f7c4db29499b393f911f3b2e71e04",
+  "input_branch": "ibr-handoff-r01",
+  "input_sha": "5e60836d2d87761b360420dfb73c47a5645a11e0",
+  "output_branch": "ibr-handoff-r01",
+  "subject_implementation_sha": "60f0818b59124490a9f74e390727e4cd133be2af",
+  "subject_report_sha": "2ee2a8f80edcc6641063b397815404e855181e8b",
+  "subject_scope": "producer-side export preparation; no candidate inference",
+  "checkpoint": {
+    "filename": "trends_ibr_handoff_r21.zip",
+    "sha256": "8fbe219c23914d93e548005e0984b63d14896cf170d4d6b70388539e5c0e0ea1",
+    "bytes": 18717,
+    "members": 21,
+    "verified_members": 20,
+    "manifest_sha256": "245ea2a248c190e054d98805e69edde7ac29add1faa6b93d580131e4fe5e638a",
+    "roundtrip": "BYTE_IDENTICAL",
+    "distribution": "PROJECT_LIBRARY_ONLY"
+  },
+  "tasks": [
+    {
+      "id": "R21-01",
+      "status": "SUBMITTED",
+      "scope": "DEV UPD-001 receipt at issue #23 comment 7686200341 acknowledges R19 and outstanding exact runtime/inventory; DEV executable verification blocked. No R20/R21 receipt established; no full runtime in inspected Library results."
+    },
+    {
+      "id": "R21-02",
+      "status": "SUBMITTED",
+      "scope": "producer-side allowlisted exporter; exact checkout HEAD, Git blob bytes, external SHA256 pins; separately declared local-only provenance; deterministic ZIP; existing R18/R20 checks; no candidate execution",
+      "tests": "18/18 under normal,-O,-OO (18 distinct)",
+      "fixture": "temporary Git repository with 3 tracked files and one local-only wrapper; CLI produced byte-identical ZIP and receipt twice; R18 integrity and R20 static/Python metadata passed",
+      "fixture_archive_sha256": "ab105b734dbd554ef4c58b3fdf5cd3dee216ad2afb0f08d005909d18591fbbd3",
+      "limits": "not Trends, local provenance declared not authenticated, strict static screening can reject legitimate dynamic imports, native ABI/resources/answer-key absence/isolation not verified; provisional not approved acceptance rule"
+    },
+    {
+      "id": "R21-03",
+      "status": "BLOCKED",
+      "scope": "actual candidate runtime not acquired; coordination_proposal.json and exporter instructions prepared",
+      "next": "OWNER/GOV coordinate DEV exact immutable runtime, separate exposure inventory, reviewers and custody; no new assignment or receipt implied."
+    }
+  ],
+  "verification": {
+    "pre_run": "5/5",
+    "parent_archive": "SHA256_MATCH",
+    "fixture_repeat": "2/2 BYTE_IDENTICAL",
+    "manifest": "20/20",
+    "library": "BYTE_IDENTICAL"
+  },
+  "completion": {
+    "scoped_goals_completed": 2,
+    "scoped_total": 3,
+    "first_deliverables": 15,
+    "total": 18
+  },
+  "official_ibr": "NOT_EVALUATED",
+  "real_accuracy": "NOT_EVALUATED",
+  "holdout": "NOT_EVALUATED",
+  "blockers": [
+    "complete trusted candidate runtime and exact source/dependency identity",
+    "complete fixture/exposure inventory",
+    "independent reviewer and restricted evaluator custody"
+  ],
+  "next_action": "Do not substitute further mock/replay experiments for unresolved cross-role input dependencies. Await actual runtime/custody evidence before independent execution. Proposal only.",
+  "product_changes": false,
+  "governance_changes": false,
+  "main_merge": false
+}
