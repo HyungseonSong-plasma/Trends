@@ -22,3 +22,26 @@ Trends does not learn from feedback or assert that an issue was reproduced.
 FrontReviewer screens these declared mappings against the active Principia rule
 roster; candidates remain unactivated until independently supported and verified.
 No private application fixtures belong in this public module.
+
+## Stratified search (0.2)
+
+Instead of manually listing exact issue URLs, provide an explicit search plan:
+
+```json
+[
+  {"repository": "owner/repo", "terms": ["focus", "keyboard"], "quota": 10},
+  {"repository": "owner/repo", "terms": ["validation"], "quota": 10}
+]
+```
+
+`python -m collection.ui_feedback_search --plan search_plan.json --out receipts.json --max-records 200`
+
+Each facet is a bounded ranked first page on GitHub's issue search API.
+Repositories are confirmed public first; query terms are literal and cannot
+inject additional qualifiers. Results are processed in round-robin facet order,
+with global and per-repository caps, duplicate source attribution, and explicit
+partial results under request budget/rate limits. This is a nonrandom sample,
+not representative prevalence or exhaustive collection. The optional
+`on_report(item, receipt)` callback receives eligible text transiently, enabling
+a separate interpreter without saving user text in the receipt. Adapter output
+must not be treated as validated observation.

@@ -83,7 +83,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 def github_transport(path):
     # Only paths built below are sent to the official API. Never follow redirects.
-    if not path.startswith("/repos/") or "\r" in path or "\n" in path:
+    if not (path.startswith("/repos/") or path.startswith("/search/issues?")) or "\r" in path or "\n" in path:
         raise ValueError("Unsupported API path")
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "Trends-UI-feedback/0.1",
                "X-GitHub-Api-Version": "2022-11-28"}
